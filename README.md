@@ -8,3 +8,5 @@ Can public PhonePe transactions help measure local economic activity and welfare
 - Pursue finer geographic and time coverage through PhonePe Pro if access becomes available. The AI and entrepreneurship study is deferred.
 
 The reference decks belong in `reference_slides/`, public inputs in source-specific folders under `data/`, and reproducible merges and findings in `analysis/`. Keep the original study-period and restated [PhonePe Pulse releases](https://github.com/PhonePe/pulse) separate.
+
+Open the [merging notebook](analysis/merging.ipynb) to select a PhonePe outcome and combine sources. The [monthly UPI tables](data/npci_upi/) cover PhonePe nationally and all apps by state or district. After cloning, run `git lfs install` and `git lfs pull` to retrieve the larger source files and district panel.

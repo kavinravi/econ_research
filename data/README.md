@@ -1,6 +1,6 @@
 # Public data catalog
 
-Snapshot collected 30 November 2026. Each source folder contains its downloaded files or labeled table extracts under `raw/`. The [source manifest](sources.csv) gives the original URL, retrieval date, file size and SHA-256 for every input. Public administrative data use several definitions of a year. Pulse and weather use calendar quarters. Income, company registrations, exports and the RBI surveys use Indian financial years beginning 1 April. MEA clearances and World Bank remittances use calendar years.
+Snapshot collected 30 November 2026. Each source folder contains its downloaded files or labeled table extracts under `raw/`. The [source manifest](sources.csv) gives the original URL, retrieval date, file size and SHA-256 for every input. Public administrative data use several definitions of a year. Pulse uses calendar quarters. Weather and NPCI UPI files retain calendar months. Income, company registrations, exports and the RBI surveys use Indian financial years beginning 1 April. MEA clearances and World Bank remittances use calendar years.
 
 | Folder | Coverage and unit | Publisher and use |
 | --- | --- | --- |
@@ -15,6 +15,7 @@ Snapshot collected 30 November 2026. Each source folder contains its downloaded 
 | [rbi_remittances](rbi_remittances/) | FY 2016–17, 2020–21 and 2023–24, percent of inward remittance value | RBI Bulletin, March 2025, table 1 (source countries, banks) and table 2 (destination states/UTs). The latest survey includes family maintenance and savings transfers and local withdrawals from non-resident deposit accounts. Earlier state tables identify fewer recipients. [RBI tables and survey coverage](https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23260) |
 | [wdi_remittances](wdi_remittances/) | India annually, nonmissing 1975–2025, current US$ | World Bank WDI indicator BX.TRF.PWKR.CD.DT, personal remittances received. It combines personal transfers and compensation of employees. Use for national context. Amounts have a different scope and time basis from RBI survey shares. [Indicator and metadata](https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=IN) |
 | [mea_emigration](mea_emigration/) | India to 18 ECR destinations, full calendar years 2014–2025. Indian state of origin annually, 2016–2025 | Ministry of External Affairs emigration clearances for workers subject to Emigration Check Required rules. The later release supplies complete 2023–2025 counts. A separate parliamentary PDF includes Andhra Pradesh district counts and partial 2024 data. [Earlier destination series](https://www.mea.gov.in/Images/CPV/1863-ls-en-06-12-2024.pdf) · [Recent destination series](https://www.mea.gov.in/Images/CPV/RS-75-01-05-02-2026-en.pdf) · [State of origin](https://www.mea.gov.in/Images/CPV/2399-13-02-2026-en-1.pdf) |
+| [npci_upi](npci_upi/) | PhonePe nationally from April 2020, all apps by state from April 2023 and district from March 2026, monthly through October 2026 | NPCI payer-app and geographic tables archived by Payments Report. [Coverage, measures and sources](npci_upi/README.md) |
 
 ## Working with Pulse
 

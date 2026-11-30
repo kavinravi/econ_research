@@ -45,6 +45,10 @@ The model relates the year-over-year change in log payment frequency to the chan
 
 Test whether districts exposed to unusually wet or dry conditions see a change in total payment activity. Bihar and Kerala already have checked district keys for the lights comparison. District rainfall and flood footprints would make this extension possible. Compare the result with state-level retail transactions to see whether transfers and purchases behave differently. Weekly merchant or pincode data, if access is granted, would permit a more direct test of how quickly local spending recovers.
 
+## Monthly analysis
+
+The [merging notebook](merging.ipynb) provides a national monthly PhonePe UPI outcome and a separate [state-month all-app UPI and rainfall panel](results/all_upi_state_month_rainfall.csv). The quarterly panels also include the preceding full quarter’s state-level all-app UPI count. The [monthly source notes](../data/npci_upi/README.md) describe the geographic and date coverage.
+
 ## Reproduce
 
 The CSVs in `results/` can be opened directly. From the repository root, use Python 3.11, the packages in `analysis/requirements.txt` and Poppler’s `pdftotext` for the PDF tables. Set `PDFTOTEXT` if the executable is outside your PATH.
@@ -53,6 +57,7 @@ The CSVs in `results/` can be opened directly. From the repository root, use Pyt
 python3 -m pip install -r analysis/requirements.txt
 python3 analysis/prepare_pulse.py
 python3 analysis/prepare_sources.py
+python3 analysis/prepare_npci.py
 python3 analysis/investigate.py
 ```
 
