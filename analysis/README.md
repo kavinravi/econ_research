@@ -1,0 +1,59 @@
+# First results
+
+**Registered users per resident are a stronger indicator of state income than either payment volume or nighttime lights in this sample.** Rainfall, merchandise exports and new company registrations show weaker relationships with changes in payments. All estimates describe associations. Payment adoption, population and the shift from cash can change these measures independently of household welfare.
+
+## State income and the reference study
+
+The CIST slides ask how well public payments *measure* welfare. Slide 11 reports that registered users per resident explain 50% of the variation in state income, compared with 15% for lights. This independent benchmark uses FY 2023–24 nominal per-capita net state domestic product, registered users at 2024 Q1, 2024 projected residents and calendar-2023 mean VIIRS radiance. Each of the 30 matched states and union territories has equal weight.
+
+| Single predictor | Release | In-sample R² |
+| --- | --- | ---: |
+| Registered users per resident | Study-period archive | 0.54 |
+| Registered users per resident | Restated public series | 0.56 |
+| Quarterly transactions per resident | Restated public series | 0.16 |
+| Quarterly transaction value per resident | Restated public series | 0.16 |
+| Nighttime radiance | 2023 VIIRS | 0.20 |
+
+![State income versus PhonePe registrations and night lights](results/income_and_payments.png)
+
+Each fit is a separate linear regression in levels with an intercept. Dropping one geography at a time puts the archive user-based R² between 0.50 and 0.65, and the lights R² between 0.12 and 0.30. The state lights measure weights district means by valid pixel counts. Older Andhra Pradesh and Jammu & Kashmir boundaries preclude separate matches for their successor territories, leaving 30 common geographies out of 34 with income. The slides do not specify every transformation or denominator. These choices make this a benchmark against the slides. They do not establish the economic effect of adopting PhonePe. [State observations](results/income_benchmark.csv) · [Fits and sensitivity](results/income_fits.csv)
+
+Slide 8 provides a separate check on the selected data vintage. The original release gives merchant payments 3.99% of national transaction counts in 2018 Q1 and 61.73% in 2024 Q4, which round to the slide’s 4% and 62%. The restated series labels its category “Retail” and gives it 64.24% in 2018 Q1. Calculate trends entirely within one release. [National category counts and shares](results/national_payment_mix_by_release.csv)
+
+## Rainfall and payments
+
+The first weather panel contains all 35 quarters for 11 states and union territories whose boundaries correspond to a single IMD subdivision. For each quarter, we compare rainfall and payment frequency with the same quarter one year earlier. Payment frequency is the number of transactions divided by quarter-end registered users.
+
+| Geography and period | Comparable observations | Estimated change in payments per user for 100 mm more rainfall year over year | 95% interval |
+| --- | ---: | ---: | ---: |
+| 11 geographies, 2019 Q1–2026 Q3 | 341 | +0.91% | −0.47% to +2.31% |
+| Same geographies, through 2024 Q4 | 264 | +1.30% | −0.04% to +2.66% |
+| Nine mainland states, 2019 Q1–2026 Q3 | 279 | +0.11% | −0.59% to +0.80% |
+
+The full-sample interval includes declines and increases. Removing Andaman & Nicobar Islands and Lakshadweep brings the estimate close to zero. This broad quarterly measure offers little evidence of a consistent average response and can conceal a short local flood or drought.
+
+The model relates the year-over-year change in log payment frequency to the change in quarterly rainfall. Subtracting each place’s fixed 1971–2020 seasonal normal gives the same year-over-year rainfall difference. State and year-by-quarter fixed effects absorb persistent differences in growth and common shocks. Intervals use state-clustered errors and a t reference with 10 degrees of freedom for the full sample. With few clusters, read these as approximate. The first four quarters supply the comparison year. [Weather panel](results/state_quarter_rainfall.csv) · [All specifications](results/rainfall_fits.csv)
+
+## Districts, businesses and migration
+
+- **District growth and lights.** Bihar and Kerala supply a 52-district, fully matched pilot for 2018–2024. Across districts within Bihar, growth in transaction counts and growth in mean radiance had a correlation of −0.03. Within Kerala it was +0.50. Pooling the states gives −0.40. State differences materially change the comparison, so the pooled number is a poor guide to a typical district. Growth is the log difference between the two complete calendar years. The five spelling aliases used in the join are explicit in the script. Broader coverage needs a dated boundary crosswalk. [District-year panel](results/bihar_kerala_district_year.csv) · [District changes](results/bihar_kerala_district_changes.csv)
+- **Business registrations and exports.** States with above-average annual payment-count growth had only weakly higher growth in new company registrations (r = 0.11, 242 state-year pairs) or merchandise exports (r = 0.09, 168 pairs). Both comparisons remove each financial year’s mean log growth for each variable over the same set of states. They use full April–March years and positive values in consecutive years. The company series covers registered companies, a subset of new businesses. Export values are nominal US dollars. [Fiscal-year panel](results/state_fiscal_year.csv) · [Growth correlations and periods](results/fiscal_growth_associations.csv)
+- **Remittances.** Kerala received 19.7% of India’s inward remittance value in the RBI’s FY 2023–24 survey. It accounted for 0.83% of national PhonePe P2P transaction counts over the same four quarters. The two shares describe different flows and units. Public Pulse lacks sender and recipient locations for individual transfers. Use the RBI survey to measure remittances. [State comparison](results/state_fiscal_year.csv) · [RBI survey](https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23260)
+- **Where workers went.** Of 449,110 Indian emigration clearances in 2025, 200,686 were for work in the UAE and 136,812 for Saudi Arabia. The state-of-origin series can be joined to PhonePe by complete calendar year. The two MEA tables publish separate origin and destination totals. An individual worker’s route, the stock of workers abroad and the amount sent home cannot be inferred from these counts. [Origin-state payments panel](results/payments_and_emigration_calendar_year.csv) · [Destination-country series](../data/mea_emigration/destination_country_calendar_year.csv)
+
+## Next investigation
+
+Test whether districts exposed to unusually wet or dry conditions see a change in total payment activity. Bihar and Kerala already have checked district keys for the lights comparison. District rainfall and flood footprints would make this extension possible. Compare the result with state-level retail transactions to see whether transfers and purchases behave differently. Weekly merchant or pincode data, if access is granted, would permit a more direct test of how quickly local spending recovers.
+
+## Reproduce
+
+The CSVs in `results/` can be opened directly. From the repository root, use Python 3.11, the packages in `analysis/requirements.txt` and Poppler’s `pdftotext` for the PDF tables. Set `PDFTOTEXT` if the executable is outside your PATH.
+
+```sh
+python3 -m pip install -r analysis/requirements.txt
+python3 analysis/prepare_pulse.py
+python3 analysis/prepare_sources.py
+python3 analysis/investigate.py
+```
+
+The scripts use the local source snapshots. The dated [data catalog](../data/README.md) records publishers, field definitions, source vintages and coverage limitations.

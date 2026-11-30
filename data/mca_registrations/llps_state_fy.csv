@@ -1,0 +1,361 @@
+state,fy_start,llps
+andaman and nicobar islands,2016,1.0
+andaman and nicobar islands,2017,5.0
+andaman and nicobar islands,2018,1.0
+andaman and nicobar islands,2019,3.0
+andaman and nicobar islands,2020,4.0
+andaman and nicobar islands,2021,8.0
+andaman and nicobar islands,2022,3.0
+andaman and nicobar islands,2023,7.0
+andaman and nicobar islands,2024,8.0
+andaman and nicobar islands,2025,11.0
+andhra pradesh,2016,289.0
+andhra pradesh,2017,357.0
+andhra pradesh,2018,256.0
+andhra pradesh,2019,463.0
+andhra pradesh,2020,568.0
+andhra pradesh,2021,575.0
+andhra pradesh,2022,448.0
+andhra pradesh,2023,747.0
+andhra pradesh,2024,993.0
+andhra pradesh,2025,1557.0
+arunachal pradesh,2016,3.0
+arunachal pradesh,2017,5.0
+arunachal pradesh,2018,3.0
+arunachal pradesh,2019,3.0
+arunachal pradesh,2020,9.0
+arunachal pradesh,2021,7.0
+arunachal pradesh,2022,2.0
+arunachal pradesh,2023,11.0
+arunachal pradesh,2024,22.0
+arunachal pradesh,2025,37.0
+assam,2016,125.0
+assam,2017,160.0
+assam,2018,124.0
+assam,2019,240.0
+assam,2020,286.0
+assam,2021,326.0
+assam,2022,262.0
+assam,2023,418.0
+assam,2024,467.0
+assam,2025,773.0
+bihar,2016,250.0
+bihar,2017,259.0
+bihar,2018,150.0
+bihar,2019,228.0
+bihar,2020,464.0
+bihar,2021,378.0
+bihar,2022,259.0
+bihar,2023,485.0
+bihar,2024,573.0
+bihar,2025,861.0
+chandigarh,2016,138.0
+chandigarh,2017,120.0
+chandigarh,2018,97.0
+chandigarh,2019,115.0
+chandigarh,2020,142.0
+chandigarh,2021,142.0
+chandigarh,2022,116.0
+chandigarh,2023,155.0
+chandigarh,2024,217.0
+chandigarh,2025,269.0
+chhattisgarh,2016,91.0
+chhattisgarh,2017,117.0
+chhattisgarh,2018,100.0
+chhattisgarh,2019,152.0
+chhattisgarh,2020,184.0
+chhattisgarh,2021,188.0
+chhattisgarh,2022,133.0
+chhattisgarh,2023,272.0
+chhattisgarh,2024,344.0
+chhattisgarh,2025,555.0
+dadra and nagar haveli and daman and diu,2016,12.0
+dadra and nagar haveli and daman and diu,2017,25.0
+dadra and nagar haveli and daman and diu,2018,12.0
+dadra and nagar haveli and daman and diu,2019,19.0
+dadra and nagar haveli and daman and diu,2020,24.0
+dadra and nagar haveli and daman and diu,2021,22.0
+dadra and nagar haveli and daman and diu,2022,5.0
+dadra and nagar haveli and daman and diu,2023,23.0
+dadra and nagar haveli and daman and diu,2024,42.0
+dadra and nagar haveli and daman and diu,2025,49.0
+delhi,2016,4022.0
+delhi,2017,4111.0
+delhi,2018,3038.0
+delhi,2019,4328.0
+delhi,2020,4100.0
+delhi,2021,4080.0
+delhi,2022,3255.0
+delhi,2023,5182.0
+delhi,2024,5730.0
+delhi,2025,7425.0
+goa,2016,115.0
+goa,2017,158.0
+goa,2018,96.0
+goa,2019,188.0
+goa,2020,219.0
+goa,2021,252.0
+goa,2022,237.0
+goa,2023,440.0
+goa,2024,428.0
+goa,2025,502.0
+gujarat,2016,2416.0
+gujarat,2017,3139.0
+gujarat,2018,2240.0
+gujarat,2019,3088.0
+gujarat,2020,4247.0
+gujarat,2021,4109.0
+gujarat,2022,4125.0
+gujarat,2023,5909.0
+gujarat,2024,6858.0
+gujarat,2025,9616.0
+haryana,2016,910.0
+haryana,2017,1002.0
+haryana,2018,729.0
+haryana,2019,1238.0
+haryana,2020,1562.0
+haryana,2021,1496.0
+haryana,2022,1411.0
+haryana,2023,2497.0
+haryana,2024,3146.0
+haryana,2025,4480.0
+himachal pradesh,2016,49.0
+himachal pradesh,2017,50.0
+himachal pradesh,2018,37.0
+himachal pradesh,2019,50.0
+himachal pradesh,2020,77.0
+himachal pradesh,2021,93.0
+himachal pradesh,2022,79.0
+himachal pradesh,2023,121.0
+himachal pradesh,2024,149.0
+himachal pradesh,2025,202.0
+jammu and kashmir,2016,17.0
+jammu and kashmir,2017,44.0
+jammu and kashmir,2018,25.0
+jammu and kashmir,2019,31.0
+jammu and kashmir,2020,62.0
+jammu and kashmir,2021,64.0
+jammu and kashmir,2022,63.0
+jammu and kashmir,2023,101.0
+jammu and kashmir,2024,141.0
+jammu and kashmir,2025,216.0
+jharkhand,2016,148.0
+jharkhand,2017,150.0
+jharkhand,2018,97.0
+jharkhand,2019,133.0
+jharkhand,2020,260.0
+jharkhand,2021,225.0
+jharkhand,2022,160.0
+jharkhand,2023,323.0
+jharkhand,2024,377.0
+jharkhand,2025,533.0
+karnataka,2016,2186.0
+karnataka,2017,2538.0
+karnataka,2018,1746.0
+karnataka,2019,2970.0
+karnataka,2020,3210.0
+karnataka,2021,3070.0
+karnataka,2022,2634.0
+karnataka,2023,4742.0
+karnataka,2024,5633.0
+karnataka,2025,7916.0
+kerala,2016,763.0
+kerala,2017,1038.0
+kerala,2018,867.0
+kerala,2019,1567.0
+kerala,2020,2623.0
+kerala,2021,2685.0
+kerala,2022,2064.0
+kerala,2023,3550.0
+kerala,2024,4415.0
+kerala,2025,6622.0
+ladakh,2016,
+ladakh,2017,
+ladakh,2018,
+ladakh,2019,
+ladakh,2020,1.0
+ladakh,2021,3.0
+ladakh,2022,
+ladakh,2023,
+ladakh,2024,
+ladakh,2025,
+lakshadweep,2016,
+lakshadweep,2017,1.0
+lakshadweep,2018,
+lakshadweep,2019,1.0
+lakshadweep,2020,1.0
+lakshadweep,2021,2.0
+lakshadweep,2022,2.0
+lakshadweep,2023,7.0
+lakshadweep,2024,6.0
+lakshadweep,2025,7.0
+madhya pradesh,2016,526.0
+madhya pradesh,2017,567.0
+madhya pradesh,2018,392.0
+madhya pradesh,2019,689.0
+madhya pradesh,2020,1002.0
+madhya pradesh,2021,1001.0
+madhya pradesh,2022,790.0
+madhya pradesh,2023,1414.0
+madhya pradesh,2024,1700.0
+madhya pradesh,2025,2510.0
+maharashtra,2016,9755.0
+maharashtra,2017,10291.0
+maharashtra,2018,7238.0
+maharashtra,2019,10559.0
+maharashtra,2020,11329.0
+maharashtra,2021,12111.0
+maharashtra,2022,10326.0
+maharashtra,2023,15813.0
+maharashtra,2024,17544.0
+maharashtra,2025,23744.0
+manipur,2016,9.0
+manipur,2017,14.0
+manipur,2018,4.0
+manipur,2019,21.0
+manipur,2020,19.0
+manipur,2021,22.0
+manipur,2022,13.0
+manipur,2023,11.0
+manipur,2024,19.0
+manipur,2025,39.0
+meghalaya,2016,7.0
+meghalaya,2017,6.0
+meghalaya,2018,9.0
+meghalaya,2019,15.0
+meghalaya,2020,12.0
+meghalaya,2021,8.0
+meghalaya,2022,14.0
+meghalaya,2023,20.0
+meghalaya,2024,37.0
+meghalaya,2025,42.0
+mizoram,2016,1.0
+mizoram,2017,1.0
+mizoram,2018,
+mizoram,2019,3.0
+mizoram,2020,2.0
+mizoram,2021,3.0
+mizoram,2022,1.0
+mizoram,2023,1.0
+mizoram,2024,4.0
+mizoram,2025,8.0
+nagaland,2016,1.0
+nagaland,2017,3.0
+nagaland,2018,2.0
+nagaland,2019,7.0
+nagaland,2020,4.0
+nagaland,2021,2.0
+nagaland,2022,2.0
+nagaland,2023,6.0
+nagaland,2024,8.0
+nagaland,2025,13.0
+odisha,2016,110.0
+odisha,2017,154.0
+odisha,2018,100.0
+odisha,2019,193.0
+odisha,2020,312.0
+odisha,2021,281.0
+odisha,2022,208.0
+odisha,2023,380.0
+odisha,2024,434.0
+odisha,2025,601.0
+puducherry,2016,14.0
+puducherry,2017,17.0
+puducherry,2018,16.0
+puducherry,2019,24.0
+puducherry,2020,24.0
+puducherry,2021,21.0
+puducherry,2022,26.0
+puducherry,2023,38.0
+puducherry,2024,43.0
+puducherry,2025,63.0
+punjab,2016,291.0
+punjab,2017,380.0
+punjab,2018,212.0
+punjab,2019,402.0
+punjab,2020,515.0
+punjab,2021,555.0
+punjab,2022,426.0
+punjab,2023,755.0
+punjab,2024,1000.0
+punjab,2025,1431.0
+rajasthan,2016,1003.0
+rajasthan,2017,1046.0
+rajasthan,2018,723.0
+rajasthan,2019,1086.0
+rajasthan,2020,1294.0
+rajasthan,2021,1318.0
+rajasthan,2022,1120.0
+rajasthan,2023,1846.0
+rajasthan,2024,2162.0
+rajasthan,2025,3129.0
+sikkim,2016,5.0
+sikkim,2017,6.0
+sikkim,2018,2.0
+sikkim,2019,7.0
+sikkim,2020,13.0
+sikkim,2021,9.0
+sikkim,2022,8.0
+sikkim,2023,6.0
+sikkim,2024,12.0
+sikkim,2025,9.0
+tamil nadu,2016,1101.0
+tamil nadu,2017,1298.0
+tamil nadu,2018,928.0
+tamil nadu,2019,1395.0
+tamil nadu,2020,1767.0
+tamil nadu,2021,1827.0
+tamil nadu,2022,1486.0
+tamil nadu,2023,2301.0
+tamil nadu,2024,2830.0
+tamil nadu,2025,3995.0
+telangana,2016,1175.0
+telangana,2017,1524.0
+telangana,2018,1232.0
+telangana,2019,2107.0
+telangana,2020,2399.0
+telangana,2021,2596.0
+telangana,2022,2038.0
+telangana,2023,3635.0
+telangana,2024,4210.0
+telangana,2025,5672.0
+tripura,2016,3.0
+tripura,2017,10.0
+tripura,2018,5.0
+tripura,2019,19.0
+tripura,2020,21.0
+tripura,2021,18.0
+tripura,2022,19.0
+tripura,2023,17.0
+tripura,2024,26.0
+tripura,2025,34.0
+uttar pradesh,2016,1436.0
+uttar pradesh,2017,1868.0
+uttar pradesh,2018,1278.0
+uttar pradesh,2019,2338.0
+uttar pradesh,2020,2857.0
+uttar pradesh,2021,2688.0
+uttar pradesh,2022,2271.0
+uttar pradesh,2023,4259.0
+uttar pradesh,2024,4963.0
+uttar pradesh,2025,7150.0
+uttarakhand,2016,133.0
+uttarakhand,2017,203.0
+uttarakhand,2018,121.0
+uttarakhand,2019,252.0
+uttarakhand,2020,379.0
+uttarakhand,2021,381.0
+uttarakhand,2022,306.0
+uttarakhand,2023,443.0
+uttarakhand,2024,585.0
+uttarakhand,2025,809.0
+west bengal,2016,2297.0
+west bengal,2017,2270.0
+west bengal,2018,1876.0
+west bengal,2019,2242.0
+west bengal,2020,2195.0
+west bengal,2021,2488.0
+west bengal,2022,1937.0
+west bengal,2023,3055.0
+west bengal,2024,3847.0
+west bengal,2025,5140.0

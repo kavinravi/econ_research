@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<link href="../../css/bootstrap.css" rel="stylesheet">
+	
+     <title>IMD PUNE</title>
+	 <style>
+        h3{
+            color: rgb(70,130,180);
+            text-align: center;
+        }
+    </style>
+	<script>
+	
+	function subdivSelect(subdivForm){	
+		var frame = document.getElementById("myframe");		
+		var subdiv;
+		var	subdivInd = subdivForm.subdivList.selectedIndex;
+		var	subdivVal = subdivForm.subdivList.options[subdivInd].value;		
+		subdiv = subdivVal;	
+		frame.src = subdiv;		
+		//alert(frame.src);	
+	}
+	
+	</script>
+</head>
+<body>
+	<div class="container">
+		<!--<h3>Subdivisional Rainfall Data</h3>-->	
+		<br>		
+		<center><form class="form-inline" action="" name="subdivForm">
+		  <div class="form-group">
+			<label class="text-success">Select Subdivision:</label>
+			 <select class="form-control"  name="subdivList" onchange="subdivSelect(this.form)">
+				<option value="anisland.html">Andaman & Nicobar Islands</option>
+				<option value= "arunachalpradesh.html">Arunachal Pradesh</option>
+				<option value="assammeghalaya.html">Assam and Meghalaya</option>
+				<option value="nmmt.html">Nagaland, Manipur, Mizoram and Tripura</option>
+				<option value="subhimalayanwestbengalsikkim.html">Sub Himalayan West Bengal & Sikkim</option>
+				<option value="gangeticwestbengal.html">Gangetic West Bengal</option>
+				<option value="odisha.html">Odisha</option>
+				<option value="jharkhand.html"> Jharkhand</option>
+				<option value="bihar.html">Bihar</option>
+				<option value="eastuttarpradesh.html">East Uttar Pradesh</option>
+				<option value="westuttarpradesh.html">West Uttar Pradesh</option>
+				<option value="uttarakhand.html">Uttarakhand</option>
+				<option value="harchddelhi.html">Haryana, Chandigarh and Delhi</option>
+				<option value="punjab.html">Punjab</option>
+				<option value="himachalpradesh.html">Himachal Pradesh</option>
+				<option value="jammu&kashmir.html">Jammu & Kashmir</option>
+				<option value="westrajasthan.html">West Rajasthan</option>
+				<option value="eastrajasthan.html">East Rajasthan</option>
+				<option value="westmadhyapradesh.html">West Madhya Pradesh</option>
+				<option value="eastmadhyapradesh.html">East Madhya Pradesh</option>
+				<option value="gujaratregion.html">Gujarat Region</option>
+				<option value="saurashtraandkutch.html">Saurashtra and Kutch</option>
+				<option value="konkangoa.html">Konkan and Goa</option>
+				<option value="madhyamaharashtra.html">Madhya Maharashtra</option>
+				<option value="marathawada.html">Marathawada</option>
+				<option value="vidarbha.html">Vidarbha</option>
+				<option value="chattisgarh.html">Chhattisgarh</option>
+				<option value="coastalandrapradeshyanam.html">Coastal Andhra Pradesh and Yanam</option>
+				<option value="telangana.html">Telangana</option>
+				<option value="rayalseema.html">Rayalaseema</option>
+				<option value="tamilpudukara.html">Tamil Nadu Puducherry and Karaikal</option>
+				<option value="coastalkarnataka.html">Coastal Karnataka</option>
+				<option value="northintkarnataka.html">North Interior Karnataka</option>
+				<option value="southinteriorkarnataka.html"> South Interior Karnataka</option>
+				<option value="keralamahe.html">Kerala and Mahe</option>
+				<option value="lakshadweep.html">Lakshadweep</option>
+				
+				
+				
+				
+			</select>
+		  </div>		 
+		</form>	</center>	
+	</div>
+	
+	<div class="embed-responsive embed-responsive-1by1">
+		<iframe style="padding:3px;" class="embed-responsive-item" src="anisland.html" name="myframe" id="myframe"></iframe>
+	</div>
+	
+</body>
+</html>

@@ -1,0 +1,4 @@
+data/viirs_nightlights/raw/nightlights_district_panel.csv filter=lfs diff=lfs merge=lfs -text
+analysis/results/merged_district_quarter_*.csv.gz filter=lfs diff=lfs merge=lfs -text
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
+reference_slides/*.pdf filter=lfs diff=lfs merge=lfs -text
