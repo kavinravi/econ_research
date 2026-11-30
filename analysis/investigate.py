@@ -11,8 +11,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from prepare_sources import DATA, normalize, state
 
-OUT = Path(__file__).resolve().parent / "results"
-OUT.mkdir(exist_ok=True)
+OUT = Path(__file__).resolve().parent / "results" / "exploratory"
+OUT.mkdir(parents=True, exist_ok=True)
 KEY = ["state", "year", "quarter"]
 FY = ["state", "fy_start"]
 
