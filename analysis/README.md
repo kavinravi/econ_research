@@ -45,6 +45,12 @@ The model relates the year-over-year change in log payment frequency to the chan
 
 Test whether districts exposed to unusually wet or dry conditions see a change in total payment activity. Bihar and Kerala already have checked district keys for the lights comparison. District rainfall and flood footprints would make this extension possible. Compare the result with state-level retail transactions to see whether transfers and purchases behave differently. Weekly merchant or pincode data, if access is granted, would permit a more direct test of how quickly local spending recovers.
 
+## District-quarter master
+
+The [master CSV](results/merged_district_quarter_restated_count.csv.gz) puts one district-quarter on each row. The [column guide](results/columns_district_quarter_restated_count.csv) identifies the original source, geography, frequency and coverage of each field. Months within a quarter are numbered in order. In Q3, for example, `state_rain_anomaly_mm_m1` gives July rainfall minus its local normal. Fields ending in `_in_<subdivision>` refer to the named IMD subdivision. Local rainfall is available for 11 whole-state matches.
+
+The table combines the selected Pulse release with rainfall, nighttime lights, income, population, registrations, exports, remittances, emigration and monthly UPI. State and national series repeat across district rows. The notebook keeps the two Pulse release definitions separate. It also exports a [state-quarter table](results/merged_state_quarter_restated_count.csv.gz). Use the observed monthly UPI panels for work that needs a monthly outcome.
+
 ## Monthly analysis
 
 The [merging notebook](merging.ipynb) provides a national monthly PhonePe UPI outcome and a separate [state-month all-app UPI and rainfall panel](results/all_upi_state_month_rainfall.csv). The quarterly panels also include the preceding full quarter’s state-level all-app UPI count. The [monthly source notes](../data/npci_upi/README.md) describe the geographic and date coverage.

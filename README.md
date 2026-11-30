@@ -9,4 +9,21 @@ Can public PhonePe transactions help measure local economic activity and welfare
 
 The reference decks belong in `reference_slides/`, public inputs in source-specific folders under `data/`, and reproducible merges and findings in `analysis/`. Keep the original study-period and restated [PhonePe Pulse releases](https://github.com/PhonePe/pulse) separate.
 
-Open the [merging notebook](analysis/merging.ipynb) to select a PhonePe outcome and combine sources. The [monthly UPI tables](data/npci_upi/) cover PhonePe nationally and all apps by state or district. After cloning, run `git lfs install` and `git lfs pull` to retrieve the larger source files and district panel.
+## Start with the merged data
+
+Open the [district-quarter master CSV](analysis/results/merged_district_quarter_restated_count.csv.gz) for one observed reporting row per district and quarter. `results` is the published PhonePe transaction count wherever available. The [column guide](analysis/results/columns_district_quarter_restated_count.csv) gives source geography, timing and populated row counts. The [merging notebook](analysis/merging.ipynb) rebuilds the master and the [state-quarter panel](analysis/results/merged_state_quarter_restated_count.csv.gz).
+
+## Sync data with Git LFS
+
+Install the Git LFS client once on each computer. [GitHub installation instructions](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage)
+
+Create a new checkout with these commands.
+
+```sh
+git lfs install
+git clone https://github.com/kavinravi/econ_research.git
+cd econ_research
+git lfs pull
+```
+
+For an existing clone on `main`, run `git pull --ff-only` followed by `git lfs pull`. Run `git lfs fsck` to check the downloaded objects. The merged CSVs open directly with `pandas.read_csv`.

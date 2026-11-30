@@ -1,0 +1,165 @@
+source_district,fy_start,months_reported,exports_usd_million
+Ahmadabad,2021,12,9516.65
+Ahmadabad,2022,12,9747.32
+Ahmadabad,2023,12,10251.48
+Ahmadabad,2024,2,1787.81
+Aurangabad,2021,12,3556.03
+Aurangabad,2022,12,3113.41
+Aurangabad,2023,12,2921.93
+Aurangabad,2024,2,460.1
+Bengaluru Rural,2021,12,2916.17
+Bengaluru Rural,2022,12,2961.19
+Bengaluru Rural,2023,12,3157.48
+Bengaluru Rural,2024,2,515.86
+Bengaluru Urban,2021,12,7914.08
+Bengaluru Urban,2022,12,7960.23
+Bengaluru Urban,2023,12,8188.45
+Bengaluru Urban,2024,2,1286.06
+Bharuch,2021,12,9894.5
+Bharuch,2022,12,10229.8
+Bharuch,2023,12,9423.57
+Bharuch,2024,2,1430.6
+Chennai,2021,12,5590.26
+Chennai,2022,12,6369.59
+Chennai,2023,12,6731.92
+Chennai,2024,2,1182.42
+Coimbatore,2021,12,3171.75
+Coimbatore,2022,12,3181.3
+Coimbatore,2023,12,3305.65
+Coimbatore,2024,2,534.4
+Dadra And Nagar Haveli,2021,12,3835.94
+Dadra And Nagar Haveli,2022,12,3902.05
+Dadra And Nagar Haveli,2023,12,4508.9
+Dadra And Nagar Haveli,2024,2,717.57
+Dakshina Kannada,2021,12,6412.41
+Dakshina Kannada,2022,12,8718.94
+Dakshina Kannada,2023,12,6760.54
+Dakshina Kannada,2024,2,1282.19
+Devbhumi Dwarka,2021,12,6748.39
+Devbhumi Dwarka,2022,12,7355.1
+Devbhumi Dwarka,2023,12,7990.39
+Devbhumi Dwarka,2024,2,1773.32
+East Godavari,2021,12,4073.75
+East Godavari,2022,12,3924.96
+East Godavari,2023,12,3956.76
+East Godavari,2024,2,732.39
+Ernakulam,2021,12,2696.97
+Ernakulam,2022,12,2461.19
+Ernakulam,2023,12,6158.75
+Ernakulam,2024,2,406.27
+Gautam Buddha Nagar,2021,12,9060.21
+Gautam Buddha Nagar,2022,12,10188.38
+Gautam Buddha Nagar,2023,12,10199.1
+Gautam Buddha Nagar,2024,2,1842.1
+Gurugram,2021,12,5143.18
+Gurugram,2022,12,5399.55
+Gurugram,2023,12,6333.18
+Gurugram,2024,2,
+Jaipur,2021,12,2935.09
+Jaipur,2022,12,3385.07
+Jaipur,2023,12,3561.51
+Jaipur,2024,2,601.47
+Jamnagar,2021,12,50706.42
+Jamnagar,2022,12,71792.54
+Jamnagar,2023,12,56273.67
+Jamnagar,2024,2,10056.94
+Jharsuguda,2021,12,5100.15
+Jharsuguda,2022,12,3766.19
+Jharsuguda,2023,12,3850.21
+Jharsuguda,2024,2,527.46
+Kachchh,2021,12,7468.89
+Kachchh,2022,12,9388.12
+Kachchh,2023,12,12287.46
+Kachchh,2024,2,2074.49
+Kanchipuram,2021,12,9832.82
+Kanchipuram,2022,12,13898.4
+Kanchipuram,2023,12,17396.17
+Kanchipuram,2024,2,3275.6
+Kolkata,2021,12,4898.79
+Kolkata,2022,12,4865.7
+Kolkata,2023,12,4700.79
+Kolkata,2024,2,724.46
+Mahesana,2021,12,2635.35
+Mahesana,2022,12,2577.12
+Mahesana,2023,12,3141.17
+Mahesana,2024,2,516.73
+Medchal Malkajgiri,2021,12,2796.55
+Medchal Malkajgiri,2022,12,2946.21
+Medchal Malkajgiri,2023,12,3073.19
+Medchal Malkajgiri,2024,2,525.44
+Morbi,2021,12,2255.31
+Morbi,2022,12,2315.3
+Morbi,2023,12,2734.61
+Morbi,2024,2,450.53
+Mumbai,2021,12,15455.46
+Mumbai,2022,12,14486.29
+Mumbai,2023,12,13328.05
+Mumbai,2024,2,2247.05
+Mumbai Suburban,2021,12,15615.14
+Mumbai Suburban,2022,12,15317.65
+Mumbai Suburban,2023,12,11873.21
+Mumbai Suburban,2024,2,1935.48
+Nashik,2021,12,2760.21
+Nashik,2022,12,2962.9
+Nashik,2023,12,2805.14
+Nashik,2024,2,410.63
+New Delhi,2021,12,2059.76
+New Delhi,2022,12,2447.39
+New Delhi,2023,12,3644.25
+New Delhi,2024,2,
+Palghar,2021,12,3516.13
+Palghar,2022,12,3416.68
+Palghar,2023,12,3415.94
+Palghar,2024,2,543.51
+Pune,2021,12,11395.11
+Pune,2022,12,12588.02
+Pune,2023,12,13182.55
+Pune,2024,2,2145.86
+Raigad,2021,12,5621.01
+Raigad,2022,12,5352.87
+Raigad,2023,12,6242.65
+Raigad,2024,2,875.44
+Rajkot,2021,12,2865.31
+Rajkot,2022,12,2711.06
+Rajkot,2023,12,2948.67
+Rajkot,2024,2,493.58
+Ranga Reddy,2021,12,1822.26
+Ranga Reddy,2022,12,2010.0
+Ranga Reddy,2023,12,4130.57
+Ranga Reddy,2024,2,1289.67
+South West (Delhi),2021,12,2998.31
+South West (Delhi),2022,12,2865.23
+South West (Delhi),2023,12,3514.27
+South West (Delhi),2024,2,
+Surat,2021,12,19045.55
+Surat,2022,12,16772.45
+Surat,2023,12,12731.8
+Surat,2024,2,1988.22
+Thane,2021,12,6033.55
+Thane,2022,12,6009.94
+Thane,2023,12,6391.61
+Thane,2024,2,961.6
+Thiruvallur,2021,12,2145.45
+Thiruvallur,2022,12,2879.19
+Thiruvallur,2023,12,2909.08
+Thiruvallur,2024,2,553.52
+Tiruppur,2021,12,4802.89
+Tiruppur,2022,12,4547.32
+Tiruppur,2023,12,3991.66
+Tiruppur,2024,2,725.07
+Total of the above,2021,12,279401.13
+Total of the above,2022,12,309757.24
+Total of the above,2023,12,302806.01
+Total of the above,2024,2,49442.65
+Vadodara,2021,12,4192.28
+Vadodara,2022,12,4453.9
+Vadodara,2023,12,4179.44
+Vadodara,2024,2,762.4
+Valsad,2021,12,4062.96
+Valsad,2022,12,4433.94
+Valsad,2023,12,4483.3
+Valsad,2024,2,681.93
+Visakhapatanam,2021,12,5850.09
+Visakhapatanam,2022,12,6054.73
+Visakhapatanam,2023,12,6126.95
+Visakhapatanam,2024,2,1124.48

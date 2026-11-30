@@ -301,10 +301,45 @@ def weather():
     )
 
 
+def district_annexes():
+    # Annex II lists major exporters without state codes. Retain the reported names and total.
+    trade = pdf("dgcis_exports", "merchandise.pdf").split("Major District-Wise Export Data", 1)[1].split("\f", 1)[0]
+    rows = []
+    for line in trade.splitlines():
+        cells = re.split(r"\s{2,}", line.strip())
+        if len(cells) == 5 and all(re.fullmatch(r"\d+\.\d+|-", v) for v in cells[1:]):
+            for year, value in enumerate(cells[1:], start=2021):
+                rows.append((cells[0], year, 2 if year == 2024 else 12, float(value) if value != "-" else np.nan))
+    exports = pd.DataFrame(rows, columns=["source_district", "fy_start", "months_reported", "exports_usd_million"])
+    amounts = exports.pivot(index="source_district", columns="fy_start", values="exports_usd_million")
+    assert amounts.shape == (41, 4)
+    np.testing.assert_allclose(amounts.drop("Total of the above").sum(), amounts.loc["Total of the above"],
+                               atol=0.03, rtol=0)
+    save("dgcis_exports", "selected_district_fy.csv", exports, ["source_district", "fy_start"])
+
+    # Annex B wraps one label over three lines and leaves the printed total unlabeled.
+    annex = pdf("mea_emigration", "emigration.pdf").split("District-wise data of Emigration Clearances", 1)[1]
+    annex = re.sub(r"SRI POTTI\s+SRIRAMULU([^\n]+)\s+NELLORE", r"SRI POTTI SRIRAMULU NELLORE\1", annex)
+    rows = []
+    for line in annex.splitlines():
+        match = re.fullmatch(r"\s*([A-Z ]*?)\s*((?:[\d,]+\s+){5}[\d,]+)\s*", line)
+        if match:
+            label = match[1].strip() or "Total"
+            for year, count in enumerate(match[2].split(), start=2019):
+                date = f"{year}-07-25" if year == 2024 else f"{year}-12-31"
+                rows.append((label, year, date, int(count.replace(",", ""))))
+    workers = pd.DataFrame(rows, columns=["source_district", "year", "through_date", "clearances"])
+    counts = workers.pivot(index="source_district", columns="year", values="clearances")
+    assert counts.shape == (16, 6)
+    np.testing.assert_array_equal(counts.drop("Total").sum(), counts.loc["Total"])
+    save("mea_emigration", "ap_district_clearances_as_reported.csv", workers, ["source_district", "year"])
+
+
 if __name__ == "__main__":
     population_income()
     registrations()
     exports()
     remittances()
     emigration_history()
+    district_annexes()
     weather()
