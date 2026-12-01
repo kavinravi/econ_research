@@ -1,0 +1,417 @@
+column,source_folder,timing_or_exclusion,lag_quarters,group,input_transform,used_in_source_fit,training_rows_observed
+state,phonepe_pulse,"key, target or metadata",,payments,,False,
+district,phonepe_pulse,"key, target or metadata",,payments,,False,
+year,phonepe_pulse,"key, target or metadata",,payments,,False,
+quarter,phonepe_pulse,"key, target or metadata",,payments,,False,
+results,phonepe_pulse,"key, target or metadata",,payments,,False,
+results_metric,phonepe_pulse,"key, target or metadata",,payments,,False,
+phonepe_release,phonepe_pulse,"key, target or metadata",,payments,,False,
+fy_start,phonepe_pulse,"key, target or metadata",,payments,,False,
+district_phonepe_registered_merchants,phonepe_pulse,preceding quarter,1,payments,log1p,True,22388
+district_phonepe_transaction_count,phonepe_pulse,baseline previous quarter,1,payments,,False,
+district_phonepe_transaction_value_inr,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+district_phonepe_registered_users,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+viirs_census_district_id,viirs_nightlights,"key, target or metadata",,night_lights,,False,
+district_viirs_mean_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_viirs_median_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_viirs_valid_pixels_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_viirs_min_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_viirs_max_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_viirs_std_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_viirs_sum_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,1456
+district_all_upi_transaction_count_m1,npci_upi,preceding quarter,1,payments,log1p,False,0
+district_all_upi_transaction_count_m2,npci_upi,preceding quarter,1,payments,log1p,False,0
+district_all_upi_transaction_count_m3,npci_upi,preceding quarter,1,payments,log1p,False,0
+district_all_upi_transaction_value_inr_m1,npci_upi,preceding quarter,1,payments,log1p,False,0
+district_all_upi_transaction_value_inr_m2,npci_upi,preceding quarter,1,payments,log1p,False,0
+district_all_upi_transaction_value_inr_m3,npci_upi,preceding quarter,1,payments,log1p,False,0
+npci_district_source_slug,npci_upi,"key, target or metadata",,payments,,False,
+district_exports_usd_million_fy,dgcis_exports,same quarter one year earlier,4,exports,log1p,True,384
+district_exports_usd_million_apr_may_2024,dgcis_exports,partial period or parallel archival series,,exports,,False,
+state_phonepe_registered_merchants,phonepe_pulse,preceding quarter,1,payments,log1p,True,23790
+state_phonepe_transaction_count,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+state_phonepe_transaction_value_inr,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+state_phonepe_registered_users,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+state_phonepe_category_count_p2p,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+state_phonepe_category_count_retail,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+state_phonepe_category_count_utility,phonepe_pulse,preceding quarter,1,payments,log1p,True,24265
+india_phonepe_category_count_p2p,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+india_phonepe_category_count_retail,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+india_phonepe_category_count_utility,phonepe_pulse,preceding quarter,1,payments,log1p,True,24266
+state_income_per_person_inr_fy,mospi_income,same quarter one year earlier,4,income,log1p,True,21392
+state_new_companies_fy,mca_registrations,same quarter one year earlier,4,business_formation,log1p,True,21741
+state_new_llps_fy,mca_registrations,same quarter one year earlier,4,business_formation,log1p,True,21836
+state_inward_remittance_value_share_pct_fy,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,5860
+state_exports_usd_million_fy,dgcis_exports,same quarter one year earlier,4,exports,log1p,True,18975
+state_exports_usd_million_apr_may_2024,dgcis_exports,partial period or parallel archival series,,exports,,False,
+state_population_projected_2024,population,from 2025 Q1,0,population,log1p,True,3132
+state_population_2011,population,reference or current weather,0,population,log1p,True,23522
+state_emigration_clearances_cy,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21468
+india_personal_remittances_usd_cy,wdi_remittances,same quarter one year earlier,4,remittances,log1p,True,21924
+india_clearances_cy_to_afghanistan,mea_emigration,same quarter one year earlier,4,migration,log1p,True,15660
+india_clearances_cy_to_bahrain,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_indonesia,mea_emigration,same quarter one year earlier,4,migration,log1p,True,18792
+india_clearances_cy_to_iraq,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_jordan,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_kuwait,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_lebanon,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_libya,mea_emigration,same quarter one year earlier,4,migration,log1p,False,15660
+india_clearances_cy_to_malaysia,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_oman,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_qatar,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_saudi_arabia,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_south_sudan,mea_emigration,same quarter one year earlier,4,migration,log1p,True,15660
+india_clearances_cy_to_sudan,mea_emigration,same quarter one year earlier,4,migration,log1p,True,18792
+india_clearances_cy_to_syria,mea_emigration,same quarter one year earlier,4,migration,log1p,False,15660
+india_clearances_cy_to_thailand,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_total_clearances_cy,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_united_arab_emirates,mea_emigration,same quarter one year earlier,4,migration,log1p,True,21924
+india_clearances_cy_to_yemen,mea_emigration,same quarter one year earlier,4,migration,log1p,False,15660
+india_remittance_share_pct_fy_from_australia,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_bahrain,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_belgium,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_canada,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_france,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_germany,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_hong_kong,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_indonesia,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_ireland,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_italy,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_japan,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_kuwait,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_malaysia,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_netherlands,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_new_zealand,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_oman,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_others,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_qatar,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_saudi_arabia,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_singapore,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_south_africa,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_spain,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_switzerland,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_thailand,rbi_remittances,same quarter one year earlier,4,remittances,levels,False,3132
+india_remittance_share_pct_fy_from_united_arab_emirates,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_united_kingdom,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+india_remittance_share_pct_fy_from_united_states,rbi_remittances,same quarter one year earlier,4,remittances,levels,True,6264
+state_rain_mm_q,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_normal_mm_q,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_anomaly_mm_q,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+imd_rain_mm_q_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_q_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+state_viirs_mean_radiance_cy,viirs_nightlights,same quarter one year earlier,4,night_lights,log1p,True,19600
+state_all_upi_transaction_count_prev_q,npci_upi,redundant with preceding monthly inputs,,payments,,False,
+state_rain_mm_m1,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_mm_m2,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_mm_m3,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_normal_mm_m1,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_normal_mm_m2,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_normal_mm_m3,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_anomaly_mm_m1,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_anomaly_mm_m2,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+state_rain_anomaly_mm_m3,imd_rainfall,reference or current weather,0,weather,levels,True,7374
+imd_rain_mm_m1_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m1_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m2_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_mm_m3_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m1_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m2_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_andaman_and_nicobar_islands,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_arunachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_assam_and_meghalaya,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_bihar,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_chhattisgarh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_coastal_andhra_pradesh_and_yanam,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_coastal_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_east_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_east_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_east_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_gangetic_west_bengal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_gujarat_region,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_haryana_chandigarh_and_delhi,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_himachal_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_jammu_and_kashmir,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_jharkhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_kerala_and_mahe,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_konkan_and_goa,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_lakshadweep,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_madhya_maharashtra,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_marathawada,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_nagaland_manipur_mizoram_and_tripura,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_north_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_odisha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_punjab,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_rayalaseema,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_saurashtra_and_kutch,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_south_interior_karnataka,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_sub_himalayan_west_bengal_and_sikkim,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_tamil_nadu_puducherry_and_karaikal,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_telangana,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_uttarakhand,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_vidarbha,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_west_madhya_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_west_rajasthan,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+imd_rain_anomaly_mm_m3_in_west_uttar_pradesh,imd_rainfall,reference or current weather,0,weather,levels,True,24266
+state_all_upi_transaction_count_m1,npci_upi,preceding quarter,1,payments,log1p,True,7830
+state_all_upi_transaction_count_m2,npci_upi,preceding quarter,1,payments,log1p,True,7830
+state_all_upi_transaction_count_m3,npci_upi,preceding quarter,1,payments,log1p,True,7830
+state_all_upi_transaction_value_inr_m1,npci_upi,preceding quarter,1,payments,log1p,True,7830
+state_all_upi_transaction_value_inr_m2,npci_upi,preceding quarter,1,payments,log1p,True,7830
+state_all_upi_transaction_value_inr_m3,npci_upi,preceding quarter,1,payments,log1p,True,7830
+india_npci_phonepe_upi_transaction_count_m1,npci_upi,preceding quarter,1,payments,log1p,True,17226
+india_npci_phonepe_upi_transaction_count_m2,npci_upi,preceding quarter,1,payments,log1p,True,17226
+india_npci_phonepe_upi_transaction_count_m3,npci_upi,preceding quarter,1,payments,log1p,True,17226
+india_npci_phonepe_upi_transaction_value_inr_m1,npci_upi,preceding quarter,1,payments,log1p,True,16443
+india_npci_phonepe_upi_transaction_value_inr_m2,npci_upi,preceding quarter,1,payments,log1p,True,16443
+india_npci_phonepe_upi_transaction_value_inr_m3,npci_upi,preceding quarter,1,payments,log1p,True,16443
+india_exports_usd_million_fy_total,dgcis_exports,same quarter one year earlier,4,exports,log1p,True,19575
+india_exports_usd_million_fy_unspecified,dgcis_exports,same quarter one year earlier,4,exports,log1p,True,19575
+india_exports_usd_million_apr_may_2024_total,dgcis_exports,partial period or parallel archival series,,exports,,False,
+india_exports_usd_million_apr_may_2024_unspecified,dgcis_exports,partial period or parallel archival series,,exports,,False,
+india_mea_jul2024_through_date,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_afghanistan,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_bahrain,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_indonesia,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_iraq,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_jordan,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_kuwait,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_lebanon,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_libya,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_malaysia,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_oman,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_qatar,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_saudi_arabia,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_south_sudan,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_sudan,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_syria,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_thailand,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_total,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_united_arab_emirates,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_to_yemen,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_mea_jul2024_clearances_sum_minus_total,mea_emigration,partial period or parallel archival series,,migration,,False,
+india_exports_selected_40_usd_million_fy,dgcis_exports,same quarter one year earlier,4,exports,log1p,True,9396
+india_exports_selected_40_usd_million_apr_may_2024,dgcis_exports,partial period or parallel archival series,,exports,,False,
+state_mea_ap_annex_clearances_reported_in_anantapur,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_chittoor,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_east_godavari,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_guntur,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_krishna,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_kurnool,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_nellore,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_nizamabad,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_prakasam,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_sri_potti_sriramulu_nellore,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_srikakulam,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_total,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_vishakhapatnam,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_vizianagaram,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_west_godavari,mea_emigration,partial period or parallel archival series,,migration,,False,
+state_mea_ap_annex_clearances_reported_in_ysr_district,mea_emigration,partial period or parallel archival series,,migration,,False,

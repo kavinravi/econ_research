@@ -13,6 +13,8 @@ The reference decks belong in `reference_slides/`, public inputs in source-speci
 
 Open the [district-quarter master CSV](analysis/results/merged_district_quarter_restated_count.csv.gz) for one observed reporting row per district and quarter. `results` is the published PhonePe transaction count wherever available. The [column guide](analysis/results/columns_district_quarter_restated_count.csv) gives source geography, timing and populated row counts. The [merging notebook](analysis/merging.ipynb) rebuilds the master and the [state-quarter panel](analysis/results/merged_state_quarter_restated_count.csv.gz).
 
+The [feature-group notebook](analysis/feature_groups.ipynb) compares every subset of nine topics and builds a [reduced district-quarter dataset](analysis/results/feature_groups/district_quarter_pca.csv.gz) using PCA within each source.
+
 ## Sync data with Git LFS
 
 Install the Git LFS client once on each computer. [GitHub installation instructions](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage)

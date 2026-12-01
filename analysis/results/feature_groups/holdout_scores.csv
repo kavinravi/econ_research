@@ -1,0 +1,16 @@
+model,representation,cohort,n,log_rmse,log_mae,log_r2,baseline,groups,mask
+previous_count,as_observed,all eligible,2348,0.09606535916795028,0.06752578382918585,0.9972702524793974,persistence,none,
+baseline,raw,all eligible,2348,2.0080602039980224,1.3864326908368183,-0.19273047858490133,calendar,none,0.0
+validation_winner,raw,all eligible,2348,0.10292546965873488,0.07869168037614473,0.9968664648309367,calendar,payments|migration|remittances|night_lights,45.0
+all_groups,raw,all eligible,2348,0.08329918369542548,0.05430738349020655,0.9979475605695637,calendar,payments|weather|migration|remittances|exports|night_lights|business_formation|population|income,511.0
+baseline,raw,all eligible,2348,0.07997823147465445,0.047695657482754644,0.9981079506858961,history_and_calendar,none,0.0
+validation_winner,raw,all eligible,2348,0.07997823147465445,0.047695657482754644,0.9981079506858961,history_and_calendar,none,0.0
+all_groups,raw,all eligible,2348,0.08329918369542548,0.05430738349020655,0.9979475605695637,history_and_calendar,payments|weather|migration|remittances|exports|night_lights|business_formation|population|income,511.0
+baseline,pca,all eligible,2348,2.0080602039980238,1.3864326908368192,-0.1927304785849031,calendar,none,0.0
+validation_winner,pca,all eligible,2348,0.11303009841618089,0.09126247295756815,0.9962209984501471,calendar,payments|migration|income,261.0
+all_groups,pca,all eligible,2348,0.1005252522570949,0.07224755810993384,0.9970109085539719,calendar,payments|weather|migration|remittances|exports|night_lights|business_formation|population|income,511.0
+baseline,pca,all eligible,2348,0.07997823147465412,0.04769565748275426,0.9981079506858961,history_and_calendar,none,0.0
+validation_winner,pca,all eligible,2348,0.07997823147465412,0.04769565748275426,0.9981079506858961,history_and_calendar,none,0.0
+all_groups,pca,all eligible,2348,0.1005252522570949,0.07224755810993384,0.9970109085539719,history_and_calendar,payments|weather|migration|remittances|exports|night_lights|business_formation|population|income,511.0
+baseline,raw,matched local rainfall,714,0.08723416873529231,0.05050474736004824,0.9972328127816323,history_and_calendar,none,
+local_monthly_rain,raw,matched local rainfall,714,0.08662877330320706,0.0499855946772907,0.9972710874514681,history_and_calendar,weather,

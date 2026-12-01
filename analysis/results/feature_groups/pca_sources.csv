@@ -1,0 +1,12 @@
+source,group,candidate_inputs,usable_inputs,distinct_training_profiles,components,variance_retained,rows_with_scores,holdout_rows_with_any_fitted_input
+dgcis_exports,exports,5,5,340,4,0.9600607175737689,19575,0
+imd_rainfall,weather,264,264,372,14,0.9021842820544819,27411,2348
+mca_registrations,business_formation,2,2,283,1,0.9414303793118467,24259,2342
+mea_emigration,migration,20,17,229,5,0.9512022783300293,24279,2348
+mospi_income,income,1,1,256,1,1.0,22079,687
+npci_upi,payments,18,12,372,2,0.9913168593651012,19581,2348
+phonepe_pulse,payments,13,13,24266,2,0.9030985880616968,26628,2348
+population,population,2,2,70,2,1.0,26739,2348
+rbi_remittances,remittances,28,16,46,1,0.9391751717418648,6264,0
+viirs_nightlights,night_lights,8,8,574,4,0.9574002673239169,19600,0
+wdi_remittances,remittances,1,1,7,1,1.0,24279,2348

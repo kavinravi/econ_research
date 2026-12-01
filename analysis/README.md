@@ -55,6 +55,12 @@ The table combines the selected Pulse release with rainfall, nighttime lights, i
 
 The [merging notebook](merging.ipynb) provides a national monthly PhonePe UPI outcome and a separate [state-month all-app UPI and rainfall panel](results/all_upi_state_month_rainfall.csv). The quarterly panels also include the preceding full quarter’s state-level all-app UPI count. The [monthly source notes](../data/npci_upi/README.md) describe the geographic and date coverage.
 
+## Source-group regressions and PCA
+
+Run [feature_groups.ipynb](feature_groups.ipynb) from top to bottom to reproduce the 512-subset comparisons and the [PCA dataset](results/feature_groups/district_quarter_pca.csv.gz). With Git LFS data present, install JupyterLab and the kernel dependencies from the repository root with `python3 -m pip install -r analysis/requirements.txt jupyterlab`, then open `python3 -m jupyter lab analysis/feature_groups.ipynb`. All feature transformations, model fits and export steps are in the notebook.
+
+The default experiment uses pooled 2023–2025 validation to compare all nine research topics and holds out 2026 Q1–Q3. The previous district count and calendar terms gave the lowest validation error in the history-adjusted comparison. On 2,348 held-out district-quarters they gave a log RMSE of 0.0800, compared with 0.0833 for all raw topics and 0.1005 for all PCA topics. The reduced table preserves all 27,411 rows and has 37 source scores plus the original keys, outcome and prior-count control. Its PCA basis uses pre-2026 data. [Subset scores](results/feature_groups/subset_scores.csv) · [Paired group comparisons](results/feature_groups/group_contributions.csv) · [Holdout scores](results/feature_groups/holdout_scores.csv) · [Component weights](results/feature_groups/pca_loadings.csv)
+
 ## Reproduce
 
 The CSVs in `results/` can be opened directly. From the repository root, use Python 3.11, the packages in `analysis/requirements.txt` and Poppler’s `pdftotext` for the PDF tables. Set `PDFTOTEXT` if the executable is outside your PATH.

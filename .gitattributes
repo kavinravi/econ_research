@@ -3,3 +3,4 @@ analysis/results/merged_district_quarter_*.csv.gz filter=lfs diff=lfs merge=lfs 
 *.tar.gz filter=lfs diff=lfs merge=lfs -text
 reference_slides/*.pdf filter=lfs diff=lfs merge=lfs -text
 analysis/results/merged_state_quarter_*.csv.gz filter=lfs diff=lfs merge=lfs -text
+analysis/results/feature_groups/district_quarter_pca.csv.gz filter=lfs diff=lfs merge=lfs -text
