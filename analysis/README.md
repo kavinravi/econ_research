@@ -65,6 +65,27 @@ The default experiment uses pooled 2023–2025 validation to compare all nine re
 
 [Rainfall and district density](rainfall_density.ipynb) joins 38 PhonePe districts to Census 2011 density and urban population share. It compares pooled and district random-intercept regressions on 2025 Q1 through 2026 Q3. The baseline with payment history, calendar controls, population and rainfall had the lowest held-out log RMSE (0.1679).
 
+## Rainfall, rice, wages and payments in Bihar
+
+**A larger Kharif rice harvest shows no detectable effect on PhonePe transactions, and farm wages do not carry one either.** The [report](results/bihar_rain_rice/bihar_rain_rice_wages.pdf) follows up an internal note on the chain rain → rice → farm income and wages → payments for 38 districts and harvest years 2018–2023. Every model compares a district with itself across years, net of the statewide change in each year.
+
+| Link | Estimate | 95% interval | p |
+| --- | ---: | ---: | ---: |
+| June–September rain → rice output, per SD of rain | +8.4% | +3.0% to +14.1% | 0.003 (placebo monsoons 0.019) |
+| Rice output → October–December transaction count, elasticity | −0.024 | −0.108 to +0.061 | 0.58 |
+| Rice output → October–December farm wage, elasticity | −0.017 | −0.124 to +0.090 | 0.75 |
+| Farm wage → October–December transaction count, elasticity | −0.234 | −0.499 to +0.030 | 0.081 (wild bootstrap 0.18) |
+| Rain → rice → wage → payments, per SD of rain | +0.03% | −0.17% to +0.37% | |
+
+The design detects a rice elasticity of about 0.12 or more with 80% power. Kharif rice is about 3.5% of Bihar’s income, so an effect of the size that share implies would not be visible here. Rainfall is similar across neighbouring districts, so district-clustered p-values overstate rainfall effects: 53% of placebo monsoons pass the clustered 5% test for payments. Use the placebo-monsoon or spatial p-values. Wages are men’s field-labour rates from Agricultural Wages in India and cover 212 of the 228 district-years. District income for these years was not found: the state’s February 2026 State Domestic Product publication has state-level tables only. [Rain and rice](results/bihar_rain_rice/rain_to_rice.csv) · [Rice and payments](results/bihar_rain_rice/rice_to_payments.csv) · [Wages and public works](results/bihar_rain_rice/income_and_wages.csv) · [Routes](results/bihar_rain_rice/chain_with_wages.csv) · [Bayesian estimates](results/bihar_rain_rice/bayes_robust_update.csv) · [District-year panel](results/bihar_rain_rice/district_year_panel.csv)
+
+```sh
+python3 analysis/prepare_bihar.py     # tidy crops, rainfall, wages and public works from the raw snapshots
+python3 analysis/bihar_rain_rice.py   # estimates, bootstrap and placebo tests (a few minutes)
+python3 analysis/bihar_bayes.py       # prior sensitivity and the PyMC network
+python3 analysis/bihar_report.py      # figures and the PDF
+```
+
 ## Reproduce
 
 The CSVs in `results/` can be opened directly. From the repository root, use Python 3.11, the packages in `analysis/requirements.txt` and Poppler’s `pdftotext` for the PDF tables. Set `PDFTOTEXT` if the executable is outside your PATH.

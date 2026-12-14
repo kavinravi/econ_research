@@ -1,0 +1,10 @@
+statistic,note,note_n,chirps_v3,chirps_v3_n,chirps_v2,chirps_v2_n
+"JJAS dry: rice output difference, percent",-10.5,39.0,-7.712857532261258,39.0,-14.956605557451159,20.0
+"JJAS wet: rice output difference, percent",9.4,63.0,8.98186465092084,62.0,11.337307076954763,73.0
+"JAS dry: rice output difference, percent",1.2,47.0,1.1739582932735009,47.0,-14.093820826536641,30.0
+"JAS wet: rice output difference, percent",1.5,51.0,-1.771810454695618,50.0,5.610534716648583,49.0
+"JJAS dry: rice yield difference, percent",-9.3,,-8.494220824863428,,-8.616330278286581,
+"Raw correlation, log rice and log Q4 count",0.329,,0.3291610153450721,,,
+"Adjusted correlation, log rice and log q4 count",-0.045,,-0.04499291211330272,,,
+"Adjusted correlation, log rice and log q3 count",0.021,,0.020843409920141213,,,
+"Adjusted correlation, log rice and log next_q1 count",-0.046,,-0.04549929944434214,,,
