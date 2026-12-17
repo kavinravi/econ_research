@@ -1,0 +1,307 @@
+"""Shared tools for testing whether an outside series predicts PhonePe payments.
+
+Keys: every source is joined to the restated Pulse panels on the Pulse spelling of the
+state and, for districts, on the Pulse district label. `match_districts` builds the
+crosswalk from a source's own district names and reports every name it could not place.
+"""
+
+import re
+from difflib import SequenceMatcher
+
+import numpy as np
+import pandas as pd
+from prepare_pulse import DATA, normalize
+from scipy import sparse, stats
+
+STATE_ALIASES = {
+    "a and n islands": "andaman and nicobar islands",
+    "andaman and nicobar": "andaman and nicobar islands",
+    "andaman and nicobar island": "andaman and nicobar islands",
+    "andaman nicobar": "andaman and nicobar islands",
+    "andaman nicobar islands": "andaman and nicobar islands",
+    "arunanchal pradesh": "arunachal pradesh",
+    "chattisgarh": "chhattisgarh",
+    "chhatisgarh": "chhattisgarh",
+    "dadra and nagar haveli": "dadra and nagar haveli and daman and diu",
+    "daman and diu": "dadra and nagar haveli and daman and diu",
+    "dnh and dd": "dadra and nagar haveli and daman and diu",
+    "the dadra and nagar haveli and daman and diu": "dadra and nagar haveli and daman and diu",
+    "delhi nct": "delhi",
+    "nct of delhi": "delhi",
+    "nct delhi": "delhi",
+    "new delhi": "delhi",
+    "jammu kashmir": "jammu and kashmir",
+    "jammu and kashmir ut": "jammu and kashmir",
+    "j and k": "jammu and kashmir",
+    "ladakh ut": "ladakh",
+    "lakshwadeep": "lakshadweep",
+    "orissa": "odisha",
+    "pondicherry": "puducherry",
+    "tamilnadu": "tamil nadu",
+    "telengana": "telangana",
+    "uttaranchal": "uttarakhand",
+    "uttrakhand": "uttarakhand",
+}
+NUMBER_WORDS = {"24": "twenty four"}
+
+
+def state_key(name):
+    """Pulse spelling of a state or union territory name."""
+    key = normalize(str(name))
+    return STATE_ALIASES.get(key, key)
+
+
+def district_key(name):
+    """Lower-case district name without punctuation or the word 'district'."""
+    words = [NUMBER_WORDS.get(w, w) for w in normalize(str(name)).split()]
+    return " ".join(w for w in words if w not in {"district", "dist"})
+
+
+def pulse_districts():
+    """State, Pulse district label and matching key for every district in the restated release."""
+    d = pd.read_csv(DATA / "phonepe_pulse" / "district_quarter.csv.gz", usecols=["state", "district"])
+    d = d.drop_duplicates().sort_values(["state", "district"], ignore_index=True)
+    return d.assign(district_key=d.district.map(district_key))
+
+
+def _similarity(a, b):
+    squeeze = SequenceMatcher(None, a.replace(" ", ""), b.replace(" ", "")).ratio()
+    tokens = SequenceMatcher(None, " ".join(sorted(a.split())), " ".join(sorted(b.split()))).ratio()
+    return max(squeeze, tokens)
+
+
+def match_districts(source, aliases=None, cutoff=0.84, margin=0.05):
+    """Crosswalk from a source's (state, district) names to Pulse district labels.
+
+    `source` needs columns `state` and `district`. `aliases` maps (state, source district key)
+    to a Pulse district key, for renamed or re-spelled districts that fuzzy matching cannot
+    or should not decide. Names are matched within a state: exact key, then alias, then the
+    closest unused Pulse key when it clears `cutoff` and beats the runner-up by `margin`.
+    Returns one row per distinct source name with `pulse_district` (missing when unmatched),
+    `method` and `score`. Review every fuzzy row before using the crosswalk.
+    """
+    aliases = {(state_key(s), district_key(d)): district_key(p) for (s, d), p in (aliases or {}).items()}
+    names = source[["state", "district"]].drop_duplicates().rename(columns={"district": "source_district"})
+    names = names.assign(state=names.state.map(state_key), source_key=names.source_district.map(district_key))
+    pulse = pulse_districts()
+    rows = []
+    for state, group in names.groupby("state"):
+        labels = pulse[pulse.state.eq(state)].set_index("district_key").district.to_dict()
+        pending = []
+        for name, key in zip(group.source_district, group.source_key):
+            alias = aliases.get((state, key))
+            if key in labels:
+                rows.append((state, name, labels[key], "exact", 1.0))
+            elif alias in labels:
+                rows.append((state, name, labels[alias], "alias", 1.0))
+            else:
+                pending.append((name, key))
+        used = {label for s, _, label, _, _ in rows if s == state}
+        free = {k: v for k, v in labels.items() if v not in used}
+        for name, key in pending:
+            scores = sorted(((_similarity(key, k), k) for k in free), reverse=True)
+            best, runner = (scores + [(0.0, None)] * 2)[:2]
+            if best[0] >= cutoff and best[0] - runner[0] >= margin:
+                rows.append((state, name, free[best[1]], "fuzzy", round(best[0], 3)))
+            else:
+                rows.append((state, name, None, "unmatched", round(best[0], 3)))
+    out = pd.DataFrame(rows, columns=["state", "source_district", "pulse_district", "method", "score"])
+    return out.sort_values(["state", "source_district"], ignore_index=True)
+
+
+def strip_notes(text):
+    """Drop footnote markers such as * or (P) that publishers attach to place names."""
+    return re.sub(r"\s*(\(.*?\)|[*#@$^]+)\s*$", "", str(text)).strip()
+
+
+# ---------------------------------------------------------------------------------------
+# Panels and models
+# ---------------------------------------------------------------------------------------
+
+OUTCOMES = ["log_count", "log_value", "log_count_per_user", "log_users"]
+
+
+def pulse_panel(level="district"):
+    """Restated Pulse panel with a unit key, a quarter index `t` and log outcomes."""
+    d = pd.read_csv(DATA / "phonepe_pulse" / f"{level}_quarter.csv.gz")
+    d["unit"] = d.state if level == "state" else d.state + "|" + d.district
+    d["t"] = d.year * 4 + d.quarter - 1
+    count, value, users = d.transaction_count, d.transaction_value_inr, d.registered_users
+    d["log_count"] = np.log(count.where(count > 0))
+    d["log_value"] = np.log(value.where(value > 0))
+    d["log_users"] = np.log(users.where(users > 0))
+    d["log_count_per_user"] = d.log_count - d.log_users
+    d["log_ticket"] = d.log_value - d.log_count
+    return d.sort_values(["unit", "t"], ignore_index=True)
+
+
+def earlier(df, cols, k):
+    """Values of `cols` k quarters earlier for the same unit (k < 0 looks ahead)."""
+    cols = [cols] if isinstance(cols, str) else list(cols)
+    past = df[["unit", "t", *cols]].assign(t=lambda x: x.t + k)
+    return df[["unit", "t"]].merge(past, how="left", on=["unit", "t"], validate="many_to_one")[cols].set_axis(df.index)
+
+
+def change(df, col, k=4):
+    """k-quarter change within a unit, missing wherever either end is missing."""
+    return df[col] - earlier(df, col, k)[col]
+
+
+def _absorb(M, codes, tol=1e-9):
+    """Sweep group means out of each column of M for every set of integer group codes."""
+    M = np.array(M, float)
+    M = M[:, None] if M.ndim == 1 else M
+    sums = [sparse.csr_matrix((np.ones(len(c)), (c, np.arange(len(c))))) for c in codes]
+    inverse = [1 / np.asarray(S.sum(axis=1)).ravel() for S in sums]
+    for _ in range(500):
+        step = 0.0
+        for S, inv in zip(sums, inverse):
+            means = S.T @ ((S @ M) * inv[:, None])
+            step = max(step, float(np.abs(means).max(initial=0.0)))
+            M -= means
+        if step < tol * max(1.0, float(np.abs(M).max(initial=0.0))) or len(sums) == 1:
+            break
+    return M
+
+
+class Within:
+    """OLS with absorbed fixed effects. Inference on the first regressor in `x`.
+
+    Standard errors are clustered (default by state). `wild()` gives the restricted wild
+    cluster bootstrap-t p-value, the safer number when clusters are few or unequal.
+    """
+
+    def __init__(self, df, y, x, absorb=("unit", "t"), cluster="state"):
+        x = [x] if isinstance(x, str) else list(x)
+        df = df.dropna(subset=[y, *x, *absorb, cluster])
+        self.y, self.x, self.n = y, x, len(df)
+        self.codes = [pd.factorize(df[a])[0] for a in absorb]
+        self.group = pd.factorize(df[cluster])[0]
+        self.G = self.group.max() + 1
+        Z = _absorb(df[[y, *x]].to_numpy(float), self.codes)
+        self.yt, self.Xt = Z[:, 0], Z[:, 1:]
+        self.q = self._partial(self.Xt[:, 0])  # regressor of interest net of the others
+        self.ey = self._partial(self.yt)
+        self.qq = float(self.q @ self.q)
+        self.beta = float(self.q @ self.ey) / self.qq
+        self.resid = self.ey - self.beta * self.q
+        self.correction = self.G / (self.G - 1) * (self.n - 1) / (self.n - len(x))
+        self.se = self._se(self.resid[:, None])[0]
+        self.partial_r2 = self.beta**2 * self.qq / float(self.ey @ self.ey)
+        self.units = df[absorb[0]].nunique()
+
+    def _partial(self, v):
+        others = self.Xt[:, 1:]
+        if others.shape[1] == 0:
+            return v
+        return v - others @ np.linalg.lstsq(others, v, rcond=None)[0]
+
+    def _se(self, resid):
+        S = sparse.csr_matrix((self.q, (self.group, np.arange(self.n))), shape=(self.G, self.n))
+        return np.sqrt(self.correction * ((S @ resid) ** 2).sum(axis=0)) / self.qq
+
+    def wild(self, reps=4999, seed=0, null=0.0):
+        """Bootstrap p-value for the first coefficient equal to `null`."""
+        rng = np.random.default_rng(seed)
+        webb = np.sqrt(np.array([0.5, 1.0, 1.5]))
+        points = np.array([-1.0, 1.0]) if self.G >= 12 else np.concatenate([-webb, webb])
+        restricted = self.ey - null * self.q
+        observed = abs(self.beta - null) / self.se
+        exceed, done = 0, 0
+        while done < reps:
+            b = min(500, reps - done)
+            draws = rng.choice(points, size=(self.G, b))[self.group] * restricted[:, None]
+            draws = _absorb(draws, self.codes)
+            others = self.Xt[:, 1:]
+            if others.shape[1]:
+                draws -= others @ np.linalg.lstsq(others, draws, rcond=None)[0]
+            coef = self.q @ draws / self.qq
+            t = np.abs(coef) / self._se(draws - np.outer(self.q, coef))
+            exceed += int((t >= observed - 1e-12).sum())
+            done += b
+        return exceed / reps
+
+    def row(self, wild=False, **labels):
+        t = self.beta / self.se
+        crit = stats.t.ppf(0.975, self.G - 1)
+        out = {
+            **labels,
+            "outcome": self.y,
+            "term": self.x[0],
+            "estimate": self.beta,
+            "se": self.se,
+            "ci_low": self.beta - crit * self.se,
+            "ci_high": self.beta + crit * self.se,
+            "p": 2 * stats.t.sf(abs(t), self.G - 1),
+            "partial_r2": self.partial_r2,
+            "n": self.n,
+            "units": self.units,
+            "clusters": self.G,
+        }
+        if wild:
+            out["p_wild"] = self.wild()
+        return out
+
+
+def growth_tests(df, x, outcomes=OUTCOMES, k=4, shifts=(0, 1, -4), controls=(), wild=True, **labels):
+    """Does the k-quarter change in `x` move with the k-quarter change in payments?
+
+    Unit and quarter fixed effects, so each unit is compared with its own average growth and
+    with the all-India change that quarter. `shift` moves the regressor: 0 is the same quarter,
+    1 uses the previous quarter's change, and -4 uses next year's change. A next-year coefficient
+    as large as the same-quarter one says the two series share a trend, not that x leads payments.
+    """
+    d = df.copy()
+    d["dx"] = change(d, x, k)
+    rows = []
+    for outcome in outcomes:
+        d["dy"] = change(d, outcome, k)
+        for shift in shifts:
+            d["dx_shift"] = earlier(d, "dx", shift)["dx"] if shift else d.dx
+            fit = Within(d, "dy", ["dx_shift", *controls])
+            rows.append(fit.row(wild=wild, **labels) | {"outcome": outcome, "term": x, "shift": shift, "k": k})
+    return pd.DataFrame(rows)
+
+
+def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025, 2026), **labels):
+    """Out-of-sample check against the repository's history-and-calendar baseline.
+
+    For each evaluation year the model is fitted on all earlier quarters. The baseline is the
+    previous quarter's log outcome, a linear trend and quarter-of-year indicators. The
+    augmented model adds `xs` (moved `shift` quarters earlier). Rows are the units and
+    quarters where every regressor is observed, identical for both models.
+    """
+    xs = [xs] if isinstance(xs, str) else list(xs)
+    d = df[["unit", "state", "year", "quarter", "t", outcome]].copy()
+    d["prior"] = earlier(df, outcome, 1)[outcome]
+    for x in xs:
+        d[x] = earlier(df, x, shift)[x] if shift else df[x]
+    d = d.dropna().reset_index(drop=True)
+    base = np.column_stack([np.ones(len(d)), d.t - d.t.min(), d.prior] + [d.quarter.eq(q) for q in (2, 3, 4)]).astype(float)
+    y = d[outcome].to_numpy(float)
+    rows, errors = [], []
+    for year in years:
+        train, test = (d.year < year).to_numpy(), (d.year == year).to_numpy()
+        if test.sum() == 0 or train.sum() < 50:
+            continue
+        X = d[xs].to_numpy(float)
+        X = (X - X[train].mean(axis=0)) / X[train].std(axis=0)
+        full = np.column_stack([base, X])
+        e0 = y[test] - base[test] @ np.linalg.lstsq(base[train], y[train], rcond=None)[0]
+        coef = np.linalg.lstsq(full[train], y[train], rcond=None)[0]
+        e1 = y[test] - full[test] @ coef
+        errors.append(d.loc[test, ["state", "year"]].assign(e0=e0**2, e1=e1**2))
+        rows.append({"year": year, "n_train": int(train.sum()), "n_test": int(test.sum()),
+                     "rmse_baseline": np.sqrt(np.mean(e0**2)), "rmse_with_x": np.sqrt(np.mean(e1**2)),
+                     **{f"coef_{x}": c for x, c in zip(xs, coef[base.shape[1]:])}})
+    if not rows:
+        return pd.DataFrame()
+    e = pd.concat(errors)
+    by_state = e.groupby("state")[["e0", "e1"]].mean()
+    diff = by_state.e0 - by_state.e1
+    pooled = {"year": "pooled", "n_test": len(e), "rmse_baseline": np.sqrt(e.e0.mean()), "rmse_with_x": np.sqrt(e.e1.mean()),
+              "states_improved": int((diff > 0).sum()), "states": len(diff),
+              "p_state_sign": float(stats.binomtest(int((diff > 0).sum()), len(diff)).pvalue)}
+    out = pd.DataFrame([*rows, pooled])
+    out["gain_pct"] = 100 * (1 - out.rmse_with_x / out.rmse_baseline)
+    return out.assign(outcome=outcome, regressors="+".join(xs), shift=shift, **labels)
