@@ -86,6 +86,21 @@ python3 analysis/bihar_bayes.py       # prior sensitivity and the PyMC network
 python3 analysis/bihar_report.py      # figures and the PDF
 ```
 
+## Outside predictors of payments
+
+**District payments rose and fell with foot traffic during 2020–2022.** Each outside source is joined to the restated Pulse panel and put through the same tests in [predictors.py](predictors.py). The main test relates the change in log transactions to the change in the outside series with place and quarter fixed effects, so each place is compared with its own average growth and with the all-India change that quarter. Standard errors are clustered by state, with a wild cluster bootstrap p-value alongside. A second test asks whether the series improves the history-and-calendar forecast from the feature-group notebook on held-out years. [One line per idea, including those that showed nothing](results/predictors/summary.csv).
+
+| Idea | Units and period | Main estimate | 95% interval | Reading |
+| --- | --- | --- | --- | --- |
+| Foot traffic (Google mobility) | 598 districts, 2020 Q2–2022 Q3 | +3.3% transactions per 10-point rise in retail and recreation visits | +2.6% to +4.0% | Promising |
+
+- **Foot traffic.** A district whose retail and recreation visits rose 10 percentage points more than usual in a quarter had 3.3% more PhonePe transactions that quarter (bootstrap p < 0.001, 5,321 district-quarters in 33 states). The estimate is positive in each of 2020, 2021 and 2022, holds among districts of the same state in the same quarter (+3.5%), and ranges from +3.0% to +3.4% when any one state is dropped. Grocery, transit and workplace visits give +2.0% to +2.6%, and ten more points of time at home goes with 9.6% fewer transactions. State-level estimates have the same signs but only time at home is clearly different from zero. Lockdowns moved both series, so this is an association. In the one informative holdout year, 2022, retail visits did not improve the forecast (−0.2%) and workplace visits improved it by 3.7%. Google stopped the reports in October 2022, so the series is evidence that Pulse tracks local activity, and cannot serve as a predictor for later quarters. [Estimates](results/predictors/google_mobility_tests.csv) · [By year and within state](results/predictors/google_mobility_robustness.csv) · [Holdout](results/predictors/google_mobility_holdout.csv)
+
+```sh
+python3 analysis/prepare_google_mobility.py   # tidy tables from the raw snapshot
+python3 analysis/test_google_mobility.py      # estimates, bootstrap and holdout (a few minutes)
+```
+
 ## Reproduce
 
 The CSVs in `results/` can be opened directly. From the repository root, use Python 3.11, the packages in `analysis/requirements.txt` and Poppler’s `pdftotext` for the PDF tables. Set `PDFTOTEXT` if the executable is outside your PATH.

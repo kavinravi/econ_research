@@ -1,0 +1,2 @@
+idea,hypothesis,geography,period,primary_test,estimate,ci_low,ci_high,p,p_wild,n,clusters,holdout_gain_pct,verdict,note
+google_mobility,Foot traffic predicts payments,district x quarter,2020 Q2-2022 Q3,quarter-on-quarter change in log count on change in retail and recreation visits (per 10 points),0.032604,0.025804,0.039404,4.0288e-11,0,5321,33,-0.18996,promising,"positive in 2020, 2021 and 2022 and within state-quarters; leave-one-state-out 0.030 to 0.034; series ended October 2022, so it validates Pulse as an activity measure more than it forecasts"

@@ -132,6 +132,11 @@ def pulse_panel(level="district"):
     d["log_users"] = np.log(users.where(users > 0))
     d["log_count_per_user"] = d.log_count - d.log_users
     d["log_ticket"] = d.log_value - d.log_count
+    if level == "state":  # counts by published category: person-to-person, retail, utility
+        c = pd.read_csv(DATA / "phonepe_pulse" / "transaction_categories.csv.gz")
+        c = c.pivot(index=["state", "year", "quarter"], columns="category", values="payment_count")
+        c = np.log(c.where(c > 0)).rename(columns=lambda name: f"log_{name.lower()}_count").reset_index()
+        d = d.merge(c, how="left", on=["state", "year", "quarter"], validate="one_to_one")
     return d.sort_values(["unit", "t"], ignore_index=True)
 
 
@@ -305,3 +310,78 @@ def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025,
     out = pd.DataFrame([*rows, pooled])
     out["gain_pct"] = 100 * (1 - out.rmse_with_x / out.rmse_baseline)
     return out.assign(outcome=outcome, regressors="+".join(xs), shift=shift, **labels)
+
+
+def event_study(df, start, outcome, leads=4, lags=6, wild=False, **kwargs):
+    """Outcome by quarter relative to each unit's first treated quarter.
+
+    `start` holds the quarter index `t` of first treatment and is missing for never-treated
+    units, which serve as controls together with not-yet-treated quarters. The quarter before
+    treatment is the reference. Quarters further out than the window are binned at its ends.
+    """
+    d = df.copy()
+    rel = (d.t - d[start]).clip(-leads, lags)
+    names = {}
+    for r in range(-leads, lags + 1):
+        if r != -1:
+            names[r] = f"rel_{'m' if r < 0 else 'p'}{abs(r)}"
+            d[names[r]] = rel.eq(r).astype(float)
+    rows = []
+    for r, name in names.items():
+        fit = Within(d, outcome, [name, *[n for n in names.values() if n != name]], **kwargs)
+        rows.append(fit.row(wild=wild) | {"relative_quarter": r, "binned": r in (-leads, lags)})
+    return pd.DataFrame(rows).drop(columns="term")
+
+
+def leave_one_state_out(df, y, x, **kwargs):
+    """Range of the first coefficient when each state is dropped in turn."""
+    x = [x] if isinstance(x, str) else list(x)
+    d = df.dropna(subset=[y, *x])
+    betas = pd.Series({s: Within(d[d.state.ne(s)], y, x, **kwargs).beta for s in d.state.unique()})
+    return {"loo_min": betas.min(), "loo_max": betas.max(), "loo_most_influential": (betas - betas.median()).abs().idxmax()}
+
+
+# ---------------------------------------------------------------------------------------
+# Results
+# ---------------------------------------------------------------------------------------
+
+RESULTS = DATA.parent / "analysis" / "results" / "predictors"
+SUMMARY_COLUMNS = ["idea", "hypothesis", "geography", "period", "primary_test", "estimate", "ci_low", "ci_high",
+                   "p", "p_wild", "n", "clusters", "holdout_gain_pct", "verdict", "note"]
+
+
+def save_tests(idea, **tables):
+    """Write each table to results/predictors/<idea>_<name>.csv."""
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    for name, table in tables.items():
+        table.to_csv(RESULTS / f"{idea}_{name}.csv", index=False, float_format="%.6g")
+
+
+def log_idea(idea, hypothesis, geography, period, primary_test, row, verdict, note="", holdout_gain_pct=None):
+    """Keep one line per idea in results/predictors/summary.csv, nulls included."""
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    path = RESULTS / "summary.csv"
+    old = pd.read_csv(path) if path.exists() else pd.DataFrame(columns=SUMMARY_COLUMNS)
+    new = {"idea": idea, "hypothesis": hypothesis, "geography": geography, "period": period,
+           "primary_test": primary_test, "holdout_gain_pct": holdout_gain_pct, "verdict": verdict, "note": note,
+           **{k: row.get(k) for k in ["estimate", "ci_low", "ci_high", "p", "p_wild", "n", "clusters"]}}
+    out = pd.concat([old[old.idea.ne(idea)], pd.DataFrame([new])], ignore_index=True)[SUMMARY_COLUMNS]
+    out.sort_values("idea").to_csv(path, index=False, float_format="%.5g")
+
+
+def register_sources(folder):
+    """Move a folder's `sources_rows.csv` into the manifest `data/sources.csv`, keeping its line endings."""
+    import csv
+    import io
+
+    rows = pd.read_csv(DATA / folder / "sources_rows.csv")
+    manifest = DATA / "sources.csv"
+    assert list(rows.columns) == list(pd.read_csv(manifest, nrows=0).columns)
+    known = set(pd.read_csv(manifest).source_file)
+    for file, size in zip(rows.source_file, rows.bytes):
+        assert (DATA / file).stat().st_size == size, file
+    text = io.StringIO()
+    csv.writer(text, lineterminator="\r\n").writerows(rows[~rows.source_file.isin(known)].itertuples(index=False))
+    with open(manifest, "ab") as out:
+        out.write(text.getvalue().encode())
+    (DATA / folder / "sources_rows.csv").unlink()

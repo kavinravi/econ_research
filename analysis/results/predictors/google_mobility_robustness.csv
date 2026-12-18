@@ -1,0 +1,6 @@
+sample,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+2020,log_count,retail_and_recreation,0.0180657,0.00773707,0.00230577,0.0338256,0.0259799,0.037898,1165,584,33,0.0366073
+2021,log_count,retail_and_recreation,0.0524211,0.00636266,0.0394607,0.0653814,2.06457e-09,0.305749,2380,598,33,0
+2022,log_count,retail_and_recreation,0.0257875,0.00419766,0.0172371,0.0343378,7.1736e-07,0.317598,1776,596,33,0
+state-by-quarter effects,log_count,retail_and_recreation,0.0346878,0.0027878,0.0290093,0.0403664,8.38985e-14,0.159584,5321,598,33,0
+controlling time at home,log_count,retail_and_recreation,0.0264525,0.00293687,0.0204703,0.0324348,2.74547e-10,0.0903474,5289,595,33,0
