@@ -1,0 +1,11 @@
+sample,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,loo_min,loo_max,loo_most_influential
+states above 3 million residents,log_count,log_eway_incoming,0.496028,0.220765,0.0403901,0.951665,0.0341163,0.0409359,725,25,25,0.0542108,,,
+through 2022,log_count,log_eway_incoming,0.282483,0.0835101,0.112948,0.452017,0.00178064,0.0208735,498,36,36,0.00420084,,,
+2023 on,log_count,log_eway_incoming,0.694344,0.385119,-0.0874904,1.47618,0.0800149,0.200957,540,36,36,0.0818164,,,
+controlling outgoing bills and GST,log_count,log_eway_incoming,0.355844,0.131521,0.0888422,0.622845,0.0104625,0.0319566,1035,36,36,0.0316063,,,
+leave one state out,log_count,log_eway_incoming,,,,,,,,,,,0.225395,0.37909,manipur
+states above 3 million residents,log_value,log_eway_incoming,0.436686,0.149582,0.127965,0.745407,0.00750975,0.0643607,725,25,25,0.00880176,,,
+through 2022,log_value,log_eway_incoming,0.213274,0.0621675,0.0870671,0.339481,0.00156088,0.0226435,498,36,36,0.00060012,,,
+2023 on,log_value,log_eway_incoming,0.515522,0.276551,-0.045905,1.07695,0.0707107,0.218513,540,36,36,0.0110022,,,
+controlling outgoing bills and GST,log_value,log_eway_incoming,0.28776,0.0958739,0.0931257,0.482394,0.00493027,0.0417102,1035,36,36,0.00260052,,,
+leave one state out,log_value,log_eway_incoming,,,,,,,,,,,0.196584,0.321502,manipur
