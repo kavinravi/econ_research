@@ -1,0 +1,3 @@
+# Saved news pages are not kept in the repository; compiled_facts.csv quotes each one and
+# sources_rows.csv lists its address and hash.
+pages/

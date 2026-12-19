@@ -1,0 +1,4 @@
+# The rows behind each RBI statement are kept out of the repository pending a decision:
+# they include districts with one or two bank offices, which RBI leaves out of its displayed table.
+*
+!.gitignore

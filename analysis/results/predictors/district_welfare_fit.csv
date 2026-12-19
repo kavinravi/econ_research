@@ -1,0 +1,5 @@
+outcome,n,within_state_r2_joint,held_out_state_r2_joint,held_out_state_r2_internet_only,held_out_state_r2_poverty_only
+log_count_per_resident_2025,707,0.192963,0.163929,0.156585,0.111577
+log_users_per_resident_2025,707,0.283671,0.263406,0.239669,0.159687
+log_value_per_resident_2025,707,0.177372,0.1434,0.13803,0.106554
+count_growth_2019_2025,707,0.128346,0.0724326,0.0750342,0.0839857

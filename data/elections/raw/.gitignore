@@ -1,0 +1,3 @@
+# Saved web pages are not kept in the repository; sources_rows.csv lists each address and hash,
+# and analysis/fetch_elections.py downloads them again.
+*.html

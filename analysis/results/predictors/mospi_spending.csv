@@ -1,0 +1,7 @@
+outcome,regressor,n,slope,r2
+"log transaction_count per resident, 2024","log rural spending per person, 2023-24",36,-0.118344,0.00163828
+"log transaction_count per resident, 2024","log urban spending per person, 2023-24",36,0.298403,0.00646068
+"log transaction_value_inr per resident, 2024","log rural spending per person, 2023-24",36,-0.0647535,0.000576209
+"log transaction_value_inr per resident, 2024","log urban spending per person, 2023-24",36,0.332275,0.00941085
+"log registered_users per resident, 2024","log rural spending per person, 2023-24",36,0.393834,0.0823127
+"log registered_users per resident, 2024","log urban spending per person, 2023-24",36,0.631587,0.131306

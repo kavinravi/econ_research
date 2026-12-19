@@ -1,0 +1,4 @@
+regressors,n,within_state_r2,held_out_state_r2
+2024 radiance,607,0.379304,0.364942
+2011 census shares,607,0.431581,0.379129
+both,607,0.459413,0.401176

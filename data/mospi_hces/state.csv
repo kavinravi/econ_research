@@ -1,0 +1,145 @@
+state,survey_year,sector,mpce_inr,mpce_with_imputation_inr
+andaman and nicobar islands,2022-23,rural,7332,7332
+andaman and nicobar islands,2022-23,urban,10268,10268
+andaman and nicobar islands,2023-24,rural,7771,7805
+andaman and nicobar islands,2023-24,urban,10453,10461
+andhra pradesh,2022-23,rural,4870,4996
+andhra pradesh,2022-23,urban,6782,6877
+andhra pradesh,2023-24,rural,5327,5539
+andhra pradesh,2023-24,urban,7182,7341
+arunachal pradesh,2022-23,rural,5276,5300
+arunachal pradesh,2022-23,urban,8636,8649
+arunachal pradesh,2023-24,rural,5995,6107
+arunachal pradesh,2023-24,urban,9832,9877
+assam,2022-23,rural,3432,3546
+assam,2022-23,urban,6136,6210
+assam,2023-24,rural,3793,3961
+assam,2023-24,urban,6794,6913
+bihar,2022-23,rural,3384,3454
+bihar,2022-23,urban,4768,4819
+bihar,2023-24,rural,3670,3788
+bihar,2023-24,urban,5080,5165
+chandigarh,2022-23,rural,7467,7467
+chandigarh,2022-23,urban,12575,12577
+chandigarh,2023-24,rural,8857,8857
+chandigarh,2023-24,urban,13425,13425
+chhattisgarh,2022-23,rural,2466,2575
+chhattisgarh,2022-23,urban,4483,4557
+chhattisgarh,2023-24,rural,2739,2927
+chhattisgarh,2023-24,urban,4927,5114
+dadra and nagar haveli and daman and diu,2022-23,rural,4184,4229
+dadra and nagar haveli and daman and diu,2022-23,urban,6298,6306
+dadra and nagar haveli and daman and diu,2023-24,rural,4311,4450
+dadra and nagar haveli and daman and diu,2023-24,urban,6837,6876
+delhi,2022-23,rural,6576,6595
+delhi,2022-23,urban,8217,8250
+delhi,2023-24,rural,7400,7415
+delhi,2023-24,urban,8534,8548
+goa,2022-23,rural,7367,7388
+goa,2022-23,urban,8734,8761
+goa,2023-24,rural,8048,8178
+goa,2023-24,urban,9726,9782
+gujarat,2022-23,rural,3798,3820
+gujarat,2022-23,urban,6621,6630
+gujarat,2023-24,rural,4116,4190
+gujarat,2023-24,urban,7175,7198
+haryana,2022-23,rural,4859,4912
+haryana,2022-23,urban,7911,7948
+haryana,2023-24,rural,5377,5449
+haryana,2023-24,urban,8427,8462
+himachal pradesh,2022-23,rural,5561,5573
+himachal pradesh,2022-23,urban,8075,8083
+himachal pradesh,2023-24,rural,5825,5833
+himachal pradesh,2023-24,urban,9223,9230
+jammu and kashmir,2022-23,rural,4296,4357
+jammu and kashmir,2022-23,urban,6179,6200
+jammu and kashmir,2023-24,rural,4774,4896
+jammu and kashmir,2023-24,urban,6327,6375
+jharkhand,2022-23,rural,2763,2796
+jharkhand,2022-23,urban,4931,4946
+jharkhand,2023-24,rural,2946,3056
+jharkhand,2023-24,urban,5393,5455
+karnataka,2022-23,rural,4397,4578
+karnataka,2022-23,urban,7666,7781
+karnataka,2023-24,rural,4903,5068
+karnataka,2023-24,urban,8076,8169
+kerala,2022-23,rural,5924,5960
+kerala,2022-23,urban,7078,7102
+kerala,2023-24,rural,6611,6673
+kerala,2023-24,urban,7783,7834
+ladakh,2022-23,rural,4035,4062
+ladakh,2022-23,urban,6215,6227
+ladakh,2023-24,rural,5010,5063
+ladakh,2023-24,urban,7533,7561
+lakshadweep,2022-23,rural,5895,5979
+lakshadweep,2022-23,urban,5475,5511
+lakshadweep,2023-24,rural,6350,6489
+lakshadweep,2023-24,urban,6377,6477
+madhya pradesh,2022-23,rural,3113,3158
+madhya pradesh,2022-23,urban,4987,5011
+madhya pradesh,2023-24,rural,3441,3522
+madhya pradesh,2023-24,urban,5538,5589
+maharashtra,2022-23,rural,4010,4076
+maharashtra,2022-23,urban,6657,6683
+maharashtra,2023-24,rural,4145,4249
+maharashtra,2023-24,urban,7363,7415
+manipur,2022-23,rural,4360,4370
+manipur,2022-23,urban,4880,4902
+manipur,2023-24,rural,4531,4592
+manipur,2023-24,urban,5945,6005
+meghalaya,2022-23,rural,3514,3530
+meghalaya,2022-23,urban,6433,6450
+meghalaya,2023-24,rural,3852,3900
+meghalaya,2023-24,urban,7839,7857
+mizoram,2022-23,rural,5224,5243
+mizoram,2022-23,urban,7655,7664
+mizoram,2023-24,rural,5963,5963
+mizoram,2023-24,urban,8709,8709
+nagaland,2022-23,rural,4393,4457
+nagaland,2022-23,urban,7098,7159
+nagaland,2023-24,rural,5155,5282
+nagaland,2023-24,urban,8022,8136
+odisha,2022-23,rural,2950,2996
+odisha,2022-23,urban,5187,5223
+odisha,2023-24,rural,3357,3509
+odisha,2023-24,urban,5825,5925
+puducherry,2022-23,rural,6590,6627
+puducherry,2022-23,urban,7706,7741
+puducherry,2023-24,rural,7598,7609
+puducherry,2023-24,urban,8637,8639
+punjab,2022-23,rural,5315,5363
+punjab,2022-23,urban,6544,6577
+punjab,2023-24,rural,5817,5874
+punjab,2023-24,urban,7359,7383
+rajasthan,2022-23,rural,4263,4348
+rajasthan,2022-23,urban,5913,5970
+rajasthan,2023-24,rural,4510,4626
+rajasthan,2023-24,urban,6574,6640
+sikkim,2022-23,rural,7731,7787
+sikkim,2022-23,urban,12105,12125
+sikkim,2023-24,rural,9377,9474
+sikkim,2023-24,urban,13927,13965
+tamil nadu,2022-23,rural,5310,5457
+tamil nadu,2022-23,urban,7630,7742
+tamil nadu,2023-24,rural,5701,5872
+tamil nadu,2023-24,urban,8165,8325
+telangana,2022-23,rural,4802,4959
+telangana,2022-23,urban,8158,8251
+telangana,2023-24,rural,5435,5675
+telangana,2023-24,urban,8978,9131
+tripura,2022-23,rural,5206,5301
+tripura,2022-23,urban,7405,7473
+tripura,2023-24,rural,6259,6368
+tripura,2023-24,urban,8034,8118
+uttar pradesh,2022-23,rural,3191,3277
+uttar pradesh,2022-23,urban,5040,5104
+uttar pradesh,2023-24,rural,3481,3578
+uttar pradesh,2023-24,urban,5395,5474
+uttarakhand,2022-23,rural,4641,4721
+uttarakhand,2022-23,urban,7004,7034
+uttarakhand,2023-24,rural,5003,5123
+uttarakhand,2023-24,urban,7486,7547
+west bengal,2022-23,rural,3239,3407
+west bengal,2022-23,urban,5267,5426
+west bengal,2023-24,rural,3620,3815
+west bengal,2023-24,urban,5775,5903

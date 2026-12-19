@@ -1,0 +1,11 @@
+sample,outcome,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,loo_min,loo_max,loo_most_influential
+within state and year,log_count,0.305955,0.0916662,0.119863,0.492048,0.00201276,0.0176318,3648,608,36,0.005001,,,
+without 2020 and 2021,log_count,-0.0400672,0.232773,-0.512622,0.432488,0.864327,0.000147157,2432,608,36,0.870974,,,
+leave one state out,log_count,,,,,,,,,,,0.235127,0.363123,bihar
+"growth 2018 to 2024, within state",log_count,0.0939759,0.230277,-0.37351,0.561462,0.685686,0.000759051,608,36,36,0.70114,,,
+"levels in 2024, within state",log_count,1.08313,0.106157,0.867623,1.29864,4.99636e-12,0.412667,608,36,36,0,,,
+within state and year,log_value,0.203089,0.0734574,0.0539629,0.352216,0.00902855,0.0131553,3648,608,36,0.0130026,,,
+without 2020 and 2021,log_value,-0.0827546,0.124278,-0.335052,0.169542,0.509849,0.0011419,2432,608,36,0.545109,,,
+leave one state out,log_value,,,,,,,,,,,0.133399,0.199623,manipur
+"growth 2018 to 2024, within state",log_value,0.0508568,0.199103,-0.353344,0.455058,0.799887,0.000264533,608,36,36,0.79996,,,
+"levels in 2024, within state",log_value,0.984483,0.0984604,0.784598,1.18437,8.50552e-12,0.380877,608,36,36,0,,,

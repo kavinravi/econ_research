@@ -1,0 +1,796 @@
+state,source_district,pulse_district,method,score,first_quarter,last_quarter,quarters
+andaman and nicobar islands,NICOBAR,nicobar district,exact,1.0,2017Q1,2026Q3,39
+andaman and nicobar islands,NORTH AND MIDDLE ANDAMAN,north and middle andaman district,exact,1.0,2017Q1,2026Q3,39
+andaman and nicobar islands,SOUTH ANDAMAN,south andaman district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,ALLURI SITHARAMA RAJU,alluri sitharama raju district,exact,1.0,2022Q3,2026Q3,17
+andhra pradesh,ANAKAPALLI,anakapalli district,exact,1.0,2022Q2,2026Q3,18
+andhra pradesh,ANANTHAPURAMU,ananthapuramu district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,ANNAMAYYA,annamayya district,exact,1.0,2022Q3,2026Q3,17
+andhra pradesh,BAPATLA,bapatla district,exact,1.0,2022Q2,2026Q3,18
+andhra pradesh,CHITTOOR,chittoor district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,DR. B.R. AMBEDKAR KONASEEMA,dr br ambedkar konaseema district,alias,1.0,2022Q2,2026Q3,16
+andhra pradesh,EAST GODAVARI,east godavari district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,ELURU,eluru district,exact,1.0,2022Q2,2026Q3,18
+andhra pradesh,GUNTUR,guntur district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,KAKINADA,kakinada district,exact,1.0,2022Q3,2026Q3,17
+andhra pradesh,KONASEEMA,dr br ambedkar konaseema district,alias,1.0,2023Q1,2023Q2,2
+andhra pradesh,KRISHNA,krishna district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,KURNOOL,kurnool district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,MARKAPURAM,markapuram district,exact,1.0,2026Q2,2026Q3,2
+andhra pradesh,NANDYAL,nandyal district,exact,1.0,2022Q3,2026Q3,17
+andhra pradesh,NTR,ntr district,exact,1.0,2022Q3,2026Q3,17
+andhra pradesh,PALNADU,palnadu district,exact,1.0,2022Q2,2026Q3,18
+andhra pradesh,PARVATHIPURAM MANYAM,parvathipuram manyam district,exact,1.0,2022Q2,2026Q3,18
+andhra pradesh,POLAVARAM,polavaram district,exact,1.0,2026Q2,2026Q3,2
+andhra pradesh,PRAKASAM,prakasam district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,SRI POTTI SRIRAMULU NELLORE,sri potti sriramulu nellore district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,SRI SATHYA SAI,sri sathyasai district,fuzzy,1.0,2022Q3,2026Q3,17
+andhra pradesh,SRIKAKULAM,srikakulam district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,TIRUPATI,tirupati district,exact,1.0,2022Q2,2026Q3,18
+andhra pradesh,VISAKHAPATNAM,visakhapatnam district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,VIZIANAGARAM,vizianagaram district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,WEST GODAVARI,west godavari district,exact,1.0,2017Q1,2026Q3,39
+andhra pradesh,Y.S.R.,ysr kadapa district,alias,1.0,2017Q1,2026Q3,39
+arunachal pradesh,CHUNGLANG,changlang district,fuzzy,0.889,2017Q1,2026Q3,39
+arunachal pradesh,EAST KAMENG,east kameng district,exact,1.0,2017Q1,2026Q3,33
+arunachal pradesh,EAST SIANG,east siang district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,LEPARADA,lepa rada district,fuzzy,1.0,2021Q1,2026Q3,14
+arunachal pradesh,LOHIT,lohit district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,LONGDING,longding district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,LOWER DIBANG VALLEY,lower dibang valley district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,LOWER SIANG,lower siang district,exact,1.0,2019Q1,2022Q4,16
+arunachal pradesh,LOWER SUBANSIRI,lower subansiri district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,NAMSAI,namsai district,exact,1.0,2019Q1,2026Q3,31
+arunachal pradesh,PAPUMPARE,papum pare district,fuzzy,1.0,2017Q1,2026Q3,39
+arunachal pradesh,SIANG,siang district,exact,1.0,2019Q1,2022Q4,16
+arunachal pradesh,TAWANG,tawang district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,TIRAP,tirap district,exact,1.0,2021Q3,2026Q3,9
+arunachal pradesh,UPPER SIANG,upper siang district,exact,1.0,2017Q1,2022Q4,24
+arunachal pradesh,UPPER SUBANSIRI,upper subansiri district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,WEST KAMENG,west kameng district,exact,1.0,2017Q1,2026Q3,39
+arunachal pradesh,WEST SIANG,west siang district,exact,1.0,2017Q1,2026Q3,39
+assam,BAJALI,bajali district,exact,1.0,2022Q4,2026Q3,16
+assam,BAKSA,baksa district,exact,1.0,2017Q1,2026Q3,39
+assam,BARPETA,barpeta district,exact,1.0,2017Q1,2026Q3,39
+assam,BISWANATH,biswanath district,exact,1.0,2018Q1,2026Q3,35
+assam,BONGAIGAON,bongaigaon district,exact,1.0,2017Q1,2026Q3,39
+assam,CACHAR,cachar district,exact,1.0,2017Q1,2026Q3,39
+assam,CHARAIDEO,charaideo district,exact,1.0,2018Q1,2026Q3,35
+assam,CHIRANG,chirang district,exact,1.0,2017Q1,2026Q3,39
+assam,DARRANG,darrang district,exact,1.0,2017Q1,2026Q3,39
+assam,DHEMAJI,dhemaji district,exact,1.0,2017Q1,2026Q3,39
+assam,DHUBRI,dhubri district,exact,1.0,2017Q1,2026Q3,39
+assam,DIBRUGARH,dibrugarh district,exact,1.0,2017Q1,2026Q3,39
+assam,DIMA HASAO,dima hasao district,exact,1.0,2017Q1,2026Q3,39
+assam,GOALPARA,goalpara district,exact,1.0,2017Q1,2026Q3,39
+assam,GOLAGHAT,golaghat district,exact,1.0,2017Q1,2026Q3,39
+assam,HAILAKANDI,hailakandi district,exact,1.0,2017Q1,2026Q3,39
+assam,HOJAI,hojai district,exact,1.0,2018Q1,2026Q3,35
+assam,JORHAT,jorhat district,exact,1.0,2017Q1,2026Q3,39
+assam,KAMRUP,kamrup district,exact,1.0,2017Q1,2026Q3,39
+assam,KAMRUP METROPOLITAN,kamrup metropolitan district,exact,1.0,2017Q1,2026Q3,39
+assam,KARBI ANGLONG,karbi anglong district,exact,1.0,2017Q1,2026Q3,39
+assam,KARIMGANJ,sribhumi district,alias,1.0,2017Q1,2026Q1,37
+assam,KOKRAJHAR,kokrajhar district,exact,1.0,2017Q1,2026Q3,39
+assam,LAKHIMPUR,lakhimpur district,exact,1.0,2017Q1,2026Q3,39
+assam,MAJULI,majuli district,exact,1.0,2018Q1,2026Q3,35
+assam,MORIGAON,morigaon district,exact,1.0,2017Q1,2026Q3,39
+assam,NAGAON,nagaon district,exact,1.0,2017Q1,2026Q3,39
+assam,NALBARI,nalbari district,exact,1.0,2017Q1,2026Q3,39
+assam,SIBSAGAR,sivasagar district,alias,1.0,2017Q1,2026Q3,39
+assam,SONITPUR,sonitpur district,exact,1.0,2017Q1,2026Q3,39
+assam,SOUTH SALMARA-MANKACHAR,south salmara mankachar district,exact,1.0,2018Q1,2026Q3,35
+assam,SRIBHUMI,sribhumi district,exact,1.0,2026Q2,2026Q3,2
+assam,TAMULPUR,tamulpur district,exact,1.0,2024Q2,2026Q3,10
+assam,TINSUKIA,tinsukia district,exact,1.0,2017Q1,2026Q3,39
+assam,UDALGURI,udalguri district,exact,1.0,2017Q1,2026Q3,39
+assam,WEST KARBI ANGLONG,west karbi anglong district,exact,1.0,2018Q1,2026Q3,35
+bihar,ARARIA,araria district,exact,1.0,2017Q1,2026Q3,39
+bihar,ARWAL,arwal district,exact,1.0,2017Q1,2026Q3,39
+bihar,AURANGABAD,aurangabad district,exact,1.0,2017Q1,2026Q3,39
+bihar,BANKA,banka district,exact,1.0,2017Q1,2026Q3,39
+bihar,BEGUSARAI,begusarai district,exact,1.0,2017Q1,2026Q3,39
+bihar,BHAGALPUR,bhagalpur district,exact,1.0,2017Q1,2026Q3,39
+bihar,BHOJPUR,bhojpur district,exact,1.0,2017Q1,2026Q3,39
+bihar,BUXAR,buxar district,exact,1.0,2017Q1,2026Q3,39
+bihar,DARBHANGA,darbhanga district,exact,1.0,2017Q1,2026Q3,39
+bihar,GAYA,gaya district,exact,1.0,2017Q1,2026Q3,39
+bihar,GOPALGANJ,gopalganj district,exact,1.0,2017Q1,2026Q3,39
+bihar,JAMUI,jamui district,exact,1.0,2017Q1,2026Q3,39
+bihar,JEHANABAD,jehanabad district,exact,1.0,2017Q1,2026Q3,39
+bihar,KAIMUR,kaimur district,exact,1.0,2017Q1,2026Q3,39
+bihar,KATIHAR,katihar district,exact,1.0,2017Q1,2026Q3,39
+bihar,KHAGARIA,khagaria district,exact,1.0,2017Q1,2026Q3,39
+bihar,KISHANGANJ,kishanganj district,exact,1.0,2017Q1,2026Q3,39
+bihar,LAKHISARAI,lakhisarai district,exact,1.0,2017Q1,2026Q3,39
+bihar,MADHEPURA,madhepura district,exact,1.0,2017Q1,2026Q3,39
+bihar,MADHUBANI,madhubani district,exact,1.0,2017Q1,2026Q3,39
+bihar,MUNGER,munger district,exact,1.0,2017Q1,2026Q3,39
+bihar,MUZAFFARPUR,muzaffarpur district,exact,1.0,2017Q1,2026Q3,39
+bihar,NALANDA,nalanda district,exact,1.0,2017Q1,2026Q3,39
+bihar,NAWADA,nawada district,exact,1.0,2017Q1,2026Q3,39
+bihar,PASCHIMI CHAMPARAN,pashchim champaran district,fuzzy,0.944,2017Q1,2026Q3,39
+bihar,PATNA,patna district,exact,1.0,2017Q1,2026Q3,39
+bihar,PURBI CHAMPARAN,purbi champaran district,exact,1.0,2017Q1,2026Q3,39
+bihar,PURNIA,purnea district,alias,1.0,2017Q1,2026Q3,39
+bihar,ROHTAS,rohtas district,exact,1.0,2017Q1,2026Q3,39
+bihar,SAHARSA,saharsa district,exact,1.0,2017Q1,2026Q3,39
+bihar,SAMASTIPUR,samastipur district,exact,1.0,2017Q1,2026Q3,39
+bihar,SARAN,saran district,exact,1.0,2017Q1,2026Q3,39
+bihar,SHEIKHPURA,sheikhpura district,exact,1.0,2017Q1,2026Q3,39
+bihar,SHEOHAR,sheohar district,exact,1.0,2017Q1,2026Q3,39
+bihar,SITAMARHI,sitamarhi district,exact,1.0,2017Q1,2026Q3,39
+bihar,SIWAN,siwan district,exact,1.0,2017Q1,2026Q3,39
+bihar,SUPAUL,supaul district,exact,1.0,2017Q1,2026Q3,39
+bihar,VAISHALI,vaishali district,exact,1.0,2017Q1,2026Q3,39
+chandigarh,CHANDIGARH,chandigarh district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,BALOD,balod district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,BALODABAZAR,balodabazar bhatapara district,alias,1.0,2017Q1,2026Q3,39
+chhattisgarh,BALRAMPUR,balrampur ramanujganj district,alias,1.0,2017Q1,2026Q3,39
+chhattisgarh,BASTAR,bastar district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,BEMETARA,bemetara district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,BIJAPUR,bijapur district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,BILASPUR,bilaspur district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,DAKSHIN BASTAR DANTEWADA,dantewada district,alias,1.0,2017Q1,2026Q3,39
+chhattisgarh,DHAMTARI,dhamtari district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,DURG,durg district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,GARIYABAND,gariaband district,fuzzy,0.947,2017Q1,2026Q3,39
+chhattisgarh,GAURELA-PENDRA-MARWAHI,gaurela pendra marwahi district,exact,1.0,2020Q1,2026Q3,27
+chhattisgarh,JANJGIR-CHAMPA,janjgir champa district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,JASHPUR,jashpur district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,KABEERDHAM,kabirdham district,fuzzy,0.842,2017Q1,2026Q3,39
+chhattisgarh,KHAIRAGARH-CHHUIKHADAN-GANDAI,khairagarh chhuikhadan gandai district,exact,1.0,2022Q4,2026Q3,16
+chhattisgarh,KONDAGAON,kondagaon district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,KORBA,korba district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,KORIYA,korea district,alias,1.0,2017Q1,2026Q3,39
+chhattisgarh,MAHASAMUND,mahasamund district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,MANENDRAGARH-CHIRMIRI-BHARATPUR,manendragarh chirmiri bharatpur district,exact,1.0,2022Q4,2026Q3,16
+chhattisgarh,MOHLA-MANPUR-AMBAGARH CHOUKI,mohla manpur ambagarh chouki district,exact,1.0,2022Q4,2026Q3,16
+chhattisgarh,MUNGELI,mungeli district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,NARAYANPUR,narayanpur district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,RAIGARH,raigarh district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,RAIPUR,raipur district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,RAJNANDGAON,rajnandgaon district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,SAKTI,sakti district,exact,1.0,2022Q4,2026Q3,16
+chhattisgarh,SARANGARH-BILAIGARH,sarangarh bilaigarh district,exact,1.0,2022Q4,2026Q3,16
+chhattisgarh,SUKMA,sukma district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,SURAJPUR,surajpur district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,SURGUJA,surguja district,exact,1.0,2017Q1,2026Q3,39
+chhattisgarh,UTTAR BASTAR KANKER,north bastar kanker district,alias,1.0,2017Q1,2026Q3,39
+dadra and nagar haveli and daman and diu,DADRA&NAGAR HAVELI,dadra and nagar haveli district,exact,1.0,2017Q1,2026Q3,39
+dadra and nagar haveli and daman and diu,DAMAN,daman district,exact,1.0,2017Q1,2026Q3,39
+dadra and nagar haveli and daman and diu,DIU,diu district,exact,1.0,2017Q1,2026Q3,39
+delhi,CENTRAL DELHI,central district,alias,1.0,2017Q2,2026Q3,38
+delhi,EAST DELHI,east district,alias,1.0,2017Q2,2026Q3,38
+delhi,NEW DELHI,new delhi district,exact,1.0,2017Q1,2026Q3,39
+delhi,NORTH DELHI,north district,alias,1.0,2017Q2,2026Q3,38
+delhi,NORTH-EAST DELHI,north east district,alias,1.0,2017Q2,2026Q3,38
+delhi,NORTH-WEST DELHI,north west district,alias,1.0,2017Q2,2026Q3,38
+delhi,SHAHDARA,shahdara district,exact,1.0,2017Q2,2026Q3,34
+delhi,SOUTH DELHI,south district,alias,1.0,2017Q2,2026Q3,38
+delhi,SOUTH-EAST DELHI,south east district,alias,1.0,2017Q2,2026Q3,38
+delhi,SOUTH-WEST DELHI,south west district,alias,1.0,2017Q2,2026Q3,38
+delhi,WEST DELHI,west district,alias,1.0,2017Q2,2026Q3,38
+goa,KUSHAVATI,kushavati district,exact,1.0,2026Q2,2026Q3,2
+goa,NORTH GOA,north goa district,exact,1.0,2017Q1,2026Q3,39
+goa,SOUTH GOA,south goa district,exact,1.0,2017Q1,2026Q3,39
+gujarat,AHMEDABAD,ahmedabad district,exact,1.0,2017Q1,2026Q3,39
+gujarat,AMRELI,amreli district,exact,1.0,2017Q1,2026Q3,39
+gujarat,ANAND,anand district,exact,1.0,2017Q1,2026Q3,39
+gujarat,ARAVALLI,aravalli district,exact,1.0,2017Q1,2026Q3,39
+gujarat,BANAS KANTHA,banaskantha district,fuzzy,1.0,2017Q1,2026Q3,39
+gujarat,BHARUCH,bharuch district,exact,1.0,2017Q1,2026Q3,39
+gujarat,BHAVNAGAR,bhavnagar district,exact,1.0,2017Q1,2026Q3,39
+gujarat,BOTAD,botad district,exact,1.0,2017Q1,2026Q3,39
+gujarat,CHHOTAUDEPUR,chhotaudepur district,exact,1.0,2017Q1,2026Q3,39
+gujarat,DANGS,dangs district,exact,1.0,2017Q1,2026Q3,39
+gujarat,DEVBHUMI DWARKA,devbhumi dwarka district,exact,1.0,2017Q1,2026Q3,39
+gujarat,DOHAD,dahod district,alias,1.0,2017Q1,2026Q3,39
+gujarat,GANDHINAGAR,gandhinagar district,exact,1.0,2017Q1,2026Q3,39
+gujarat,GIR SOMNATH,gir somnath district,exact,1.0,2017Q1,2026Q3,39
+gujarat,JAMNAGAR,jamnagar district,exact,1.0,2017Q1,2026Q3,39
+gujarat,JUNAGADH,junagadh district,exact,1.0,2017Q1,2026Q3,39
+gujarat,KACHCHH,kachchh district,exact,1.0,2017Q1,2026Q3,39
+gujarat,KHEDA,kheda district,exact,1.0,2017Q1,2026Q3,39
+gujarat,MAHESANA,mahesana district,exact,1.0,2017Q1,2026Q3,39
+gujarat,MAHISAGAR,mahisagar district,exact,1.0,2017Q1,2026Q3,39
+gujarat,MORBI,morbi district,exact,1.0,2017Q1,2026Q3,39
+gujarat,NARMADA,narmada district,exact,1.0,2017Q1,2026Q3,39
+gujarat,NAVSARI,navsari district,exact,1.0,2017Q1,2026Q3,39
+gujarat,PANCH MAHALS,panchmahals district,fuzzy,1.0,2017Q1,2026Q3,39
+gujarat,PATAN,patan district,exact,1.0,2017Q1,2026Q3,39
+gujarat,PORBANDAR,porbandar district,exact,1.0,2017Q1,2026Q3,39
+gujarat,RAJKOT,rajkot district,exact,1.0,2017Q1,2026Q3,39
+gujarat,SABAR KANTHA,sabarkantha district,fuzzy,1.0,2017Q1,2026Q3,39
+gujarat,SURAT,surat district,exact,1.0,2017Q1,2026Q3,39
+gujarat,SURENDRANAGAR,surendranagar district,exact,1.0,2017Q1,2026Q3,39
+gujarat,TAPI,tapi district,exact,1.0,2017Q1,2026Q3,39
+gujarat,VADODARA,vadodara district,exact,1.0,2017Q1,2026Q3,39
+gujarat,VALSAD,valsad district,exact,1.0,2017Q1,2026Q3,39
+gujarat,VAV-THARAD,vav tharad district,exact,1.0,2025Q4,2026Q3,4
+haryana,AMBALA,ambala district,exact,1.0,2017Q1,2026Q3,39
+haryana,BHIWANI,bhiwani district,exact,1.0,2017Q1,2026Q3,39
+haryana,CHARKI DADRI,charkhi dadri district,fuzzy,0.96,2018Q1,2026Q3,35
+haryana,FARIDABAD,faridabad district,exact,1.0,2017Q1,2026Q3,39
+haryana,FATEHABAD,fatehabad district,exact,1.0,2017Q1,2026Q3,39
+haryana,GURUGRAM,gurugram district,exact,1.0,2017Q1,2026Q3,39
+haryana,HANSI,hansi district,exact,1.0,2026Q1,2026Q3,3
+haryana,HISAR,hisar district,exact,1.0,2017Q1,2026Q3,39
+haryana,JHAJJAR,jhajjar district,exact,1.0,2017Q1,2026Q3,39
+haryana,JIND,jind district,exact,1.0,2017Q1,2026Q3,39
+haryana,KAITHAL,kaithal district,exact,1.0,2017Q1,2026Q3,39
+haryana,KARNAL,karnal district,exact,1.0,2017Q1,2026Q3,39
+haryana,KURUKSHETRA,kurukshetra district,exact,1.0,2017Q1,2026Q3,39
+haryana,MAHENDRAGARH,mahendragarh district,exact,1.0,2017Q1,2026Q3,39
+haryana,MEWAT,nuh district,alias,1.0,2023Q1,2023Q2,2
+haryana,NUH,nuh district,exact,1.0,2017Q1,2026Q3,37
+haryana,PALWAL,palwal district,exact,1.0,2017Q1,2026Q3,39
+haryana,PANCHKULA,panchkula district,exact,1.0,2017Q1,2026Q3,39
+haryana,PANIPAT,panipat district,exact,1.0,2017Q1,2026Q3,39
+haryana,REWARI,rewari district,exact,1.0,2017Q1,2026Q3,39
+haryana,ROHTAK,rohtak district,exact,1.0,2017Q1,2026Q3,39
+haryana,SIRSA,sirsa district,exact,1.0,2017Q1,2026Q3,39
+haryana,SONIPAT,sonipat district,exact,1.0,2017Q1,2026Q3,39
+haryana,YAMUNANAGAR,yamunanagar district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,BILASPUR,bilaspur district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,CHAMBA,chamba district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,HAMIRPUR,hamirpur district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,KANGRA,kangra district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,KINNAUR,kinnaur district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,KULU,kullu district,fuzzy,0.889,2017Q1,2026Q3,39
+himachal pradesh,LAHUL & SPITI,lahaul and spiti district,fuzzy,0.968,2017Q1,2026Q3,39
+himachal pradesh,MANDI,mandi district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,SHIMLA,shimla district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,SIRMAUR,sirmaur district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,SOLAN,solan district,exact,1.0,2017Q1,2026Q3,39
+himachal pradesh,UNA,una district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,ANANTNAG,anantnag district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,BADGAM,budgam district,alias,1.0,2017Q1,2026Q3,39
+jammu and kashmir,BANDIPORA,bandipore district,fuzzy,0.889,2017Q1,2026Q3,39
+jammu and kashmir,BARAMULLA,baramulla district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,DODA,doda district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,GANDERBAL,ganderbal district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,JAMMU,jammu district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,KATHUA,kathua district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,KISHTWAR,kishtwar district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,KULGAM,kulgam district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,KUPWARA,kupwara district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,POONCH,poonch district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,PULWAMA,pulwama district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,RAJOURI,rajouri district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,RAMBAN,ramban district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,REASI,reasi district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,SAMBA,samba district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,SHOPIAN,shopian district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,SRINAGAR,srinagar district,exact,1.0,2017Q1,2026Q3,39
+jammu and kashmir,UDHAMPUR,udhampur district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,BOKARO,bokaro district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,CHATRA,chatra district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,DEOGHAR,deoghar district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,DHANBAD,dhanbad district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,DUMKA,dumka district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,GARHWA,garhwa district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,GIRIDIH,giridih district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,GODDA,godda district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,GUMLA,gumla district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,HAZARIBAG,hazaribag district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,JAMTARA,jamtara district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,KHUNTI,khunti district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,KODERMA,koderma district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,LATEHAR,latehar district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,LOHARDAGGA,lohardaga district,fuzzy,0.947,2017Q1,2026Q3,39
+jharkhand,PAKUR,pakur district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,PALAMAU,palamu district,fuzzy,0.923,2017Q1,2026Q3,39
+jharkhand,PASCHIMI SINGHBHUM,west singhbhum district,alias,1.0,2017Q1,2026Q3,39
+jharkhand,PURBI SINGHBHUM,east singhbhum district,alias,1.0,2017Q1,2026Q3,39
+jharkhand,RAMGARH,ramgarh district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,RANCHI,ranchi district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,SAHEBGANJ,sahibganj district,fuzzy,0.889,2017Q1,2026Q3,39
+jharkhand,SERAIKELA-KHARSAWAN,seraikela kharsawan district,exact,1.0,2017Q1,2026Q3,39
+jharkhand,SIMDEGA,simdega district,exact,1.0,2017Q1,2026Q3,39
+karnataka,BAGALKOTE,bagalkote district,exact,1.0,2017Q1,2026Q3,39
+karnataka,BALLARI,ballari district,exact,1.0,2017Q1,2026Q3,39
+karnataka,BELAGAVI,belagavi district,exact,1.0,2017Q1,2026Q3,39
+karnataka,BENGALURU RURAL,bengaluru rural district,exact,1.0,2017Q1,2026Q3,39
+karnataka,BENGALURU SOUTH,bengaluru south district,exact,1.0,2025Q4,2026Q3,4
+karnataka,BENGALURU URBAN,bengaluru urban district,exact,1.0,2017Q1,2026Q3,39
+karnataka,BIDAR,bidar district,exact,1.0,2017Q1,2026Q3,39
+karnataka,CHAMARAJANAGAR,chamarajanagar district,exact,1.0,2017Q1,2026Q3,39
+karnataka,CHIKKABALLAPURA,chikkaballapur district,fuzzy,0.966,2017Q1,2026Q3,39
+karnataka,CHIKKAMAGALURU,chikkamagaluru district,exact,1.0,2017Q1,2026Q3,39
+karnataka,CHITRADURGA,chitradurga district,exact,1.0,2017Q1,2026Q3,39
+karnataka,DAKSHIN KANNAD,dakshina kannada district,fuzzy,0.933,2017Q1,2026Q3,39
+karnataka,DAVANGERE,davanagere district,fuzzy,0.947,2017Q1,2026Q3,39
+karnataka,DHARWAD,dharwad district,exact,1.0,2017Q1,2026Q3,39
+karnataka,GADAG,gadag district,exact,1.0,2017Q1,2026Q3,39
+karnataka,HASSAN,hassan district,exact,1.0,2017Q1,2026Q3,39
+karnataka,HAVERI,haveri district,exact,1.0,2017Q1,2026Q3,39
+karnataka,KALABURAGI,kalaburagi district,exact,1.0,2017Q1,2026Q3,39
+karnataka,KODAGU,kodagu district,exact,1.0,2017Q1,2026Q3,39
+karnataka,KOLAR,kolar district,exact,1.0,2017Q1,2026Q3,39
+karnataka,KOPPAL,koppal district,exact,1.0,2017Q1,2026Q3,39
+karnataka,MANDYA,mandya district,exact,1.0,2017Q1,2026Q3,39
+karnataka,MYSURU,mysuru district,exact,1.0,2017Q1,2026Q3,39
+karnataka,RAICHUR,raichur district,exact,1.0,2017Q1,2026Q3,39
+karnataka,RAMANAGARA,bengaluru south district,alias,1.0,2017Q1,2025Q3,35
+karnataka,SHIVAMOGGA,shivamogga district,exact,1.0,2017Q1,2026Q3,39
+karnataka,TUMAKURU,tumakuru district,exact,1.0,2017Q1,2026Q3,39
+karnataka,UDIPI,udupi district,alias,1.0,2017Q1,2026Q3,39
+karnataka,UTTAR KANNAD,uttara kannada district,fuzzy,0.923,2017Q1,2026Q3,39
+karnataka,VIJAYANAGARA,vijayanagara district,exact,1.0,2021Q2,2026Q3,22
+karnataka,VIJAYAPURA,vijayapura district,exact,1.0,2017Q1,2026Q3,39
+karnataka,YADGIR,yadgiri district,fuzzy,0.923,2017Q1,2026Q3,39
+kerala,ALAPUZHA,alappuzha district,fuzzy,0.941,2017Q1,2026Q3,39
+kerala,ERNAKULAM,ernakulam district,exact,1.0,2017Q1,2026Q3,39
+kerala,IDUKKI,idukki district,exact,1.0,2017Q1,2026Q3,39
+kerala,KANNUR,kannur district,exact,1.0,2017Q1,2026Q3,39
+kerala,KASARAGOD,kasargod district,fuzzy,0.941,2017Q1,2026Q3,39
+kerala,KOLLAM,kollam district,exact,1.0,2017Q1,2026Q3,39
+kerala,KOTTAYAM,kottayam district,exact,1.0,2017Q1,2026Q3,39
+kerala,KOZHIKODE,kozhikode district,exact,1.0,2017Q1,2026Q3,39
+kerala,MALAPPURAM,malappuram district,exact,1.0,2017Q1,2026Q3,39
+kerala,PALAKKAD,palakkad district,exact,1.0,2017Q1,2026Q3,39
+kerala,PATHANAMTHITTA,pathanamthitta district,exact,1.0,2017Q1,2026Q3,39
+kerala,THIRUVANANTHAPURAM,thiruvananthapuram district,exact,1.0,2017Q1,2026Q3,39
+kerala,THRISSUR,thrissur district,exact,1.0,2017Q1,2026Q3,39
+kerala,WAYANAD,wayanad district,exact,1.0,2017Q1,2026Q3,39
+ladakh,CHANGTHANG,,unmatched,0.0,2026Q3,2026Q3,1
+ladakh,KARGIL,kargil district,exact,1.0,2017Q1,2026Q3,39
+ladakh,LEH,,unmatched,0.0,2026Q3,2026Q3,1
+ladakh,LEH LADAKH,leh ladakh district,exact,1.0,2017Q1,2026Q2,38
+ladakh,NUBRA,,unmatched,0.0,2026Q3,2026Q3,1
+ladakh,SHAM,,unmatched,0.0,2026Q3,2026Q3,1
+lakshadweep,LAKSHADWEEP,lakshadweep district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,AGAR-MALWA,agar malwa district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,ALIRAJPUR,alirajpur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,ANUPPUR,anuppur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,ASHOKNAGAR,ashoknagar district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,BALAGHAT,balaghat district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,BARWANI,barwani district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,BETUL,betul district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,BHIND,bhind district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,BHOPAL,bhopal district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,BURHANPUR,burhanpur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,CHHATARPUR,chhatarpur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,CHHINDWARA,chhindwara district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,DAMOH,damoh district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,DATIA,datia district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,DEWAS,dewas district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,DHAR,dhar district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,DINDORI,dindori district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,EAST NIMAR,khandwa district,alias,1.0,2017Q1,2026Q3,39
+madhya pradesh,GUNA,guna district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,GWALIOR,gwalior district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,HARDA,harda district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,INDORE,indore district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,JABALPUR,jabalpur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,JHABUA,jhabua district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,KATNI,katni district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,MAIHAR,maihar district,exact,1.0,2024Q2,2026Q3,10
+madhya pradesh,MANDLA,mandla district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,MANDSAUR,mandsaur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,MAUGANJ,mauganj district,exact,1.0,2024Q2,2026Q3,10
+madhya pradesh,MORENA,morena district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,NARMADAPURAM,narmadapuram district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,NARSIMHAPUR,narsinghpur district,alias,1.0,2017Q1,2026Q3,39
+madhya pradesh,NEEMUCH,neemuch district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,NIWARI,niwari district,exact,1.0,2019Q1,2026Q3,31
+madhya pradesh,PANDHURNA,pandhurna district,exact,1.0,2024Q2,2026Q3,10
+madhya pradesh,PANNA,panna district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,RAISEN,raisen district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,RAJGARH,rajgarh district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,RATLAM,ratlam district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,REWA,rewa district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SAGAR,sagar district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SATNA,satna district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SEHORE,sehore district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SEONI,seoni district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SHAHDOL,shahdol district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SHAJAPUR,shajapur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SHEOPUR,sheopur district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SHIVPURI,shivpuri district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SIDHI,sidhi district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,SINGRAULI,singrauli district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,TIKAMGARH,tikamgarh district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,UJJAIN,ujjain district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,UMARIA,umaria district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,VIDISHA,vidisha district,exact,1.0,2017Q1,2026Q3,39
+madhya pradesh,WEST NIMAR,khargone district,alias,1.0,2017Q1,2026Q3,39
+maharashtra,AHILYANAGAR,ahilyanagar district,exact,1.0,2025Q4,2026Q3,4
+maharashtra,AHMADNAGAR,ahilyanagar district,alias,1.0,2017Q1,2025Q3,35
+maharashtra,AKOLA,akola district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,AMRAVATI,amravati district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,AURANGABAD,chhatrapati sambhaji nagar district,alias,1.0,2023Q1,2023Q2,2
+maharashtra,BHANDARA,bhandara district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,BID,beed district,alias,1.0,2017Q1,2026Q3,39
+maharashtra,BULDHANA,buldhana district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,CHANDRAPUR,chandrapur district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,CHHATRAPATI SAMBHAJINAGAR,chhatrapati sambhaji nagar district,alias,1.0,2017Q1,2026Q3,37
+maharashtra,DHARASHIV,dharashiv district,exact,1.0,2017Q1,2026Q3,37
+maharashtra,DHULE,dhule district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,GADCHIROLI,gadchiroli district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,GONDIA,gondia district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,HINGOLI,hingoli district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,JALGAON,jalgaon district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,JALNA,jalna district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,KOLHAPUR,kolhapur district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,LATUR,latur district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,MUMBAI,mumbai district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,MUMBAI SUBURBAN,mumbai suburban district,exact,1.0,2017Q1,2026Q3,35
+maharashtra,NAGPUR,nagpur district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,NANDED,nanded district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,NANDURBAR,nandurbar district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,NASIK,nashik district,fuzzy,0.909,2017Q1,2026Q3,39
+maharashtra,OSMANABAD,dharashiv district,alias,1.0,2023Q1,2023Q2,2
+maharashtra,PALGHAR,palghar district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,PARBHANI,parbhani district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,PUNE,pune district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,RAIGAD,raigad district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,RATNAGIRI,ratnagiri district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,SANGLI,sangli district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,SATARA,satara district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,SINDHUDURG,sindhudurg district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,SOLAPUR,solapur district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,THANE,thane district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,WARDHA,wardha district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,WASHIM,washim district,exact,1.0,2017Q1,2026Q3,39
+maharashtra,YAVATMAL,yavatmal district,exact,1.0,2017Q1,2026Q3,39
+manipur,BISHENPUR,bishnupur district,fuzzy,0.889,2017Q1,2026Q3,39
+manipur,CHANDEL,chandel district,exact,1.0,2017Q1,2026Q3,39
+manipur,CHURACHANDPUR,churachandpur district,exact,1.0,2017Q1,2026Q3,39
+manipur,IMPHAL EAST,imphal east district,exact,1.0,2017Q1,2026Q3,39
+manipur,IMPHAL WEST,imphal west district,exact,1.0,2017Q1,2026Q3,39
+manipur,JIRIBAM,jiribam district,exact,1.0,2019Q2,2026Q3,30
+manipur,KAKCHING,kakching district,exact,1.0,2018Q1,2026Q3,35
+manipur,KAMJONG,kamjong district,exact,1.0,2021Q3,2022Q4,6
+manipur,KANGPOKPI,kangpokpi district,exact,1.0,2019Q1,2026Q3,31
+manipur,NONEY,noney district,exact,1.0,2018Q2,2026Q3,34
+manipur,SENAPATI,senapati district,exact,1.0,2017Q1,2026Q3,39
+manipur,TAMENGLONG,tamenglong district,exact,1.0,2017Q1,2026Q3,39
+manipur,TENGNOUPAL,tengnoupal district,exact,1.0,2019Q1,2026Q3,31
+manipur,THOUBAL,thoubal district,exact,1.0,2017Q1,2026Q3,39
+manipur,UKHRUL,ukhrul district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,EAST GARO HILLS,east garo hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,EAST JAINTIA HILLS,east jaintia hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,EAST KHASI HILLS,east khasi hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,EASTERN WEST KHASI HILLS,eastern west khasi hills district,exact,1.0,2022Q2,2026Q3,18
+meghalaya,NORTH GARO HILLS,north garo hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,RI BHOI,ri bhoi district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,SOUTH GARO HILLS,south garo hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,SOUTH WEST GARO HILLS,south west garo hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,SOUTH WEST KHASI HILLS,south west khasi hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,WEST GARO HILLS,west garo hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,WEST JAINTIA HILLS,west jaintia hills district,exact,1.0,2017Q1,2026Q3,39
+meghalaya,WEST KHASI HILLS,west khasi hills district,exact,1.0,2017Q1,2026Q3,39
+mizoram,AIZAWL,aizawl district,exact,1.0,2017Q1,2026Q3,39
+mizoram,CHAMPHAI,champhai district,exact,1.0,2017Q1,2026Q3,39
+mizoram,HNAHTHIAL,hnahthial district,exact,1.0,2020Q1,2022Q4,12
+mizoram,KHAWZAWL,khawzawl district,exact,1.0,2020Q1,2026Q3,27
+mizoram,KOLASIB,kolasib district,exact,1.0,2017Q1,2026Q3,39
+mizoram,LAWNGTLAI,lawngtlai district,exact,1.0,2017Q1,2026Q3,39
+mizoram,LUNGLEI,lunglei district,exact,1.0,2017Q1,2026Q3,39
+mizoram,MAMIT,mamit district,exact,1.0,2017Q1,2026Q3,36
+mizoram,SAIHA,siaha district,alias,1.0,2023Q1,2023Q2,2
+mizoram,SAITUAL,saitual district,exact,1.0,2020Q1,2026Q3,16
+mizoram,SERCHHIP,serchhip district,exact,1.0,2017Q1,2026Q3,39
+mizoram,SIAHA,siaha district,exact,1.0,2017Q1,2026Q3,37
+nagaland,CHUMOUKEDIMA,chumoukedima district,exact,1.0,2022Q4,2026Q3,16
+nagaland,DIMAPUR,dimapur district,exact,1.0,2017Q1,2026Q3,39
+nagaland,KOHIMA,kohima district,exact,1.0,2017Q1,2026Q3,39
+nagaland,MOKOKCHUNG,mokokchung district,exact,1.0,2017Q1,2026Q3,39
+nagaland,MON,mon district,exact,1.0,2017Q1,2026Q3,39
+nagaland,PEREN,peren district,exact,1.0,2017Q1,2026Q3,39
+nagaland,PHEK,phek district,exact,1.0,2017Q1,2026Q3,39
+nagaland,TSEMINYU,tseminyu district,exact,1.0,2026Q3,2026Q3,1
+nagaland,TUENSANG,tuensang district,exact,1.0,2017Q1,2026Q3,39
+nagaland,WOKHA,wokha district,exact,1.0,2017Q1,2026Q3,39
+nagaland,ZUNHEBOTO,zunheboto district,exact,1.0,2017Q1,2026Q3,39
+odisha,ANUGUL,angul district,fuzzy,0.909,2017Q1,2026Q3,39
+odisha,BALANGIR,balangir district,exact,1.0,2017Q1,2026Q3,39
+odisha,BALESHWAR,balasore district,alias,1.0,2017Q1,2026Q3,39
+odisha,BARGARH,bargarh district,exact,1.0,2017Q1,2026Q3,39
+odisha,BHADRAK,bhadrak district,exact,1.0,2017Q1,2026Q3,39
+odisha,BOUDH,boudh district,exact,1.0,2017Q1,2026Q3,39
+odisha,CUTTACK,cuttack district,exact,1.0,2017Q1,2026Q3,39
+odisha,DEOGARH,deogarh district,exact,1.0,2017Q1,2026Q3,39
+odisha,DHENKANAL,dhenkanal district,exact,1.0,2017Q1,2026Q3,39
+odisha,GAJAPATI,gajapati district,exact,1.0,2017Q1,2026Q3,39
+odisha,GANJAM,ganjam district,exact,1.0,2017Q1,2026Q3,39
+odisha,JAGATSINGHPUR,jagatsinghpur district,exact,1.0,2017Q1,2026Q3,39
+odisha,JAJPUR,jajpur district,exact,1.0,2017Q1,2026Q3,39
+odisha,JHARSUGUDA,jharsuguda district,exact,1.0,2017Q1,2026Q3,39
+odisha,KALAHANDI,kalahandi district,exact,1.0,2017Q1,2026Q3,39
+odisha,KANDHAMAL,kandhamal district,exact,1.0,2017Q1,2026Q3,39
+odisha,KENDRAPARA,kendrapara district,exact,1.0,2017Q1,2026Q3,39
+odisha,KEONJHAR,kendujhar district,alias,1.0,2017Q1,2026Q3,39
+odisha,KHURDA,khordha district,alias,1.0,2017Q1,2026Q3,39
+odisha,KORAPUT,koraput district,exact,1.0,2017Q1,2026Q3,39
+odisha,MALKANGIRI,malkangiri district,exact,1.0,2017Q1,2026Q3,39
+odisha,MAYURBHANJ,mayurbhanj district,exact,1.0,2017Q1,2026Q3,39
+odisha,NAWAPARA,nuapada district,alias,1.0,2017Q1,2026Q3,39
+odisha,NAWRANGPUR,nabarangpur district,fuzzy,0.857,2017Q1,2026Q3,39
+odisha,NAYAGARH,nayagarh district,exact,1.0,2017Q1,2026Q3,39
+odisha,PURI,puri district,exact,1.0,2017Q1,2026Q3,39
+odisha,RAYAGADA,rayagada district,exact,1.0,2017Q1,2026Q3,39
+odisha,SAMBALPUR,sambalpur district,exact,1.0,2017Q1,2026Q3,39
+odisha,SONEPUR,subarnapur district,alias,1.0,2017Q1,2026Q3,39
+odisha,SUNDARGARH,sundargarh district,exact,1.0,2017Q1,2026Q3,39
+puducherry,KARAIKAL,karaikal district,exact,1.0,2017Q1,2026Q3,39
+puducherry,MAHE,mahe district,exact,1.0,2017Q1,2025Q1,33
+puducherry,PUDUCHERRY,puducherry district,exact,1.0,2017Q1,2026Q3,39
+puducherry,YANAM,yanam district,exact,1.0,2017Q1,2025Q1,33
+punjab,AMRITSAR,amritsar district,exact,1.0,2017Q1,2026Q3,39
+punjab,BARNALA,barnala district,exact,1.0,2017Q1,2026Q3,39
+punjab,BATHINDA,bathinda district,exact,1.0,2017Q1,2026Q3,39
+punjab,FARIDKOT,faridkot district,exact,1.0,2017Q1,2026Q3,39
+punjab,FATEHGARH SAHIB,fatehgarh sahib district,exact,1.0,2017Q1,2026Q3,39
+punjab,FAZILKA,fazilka district,exact,1.0,2017Q1,2026Q3,39
+punjab,FEROZPUR,ferozepur district,fuzzy,0.941,2017Q1,2026Q3,39
+punjab,GURDASPUR,gurdaspur district,exact,1.0,2017Q1,2026Q3,39
+punjab,HOSHIARPUR,hoshiarpur district,exact,1.0,2017Q1,2026Q3,39
+punjab,JALANDHAR,jalandhar district,exact,1.0,2017Q1,2026Q3,39
+punjab,KAPURTHALA,kapurthala district,exact,1.0,2017Q1,2026Q3,39
+punjab,LUDHIANA,ludhiana district,exact,1.0,2017Q1,2026Q3,39
+punjab,MALERKOTLA,malerkotla district,exact,1.0,2021Q3,2026Q3,21
+punjab,MANSA,mansa district,exact,1.0,2017Q1,2026Q3,39
+punjab,MOGA,moga district,exact,1.0,2017Q1,2026Q3,39
+punjab,MUKTSAR,sri muktsar sahib district,alias,1.0,2017Q1,2026Q3,39
+punjab,PATHANKOT,pathankot district,exact,1.0,2017Q1,2026Q3,39
+punjab,PATIALA,patiala district,exact,1.0,2017Q1,2026Q3,39
+punjab,RUPNAGAR,rupnagar district,exact,1.0,2017Q1,2026Q3,39
+punjab,SAHIBZADA AJIT SINGH NAGAR,sas nagar district,alias,1.0,2017Q1,2026Q3,39
+punjab,SANGRUR,sangrur district,exact,1.0,2017Q1,2026Q3,39
+punjab,SHAHID BHAGAT SINGH NAGAR,shaheed bhagat singh nagar district,fuzzy,0.941,2017Q1,2026Q3,39
+punjab,TARN TARAN,tarn taran district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,AJMER,ajmer district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,ALWAR,alwar district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,ANUPGARH,,unmatched,0.476,2023Q4,2025Q1,6
+rajasthan,BALOTRA,balotra district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,BANSWARA,banswara district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,BARAN,baran district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,BARMER,barmer district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,BEAWAR,beawar district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,BHARATPUR,bharatpur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,BHILWARA,bhilwara district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,BIKANER,bikaner district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,BUNDI,bundi district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,CHITTAURGARH,chittorgarh district,fuzzy,0.87,2017Q1,2026Q3,39
+rajasthan,CHURU,churu district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,DAUSA,dausa district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,DEEG,deeg district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,DHOLPUR,dholpur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,DIDWANA-KUCHAMAN,deedwana kuchaman district,fuzzy,0.909,2023Q4,2026Q3,12
+rajasthan,DUDU,,unmatched,0.2,2023Q4,2025Q1,6
+rajasthan,DUNGARPUR,dungarpur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,GANGANAGAR,sri ganganagar district,fuzzy,0.87,2017Q1,2026Q3,39
+rajasthan,GANGAPURCITY,,unmatched,0.538,2023Q4,2025Q1,6
+rajasthan,HANUMANGARH,hanumangarh district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,JAIPUR,jaipur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,JAIPUR RURAL,,unmatched,0.353,2023Q4,2025Q1,6
+rajasthan,JAISALMER,jaisalmer district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,JALOR,jalore district,fuzzy,0.909,2017Q1,2026Q3,39
+rajasthan,JHALAWAR,jhalawar district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,JHUNJHUNU,jhunjhunu district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,JODHPUR,jodhpur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,JODHPUR RURAL,,unmatched,0.333,2023Q4,2025Q1,6
+rajasthan,KARAULI,karauli district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,KEKRI,,unmatched,0.222,2023Q4,2025Q1,6
+rajasthan,KHAIRTHAL-TIJARA,khairthal tijara district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,KOTA,kota district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,KOTPUTLI-BEHROR,kotputli behror district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,NAGAUR,nagaur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,NEEM KA THANA,,unmatched,0.37,2023Q4,2025Q1,6
+rajasthan,PALI,pali district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,PHALODI,phalodi district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,PRATAPGARH,pratapgarh district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,RAJSAMAND,rajsamand district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,SALUMBER,salumber district,exact,1.0,2023Q4,2026Q3,12
+rajasthan,SANCHORE,,unmatched,0.571,2023Q4,2025Q1,6
+rajasthan,SAWAI MADHOPUR,sawai madhopur district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,SHAHPURA,,unmatched,0.316,2023Q4,2025Q1,6
+rajasthan,SIKAR,sikar district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,SIROHI,sirohi district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,TONK,tonk district,exact,1.0,2017Q1,2026Q3,39
+rajasthan,UDAIPUR,udaipur district,exact,1.0,2017Q1,2026Q3,39
+sikkim,EAST SIKKIM,gangtok district,alias,1.0,2017Q1,2018Q1,5
+sikkim,GANGTOK,gangtok district,exact,1.0,2017Q1,2026Q3,39
+sikkim,GYALSHING,gyalshing district,exact,1.0,2017Q1,2026Q3,39
+sikkim,MANGAN,mangan district,exact,1.0,2017Q1,2026Q3,39
+sikkim,NAMCHI,namchi district,exact,1.0,2017Q1,2026Q3,39
+sikkim,NORTH SIKKIM,mangan district,alias,1.0,2017Q1,2018Q1,5
+sikkim,PAKYONG,pakyong district,exact,1.0,2022Q4,2026Q3,16
+sikkim,SORENG,soreng district,exact,1.0,2023Q1,2026Q3,15
+sikkim,SOUTH SIKKIM,namchi district,alias,1.0,2017Q1,2018Q1,5
+tamil nadu,ARIYALUR,ariyalur district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,CHENGALPATTU,chengalpattu district,exact,1.0,2021Q2,2026Q3,22
+tamil nadu,CHENNAI,chennai district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,COIMBATORE,coimbatore district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,CUDDALORE,cuddalore district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,DHARMAPURI,dharmapuri district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,DINDIGUL,dindigul district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,ERODE,erode district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,KALLAKURICHI,kallakurichi district,exact,1.0,2021Q2,2026Q3,22
+tamil nadu,KANCHEEPURAM,kancheepuram district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,KANYAKUMARI,kanniyakumari district,fuzzy,0.917,2017Q1,2026Q3,39
+tamil nadu,KARUR,karur district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,KRISHNAGIRI,krishnagiri district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,MADURAI,madurai district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,MAYILADUTHURAI,mayiladuthurai district,exact,1.0,2021Q1,2026Q3,23
+tamil nadu,NAGAPATTINAM,nagapattinam district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,NAMAKKAL,namakkal district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,NILGIRIS,the nilgiris district,fuzzy,0.842,2017Q1,2026Q3,39
+tamil nadu,PERAMBALUR,perambalur district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,PUDUKKOTTAI,pudukkottai district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,RAMANATHAPURAM,ramanathapuram district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,RANIPET,ranipet district,exact,1.0,2021Q2,2026Q3,22
+tamil nadu,SALEM,salem district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,SIVAGANGA,sivaganga district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,TENKASI,tenkasi district,exact,1.0,2021Q2,2026Q3,22
+tamil nadu,THANJAVUR,thanjavur district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,THENI,theni district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,THIRUVALLUR,tiruvallur district,fuzzy,0.952,2017Q1,2026Q3,39
+tamil nadu,THIRUVARUR,tiruvarur district,fuzzy,0.947,2017Q1,2026Q3,39
+tamil nadu,TIRUCHIRAPALLI,tiruchirappalli district,fuzzy,0.966,2017Q1,2026Q3,39
+tamil nadu,TIRUNELVALI,tirunelveli district,fuzzy,0.909,2017Q1,2026Q3,39
+tamil nadu,TIRUPATHUR,tirupathur district,exact,1.0,2021Q2,2026Q3,22
+tamil nadu,TIRUPPUR,tiruppur district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,TIRUVANNAMALAI,tiruvannamalai district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,TOOTHUKUDI,thoothukudi district,fuzzy,0.952,2017Q1,2026Q3,39
+tamil nadu,VELLORE,vellore district,exact,1.0,2017Q1,2026Q3,39
+tamil nadu,VILLUPURAM,viluppuram district,fuzzy,0.9,2017Q1,2026Q3,39
+tamil nadu,VIRUDHUNAGAR,virudhunagar district,exact,1.0,2017Q1,2026Q3,39
+telangana,ADILABAD,adilabad district,exact,1.0,2017Q1,2026Q3,39
+telangana,BHADRADRI (KOTHAGUDEM),bhadradri kothagudem district,exact,1.0,2017Q4,2026Q3,36
+telangana,HANUMAKONDA,hanumakonda district,exact,1.0,2022Q2,2026Q3,18
+telangana,HYDERABAD,hyderabad district,exact,1.0,2017Q1,2026Q3,39
+telangana,JAGITIAL,jagtial district,fuzzy,0.933,2017Q4,2026Q3,36
+telangana,JANGAON,jangaon district,exact,1.0,2017Q4,2026Q3,36
+telangana,JAYASHANKAR (BHUPALPALLI),jayashankar bhupalpally district,fuzzy,0.957,2017Q4,2026Q3,36
+telangana,JOGULAMBA (GADWAL),jogulamba gadwal district,exact,1.0,2017Q4,2026Q3,36
+telangana,KAMAREDDY,kamareddy district,exact,1.0,2017Q4,2026Q3,36
+telangana,KARIMNAGAR,karimnagar district,exact,1.0,2017Q1,2026Q3,39
+telangana,KHAMMAM,khammam district,exact,1.0,2017Q1,2026Q3,39
+telangana,KOMRAM BHEEM (ASIFABAD),kumuram bheem asifabad district,fuzzy,0.93,2017Q4,2026Q3,36
+telangana,MAHABUBABAD,mahabubabad district,exact,1.0,2017Q4,2026Q3,36
+telangana,MAHBUBNAGAR,mahabubnagar district,fuzzy,0.957,2017Q1,2026Q3,39
+telangana,MANCHERIAL,mancherial district,exact,1.0,2017Q4,2026Q3,36
+telangana,MEDAK,medak district,exact,1.0,2017Q1,2026Q3,39
+telangana,MEDCHAL-MALKAJGIRI,medchal malkajgiri district,exact,1.0,2017Q4,2026Q3,36
+telangana,MULUGU,mulugu district,exact,1.0,2019Q1,2026Q3,31
+telangana,NAGARKURNOOL,nagarkurnool district,exact,1.0,2017Q4,2026Q3,36
+telangana,NALGONDA,nalgonda district,exact,1.0,2017Q1,2026Q3,39
+telangana,NARAYANPET,narayanpet district,exact,1.0,2019Q1,2026Q3,31
+telangana,NIRMAL,nirmal district,exact,1.0,2017Q4,2026Q3,36
+telangana,NIZAMABAD,nizamabad district,exact,1.0,2017Q1,2026Q3,39
+telangana,PEDDAPALLI,peddapalli district,exact,1.0,2017Q4,2026Q3,36
+telangana,RAJANNA(SIRCILLA),rajanna sircilla district,exact,1.0,2017Q4,2026Q3,36
+telangana,RANGAREDDI,rangareddy district,fuzzy,0.9,2017Q1,2026Q3,39
+telangana,SANGAREDDY,sangareddy district,exact,1.0,2017Q4,2026Q3,36
+telangana,SIDDIPET,siddipet district,exact,1.0,2017Q4,2026Q3,36
+telangana,SURYAPET,suryapet district,exact,1.0,2017Q4,2026Q3,36
+telangana,VIKARABAD,vikarabad district,exact,1.0,2017Q4,2026Q3,36
+telangana,WANAPARTHY,wanaparthy district,exact,1.0,2017Q4,2026Q3,36
+telangana,WARANGAL,warangal district,exact,1.0,2017Q1,2026Q3,21
+telangana,WARANGAL RURAL,warangal district,alias,1.0,2017Q4,2022Q1,18
+telangana,WARANGAL URBAN,hanumakonda district,alias,1.0,2017Q4,2022Q1,18
+telangana,YADADRI BHUVANAGIRI,yadadri bhuvanagiri district,exact,1.0,2017Q4,2026Q3,36
+tripura,DHALAI,dhalai district,exact,1.0,2017Q1,2026Q3,39
+tripura,GOMATI,gomati district,exact,1.0,2017Q1,2026Q3,39
+tripura,KHOWAI,khowai district,exact,1.0,2017Q1,2026Q3,39
+tripura,NORTH TRIPURA,north tripura district,exact,1.0,2017Q1,2026Q3,39
+tripura,SEPAHIJALA,sepahijala district,exact,1.0,2017Q1,2026Q3,39
+tripura,SOUTH TRIPURA,south tripura district,exact,1.0,2017Q1,2026Q3,39
+tripura,UNAKOTI,unakoti district,exact,1.0,2017Q1,2026Q3,39
+tripura,WEST TRIPURA,west tripura district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AGRA,agra district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,ALIGARH,aligarh district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AMBEDKAR NAGAR,ambedkar nagar district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AMETHI,amethi district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AMROHA,amroha district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AURAIYA,auraiya district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AYODHYA,ayodhya district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,AZAMGARH,azamgarh district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BAGHPAT,bagpat district,fuzzy,0.923,2017Q1,2026Q3,39
+uttar pradesh,BAHRAICH,bahraich district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BALLIA,ballia district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BALRAMPUR,balrampur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BANDA,banda district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BARA BANKI,barabanki district,fuzzy,1.0,2017Q1,2026Q3,39
+uttar pradesh,BAREILLY,bareilly district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BASTI,basti district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BIJNOR,bijnor district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BUDAUN,budaun district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,BULANDSHAHR,bulandshahr district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,CHANDAULI,chandauli district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,CHITRAKOOT,chitrakoot district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,DEORIA,deoria district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,ETAH,etah district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,ETAWAH,etawah district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,FARRUKHABAD,farrukhabad district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,FATEHPUR,fatehpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,FIROZABAD,firozabad district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,GAUTAM BUDDHA NAGAR,gautambuddha nagar district,fuzzy,1.0,2017Q1,2026Q3,39
+uttar pradesh,GHAZIABAD,ghaziabad district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,GHAZIPUR,ghazipur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,GONDA,gonda district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,GORAKHPUR,gorakhpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,HAMIRPUR,hamirpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,HAPUR,hapur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,HARDOI,hardoi district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,HATHRAS,hathras district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,JALAUN,jalaun district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,JAUNPUR,jaunpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,JHANSI,jhansi district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,KANAUJ,kannauj district,fuzzy,0.923,2017Q1,2026Q3,39
+uttar pradesh,KANPUR DEHAT,kanpur dehat district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,KANPUR NAGAR,kanpur nagar district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,KASGANJ,kasganj district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,KAUSHAMBI,kaushambi district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,KHERI,lakhimpur kheri district,alias,1.0,2017Q1,2026Q3,39
+uttar pradesh,KUSHI NAGAR,kushinagar district,fuzzy,1.0,2017Q1,2026Q3,39
+uttar pradesh,LALITPUR,lalitpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,LUCKNOW,lucknow district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MAHARAJGANJ,maharajganj district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MAHOBA,mahoba district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MAINPURI,mainpuri district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MATHURA,mathura district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MAU,mau district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MEERUT,meerut district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MIRZAPUR,mirzapur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MORADABAD,moradabad district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,MUZAFFARNAGAR,muzaffarnagar district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,PILIBHIT,pilibhit district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,PRATAPGARH,pratapgarh district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,PRAYAGRAJ,prayagraj district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,RAI BARELI,raebareli district,fuzzy,0.889,2017Q1,2026Q3,39
+uttar pradesh,RAMPUR,rampur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SAHARANPUR,saharanpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SAMBHAL,sambhal district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SANT KABIR NAGAR,sant kabir nagar district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SANT RAVIDAS NAGAR,bhadohi district,alias,1.0,2017Q1,2026Q3,39
+uttar pradesh,SHAHJAHANPUR,shahjahanpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SHAMLI,shamli district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SHRAVASTI,shravasti district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SIDHARTHANAGAR,siddharthnagar district,fuzzy,0.929,2017Q1,2026Q3,39
+uttar pradesh,SITAPUR,sitapur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SONBHADRA,sonbhadra district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,SULTANPUR,sultanpur district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,UNNAO,unnao district,exact,1.0,2017Q1,2026Q3,39
+uttar pradesh,VARANASI,varanasi district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,ALMORA,almora district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,BAGESHWAR,bageshwar district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,CHAMOLI,chamoli district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,CHAMPAWAT,champawat district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,DEHRA DUN,dehradun district,fuzzy,1.0,2017Q1,2026Q3,39
+uttarakhand,GARHWAL,pauri garhwal district,alias,1.0,2017Q1,2026Q3,39
+uttarakhand,HARIDWAR,haridwar district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,NAINITAL,nainital district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,PITHORAGARH,pithoragarh district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,RUDRAPRAYAG,rudraprayag district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,TEHRI GARHWAL,tehri garhwal district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,UDHAM SINGH NAGAR,udham singh nagar district,exact,1.0,2017Q1,2026Q3,39
+uttarakhand,UTTAR KASHI,uttarkashi district,fuzzy,1.0,2017Q1,2026Q3,39
+west bengal,ALIPURDUAR,alipurduar district,exact,1.0,2017Q1,2026Q3,39
+west bengal,BANKURA,bankura district,exact,1.0,2017Q1,2026Q3,39
+west bengal,BARDDHAMAN,,unmatched,0.3,2017Q1,2019Q3,11
+west bengal,BIRBHUM,birbhum district,exact,1.0,2017Q1,2026Q3,39
+west bengal,DAKSHIN DINAJPUR,dakshin dinajpur district,exact,1.0,2017Q1,2026Q3,39
+west bengal,DARJILING,darjeeling district,fuzzy,0.842,2017Q1,2026Q3,39
+west bengal,HAORA,howrah district,alias,1.0,2017Q1,2026Q3,39
+west bengal,HUGLI,hooghly district,alias,1.0,2017Q1,2026Q3,39
+west bengal,JALPAIGURI,jalpaiguri district,exact,1.0,2017Q1,2026Q3,39
+west bengal,JHARGRAM,jhargram district,exact,1.0,2018Q1,2026Q3,35
+west bengal,KALIMPONG,kalimpong district,exact,1.0,2018Q1,2026Q3,35
+west bengal,KOCH BIHAR,cooch behar district,alias,1.0,2017Q1,2026Q3,39
+west bengal,KOLKATA,kolkata district,exact,1.0,2017Q1,2026Q3,39
+west bengal,MALDAH,malda district,fuzzy,0.909,2017Q1,2026Q3,39
+west bengal,MURSHIDABAD,murshidabad district,exact,1.0,2017Q1,2026Q3,39
+west bengal,NADIA,nadia district,exact,1.0,2017Q1,2026Q3,39
+west bengal,NORTH 24 PARGANAS,north twenty four parganas district,exact,1.0,2017Q1,2026Q3,39
+west bengal,PASCHIM BARDHAMAN,paschim bardhaman district,exact,1.0,2018Q2,2026Q3,34
+west bengal,PASCHIM MEDINIPUR,paschim medinipur district,exact,1.0,2017Q1,2026Q3,39
+west bengal,PURBA BARDHAMAN,purba bardhaman district,exact,1.0,2018Q2,2026Q3,34
+west bengal,PURBA MEDINIPUR,purba medinipur district,exact,1.0,2017Q1,2026Q3,39
+west bengal,PURULIYA,purulia district,fuzzy,0.933,2017Q1,2026Q3,39
+west bengal,SOUTH 24 PARGANAS,south twenty four parganas district,exact,1.0,2017Q1,2026Q3,39
+west bengal,UTTAR DINAJPUR,uttar dinajpur district,exact,1.0,2017Q1,2026Q3,39

@@ -1,0 +1,9 @@
+geography,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+state,log_count,"inflation, general",-0.663243,0.696072,-2.07634,0.749857,0.347207,0.00162054,966,36,36,0.421484
+state,log_value,"inflation, general",-0.213991,0.452531,-1.13268,0.704695,0.639237,0.000362297,966,36,36,0.667333
+state,log_ticket,"inflation, general",0.449252,0.396046,-0.354764,1.25327,0.26436,0.00306501,966,36,36,0.306261
+state,log_count_per_user,"inflation, general",-0.885791,0.668392,-2.2427,0.471118,0.193673,0.00319952,966,36,36,0.275255
+state,log_count,"inflation, food",-0.889052,0.659491,-2.22789,0.449786,0.186291,0.00826522,834,36,36,0.303661
+state,log_value,"inflation, food",-0.425616,0.400685,-1.23905,0.387817,0.29541,0.0041761,834,36,36,0.430086
+state,log_ticket,"inflation, food",0.463436,0.305993,-0.157763,1.08463,0.138871,0.00929242,834,36,36,0.254251
+state,log_count_per_user,"inflation, food",-0.933692,0.647043,-2.24726,0.379876,0.157908,0.00988249,834,36,36,0.284257
