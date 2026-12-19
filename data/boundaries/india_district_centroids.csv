@@ -1,0 +1,791 @@
+state,district,latitude,longitude,area_km2,polygon_source,polygon_name,districts_sharing_polygon
+andaman and nicobar islands,nicobar district,6.9972,93.8109,1645.0,own,Nicobars,1
+andaman and nicobar islands,north and middle andaman district,12.8409,92.8693,3394.4,own,North  & Middle Andaman,1
+andaman and nicobar islands,south andaman district,11.5053,92.6417,2415.1,own,South Andaman,1
+andhra pradesh,alluri sitharama raju district,17.8928,82.6924,11396.2,parent,Visakhapatnam,3
+andhra pradesh,anakapalli district,17.8928,82.6924,11396.2,parent,Visakhapatnam,3
+andhra pradesh,ananthapuramu district,14.4827,77.5788,19338.7,own,Anantapur,2
+andhra pradesh,annamayya district,13.4691,79.012,15232.6,parent,Chittoor,3
+andhra pradesh,bapatla district,15.6214,79.5176,17798.5,parent,Prakasam,3
+andhra pradesh,chittoor district,13.4691,79.012,15232.6,own,Chittoor,3
+andhra pradesh,dr br ambedkar konaseema district,17.1941,82.014,10686.1,parent,East Godavari,4
+andhra pradesh,east godavari district,17.1941,82.014,10686.1,own,East Godavari,4
+andhra pradesh,eluru district,16.8998,81.4094,7894.2,parent,West Godavari,2
+andhra pradesh,guntur district,16.2946,80.0972,11566.0,own,Guntur,2
+andhra pradesh,kakinada district,17.1941,82.014,10686.1,parent,East Godavari,4
+andhra pradesh,krishna district,16.5657,80.8056,8665.7,own,Krishna,2
+andhra pradesh,kurnool district,15.5351,78.0069,17854.7,own,Kurnool,2
+andhra pradesh,markapuram district,15.6214,79.5176,17798.5,parent,Prakasam,3
+andhra pradesh,nandyal district,15.5351,78.0069,17854.7,parent,Kurnool,2
+andhra pradesh,ntr district,16.5657,80.8056,8665.7,parent,Krishna,2
+andhra pradesh,palnadu district,16.2946,80.0972,11566.0,parent,Guntur,2
+andhra pradesh,parvathipuram manyam district,18.4633,83.3834,6177.3,parent,Vizianagaram,2
+andhra pradesh,polavaram district,17.1941,82.014,10686.1,parent,East Godavari,4
+andhra pradesh,prakasam district,15.6214,79.5176,17798.5,own,Prakasam,3
+andhra pradesh,sri potti sriramulu nellore district,14.4228,79.7358,13280.0,own,Sri Potti Sriramulu Nellore,1
+andhra pradesh,sri sathyasai district,14.4827,77.5788,19338.7,parent,Anantapur,2
+andhra pradesh,srikakulam district,18.5968,84.0191,5928.5,own,Srikakulam,1
+andhra pradesh,tirupati district,13.4691,79.012,15232.6,parent,Chittoor,3
+andhra pradesh,visakhapatnam district,17.8928,82.6924,11396.2,own,Visakhapatnam,3
+andhra pradesh,vizianagaram district,18.4633,83.3834,6177.3,own,Vizianagaram,2
+andhra pradesh,west godavari district,16.8998,81.4094,7894.2,own,West Godavari,2
+andhra pradesh,ysr kadapa district,14.4656,78.7798,15070.8,own,Kadapa(YSR),1
+arunachal pradesh,anjaw district,28.0707,96.8426,6030.8,own,Anjaw,1
+arunachal pradesh,bichom district,27.2953,92.3864,5091.7,parent,West Kameng,2
+arunachal pradesh,changlang district,27.3742,96.3545,4864.0,own,Changlang,1
+arunachal pradesh,dibang valley district,28.857,95.9116,9534.8,own,Dibang Valley,1
+arunachal pradesh,east kameng district,27.5937,92.9256,4466.8,own,East Kameng,1
+arunachal pradesh,east siang district,28.0051,95.2557,2388.5,own,East Siang,1
+arunachal pradesh,itanagar capital complex district,27.2835,93.6132,3425.6,parent,Papum Pare,2
+arunachal pradesh,kamle district,27.7165,94.0848,1437.2,own,Kamle,1
+arunachal pradesh,keyi panyor district,27.5535,93.7707,1358.4,parent,Lower Subansiri,2
+arunachal pradesh,kra daadi district,28.0077,93.7152,1997.8,own,Kra Daadi,1
+arunachal pradesh,kurung kumey district,28.0023,93.2298,4572.5,own,Kurung Kumey,1
+arunachal pradesh,lepa rada district,27.9645,94.717,823.3,own,Leparada,1
+arunachal pradesh,lohit district,27.8886,96.3146,2806.9,own,Lohit,1
+arunachal pradesh,longding district,26.8642,95.3165,849.6,own,Longding,1
+arunachal pradesh,lower dibang valley district,28.246,95.8606,3581.9,own,Lower Dibang Valley,1
+arunachal pradesh,lower siang district,27.7292,94.5534,1415.2,own,Lower Siang,1
+arunachal pradesh,lower subansiri district,27.5535,93.7707,1358.4,own,Lower Subansiri,2
+arunachal pradesh,namsai district,27.6959,96.0564,1280.3,own,Namsai,1
+arunachal pradesh,pakke kessang district,27.1081,93.0592,2124.5,own,Pakke Kessang,1
+arunachal pradesh,papum pare district,27.2835,93.6132,3425.6,own,Papum Pare,2
+arunachal pradesh,shi yomi district,28.6753,94.3348,3525.8,own,Shi Yomi,1
+arunachal pradesh,siang district,28.2992,94.9945,1331.3,own,Siang,1
+arunachal pradesh,tawang district,27.6526,91.9526,2316.8,own,Tawang,1
+arunachal pradesh,tirap district,27.019,95.5338,1201.5,own,Tirap,1
+arunachal pradesh,upper siang district,28.82,94.926,6941.0,own,Upper Siang,1
+arunachal pradesh,upper subansiri district,28.2941,93.9253,6244.6,own,Upper Subansiri,1
+arunachal pradesh,west kameng district,27.2953,92.3864,5091.7,own,West Kameng,2
+arunachal pradesh,west siang district,28.2587,94.6576,2256.0,own,West Siang,1
+assam,bajali district,26.3426,91.0032,2352.9,parent,Barpeta,2
+assam,baksa district,26.6619,91.3609,2398.5,own,Baksa,2
+assam,barpeta district,26.3426,91.0032,2352.9,own,Barpeta,2
+assam,biswanath district,26.8286,93.4016,1796.1,own,Biswanath,1
+assam,bongaigaon district,26.3716,90.6237,1098.6,own,Bongaigaon,1
+assam,cachar district,24.8115,92.854,3806.4,own,Cachar,1
+assam,charaideo district,27.0634,95.0541,1051.7,own,Charaideo,1
+assam,chirang district,26.6519,90.6269,1586.4,own,Chirang,1
+assam,darrang district,26.4491,92.0506,1644.2,own,Darrang,1
+assam,dhemaji district,27.5741,94.7634,2641.1,own,Dhemaji,1
+assam,dhubri district,26.1817,90.05,1790.4,own,Dhubri,1
+assam,dibrugarh district,27.3504,95.0457,3348.6,own,Dibrugarh,1
+assam,dima hasao district,25.3773,93.0329,4914.6,own,Dima Hasao,1
+assam,goalpara district,26.055,90.6048,1975.9,own,Goalpara,1
+assam,golaghat district,26.4426,93.8279,3193.4,own,Golaghat,1
+assam,hailakandi district,24.4926,92.5888,1293.0,own,Hailakandi,1
+assam,hojai district,25.9776,92.9819,1456.4,own,Hojai,1
+assam,jorhat district,26.697,94.276,1898.6,own,Jorhat,1
+assam,kamrup district,26.1084,91.4025,2941.6,own,Kamrup,1
+assam,kamrup metropolitan district,26.0733,92.02,1131.9,own,Kamrup Metropolitan,1
+assam,karbi anglong district,26.1519,93.4071,7304.4,own,Karbi Anglong East,1
+assam,kokrajhar district,26.5331,90.1422,3091.4,own,Kokrajhar,1
+assam,lakhimpur district,27.1654,94.1188,2861.9,own,Lakhimpur,1
+assam,majuli district,26.9429,94.1889,1251.1,own,Majuli,1
+assam,morigaon district,26.278,92.2803,1508.5,own,Morigaon,1
+assam,nagaon district,26.3629,92.7621,2511.4,own,Nagaon,1
+assam,nalbari district,26.3699,91.3905,1054.6,own,Nalbari,1
+assam,sivasagar district,26.961,94.6607,1527.1,own,Sivasagar,1
+assam,sonitpur district,26.7595,92.7109,3482.5,own,Sonitpur,1
+assam,south salmara mankachar district,25.8288,89.9679,718.6,own,South Salmara-Mankachar,1
+assam,sribhumi district,24.5769,92.3814,1851.8,own,Karimganj,1
+assam,tamulpur district,26.6619,91.3609,2398.5,parent,Baksa,2
+assam,tinsukia district,27.5854,95.6178,3904.6,own,Tinsukia,1
+assam,udalguri district,26.7275,92.0362,2056.1,own,Udalguri,1
+assam,west karbi anglong district,25.853,92.5339,3107.3,own,Karbi Anglong West,1
+bihar,araria district,26.1902,87.3532,2779.9,own,Araria,1
+bihar,arwal district,25.1757,84.7063,612.5,own,Arwal,1
+bihar,aurangabad district,24.7984,84.4231,3485.8,own,Aurangabad,1
+bihar,banka district,24.8511,86.8351,3093.8,own,Banka,1
+bihar,begusarai district,25.4884,86.1129,2076.2,own,Begusarai,1
+bihar,bhagalpur district,25.2648,87.0805,2589.9,own,Bhagalpur,1
+bihar,bhojpur district,25.4788,84.5382,2618.1,own,Bhojpur,1
+bihar,buxar district,25.483,84.0826,1572.4,own,Buxar,1
+bihar,darbhanga district,26.0872,86.0478,2477.7,own,Darbhanga,1
+bihar,gaya district,24.7056,84.9496,5010.4,own,Gaya,1
+bihar,gopalganj district,26.4355,84.3644,2016.1,own,Gopalganj,1
+bihar,jamui district,24.7818,86.2888,3038.9,own,Jamui,1
+bihar,jehanabad district,25.1597,85.0301,846.2,own,Jehanabad,1
+bihar,kaimur district,24.9899,83.6038,3310.5,own,Kaimur (Bhabua),1
+bihar,katihar district,25.5466,87.647,3046.7,own,Katihar,1
+bihar,khagaria district,25.513,86.5862,1503.7,own,Khagaria,1
+bihar,kishanganj district,26.2984,87.9336,1963.0,own,Kishanganj,1
+bihar,lakhisarai district,25.1483,86.1204,1167.7,own,Lakhisarai,1
+bihar,madhepura district,25.8066,86.896,2078.0,own,Madhepura,1
+bihar,madhubani district,26.4024,86.2224,3505.7,own,Madhubani,1
+bihar,munger district,25.2045,86.5133,1449.0,own,Munger,1
+bihar,muzaffarpur district,26.1575,85.3188,3139.3,own,Muzaffarpur,1
+bihar,nalanda district,25.2171,85.4566,2125.5,own,Nalanda,1
+bihar,nawada district,24.8232,85.5913,2498.6,own,Nawada,1
+bihar,pashchim champaran district,27.0795,84.3421,5213.9,own,Pashchim Champaran,1
+bihar,patna district,25.4573,85.2278,3318.5,own,Patna,1
+bihar,purbi champaran district,26.6061,84.9169,4208.6,own,Purba Champaran,1
+bihar,purnea district,25.814,87.416,3170.5,own,Purnia,1
+bihar,rohtas district,24.9816,84.0246,3893.7,own,Rohtas,1
+bihar,saharsa district,25.8177,86.5716,1594.6,own,Saharsa,1
+bihar,samastipur district,25.7756,85.858,2705.2,own,Samastipur,1
+bihar,saran district,25.9132,84.8156,2569.0,own,Saran,1
+bihar,sheikhpura district,25.1153,85.8528,521.4,own,Sheikhpura,1
+bihar,sheohar district,26.4915,85.312,461.8,own,Sheohar,1
+bihar,sitamarhi district,26.5877,85.5585,2119.9,own,Sitamarhi,1
+bihar,siwan district,26.1562,84.3599,1956.0,own,Siwan,1
+bihar,supaul district,26.2468,86.8057,2428.6,own,Supaul,1
+bihar,vaishali district,25.7777,85.3608,2052.6,own,Vaishali,1
+chandigarh,chandigarh district,30.7266,76.7812,114.3,own,Chandigarh,1
+chhattisgarh,balod district,20.7385,81.1887,3425.4,own,Balod,1
+chhattisgarh,balodabazar bhatapara district,21.554,82.3081,3980.1,own,Baloda Bazar,1
+chhattisgarh,balrampur ramanujganj district,23.6028,83.3643,7698.5,own,Balrampur,1
+chhattisgarh,bastar district,19.1065,81.876,5217.2,own,Bastar,1
+chhattisgarh,bemetara district,21.6851,81.4982,2624.4,own,Bemetra,1
+chhattisgarh,bijapur district,18.8555,80.7943,9166.6,own,Bijapur,1
+chhattisgarh,bilaspur district,22.1779,82.0815,4259.6,own,Bilaspur,1
+chhattisgarh,dantewada district,18.832,81.3896,2872.4,own,Dakshin Bastar Dantewada,1
+chhattisgarh,dhamtari district,20.5567,81.811,4063.2,own,Dhamtari,1
+chhattisgarh,durg district,21.2134,81.3854,2280.3,own,Durg,1
+chhattisgarh,gariaband district,20.4509,82.2354,4884.0,own,Gariaband,1
+chhattisgarh,gaurela pendra marwahi district,22.8051,82.0025,1988.1,own,Gaurella Pendra Marwahi,1
+chhattisgarh,janjgir champa district,21.8948,82.7321,4540.1,own,Janjgir-Champa,2
+chhattisgarh,jashpur district,22.8008,83.8662,5817.7,own,Jashpur,1
+chhattisgarh,kabirdham district,22.0908,81.2248,4238.9,own,Kabeerdham,1
+chhattisgarh,khairagarh chhuikhadan gandai district,21.0387,80.8197,8078.9,parent,Rajnandgaon,3
+chhattisgarh,kondagaon district,19.7409,81.6622,5191.7,own,Kondagaon,1
+chhattisgarh,korba district,22.5318,82.6118,6619.0,own,Korba,1
+chhattisgarh,korea district,23.4674,82.2383,6632.4,own,Koriya,2
+chhattisgarh,mahasamund district,21.2041,82.6046,4665.1,own,Mahasamund,1
+chhattisgarh,manendragarh chirmiri bharatpur district,23.4674,82.2383,6632.4,parent,Koriya,2
+chhattisgarh,mohla manpur ambagarh chouki district,21.0387,80.8197,8078.9,parent,Rajnandgaon,3
+chhattisgarh,mungeli district,22.1889,81.7139,2554.8,own,Mungeli,1
+chhattisgarh,narayanpur district,19.5673,81.0891,3840.8,own,Narayanpur,1
+chhattisgarh,north bastar kanker district,20.1372,81.1209,7227.4,own,Uttar Bastar Kanker,1
+chhattisgarh,raigarh district,22.0859,83.3082,7036.2,own,Raigarh,2
+chhattisgarh,raipur district,21.2845,81.8203,2883.8,own,Raipur,1
+chhattisgarh,rajnandgaon district,21.0387,80.8197,8078.9,own,Rajnandgaon,3
+chhattisgarh,sakti district,21.8948,82.7321,4540.1,parent,Janjgir-Champa,2
+chhattisgarh,sarangarh bilaigarh district,22.0859,83.3082,7036.2,parent,Raigarh,2
+chhattisgarh,sukma district,18.292,81.384,5671.7,own,Sukma,1
+chhattisgarh,surajpur district,23.4044,83.0154,3160.6,own,Surajpur,1
+chhattisgarh,surguja district,22.9405,83.1235,4897.2,own,Surguja,1
+dadra and nagar haveli and daman and diu,dadra and nagar haveli district,20.2071,73.0093,487.9,own,Dadra & Nagar Haveli,1
+dadra and nagar haveli and daman and diu,daman district,20.4113,72.8634,93.1,own,Daman,1
+dadra and nagar haveli and daman and diu,diu district,20.7238,70.9375,49.4,own,Diu,1
+delhi,central district,28.699,77.2199,75.5,own,Central,1
+delhi,central north district,,,,none,,
+delhi,east district,28.631,77.2928,66.3,own,East,1
+delhi,new delhi district,28.5735,77.1455,171.2,own,New Delhi,1
+delhi,north district,28.7911,77.1122,289.6,own,North ,1
+delhi,north east district,28.7218,77.2509,38.8,own,North East,1
+delhi,north west district,28.7282,77.0353,159.1,own,North West,1
+delhi,old delhi district,,,,none,,
+delhi,outer north district,,,,none,,
+delhi,shahdara district,28.6876,77.2898,26.5,own,Shahdara,1
+delhi,south district,28.4769,77.1952,151.5,own,South,1
+delhi,south east district,28.5454,77.269,105.7,own,South East,1
+delhi,south west district,28.5747,76.9638,269.5,own,South West,1
+delhi,west district,28.6534,77.0635,133.9,own,West,1
+goa,kushavati district,15.1953,74.1182,1937.3,parent,South Goa,2
+goa,north goa district,15.5507,73.9821,1719.8,own,North Goa,1
+goa,south goa district,15.1953,74.1182,1937.3,own,South Goa,2
+gujarat,ahmedabad district,22.7611,72.2477,7272.3,own,Ahmadabad,1
+gujarat,amreli district,21.4216,71.2534,7378.0,own,Amreli,1
+gujarat,anand district,22.4572,72.7923,2816.5,own,Anand,1
+gujarat,aravalli district,23.4715,73.3304,3271.7,own,Aravali,1
+gujarat,banaskantha district,24.284,72.0332,10674.3,own,Banas Kantha,2
+gujarat,bharuch district,21.7793,72.9225,5332.0,own,Bharuch,1
+gujarat,bhavnagar district,21.5717,71.9007,6774.0,own,Bhavnagar,1
+gujarat,botad district,22.1156,71.6956,2634.5,own,Batod,1
+gujarat,chhotaudepur district,22.2184,73.8748,3473.8,own,Chhota Udaipur,1
+gujarat,dahod district,22.8614,74.1152,3647.9,own,Dohad,1
+gujarat,dangs district,20.7979,73.699,1729.8,own,The Dangs,1
+gujarat,devbhumi dwarka district,22.1283,69.4556,4319.1,own,Devbhumi Dwarka,1
+gujarat,gandhinagar district,23.2529,72.6987,2127.5,own,Gandhinagar,1
+gujarat,gir somnath district,20.9639,70.7771,3782.1,own,Gir Somnath,1
+gujarat,jamnagar district,22.3145,70.2039,6385.2,own,Jamnagar,1
+gujarat,junagadh district,21.3729,70.4136,5074.6,own,Junagadh,1
+gujarat,kachchh district,23.6241,69.9589,42737.9,own,Kachchh,1
+gujarat,kheda district,22.8377,72.9545,3404.3,own,Kheda,1
+gujarat,mahesana district,23.6085,72.4661,4398.2,own,Mahesana,1
+gujarat,mahisagar district,23.1883,73.6472,2508.0,own,Mahisagar,1
+gujarat,morbi district,22.8312,70.9183,4845.2,own,Morbi,1
+gujarat,narmada district,21.7352,73.6483,2823.6,own,Narmada,1
+gujarat,navsari district,20.8134,73.0929,2204.3,own,Navsari,1
+gujarat,panchmahals district,22.7204,73.6293,3328.8,own,Panch Mahals,1
+gujarat,patan district,23.7708,71.7676,5601.4,own,Patan,1
+gujarat,porbandar district,21.6533,69.7796,2300.8,own,Porbandar,1
+gujarat,rajkot district,22.02,70.7455,7654.6,own,Rajkot,1
+gujarat,sabarkantha district,23.8073,73.0353,4169.1,own,Sabar Kantha,1
+gujarat,surat district,21.2622,73.0694,4357.1,own,Surat,1
+gujarat,surendranagar district,22.772,71.592,9225.5,own,Surendranagar,1
+gujarat,tapi district,21.1903,73.6341,3222.3,own,Tapi,1
+gujarat,vadodara district,22.2454,73.2327,4173.0,own,Vadodara,1
+gujarat,valsad district,20.4179,73.1216,2946.1,own,Valsad,1
+gujarat,vav tharad district,24.284,72.0332,10674.3,parent,Banas Kantha,2
+haryana,ambala district,30.3248,76.9423,1460.7,own,Ambala,1
+haryana,bhiwani district,28.7177,75.9662,4640.1,own,Bhiwani,2
+haryana,charkhi dadri district,28.7177,75.9662,4640.1,parent,Bhiwani,2
+haryana,faridabad district,28.3511,77.3452,742.7,own,Faridabad,1
+haryana,fatehabad district,29.5758,75.5806,2421.3,own,Fatehabad,1
+haryana,gurugram district,28.3702,76.9402,1241.8,own,Gurgaon,1
+haryana,hansi district,29.2156,75.8159,4177.3,parent,Hisar,2
+haryana,hisar district,29.2156,75.8159,4177.3,own,Hisar,2
+haryana,jhajjar district,28.6077,76.6508,1910.3,own,Jhajjar,1
+haryana,jind district,29.4336,76.3079,2767.0,own,Jind,1
+haryana,kaithal district,29.8121,76.417,2287.3,own,Kaithal,1
+haryana,karnal district,29.688,76.8949,2491.9,own,Karnal,1
+haryana,kurukshetra district,30.0392,76.785,1668.1,own,Kurukshetra,1
+haryana,mahendragarh district,28.1704,76.1394,1943.5,own,Mahendragarh,1
+haryana,nuh district,27.9876,77.051,1541.6,own,Mewat,1
+haryana,palwal district,28.0629,77.3372,1346.9,own,Palwal,1
+haryana,panchkula district,30.6813,76.977,915.8,own,Panchkula,1
+haryana,panipat district,29.3333,76.9269,1261.3,own,Panipat,1
+haryana,rewari district,28.2372,76.5417,1530.9,own,Rewari,1
+haryana,rohtak district,28.9122,76.5282,1751.4,own,Rohtak,1
+haryana,sirsa district,29.6146,74.9014,4262.6,own,Sirsa,1
+haryana,sonipat district,29.0603,76.8783,2105.1,own,Sonipat,1
+haryana,yamunanagar district,30.234,77.3031,1723.4,own,Yamunanagar,1
+himachal pradesh,bilaspur district,31.3719,76.6729,1169.3,own,Bilaspur,1
+himachal pradesh,chamba district,32.6767,76.3538,6494.2,own,Chamba,1
+himachal pradesh,hamirpur district,31.6677,76.5265,1124.5,own,Hamirpur,1
+himachal pradesh,kangra district,32.1086,76.3189,5712.9,own,Kangra,1
+himachal pradesh,kinnaur district,31.5953,78.4134,6487.4,own,Kinnaur,1
+himachal pradesh,kullu district,31.9041,77.4009,5514.7,own,Kullu,1
+himachal pradesh,lahaul and spiti district,32.4801,77.6167,13837.3,own,Lahul & Spiti,1
+himachal pradesh,mandi district,31.6381,76.9938,3956.6,own,Mandi,1
+himachal pradesh,shimla district,31.1961,77.6349,5171.2,own,Shimla,1
+himachal pradesh,sirmaur district,30.6657,77.4324,2838.2,own,Sirmaur,1
+himachal pradesh,solan district,31.0447,76.9103,1939.3,own,Solan,1
+himachal pradesh,una district,31.5801,76.2112,1542.3,own,Una,1
+jammu and kashmir,anantnag district,33.81,75.3344,2745.2,own,Anantnag,1
+jammu and kashmir,bandipore district,34.4862,74.8363,2982.0,own,Bandipore,1
+jammu and kashmir,baramulla district,34.113,74.3356,1957.4,own,Baramula,1
+jammu and kashmir,budgam district,33.8801,74.6798,1130.8,own,Badgam,1
+jammu and kashmir,doda district,33.0931,75.7176,2359.9,own,Doda,1
+jammu and kashmir,ganderbal district,34.261,75.0288,1448.3,own,Ganderbal,1
+jammu and kashmir,jammu district,32.7861,74.7471,2098.2,own,Jammu,1
+jammu and kashmir,kathua district,32.5763,75.57,2717.3,own,Kathua,1
+jammu and kashmir,kishtwar district,33.5493,75.965,7915.8,own,Kishtwar,1
+jammu and kashmir,kulgam district,33.5781,74.8749,1201.3,own,Kulgam,1
+jammu and kashmir,kupwara district,34.4933,74.1891,2834.4,own,Kupwara,1
+jammu and kashmir,mirpur district,,,,none,,
+jammu and kashmir,muzaffarabad district,,,,none,,
+jammu and kashmir,poonch district,33.6812,74.2897,1988.1,own,Punch,1
+jammu and kashmir,pulwama district,33.9104,75.0367,828.1,own,Pulwama,1
+jammu and kashmir,rajouri district,33.2439,74.3919,2501.6,own,Rajouri,1
+jammu and kashmir,ramban district,33.3159,75.2202,1021.0,own,Ramban,1
+jammu and kashmir,reasi district,33.2198,74.8513,2094.5,own,Reasi,1
+jammu and kashmir,samba district,32.6083,75.0597,832.9,own,Samba,1
+jammu and kashmir,shopian district,33.7019,74.8331,452.8,own,Shupiyan,1
+jammu and kashmir,srinagar district,34.0829,74.9198,512.8,own,Srinagar,1
+jammu and kashmir,udhampur district,32.8984,75.2858,2361.9,own,Udhampur,1
+jharkhand,bokaro district,23.6942,85.9771,2882.4,own,Bokaro,1
+jharkhand,chatra district,24.1687,84.8872,3815.5,own,Chatra,1
+jharkhand,deoghar district,24.3369,86.7443,2334.5,own,Deoghar,1
+jharkhand,dhanbad district,23.8297,86.4716,2134.2,own,Dhanbad,1
+jharkhand,dumka district,24.32,87.2661,3773.6,own,Dumka,1
+jharkhand,east singhbhum district,22.583,86.4522,3578.5,own,Purbi Singhbhum,1
+jharkhand,garhwa district,24.0989,83.7003,4125.2,own,Garhwa,1
+jharkhand,giridih district,24.2955,86.0953,5148.4,own,Giridih,1
+jharkhand,godda district,24.8666,87.3168,2307.7,own,Godda,1
+jharkhand,gumla district,23.088,84.5246,5072.5,own,Gumla,1
+jharkhand,hazaribag district,24.0399,85.4121,4119.2,own,Hazaribagh,1
+jharkhand,jamtara district,23.9889,86.893,1960.3,own,Jamtara,1
+jharkhand,khunti district,22.985,85.2532,2623.6,own,Khunti,1
+jharkhand,koderma district,24.485,85.6334,1792.8,own,Kodarma,1
+jharkhand,latehar district,23.7157,84.4387,4118.2,own,Latehar,1
+jharkhand,lohardaga district,23.4681,84.6544,1857.1,own,Lohardaga,1
+jharkhand,pakur district,24.5638,87.6634,1818.7,own,Pakur,1
+jharkhand,palamu district,24.2031,84.1692,4449.5,own,Palamu,1
+jharkhand,ramgarh district,23.6288,85.5607,1276.9,own,Ramgarh,1
+jharkhand,ranchi district,23.3266,85.3742,5113.8,own,Ranchi,1
+jharkhand,sahibganj district,25.0045,87.6867,2126.8,own,Sahibganj,1
+jharkhand,seraikela kharsawan district,22.8454,85.9511,2651.9,own,Saraikela-Kharsawan,1
+jharkhand,simdega district,22.5774,84.5673,3738.6,own,Simdega,1
+jharkhand,west singhbhum district,22.4202,85.5193,7230.8,own,Pashchimi Singhbhum,1
+karnataka,bagalkote district,16.2251,75.6248,6690.1,own,Bagalkot,1
+karnataka,ballari district,15.1095,76.5361,8395.9,own,Bellary,2
+karnataka,belagavi district,16.1203,74.8249,13439.6,own,Belgaum,1
+karnataka,bengaluru rural district,13.2233,77.5739,2353.3,own,Bangalore Rural,1
+karnataka,bengaluru south district,12.6786,77.3375,3518.7,own,Ramanagara,1
+karnataka,bengaluru urban district,12.9491,77.5829,2054.4,own,Bangalore,1
+karnataka,bidar district,17.9529,77.227,5456.2,own,Bidar,1
+karnataka,chamarajanagar district,11.9538,77.0918,5770.2,own,Chamarajanagar,1
+karnataka,chikkaballapur district,13.5806,77.8371,4218.9,own,Chikkaballapura,1
+karnataka,chikkamagaluru district,13.4609,75.704,6937.3,own,Chikmagalur,1
+karnataka,chitradurga district,14.1685,76.5171,8480.1,own,Chitradurga,1
+karnataka,dakshina kannada district,12.8676,75.2515,5243.4,own,Dakshina Kannada,1
+karnataka,davanagere district,14.409,75.9553,5968.8,own,Davanagere,1
+karnataka,dharwad district,15.39,75.1588,4240.1,own,Dharwad,1
+karnataka,gadag district,15.4322,75.6669,4654.4,own,Gadag,1
+karnataka,hassan district,12.9972,76.1117,6808.2,own,Hassan,1
+karnataka,haveri district,14.7391,75.4186,4827.1,own,Haveri,1
+karnataka,kalaburagi district,17.2608,76.8702,11004.6,own,Gulbarga,1
+karnataka,kodagu district,12.325,75.8055,4146.1,own,Kodagu,1
+karnataka,kolar district,13.137,78.2085,4118.1,own,Kolar,1
+karnataka,koppal district,15.5578,76.2236,5668.3,own,Koppal,1
+karnataka,mandya district,12.6133,76.7979,4922.8,own,Mandya,1
+karnataka,mysuru district,12.2039,76.4453,6453.7,own,Mysore,1
+karnataka,raichur district,16.0904,76.8939,8478.2,own,Raichur,1
+karnataka,shivamogga district,14.0411,75.2269,8475.8,own,Shimoga,1
+karnataka,tumakuru district,13.521,76.9484,10657.9,own,Tumkur,1
+karnataka,udupi district,13.5221,74.8752,3596.1,own,Udupi,1
+karnataka,uttara kannada district,14.7934,74.6222,10406.3,own,Uttara Kannada,1
+karnataka,vijayanagara district,15.1095,76.5361,8395.9,parent,Bellary,2
+karnataka,vijayapura district,16.7979,75.9581,10439.1,own,Bijapur,1
+karnataka,yadgiri district,16.6271,76.9143,5295.8,own,Yadgir,1
+kerala,alappuzha district,9.4295,76.4476,1439.6,own,Alappuzha,1
+kerala,ernakulam district,10.0841,76.5463,3084.2,own,Ernakulam,1
+kerala,idukki district,9.8388,77.0588,4374.8,own,Idukki,1
+kerala,kannur district,12.001,75.5254,2983.6,own,Kannur,1
+kerala,kasargod district,12.4599,75.1531,2013.5,own,Kasaragod,1
+kerala,kollam district,8.9621,76.8727,2516.9,own,Kollam,1
+kerala,kottayam district,9.6382,76.6519,2209.2,own,Kottayam,1
+kerala,kozhikode district,11.4843,75.8344,2379.7,own,Kozhikode,1
+kerala,malappuram district,11.1328,76.1563,3565.2,own,Malappuram,1
+kerala,palakkad district,10.796,76.559,4519.3,own,Palakkad,1
+kerala,pathanamthitta district,9.2851,76.9286,2663.0,own,Pathanamthitta,1
+kerala,thiruvananthapuram district,8.6086,77.0125,2232.0,own,Thiruvananthapuram,1
+kerala,thrissur district,10.4719,76.3157,3056.1,own,Thrissur,1
+kerala,wayanad district,11.7109,76.0874,2035.3,own,Wayanad,1
+ladakh,kargil district,33.9085,76.4708,14791.8,own,Kargil,1
+ladakh,leh ladakh district,34.333,78.4289,80334.3,own,Leh(Ladakh),1
+lakshadweep,lakshadweep district,11.1598,72.0458,210.8,own,Lakshadweep,1
+madhya pradesh,agar malwa district,23.825,76.073,2761.9,own,Agar,1
+madhya pradesh,alirajpur district,22.3125,74.365,3327.8,own,Alirajpur,1
+madhya pradesh,anuppur district,23.0397,81.6749,3893.9,own,Anuppur,1
+madhya pradesh,ashoknagar district,24.6081,77.8765,4739.7,own,Ashoknagar,1
+madhya pradesh,balaghat district,21.8808,80.3551,9350.4,own,Balaghat,1
+madhya pradesh,barwani district,21.7871,75.0217,5412.6,own,Barwani,1
+madhya pradesh,betul district,21.8777,77.8744,10042.1,own,Betul,1
+madhya pradesh,bhind district,26.4202,78.7231,4481.5,own,Bhind,1
+madhya pradesh,bhopal district,23.4677,77.393,2772.9,own,Bhopal,1
+madhya pradesh,burhanpur district,21.3635,76.3728,3064.2,own,Burhanpur,1
+madhya pradesh,chhatarpur district,24.7974,79.6671,8767.0,own,Chhatarpur,1
+madhya pradesh,chhindwara district,22.1224,78.8566,11833.0,own,Chhindwara,2
+madhya pradesh,damoh district,23.8088,79.5313,7362.8,own,Damoh,1
+madhya pradesh,datia district,25.8383,78.6151,2519.2,own,Datia,1
+madhya pradesh,dewas district,22.7417,76.4592,7026.0,own,Dewas,1
+madhya pradesh,dhar district,22.4948,75.1057,8174.0,own,Dhar,1
+madhya pradesh,dindori district,22.8779,81.0386,5678.0,own,Dindori,1
+madhya pradesh,guna district,24.5519,77.2027,6367.5,own,Guna,1
+madhya pradesh,gwalior district,26.0377,78.1487,4569.8,own,Gwalior,1
+madhya pradesh,harda district,22.2281,77.1239,3369.1,own,Harda,1
+madhya pradesh,indore district,22.7085,75.7855,3896.3,own,Indore,1
+madhya pradesh,jabalpur district,23.2319,79.978,5101.9,own,Jabalpur,1
+madhya pradesh,jhabua district,22.8889,74.6728,3479.8,own,Jhabua,1
+madhya pradesh,katni district,23.7513,80.4082,5034.0,own,Katni,1
+madhya pradesh,khandwa district,21.9268,76.5649,7568.3,own,Khandwa (East Nimar),1
+madhya pradesh,khargone district,21.9185,75.774,8026.3,own,Khargone (West Nimar),1
+madhya pradesh,maihar district,24.5305,80.8312,7571.8,parent,Satna,2
+madhya pradesh,mandla district,22.6376,80.5014,7324.4,own,Mandla,1
+madhya pradesh,mandsaur district,24.2064,75.4093,5535.8,own,Mandsaur,1
+madhya pradesh,mauganj district,24.7516,81.5893,6347.9,parent,Rewa,2
+madhya pradesh,morena district,26.4089,77.8671,5073.6,own,Morena,1
+madhya pradesh,narmadapuram district,22.5883,77.993,6699.5,own,Hoshangabad,1
+madhya pradesh,narsinghpur district,22.9352,79.0905,5142.5,own,Narsimhapur,1
+madhya pradesh,neemuch district,24.5945,75.1467,4349.6,own,Neemuch,1
+madhya pradesh,niwari district,25.2802,78.7494,1298.3,own,Niwari,1
+madhya pradesh,pandhurna district,22.1224,78.8566,11833.0,parent,Chhindwara,2
+madhya pradesh,panna district,24.4122,80.187,7054.1,own,Panna,1
+madhya pradesh,raisen district,23.217,78.1225,8508.0,own,Raisen,1
+madhya pradesh,rajgarh district,23.8603,76.7335,6205.9,own,Rajgarh,1
+madhya pradesh,ratlam district,23.5012,75.0927,4871.0,own,Ratlam,1
+madhya pradesh,rewa district,24.7516,81.5893,6347.9,own,Rewa,2
+madhya pradesh,sagar district,23.8483,78.7608,10293.2,own,Sagar,1
+madhya pradesh,satna district,24.5305,80.8312,7571.8,own,Satna,2
+madhya pradesh,sehore district,22.9854,77.1285,6574.3,own,Sehore,1
+madhya pradesh,seoni district,22.3206,79.6889,8666.3,own,Seoni,1
+madhya pradesh,shahdol district,23.6204,81.4746,5833.3,own,Shahdol,1
+madhya pradesh,shajapur district,23.3809,76.5626,3458.0,own,Shajapur,1
+madhya pradesh,sheopur district,25.7407,77.012,6694.3,own,Sheopur,1
+madhya pradesh,shivpuri district,25.3609,77.811,10532.8,own,Shivpuri,1
+madhya pradesh,sidhi district,24.2135,81.8259,4557.3,own,Sidhi,1
+madhya pradesh,singrauli district,24.2168,82.4073,5990.3,own,Singrauli,1
+madhya pradesh,tikamgarh district,24.8795,79.0186,3710.3,own,Tikamgarh,1
+madhya pradesh,ujjain district,23.3276,75.672,6163.5,own,Ujjain,1
+madhya pradesh,umaria district,23.5539,80.9723,4580.5,own,Umaria,1
+madhya pradesh,vidisha district,23.8901,77.8147,7316.1,own,Vidisha,1
+maharashtra,ahilyanagar district,19.2041,74.6779,17102.2,own,Ahmadnagar,1
+maharashtra,akola district,20.7494,77.0539,5422.1,own,Akola,1
+maharashtra,amravati district,21.1886,77.5724,12244.6,own,Amravati,1
+maharashtra,beed district,18.9478,75.8395,10599.0,own,Bid,1
+maharashtra,bhandara district,21.1101,79.7675,4190.5,own,Bhandara,1
+maharashtra,buldhana district,20.5117,76.409,9774.7,own,Buldana,1
+maharashtra,chandrapur district,20.1185,79.4442,11336.6,own,Chandrapur,1
+maharashtra,chhatrapati sambhaji nagar district,20.0291,75.2816,10274.0,own,Aurangabad,1
+maharashtra,dharashiv district,18.1896,76.0397,7591.3,own,Osmanabad,1
+maharashtra,dhule district,21.1103,74.6015,7197.3,own,Dhule,1
+maharashtra,gadchiroli district,19.7855,80.2413,14484.4,own,Gadchiroli,1
+maharashtra,gondia district,21.1667,80.2207,5163.9,own,Gondiya,1
+maharashtra,hingoli district,19.6453,77.106,4688.7,own,Hingoli,1
+maharashtra,jalgaon district,20.9386,75.4882,11726.5,own,Jalgaon,1
+maharashtra,jalna district,19.8145,75.9833,7741.5,own,Jalna,1
+maharashtra,kolhapur district,16.4704,74.1612,7698.6,own,Kolhapur,1
+maharashtra,latur district,18.3748,76.7617,7258.3,own,Latur,1
+maharashtra,mumbai district,18.9807,72.8338,88.1,own,Mumbai,1
+maharashtra,mumbai suburban district,19.1393,72.8823,423.6,own,Mumbai Suburban,1
+maharashtra,nagpur district,21.1769,79.088,9950.6,own,Nagpur,1
+maharashtra,nanded district,19.1167,77.6247,10625.9,own,Nanded,1
+maharashtra,nandurbar district,21.5503,74.2197,5916.9,own,Nandurbar,1
+maharashtra,nashik district,20.2597,74.0726,15596.2,own,Nashik,1
+maharashtra,palghar district,19.7913,73.0165,5355.2,own,Palghar,1
+maharashtra,parbhani district,19.2695,76.6969,6408.0,own,Parbhani,1
+maharashtra,pune district,18.5717,74.07,15700.1,own,Pune,1
+maharashtra,raigad district,18.5095,73.2241,6988.2,own,Raigarh,1
+maharashtra,ratnagiri district,17.2734,73.4573,8381.0,own,Ratnagiri,1
+maharashtra,sangli district,17.1109,74.7832,8501.4,own,Sangli,1
+maharashtra,satara district,17.6661,74.1734,10629.4,own,Satara,1
+maharashtra,sindhudurg district,16.1332,73.74,5155.1,own,Sindhudurg,1
+maharashtra,solapur district,17.792,75.4847,14916.1,own,Solapur,1
+maharashtra,thane district,19.36,73.3279,4165.5,own,Thane,1
+maharashtra,wardha district,20.7963,78.5882,6326.2,own,Wardha,1
+maharashtra,washim district,20.2401,77.2205,5173.5,own,Washim,1
+maharashtra,yavatmal district,20.0845,78.1628,13566.0,own,Yavatmal,1
+manipur,bishnupur district,24.5334,93.7953,435.2,own,Bishnupur,1
+manipur,chandel district,24.1377,94.016,2130.0,own,Chandel,1
+manipur,churachandpur district,24.2856,93.6016,2541.2,own,Churachandpur,1
+manipur,imphal east district,24.8385,94.0104,380.2,own,Imphal East,1
+manipur,imphal west district,24.7725,93.8667,504.9,own,Imphal West,1
+manipur,jiribam district,24.7192,93.1359,146.2,own,Jiribam,1
+manipur,kakching district,24.4386,93.9193,274.6,own,Kakching,1
+manipur,kamjong district,24.8167,94.4334,2372.8,own,Kamjong,1
+manipur,kangpokpi district,25.0028,93.9427,1822.9,own,Kangpokpi,1
+manipur,noney district,24.6837,93.4592,1099.7,own,Noney,1
+manipur,pherzawl district,24.3203,93.2219,2338.7,own,Pherzawl,1
+manipur,senapati district,25.397,94.1325,1746.9,own,Senapati,1
+manipur,tamenglong district,25.0462,93.5424,2943.8,own,Tamenglong,1
+manipur,tengnoupal district,24.4213,94.2317,1201.6,own,Tengnoupal,1
+manipur,thoubal district,24.6191,94.0129,369.3,own,Thoubal,1
+manipur,ukhrul district,25.2306,94.4328,2246.9,own,Ukhrul,1
+meghalaya,east garo hills district,25.642,90.6353,1764.2,own,East Garo Hills,1
+meghalaya,east jaintia hills district,25.2728,92.4652,2077.4,own,East Jaintia Hills,1
+meghalaya,east khasi hills district,25.386,91.8117,2760.1,own,East Khasi Hills,1
+meghalaya,eastern west khasi hills district,25.5935,91.2607,3835.6,parent,West Khasi Hills,2
+meghalaya,north garo hills district,25.8708,90.6988,1049.9,own,North Garo Hills,1
+meghalaya,ri bhoi district,25.87,91.8822,2455.2,own,Ribhoi,1
+meghalaya,south garo hills district,25.3093,90.5775,1957.7,own,South Garo Hills,1
+meghalaya,south west garo hills district,25.4456,89.9501,586.0,own,South West Garo Hills,1
+meghalaya,south west khasi hills district,25.3175,91.2642,1345.6,own,South West Khasi Hills,1
+meghalaya,west garo hills district,25.6292,90.1911,2883.5,own,West Garo Hills,1
+meghalaya,west jaintia hills district,25.4838,92.275,1729.3,own,West Jaintia Hills,1
+meghalaya,west khasi hills district,25.5935,91.2607,3835.6,own,West Khasi Hills,2
+mizoram,aizawl district,23.8012,92.8452,2620.9,own,Aizawl,1
+mizoram,champhai district,23.197,93.2593,1529.8,own,Champhai,1
+mizoram,hnahthial district,22.9451,92.9852,846.5,own,Hnahthial,1
+mizoram,khawzawl district,23.5055,93.1625,1092.5,own,Khawzawl,1
+mizoram,kolasib district,24.1441,92.7186,1697.0,own,Kolasib,1
+mizoram,lawngtlai district,22.444,92.7713,2451.0,own,Lawngtlai,1
+mizoram,lunglei district,22.9795,92.6495,3569.3,own,Lunglei,1
+mizoram,mamit district,23.7516,92.4542,2899.6,own,Mamit,1
+mizoram,saitual district,23.8873,93.1464,1365.2,own,Saitual,1
+mizoram,serchhip district,23.289,92.9368,1375.4,own,Serchhip,1
+mizoram,siaha district,22.2904,92.9983,1521.7,own,Saiha,1
+nagaland,chumoukedima district,25.7943,93.7969,823.7,parent,Dimapur,3
+nagaland,dimapur district,25.7943,93.7969,823.7,own,Dimapur,3
+nagaland,kiphire district,25.8343,94.8351,1146.1,own,Kiphire,1
+nagaland,kohima district,25.7739,94.1069,1451.2,own,Kohima,2
+nagaland,longleng district,26.5713,94.8095,510.4,own,Longleng,1
+nagaland,meluri district,25.6491,94.5451,1895.5,parent,Phek,2
+nagaland,mokokchung district,26.4796,94.5379,1625.6,own,Mokokchung,1
+nagaland,mon district,26.6725,95.023,2169.6,own,Mon,1
+nagaland,niuland district,25.7943,93.7969,823.7,parent,Dimapur,3
+nagaland,noklak district,26.1694,94.8909,2259.9,parent,Tuensang,3
+nagaland,peren district,25.4987,93.6214,1794.4,own,Peren,1
+nagaland,phek district,25.6491,94.5451,1895.5,own,Phek,2
+nagaland,shamator district,26.1694,94.8909,2259.9,parent,Tuensang,3
+nagaland,tseminyu district,25.7739,94.1069,1451.2,parent,Kohima,2
+nagaland,tuensang district,26.1694,94.8909,2259.9,own,Tuensang,3
+nagaland,wokha district,26.2034,94.2016,1503.0,own,Wokha,1
+nagaland,zunheboto district,26.0061,94.4889,1618.3,own,Zunheboto,1
+odisha,angul district,20.9848,84.9133,6457.9,own,Anugul,1
+odisha,balangir district,20.591,83.1742,6587.9,own,Balangir,1
+odisha,balasore district,21.4967,86.9132,3678.3,own,Baleshwar,1
+odisha,bargarh district,21.2206,83.3533,5805.1,own,Bargarh,1
+odisha,bhadrak district,20.9868,86.6196,2466.1,own,Bhadrak,1
+odisha,boudh district,20.6473,84.1774,3125.0,own,Baudh,1
+odisha,cuttack district,20.4515,85.7041,3756.4,own,Cuttack,1
+odisha,deogarh district,21.4629,84.7808,3009.3,own,Debagarh,1
+odisha,dhenkanal district,20.8269,85.5308,4397.6,own,Dhenkanal,1
+odisha,gajapati district,19.1747,84.1612,4084.3,own,Gajapati,1
+odisha,ganjam district,19.6277,84.6737,8432.1,own,Ganjam,1
+odisha,jagatsinghpur district,20.2191,86.34,1742.7,own,Jagatsinghapur,1
+odisha,jajpur district,20.8522,86.1486,2960.3,own,Jajapur,1
+odisha,jharsuguda district,21.8064,83.9547,2116.8,own,Jharsuguda,1
+odisha,kalahandi district,19.8683,83.109,7921.2,own,Kalahandi,1
+odisha,kandhamal district,20.1275,84.0478,8111.6,own,Kandhamal,1
+odisha,kendrapara district,20.5534,86.6056,2449.9,own,Kendrapara,1
+odisha,kendujhar district,21.5376,85.7048,8320.3,own,Kendujhar,1
+odisha,khordha district,20.0974,85.5195,2826.1,own,Khordha,1
+odisha,koraput district,18.8148,82.721,8485.2,own,Koraput,1
+odisha,malkangiri district,18.2588,81.9564,5836.8,own,Malkangiri,1
+odisha,mayurbhanj district,21.8949,86.412,10473.9,own,Mayurbhanj,1
+odisha,nabarangpur district,19.5812,82.3355,5413.8,own,Nabarangapur,1
+odisha,nayagarh district,20.2161,85.0031,3958.0,own,Nayagarh,1
+odisha,nuapada district,20.4666,82.5782,3870.0,own,Nuapada,1
+odisha,puri district,19.8786,85.7212,3538.5,own,Puri,1
+odisha,rayagada district,19.3628,83.5136,7387.9,own,Rayagada,1
+odisha,sambalpur district,21.4536,84.2758,6550.9,own,Sambalpur,1
+odisha,subarnapur district,20.9325,83.8253,2357.0,own,Subarnapur,1
+odisha,sundargarh district,22.0609,83.9333,9744.1,own,Sundargarh,1
+puducherry,karaikal district,10.9237,79.8326,80.3,own,Karaikal,1
+puducherry,mahe district,11.7257,75.5407,9.0,own,Mahe,1
+puducherry,puducherry district,11.9256,79.7812,384.6,own,Puducherry,1
+puducherry,yanam district,16.6964,82.2749,58.8,own,Yanam,1
+punjab,amritsar district,31.7062,74.9005,2691.2,own,Amritsar,1
+punjab,barnala district,30.3865,75.5007,1406.5,own,Barnala,1
+punjab,bathinda district,30.1825,75.0416,3372.9,own,Bathinda,1
+punjab,faridkot district,30.6102,74.7816,1467.0,own,Faridkot,1
+punjab,fatehgarh sahib district,30.6422,76.3767,1147.4,own,Fatehgarh Sahib,1
+punjab,fazilka district,30.3262,74.1889,3261.3,own,Fazilka,1
+punjab,ferozepur district,30.9492,74.7636,2044.3,own,Firozpur,1
+punjab,gurdaspur district,31.9162,75.2937,2617.7,own,Gurdaspur,1
+punjab,hoshiarpur district,31.6259,75.86,3379.4,own,Hoshiarpur,1
+punjab,jalandhar district,31.2121,75.5684,2605.1,own,Jalandhar,1
+punjab,kapurthala district,31.3531,75.4035,1659.9,own,Kapurthala,1
+punjab,ludhiana district,30.8047,75.8361,3702.4,own,Ludhiana,1
+punjab,malerkotla district,30.2127,75.87,3590.5,parent,Sangrur,2
+punjab,mansa district,29.9082,75.44,2213.7,own,Mansa,1
+punjab,moga district,30.7624,75.1742,2242.0,own,Moga,1
+punjab,pathankot district,32.2986,75.6218,1000.6,own,Pathankot,1
+punjab,patiala district,30.2803,76.3516,3344.2,own,Patiala,1
+punjab,rupnagar district,31.0624,76.4894,1369.3,own,Rupnagar,1
+punjab,sangrur district,30.2127,75.87,3590.5,own,Sangrur,2
+punjab,sas nagar district,30.6764,76.741,1101.5,own,Sahibzada Ajit Singh Nagar,1
+punjab,shaheed bhagat singh nagar district,31.1104,76.1547,1278.9,own,Shahid Bhagat Singh Nagar,1
+punjab,sri muktsar sahib district,30.298,74.5406,2638.2,own,Muktsar,1
+punjab,tarn taran district,31.3369,74.8418,2426.1,own,Tarn Taran,1
+rajasthan,ajmer district,26.2318,74.7792,8491.4,own,Ajmer,2
+rajasthan,alwar district,27.5921,76.6062,8316.0,own,Alwar,3
+rajasthan,balotra district,25.7356,71.4742,28486.9,parent,Barmer,2
+rajasthan,banswara district,23.476,74.3652,4525.4,own,Banswara,1
+rajasthan,baran district,24.9847,76.742,6605.8,own,Baran,1
+rajasthan,barmer district,25.7356,71.4742,28486.9,own,Barmer,2
+rajasthan,beawar district,26.2318,74.7792,8491.4,parent,Ajmer,2
+rajasthan,bharatpur district,27.2474,77.279,5081.2,own,Bharatpur,2
+rajasthan,bhilwara district,25.4805,74.729,10491.1,own,Bhilwara,1
+rajasthan,bikaner district,28.1795,73.1743,30153.4,own,Bikaner,1
+rajasthan,bundi district,25.4815,75.7976,5828.1,own,Bundi,1
+rajasthan,chittorgarh district,24.8315,74.7816,7610.0,own,Chittaurgarh,1
+rajasthan,churu district,28.3419,74.6939,14011.6,own,Churu,1
+rajasthan,dausa district,26.8581,76.5276,3554.8,own,Dausa,1
+rajasthan,deedwana kuchaman district,27.0648,74.1882,17710.4,parent,Nagaur,2
+rajasthan,deeg district,27.2474,77.279,5081.2,parent,Bharatpur,2
+rajasthan,dholpur district,26.6809,77.7039,3031.1,own,Dhaulpur,1
+rajasthan,dungarpur district,23.7328,73.8561,3793.1,own,Dungarpur,1
+rajasthan,hanumangarh district,29.2609,74.5428,9992.5,own,Hanumangarh,1
+rajasthan,jaipur district,26.9794,75.7258,11307.6,own,Jaipur,1
+rajasthan,jaisalmer district,27.0772,70.9037,38543.7,own,Jaisalmer,1
+rajasthan,jalore district,25.0976,72.2132,10758.8,own,Jalor,1
+rajasthan,jhalawar district,24.3291,76.1975,6269.9,own,Jhalawar,1
+rajasthan,jhunjhunu district,28.0912,75.5515,5906.4,own,Jhunjhunun,1
+rajasthan,jodhpur district,26.7509,72.7893,22902.6,own,Jodhpur,2
+rajasthan,karauli district,26.527,76.9638,4874.9,own,Karauli,1
+rajasthan,khairthal tijara district,27.5921,76.6062,8316.0,parent,Alwar,3
+rajasthan,kota district,25.0965,76.1246,5286.5,own,Kota,1
+rajasthan,kotputli behror district,27.5921,76.6062,8316.0,parent,Alwar,3
+rajasthan,nagaur district,27.0648,74.1882,17710.4,own,Nagaur,2
+rajasthan,pali district,25.7081,73.5218,12379.2,own,Pali,1
+rajasthan,phalodi district,26.7509,72.7893,22902.6,parent,Jodhpur,2
+rajasthan,pratapgarh district,24.0338,74.6758,4309.0,own,Pratapgarh,1
+rajasthan,rajsamand district,25.2314,73.9022,4712.5,own,Rajsamand,1
+rajasthan,salumber district,24.4134,73.7064,12054.8,parent,Udaipur,2
+rajasthan,sawai madhopur district,26.2024,76.4681,5024.6,own,Sawai Madhopur,1
+rajasthan,sikar district,27.6362,75.2872,7691.8,own,Sikar,1
+rajasthan,sirohi district,24.7593,72.7763,5160.1,own,Sirohi,1
+rajasthan,sri ganganagar district,29.4055,73.5637,10660.0,own,Ganganagar,1
+rajasthan,tonk district,26.1454,75.6726,7259.8,own,Tonk,1
+rajasthan,udaipur district,24.4134,73.7064,12054.8,own,Udaipur,2
+sikkim,gangtok district,27.2929,88.6773,944.3,own,East District,2
+sikkim,gyalshing district,27.3517,88.1794,1235.7,own,West District,2
+sikkim,mangan district,27.7433,88.5308,4277.3,own,North District,1
+sikkim,namchi district,27.2793,88.3919,700.9,own,South District,1
+sikkim,pakyong district,27.2929,88.6773,944.3,parent,East District,2
+sikkim,soreng district,27.3517,88.1794,1235.7,parent,West District,2
+tamil nadu,ariyalur district,11.1624,79.2434,1975.4,own,Ariyalur,1
+tamil nadu,chengalpattu district,12.8368,79.8456,1748.5,own,Chengalputtu,1
+tamil nadu,chennai district,13.0634,80.2439,176.3,own,Chennai,1
+tamil nadu,coimbatore district,10.8776,76.9781,4712.8,own,Coimbatore,1
+tamil nadu,cuddalore district,11.5361,79.4526,3704.3,own,Cuddalore,1
+tamil nadu,dharmapuri district,12.109,78.1906,4656.3,own,Dharmapuri,1
+tamil nadu,dindigul district,10.3911,77.8206,6094.3,own,Dindigul,1
+tamil nadu,erode district,11.5171,77.414,5775.2,own,Erode,1
+tamil nadu,kallakurichi district,11.7926,79.0092,3246.3,own,Kallakurichi,1
+tamil nadu,kancheepuram district,12.5846,80.0058,2731.8,own,Kancheepuram,1
+tamil nadu,kanniyakumari district,8.3078,77.3636,1732.0,own,Kanniyakumari,1
+tamil nadu,karur district,10.8443,78.1341,2908.9,own,Karur,1
+tamil nadu,krishnagiri district,12.5131,78.2371,5027.2,own,Krishnagiri,1
+tamil nadu,madurai district,9.9211,78.0076,3714.5,own,Madurai,1
+tamil nadu,mayiladuthurai district,11.1534,79.7104,1174.3,own,Mayiladuthurai,1
+tamil nadu,nagapattinam district,10.5778,79.7636,1407.0,own,Nagapattinam,1
+tamil nadu,namakkal district,11.3177,78.1368,3422.8,own,Namakkal,1
+tamil nadu,perambalur district,11.2757,78.8915,1737.7,own,Perambalur,1
+tamil nadu,pudukkottai district,10.3605,78.8797,4694.5,own,Pudukkottai,1
+tamil nadu,ramanathapuram district,9.4328,78.691,4078.9,own,Ramanathapuram,1
+tamil nadu,ranipet district,12.9576,79.4483,1986.9,own,Ranipet,1
+tamil nadu,salem district,11.6759,78.2227,5250.7,own,Salem,1
+tamil nadu,sivaganga district,9.9142,78.602,4280.9,own,Sivaganga,1
+tamil nadu,tenkasi district,9.0845,77.4559,2880.8,own,Tenkasi,1
+tamil nadu,thanjavur district,10.6683,79.2443,3442.5,own,Thanjavur,1
+tamil nadu,the nilgiris district,11.4507,76.6459,2474.1,own,The Nilgiris,1
+tamil nadu,theni district,9.8916,77.44,2864.8,own,Theni,1
+tamil nadu,thoothukudi district,8.9026,77.9997,4769.4,own,Thoothukkudi,1
+tamil nadu,tiruchirappalli district,10.8901,78.5708,4525.0,own,Tiruchirappalli,1
+tamil nadu,tirunelveli district,8.5733,77.6001,3790.5,own,Tirunelveli,1
+tamil nadu,tirupathur district,12.5788,78.6559,1947.8,own,Tirupathur,1
+tamil nadu,tiruppur district,10.8385,77.408,5199.9,own,Tiruppur,1
+tamil nadu,tiruvallur district,13.2396,79.9446,3392.1,own,Thiruvallur,1
+tamil nadu,tiruvannamalai district,12.4337,79.1687,6190.3,own,Tiruvannamalai,1
+tamil nadu,tiruvarur district,10.6804,79.5369,2285.8,own,Thiruvarur,1
+tamil nadu,vellore district,12.8921,78.9268,2154.8,own,Vellore,1
+tamil nadu,viluppuram district,12.1218,79.519,3992.4,own,Viluppuram,1
+tamil nadu,virudhunagar district,9.4916,77.9096,4291.9,own,Virudhunagar,1
+telangana,adilabad district,19.5158,78.574,4083.1,own,Adilabad,1
+telangana,bhadradri kothagudem district,17.7621,80.8466,10986.3,own,Bhadradri,1
+telangana,hanumakonda district,18.0079,79.5212,1014.5,own,Warangal (U),1
+telangana,hyderabad district,17.4171,78.4772,281.7,own,Hydrabad,1
+telangana,jagtial district,18.8337,78.8849,2822.8,own,Jagtial,1
+telangana,jangaon district,17.7914,79.2943,2406.5,own,Jangaon,1
+telangana,jayashankar bhupalpally district,18.5066,79.9311,2882.0,own,Jayashankar,1
+telangana,jogulamba gadwal district,16.0666,77.7822,2527.5,own,Jogulamba,1
+telangana,kamareddy district,18.3243,78.0625,3602.3,own,Kamareddy,1
+telangana,karimnagar district,18.376,79.2449,2131.8,own,Karimnagar,1
+telangana,khammam district,17.2094,80.3654,4680.7,own,Khammam,1
+telangana,kumuram bheem asifabad district,19.3589,79.4209,4501.1,own,Komaram Bheem,1
+telangana,mahabubabad district,17.6681,79.9836,3595.9,own,Mahabubabad,1
+telangana,mahabubnagar district,16.7533,77.9957,2849.7,own,Mahabubnagar,1
+telangana,mancherial district,18.9989,79.5179,3766.6,own,Mancherial,1
+telangana,medak district,17.9554,78.2569,2817.2,own,Medak,1
+telangana,medchal malkajgiri district,17.5467,78.5613,1066.5,own,Medchal,1
+telangana,mulugu district,18.2536,80.2341,3027.8,own,Mulugu,1
+telangana,nagarkurnool district,16.3928,78.598,6195.3,own,Nagarkurnool,1
+telangana,nalgonda district,16.876,79.2009,7203.5,own,Nalgonda,1
+telangana,narayanpet district,16.6407,77.5792,2301.6,own,Narayanpet,1
+telangana,nirmal district,19.111,78.3186,3735.4,own,Nirmal,1
+telangana,nizamabad district,18.6959,78.2131,4323.5,own,Nizamabad,1
+telangana,peddapalli district,18.6248,79.4575,2330.6,own,Peddapalli,1
+telangana,rajanna sircilla district,18.42,78.7653,1817.8,own,Rajanna Sircilla,1
+telangana,rangareddy district,17.1316,78.4112,5090.6,own,Rangareddy,1
+telangana,sangareddy district,17.786,77.8743,4403.5,own,Sangareddy,1
+telangana,siddipet district,18.0114,78.8543,3732.1,own,Siddipet,1
+telangana,suryapet district,17.0843,79.7577,3484.9,own,Suryapet,1
+telangana,vikarabad district,17.2512,77.7419,3621.2,own,Vikarabad,1
+telangana,wanaparthy district,16.2921,78.0352,2272.1,own,Wanaparthy,1
+telangana,warangal district,17.9218,79.7582,2043.7,own,Warangal (R),1
+telangana,yadadri bhuvanagiri district,17.4538,79.0016,3440.6,own,Yadadri Bhongiri,1
+tripura,dhalai district,23.8449,91.9269,2166.7,own,Dhalai,1
+tripura,gomati district,23.5207,91.6339,1618.2,own,Gomati,1
+tripura,khowai district,23.9413,91.6637,1046.7,own,Khowai,1
+tripura,north tripura district,24.1039,92.2079,1356.4,own,North Tripura,1
+tripura,sepahijala district,23.5846,91.3323,1071.6,own,Sipahijula,1
+tripura,south tripura district,23.2012,91.5825,1471.4,own,South Tripura,1
+tripura,unakoti district,24.197,92.0362,657.4,own,Unokoti,1
+tripura,west tripura district,23.8903,91.4025,941.5,own,West Tripura,1
+uttar pradesh,agra district,27.0374,78.0809,4038.9,own,Agra,1
+uttar pradesh,aligarh district,27.9169,78.0638,3519.8,own,Aligarh,1
+uttar pradesh,ambedkar nagar district,26.4202,82.6709,2340.2,own,Ambedkar Nagar,1
+uttar pradesh,amethi district,26.3328,81.6873,2625.8,own,Amethi,1
+uttar pradesh,amroha district,28.8122,78.3298,2281.3,own,Jyotiba Phule Nagar,1
+uttar pradesh,auraiya district,26.6608,79.4832,2009.8,own,Auraiya,1
+uttar pradesh,ayodhya district,26.6537,81.9989,2675.1,own,Faizabad,1
+uttar pradesh,azamgarh district,26.0462,83.0797,4379.4,own,Azamgarh,1
+uttar pradesh,bagpat district,29.0555,77.3117,1348.2,own,Baghpat,1
+uttar pradesh,bahraich district,27.7006,81.4946,4889.8,own,Bahraich,1
+uttar pradesh,ballia district,25.8752,84.1052,3014.9,own,Ballia,1
+uttar pradesh,balrampur district,27.4907,82.3745,3241.2,own,Balrampur,1
+uttar pradesh,banda district,25.4635,80.5619,4562.1,own,Banda,1
+uttar pradesh,barabanki district,26.9377,81.3341,3863.0,own,Bara Banki,1
+uttar pradesh,bareilly district,28.4536,79.4238,3824.9,own,Bareilly,1
+uttar pradesh,basti district,26.8212,82.6172,2744.3,own,Basti,1
+uttar pradesh,bhadohi district,25.3483,82.4642,1010.1,own,Sant Ravidas Nagar (Bhadohi),1
+uttar pradesh,bijnor district,29.39,78.3985,4386.3,own,Bijnor,1
+uttar pradesh,budaun district,28.0801,79.0399,4242.0,own,Budaun,1
+uttar pradesh,bulandshahr district,28.3492,77.9969,3797.5,own,Bulandshahr,1
+uttar pradesh,chandauli district,25.1376,83.261,2537.7,own,Chandauli,1
+uttar pradesh,chitrakoot district,25.2034,81.0894,3115.4,own,Chitrakoot,1
+uttar pradesh,deoria district,26.4227,83.8366,2560.3,own,Deoria,1
+uttar pradesh,etah district,27.5097,78.7097,2466.3,own,Etah,1
+uttar pradesh,etawah district,26.7651,79.0931,2393.3,own,Etawah,1
+uttar pradesh,farrukhabad district,27.4304,79.462,2185.3,own,Farrukhabad,1
+uttar pradesh,fatehpur district,25.8736,80.8074,4182.9,own,Fatehpur,1
+uttar pradesh,firozabad district,27.1813,78.5405,2403.3,own,Firozabad,1
+uttar pradesh,gautambuddha nagar district,28.4014,77.535,1189.6,own,Gautam Buddha Nagar,1
+uttar pradesh,ghaziabad district,28.7643,77.4856,960.7,own,Ghaziabad,1
+uttar pradesh,ghazipur district,25.6226,83.5561,3388.4,own,Ghazipur,1
+uttar pradesh,gonda district,27.0841,82.0256,4041.4,own,Gonda,1
+uttar pradesh,gorakhpur district,26.6579,83.3614,3368.0,own,Gorakhpur,1
+uttar pradesh,hamirpur district,25.7462,79.8711,4139.4,own,Hamirpur,1
+uttar pradesh,hapur district,28.7116,77.8762,1066.9,own,Hapur,1
+uttar pradesh,hardoi district,27.329,80.1629,6014.5,own,Hardoi,1
+uttar pradesh,hathras district,27.5775,78.1621,1771.9,own,Mahamaya Nagar,1
+uttar pradesh,jalaun district,26.0939,79.3828,4516.6,own,Jalaun,1
+uttar pradesh,jaunpur district,25.7461,82.5759,4039.5,own,Jaunpur,1
+uttar pradesh,jhansi district,25.5043,78.952,5112.7,own,Jhansi,1
+uttar pradesh,kannauj district,27.0121,79.6888,2081.9,own,Kannauj,1
+uttar pradesh,kanpur dehat district,26.4376,79.8586,3196.8,own,Kanpur Dehat,1
+uttar pradesh,kanpur nagar district,26.3892,80.2124,2904.6,own,Kanpur Nagar,1
+uttar pradesh,kasganj district,27.7733,78.848,2019.3,own,Kanshiram Nagar,1
+uttar pradesh,kaushambi district,25.4975,81.4181,1805.9,own,Kaushambi,1
+uttar pradesh,kushinagar district,26.8618,83.9348,2889.4,own,Kushinagar,1
+uttar pradesh,lakhimpur kheri district,28.1221,80.6673,7709.0,own,Kheri,1
+uttar pradesh,lalitpur district,24.6545,78.5624,5063.6,own,Lalitpur,1
+uttar pradesh,lucknow district,26.8416,80.907,2543.6,own,Lucknow,1
+uttar pradesh,maharajganj district,27.2035,83.5328,2915.3,own,Mahrajganj,1
+uttar pradesh,mahoba district,25.3549,79.7193,3064.9,own,Mahoba,1
+uttar pradesh,mainpuri district,27.1859,79.0622,2638.1,own,Mainpuri,1
+uttar pradesh,mathura district,27.5971,77.628,3362.0,own,Mathura,1
+uttar pradesh,mau district,26.0405,83.5749,1574.2,own,Mau,1
+uttar pradesh,meerut district,29.0356,77.7949,2621.1,own,Meerut,1
+uttar pradesh,mirzapur district,24.9871,82.6094,4451.8,own,Mirzapur,1
+uttar pradesh,moradabad district,28.9142,78.7854,2333.9,own,Moradabad,1
+uttar pradesh,muzaffarnagar district,29.4147,77.7433,2742.1,own,Muzaffarnagar,1
+uttar pradesh,pilibhit district,28.5348,79.9752,3778.6,own,Pilibhit,1
+uttar pradesh,pratapgarh district,25.8728,81.8316,3718.1,own,Pratapgarh,1
+uttar pradesh,prayagraj district,25.3031,81.9614,5474.8,own,Allahabad,1
+uttar pradesh,raebareli district,26.2031,81.191,3957.4,own,Rae Bareli,1
+uttar pradesh,rampur district,28.7944,79.1232,2496.4,own,Rampur,1
+uttar pradesh,saharanpur district,29.9486,77.5487,3742.5,own,Saharanpur,1
+uttar pradesh,sambhal district,28.4377,78.5539,2463.8,own,Sambhal,1
+uttar pradesh,sant kabir nagar district,26.7883,83.0228,1746.9,own,Sant Kabir Nagar,1
+uttar pradesh,shahjahanpur district,27.9598,79.8291,4484.5,own,Shahjahanpur,1
+uttar pradesh,shamli district,29.4898,77.2864,1337.9,own,Samli,1
+uttar pradesh,shravasti district,27.7213,81.8999,1950.5,own,Shrawasti,1
+uttar pradesh,siddharthnagar district,27.2734,82.8634,2921.2,own,Siddharthnagar,1
+uttar pradesh,sitapur district,27.5178,80.8575,5788.4,own,Sitapur,1
+uttar pradesh,sonbhadra district,24.4083,83.053,6893.7,own,Sonbhadra,1
+uttar pradesh,sultanpur district,26.2425,82.2267,2464.5,own,Sultanpur,1
+uttar pradesh,unnao district,26.6094,80.5596,4603.7,own,Unnao,1
+uttar pradesh,varanasi district,25.3887,82.9177,1548.4,own,Varanasi,1
+uttarakhand,almora district,29.6864,79.5041,3118.8,own,Almora,1
+uttarakhand,bageshwar district,29.9891,79.8596,2275.7,own,Bageshwar,1
+uttarakhand,chamoli district,30.4901,79.5761,7880.2,own,Chamoli,1
+uttarakhand,champawat district,29.279,80.0718,1740.8,own,Champawat,1
+uttarakhand,dehradun district,30.4675,77.9699,3094.9,own,Dehradun,1
+uttarakhand,haridwar district,29.8754,78.0,2305.5,own,Hardwar,1
+uttarakhand,nainital district,29.3112,79.4674,4038.1,own,Nainital,1
+uttarakhand,pauri garhwal district,29.8771,78.7657,5295.7,own,Garhwal,1
+uttarakhand,pithoragarh district,30.1108,80.3451,7167.6,own,Pithoragarh,1
+uttarakhand,rudraprayag district,30.5092,79.0529,1938.3,own,Rudraprayag,1
+uttarakhand,tehri garhwal district,30.4341,78.5371,3922.4,own,Tehri Garhwal,1
+uttarakhand,udham singh nagar district,29.0367,79.4856,2548.6,own,Udham Singh Nagar,1
+uttarakhand,uttarkashi district,30.9687,78.6076,7961.4,own,Uttarkashi,1
+west bengal,alipurduar district,26.6328,89.4673,2806.2,own,Alipurduar,1
+west bengal,bankura district,23.1415,87.1345,6963.9,own,Bankura,1
+west bengal,birbhum district,23.9537,87.6656,4559.4,own,Birbhum,1
+west bengal,cooch behar district,26.294,89.3511,3288.5,own,Koch Bihar,1
+west bengal,dakshin dinajpur district,25.3664,88.5741,2181.3,own,Dakshin Dinajpur,1
+west bengal,darjeeling district,26.8517,88.2628,2082.5,own,Darjiling,1
+west bengal,hooghly district,22.8854,88.0795,3153.8,own,Hugli,1
+west bengal,howrah district,22.5242,88.0652,1451.8,own,Haora,1
+west bengal,jalpaiguri district,26.6866,88.7698,3407.5,own,Jalpaiguri,1
+west bengal,jhargram district,22.3638,86.957,3097.5,own,Jhargram,1
+west bengal,kalimpong district,27.0343,88.635,1109.9,own,Kalimpong,1
+west bengal,kolkata district,22.5558,88.3552,91.7,own,Kolkata,1
+west bengal,malda district,25.1395,88.0901,3569.4,own,Maldah,1
+west bengal,murshidabad district,24.1732,88.232,5543.0,own,Murshidabad,1
+west bengal,nadia district,23.4753,88.5164,3828.4,own,Nadia,1
+west bengal,north twenty four parganas district,22.7301,88.7258,3946.4,own,North Twenty Four Parganas,1
+west bengal,paschim bardhaman district,23.6588,87.1651,1637.9,own,Paschim Barddhaman,1
+west bengal,paschim medinipur district,22.4409,87.4181,6283.7,own,Paschim Medinipur,1
+west bengal,purba bardhaman district,23.3578,87.9507,5396.4,own,Barddhaman,1
+west bengal,purba medinipur district,22.0326,87.7887,4206.9,own,Purba Medinipur,1
+west bengal,purulia district,23.2777,86.4178,6256.0,own,Puruliya,1
+west bengal,south twenty four parganas district,22.0065,88.526,9621.3,own,South Twenty Four Parganas,1
+west bengal,uttar dinajpur district,25.8705,87.9696,3128.3,own,Uttar Dinajpur,1

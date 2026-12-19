@@ -1,0 +1,5 @@
+outcome,description,n,within_state_r2_joint,within_state_r2_all,held_out_state_r2_joint,held_out_state_r2_all,held_out_state_r2_urban_only,held_out_state_r2_mobile_only
+log_count_per_resident_2025,transactions in 2025 per 2011 resident,609,0.433729,0.48617,0.381565,0.402953,0.321069,0.266497
+log_users_per_resident_2025,registered users at 2025 Q4 per 2011 resident,609,0.579925,0.621874,0.542028,0.564694,0.443836,0.342393
+log_value_per_resident_2025,transaction value in 2025 per 2011 resident,609,0.400543,0.443931,0.343307,0.346497,0.278648,0.268754
+count_growth_2019_2025,"growth in transactions, 2019 to 2025",609,0.225949,0.288839,0.183308,0.179101,0.0938935,0.0831211

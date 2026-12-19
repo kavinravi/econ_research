@@ -140,6 +140,62 @@ def pulse_panel(level="district"):
     return d.sort_values(["unit", "t"], ignore_index=True)
 
 
+def census_clusters():
+    """Census 2011 district code -> cluster and Pulse district -> cluster, as two Series.
+
+    A cluster is the smallest group of 2011 districts that no present-day district straddles,
+    so Pulse and census counts can both be summed to it. Delhi is one cluster.
+    """
+    c = pd.read_csv(DATA / "boundaries" / "india_district_crosswalk.csv", dtype={"other_parent_codes": "string"})
+    c = c.dropna(subset=["census2011_cluster"])
+    pulse = pd.Series(c.census2011_cluster.astype(int).to_numpy(), index=c.state + "|" + c.district)
+    main = c[["census2011_code", "census2011_cluster"]].rename(columns={"census2011_code": "code"})
+    other = c.assign(code=c.other_parent_codes.str.split(r"[,;|]\s*"))[["code", "census2011_cluster"]].explode("code")
+    codes = pd.concat([main, other]).dropna().astype(float).astype(int).drop_duplicates().set_index("code").census2011_cluster
+    assert codes.index.is_unique and pulse.index.is_unique
+    return codes, pulse
+
+
+def cluster_panel():
+    """Pulse summed to Census 2011 clusters by quarter, with the same log outcomes as `pulse_panel`."""
+    _, pulse = census_clusters()
+    d = pd.read_csv(DATA / "phonepe_pulse" / "district_quarter.csv.gz")
+    d["cluster"] = (d.state + "|" + d.district).map(pulse)
+    sums = ["transaction_count", "transaction_value_inr", "registered_users"]
+    d = d.dropna(subset=["cluster"]).groupby(["state", "cluster", "year", "quarter"], as_index=False)[sums].sum(min_count=1)
+    assert d.groupby("cluster").state.nunique().max() == 1
+    d["cluster"] = d.cluster.astype(int)
+    d["unit"], d["t"] = d.cluster, d.year * 4 + d.quarter - 1
+    d["log_count"] = np.log(d.transaction_count.where(d.transaction_count > 0))
+    d["log_value"] = np.log(d.transaction_value_inr.where(d.transaction_value_inr > 0))
+    d["log_users"] = np.log(d.registered_users.where(d.registered_users > 0))
+    d["log_count_per_user"] = d.log_count - d.log_users
+    return d.sort_values(["unit", "t"], ignore_index=True)
+
+
+def within_fit(df, y, xs, absorb=("state",)):
+    """Joint fit of `y` on `xs` after absorbing fixed effects: coefficients and within R-squared."""
+    d = df.dropna(subset=[y, *xs, *absorb])
+    Z = _absorb(d[[y, *xs]].to_numpy(float), [pd.factorize(d[a])[0] for a in absorb])
+    beta = np.linalg.lstsq(Z[:, 1:], Z[:, 0], rcond=None)[0]
+    resid = Z[:, 0] - Z[:, 1:] @ beta
+    return pd.Series(beta, index=xs), 1 - float(resid @ resid) / float(Z[:, 0] @ Z[:, 0]), len(d)
+
+
+def held_out_state_r2(df, y, xs, group="state"):
+    """Within-state R-squared when each state's districts are predicted from the other states' coefficients."""
+    d = df.dropna(subset=[y, *xs, group])
+    d = d[d.groupby(group)[y].transform("size") > 1]
+    Z = _absorb(d[[y, *xs]].to_numpy(float), [pd.factorize(d[group])[0]])
+    states = d[group].to_numpy()
+    error = 0.0
+    for s in np.unique(states):
+        test = states == s
+        beta = np.linalg.lstsq(Z[~test, 1:], Z[~test, 0], rcond=None)[0]
+        error += float(((Z[test, 0] - Z[test, 1:] @ beta) ** 2).sum())
+    return 1 - error / float(Z[:, 0] @ Z[:, 0])
+
+
 def earlier(df, cols, k):
     """Values of `cols` k quarters earlier for the same unit (k < 0 looks ahead)."""
     cols = [cols] if isinstance(cols, str) else list(cols)

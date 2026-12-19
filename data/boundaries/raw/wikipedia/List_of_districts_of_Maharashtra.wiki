@@ -1,0 +1,442 @@
+{{Short description|none}}
+{{Use dmy dates|date=November 2023}}
+{{EngvarB|date=November 2023}}
+The [[States and union territories of India|state]] of [[Maharashtra]] was formed on 1 May 1960 with 26 initial [[District (India)|districts]]. Since then, 10 additional districts have been created, giving a current count of 36 districts. These districts are grouped into six administrative divisions, as shown below.
+
+[[File:Maharashtra Divisions Eng.svg|425px|thumb|Maharashtra with all of its districts|alt=]]
+
+== All divisions in Maharashtra ==
+<!---♦♦♦ Please do NOT change placenames in this article. We use the [[WP:COMMONNAME]] in English, NOT the [[WP:Official names]]. Changing the name can break wikilinks, and is confusing to our readers. ♦♦♦--->
+Maharashtra is divided into 36 districts, which are grouped into six divisions.<ref name="MH_DIST">{{cite web |title=Districts |website=Maharashtra government website |url=https://www.maharashtra.gov.in/Site/1529/Districts |access-date=27 October 2025}}</ref>
+
+===Regions===
+Geographically, historically, politically, and according to cultural sentiments, Maharashtra has five main regions:
+
+* [[Konkan]] ([[Konkan division]])
+* [[Western Maharashtra (Desh)]], also known as [[Western Maharashtra (Desh)|Desh]] ([[Pune division]])
+* [[North Maharashtra]] ([[Nashik division]]) - contains [[Khandesh]]{{efn|[[Nashik]] and [[Ahmednagar]] districts do not culturally belong to Khandesh region. Culturally, Nashik and Ahmednagar districts share a pattern called Gangathadi. [[North Maharashtra]] is the geographical region representing all four districts except [[Ahmednagar District|Ahmednagar]].}}
+* [[Marathwada]] ([[Aurangabad division]])
+* [[Vidarbha]] ([[Nagpur division|Nagpur]] and [[Amravati division|Amravati]] divisions) - formerly [[Central Provinces and Berar]]{{efn|Amravati division used to be a separate region of [[Central Provinces and Berar]] as [[Berar Province|Berar division]], known as "Varhad" in Marathi, before becoming part of Vidarbha division of Maharashtra.}}
+
+===Divisions===
+{| class="wikitable sortable" style="margin: 1em auto 1em auto; text-align:left;"
+|-
+! Name of division<br/>(headquarters) || Region || Districts || Largest city
+!Population (2011)
+!Area
+|-
+|[[Pune division]]<br/>(HQ: [[Pune]]) || [[Western Maharashtra (Desh)|Desh]]||
+{{columns-list|*[[Sangli district|Sangli]]
+*[[Satara district|Satara]]
+*[[Solapur district|Solapur]]
+*[[Kolhapur district|Kolhapur]]
+*[[Pune district|Pune]]}}
+||[[Pune]]
+|23,449,049
+|58,268
+|-
+| [[Amravati division]]<br/>(HQ: [[Amravati]]) || [[Vidarbha]] ([[Berar Province|Varhad]]) ||
+{{columns-list|*[[Akola district|Akola]]
+*[[Amravati district|Amravati]]
+*[[Buldhana district|Buldhana]]
+*[[Yavatmal district|Yavatmal]]
+*[[Washim district|Washim]]}}
+||[[Amravati]]
+|11,258,117
+|46,090
+|-
+| [[Aurangabad division]]<br/>(HQ: [[Aurangabad]])
+| [[Marathwada]] ||
+{{columns-list|*[[Aurangabad district, Maharashtra|Aurangabad]]
+*[[Beed district|Beed]]
+*[[Jalna district|Jalna]]
+*[[Osmanabad district|Osmanabad]]
+*[[Nanded district|Nanded]]
+*[[Latur district|Latur]]
+*[[Parbhani district|Parbhani]]
+*[[Hingoli district|Hingoli]]}}
+|| [[Aurangabad ]]
+|18,731,872
+|64,590.58
+|-
+| [[Nagpur division]]<br/>(HQ: [[Nagpur]]) || [[Vidarbha]] ||
+{{columns-list|*[[Bhandara district|Bhandara]]
+*[[Chandrapur district|Chandrapur]]
+*[[Gadchiroli district|Gadchiroli]]
+*[[Gondia district|Gondia]]
+*[[Nagpur district|Nagpur]]
+*[[Wardha district|Wardha]]}}
+|| [[Nagpur]]
+|11,754,434
+|51,336
+|-
+| [[Nashik division]]<br/>(HQ: [[Nashik]]) || [[North Maharashtra]] ([[Khandesh]]) ||
+{{columns-list|*[[Ahmednagar district|Ahmednagar]]
+*[[Dhule district|Dhule]]
+*[[Jalgaon district|Jalgaon]]
+*[[Nandurbar district|Nandurbar]]
+*[[Nashik district|Nashik]]
+}}
+|| [[Nashik]]
+|18,579,420
+|57,268
+|-
+| [[Konkan division]]<br/>(HQ: [[Mumbai]]) || [[Konkan division|Konkan]] ||
+{{columns-list|*[[Mumbai City district]]
+*[[Mumbai Suburban district]]
+*[[Thane district|Thane]]
+*[[Palghar district|Palghar]]
+*[[Raigad district|Raigad]]
+*[[Ratnagiri district|Ratnagiri]]
+*[[Sindhudurg district|Sindhudurg]]}}
+|| [[Mumbai]]
+|28,601,441
+|30,728
+|}
+{{notelist}}
+
+==Districts==
+<!---♦♦♦ Please do NOT change placenames in this article. We use the [[WP:COMMONNAME]] in English, NOT the [[WP:Official names]]. Changing the name can break wikilinks, and is confusing to our readers. ♦♦♦--->
+The table below lists important geographic and demographic parameters for all 36 districts. Population data are extracted from the 2011 Census of India.
+
+{| class="wikitable sortable" style="text-align:right" border=1 width=100%
+|-
+!No ||  Name || Code || Formed || Headquarters || Administrative<br />division || Area (km<sup>2</sup>) 
+!Population (2011 Census)|| % of state<br />Population || [[Population Density|Density]]<br />(per km<sup>2</sup>) || [[Urban area|Urban]] (%) || [[Literacy]] (%)  || [[human sex ratio|Sex ratio]] || Tehsils || class="unsortable" | Source
+|-
+| 1 || [[Ahmednagar district|Ahmednagar]] || AH || 1 May 1960 || [[Ahmednagar]] || [[Nashik division|Nashik]] || 17,048 
+| 4,543,159
+| 4.04% || 234.77 || 19.67 || 79.05 || 941 || 14 || [http://ahmednagar.nic.in/ district website]
+|-
+| 2||[[Akola district|Akola]] || AK || 1 May 1960 || [[Akola]] || [[Amravati division|Amravati]] || 5,428 
+| 1,813,906
+| 1.61% || 300.78 || 53.23 || 88.05 || 938 || 7 || [http://akola.nic.in/ district website]
+|-
+| 3||[[Amravati district|Amravati]] || AM || 1 May 1960 || [[Amravati]] || [[Amravati division|Amravati]] || 12,235 
+| 2,888,445
+| 2.57% || 206.40 || 34.50 || 87.38 || 838 || 14 || [http://amravati.nic.in/ district website]
+|-
+| 4||[[Aurangabad district, Maharashtra|Aurangabad ]] ||AU|| 1 May 1960 || [[Aurangabad ]] || [[Aurangabad division|Aurangabad ]] || 10,100
+| 3,701,282
+| 3.29% || 286.83 || 37.53 || 79.08 || 924 || 9 || [https://aurangabad.gov.in/ district website]
+|-
+| 5||[[Beed district|Beed]] || BI || 1 May 1960 || [[Beed]] || [[Aurangabad  division|Aurangabad ]] || 10,693 
+| 2,585,049
+| 1.07% || 207.04 || 17.91 || 76.99 || 936 || 11 || [http://beed.nic.in/ district website]
+|-
+| 6||[[Bhandara district|Bhandara]] || BH  || 1 May 1960 || [[Bhandara district|Bhandara]] || [[Nagpur division|Nagpur]] || 3,717 
+| 1,200,334
+| 1.07% || 305.58 || 15.44 || 83.76 || 982 || 7 || [http://bhandara.nic.in/ district website]
+|-
+| 7||[[Buldhana district|Buldhana]] || BU  || 1 May 1960 || [[Buldhana]] || [[Amravati division|Amravati]] || 9,661 
+|2,586,258
+| 2.30% || 230.63 || 21.2 || 83.40 || 946 || 13 || [http://buldhana.nic.in/ district website]
+|-
+| 8||[[Chandrapur district|Chandrapur]] || CH || 1 May 1960 || [[Chandrapur]] || [[Nagpur division|Nagpur]] || 11,443 
+| 2,204,307
+| 1.96% || 193.65 || 32.11 || 80.01 || 948 || 15 || [http://chanda.nic.in/ district website]
+|-
+| 9||[[Dhule district|Dhule]] || DH || 1 May 1960 || [[Dhule]] || [[Nashik division|Nashik]] || 7,195 
+| 2,050,862
+| 1.83% || 211.83 || 26.11 || 72.80 || 944 || 4 || [http://dhule.nic.in/ district website]
+|-
+| 10||[[Gadchiroli district|Gadchiroli]] || GA || 26 August 1982 || [[Gadchiroli]] || [[Nagpur division|Nagpur]] || 14,412 
+| 1,072,942
+| 0.95% || 67.33 || 6.93 || 74.36 || 976 || 12 || [http://gadchiroli.nic.in/ district website]
+|-
+| 11||[[Gondia district|Gondia]] || GO || 1 May 1999 || [[Gondia]] || [[Nagpur division|Nagpur]] || 5,234 
+| 1,322,507
+| 1.18% || 247.81 || 11.95 || 84.95 || 1005 || 8 || [http://gondia.nic.in/ district website]
+|-
+| 12||[[Hingoli district|Hingoli]] || HI || 1 May 1999 || [[Hingoli]] || [[Aurangabad  division|Aurangabad ]] || 4,526 
+| 1,177,345
+| 1.05% || 218.11 || 15.2 || 78.17 || 953 || 5 || [http://hingoli.nic.in/ district website]
+|-
+| 13||[[Jalgaon district|Jalgaon]] || JG || 1 May 1960 || [[Jalgaon]] || [[Nashik division|Nashik]] || 11,765 
+| 4,229,917
+| 3.76% || 312.79 || 71.4 || 78.20 || 932 || 15 || [http://jalgaon.nic.in/ district website]
+|-
+| 14||[[Jalna district|Jalna]] || JN || 1 May 1981 || [[Jalna, Maharashtra|Jalna]] || [[Aurangabad division|Aurangabad ]] || 7,687 
+| 1,959,046
+| 1.74% || 211.82 || 19.09 || 71.52 || 952 || 8 || [http://jalna.nic.in/ district website]
+|-
+| 15||[[Kolhapur district|Kolhapur]] || KO || 1 May 1960 || [[Kolhapur]] || [[Pune division|Pune]] || 7,685 
+| 3,876,001
+| 3.45% || 457.44 || 29.65 || 81.51 || 949 || 12 || [http://kolhapur.nic.in/ district website]
+|-
+| 16||[[Latur district|Latur]] || LA ||16 August 1982|| [[Latur]] || [[Aurangabad  division|Aurangabad ]]
+ || 7,157 
+| 2,454,196
+| 2.18% || 282.19 || 23.57 || 77.26 || 935 || 10 || [http://latur.nic.in/ district website]
+|-
+| 17||[[Mumbai City district|Mumbai City]]|| MC || 1 May 1960 || [[Mumbai]]|| [[Konkan division|Konkan]] || 157
+| 3,085,411
+| 2.75% || 49,140.9 || 100 || 89.21 || 777 || 0 || [http://mumbaicity.gov.in district website]
+|-
+| 18||[[Mumbai Suburban district|Mumbai Suburban]] || MU || 1 October 1990 || [[Bandra]] || [[Konkan division|Konkan]] || 446
+| 9,356,962
+| 8.33% || 23,271 || 100 || 89.91 || 822 || 3 || [http://mumbaisuburban.gov.in/ district website]
+|-
+| 19|| [[Nagpur district|Nagpur]] || NG || 1 May 1960 || [[Nagpur]] || [[Nagpur division|Nagpur]] || 9,892 
+| 4,653,570
+| 4.14% || 409.36 || 64.33 || 88.39 || 933 || 14 || [http://nagpur.nic.in/ district website]
+|-
+| 20|| [[Nanded district|Nanded]] || ND || 1 May 1960 || [[Nanded]] || [[Aurangabad  division|Aurangabad ]] || 10,528 
+| 3,361,292
+| 2.99% || 275.98 || 28.29 || 75.45 || 942 || 16 || [http://nanded.nic.in/ district website]
+|-
+| 21|| [[Nandurbar district|Nandurbar]] || NB || 1 July 1998 || [[Nandurbar]] || [[Nashik division|Nashik]] || 5,955 
+| 1,648,295
+| 1.47% || 260 || 15.5 || 64.38 || 975 || 6 || [http://nandurbar.nic.in/ district website]
+|-
+| 22|| [[Nashik district|Nashik]] || NS || 1 May 1960 || [[Nashik]] || [[Nashik division|Nashik]] || 15,582 
+| 6,107,187
+| 5.43% || 321.56 || 38.8 || 82.31 || 927 || 15 || [http://nashik.nic.in/ district website]
+|-
+| 23|| [[Osmanabad district|Osmanabad]] || OS || 1 May 1960 || [[Osmanabad]] || [[Aurangabad division|Aurangabad]] || 7,569 
+| 1,657,576
+| 1.48% || 197.89 || 17.0 || 78.44 || 924 || 8 || [https://osmanabad.nic.in/ district website]
+|-
+| 24|| [[Palghar district|Palghar]] || PL || 1 August 2014 || [[Palghar]] || [[Konkan division|Konkan]] || 5,344
+| 2,990,116|| 2.66% || 562 || 50 || N.A. || 900 || 8 ||[https://palghar.gov.in/ district website]
+|-
+| 25|| [[Parbhani district|Parbhani]] || PA || 1 May 1960 || [[Parbhani]] || [[Aurangabad  division|Aurangabad ]] || 6,251 
+| 1,836,086
+| 1.63% || 244.4 || 31.8 || 73.34 || 958 || 9 || [http://parbhani.nic.in/ district website]
+|-
+| 26 ||[[Pune district|Pune]] || PU || 1 May 1960 || [[Pune]] || [[Pune division|Pune]] || 15,643 
+| 9,429,408
+| 8.39% || 461.85 || 58.1 || 86.15 || 919 || 14 || [http://pune.nic.in/ district website]  
+|-
+| 27|| [[Raigad district|Raigad]] || RG || 1 May 1960 || [[Alibag]] || [[Konkan division|Konkan]] || 7,152
+| 2,634,200
+| 2.34% || 308.89 || 24.2 || 83.14 || 976 || 15 || [http://raigad.nic.in/ district website]
+|-
+| 28|| [[Ratnagiri district|Ratnagiri]] || RT || 1 May 1960 || [[Ratnagiri]] || [[Konkan division|Konkan]] || 8,208
+| 1,615,069
+| 1.44% || 206.72 || 11.3 || 82.18 || 1,136 || 9 || [http://ratnagiri.nic.in/ district website]
+|-
+| 29|| [[Sangli district|Sangli]] || SN || 1 May 1960 || [[Sangli]] || [[Pune division|Pune]] || 8,578 
+| 2,822,143
+| 2.51% || 301.18 || 24.5 || 81.48 || 957 || 10 || [http://sangli.nic.in/ district website]
+|-
+| 30|| [[Satara district|Satara]] || ST || 1 May 1960 || [[Satara (city)|Satara]] || [[Pune division|Pune]] || 10,480 
+| 3,003,741
+| 2.67% || 266.77 || 14.2 || 82.87 || 995 || 11 || [https://web.archive.org/web/20140516190446/http://satara.nic.in/ district website]
+|-
+| 31|| [[Sindhudurg district|Sindhudurg]] || SI || 1 May 1981 || [[Oros, Sindhudurg|Oros]] || [[Konkan division|Konkan]] || 5,207
+| 849,651
+| 0.76% || 166.86 || 9.5 || 85.56 || 1,079 || 8 || [http://sindhudurg.nic.in/ district website]
+|-
+| 32|| [[Solapur district|Solapur]] || SO || 1 May 1960 || [[Solapur district|Solapur]] || [[Pune division|Pune]] || 14,895 
+| 4,317,756
+| 3.84% || 259.32 || 31.8 || 77.02 || 935 || 11 || [http://solapur.nic.in/ district website]
+|-
+| 33|| [[Thane district|Thane]] || TH || 1 May 1960 || [[Thane]] || [[Konkan division|Konkan]] || 4,214
+| 8,070,032
+| 7.18% || 850.71 || 72.58 || 84.53 || 858 || 7 || [http://thane.nic.in/ district website]
+|-
+| 34|| [[Wardha district|Wardha]] || WR || 1 May 1960 || [[Wardha]] || [[Nagpur division|Nagpur]] || 6,310 
+| 1,300,774
+| 1.16% || 195.03 || 25.17 || 86.99 || 936 || 8 || [http://wardha.nic.in/ district website]
+|-
+| 35|| [[Washim district|Washim]] || WS || 1 July 1998 || [[Washim]] || [[Amravati division|Amravati]] || 5,150 
+| 1,197,160
+| 1.07% || 275.98 || 17.49 || 83.25 || 939 || 6 || [http://washim.nic.in/ district website]
+|-
+| 36|| [| [[Yavatmal district|Yavatmal]] || YTL || 1 May 1960 || [[Yavatmal]] || [[Amravati division|Amravati]] || 13,582 
+| 2,772,348
+| 2.47% || 152.93 || 18.6 || 82.82 || 951 || 16 || [http://yavatmal.nic.in/ district website]
+|-
+! - ||  '''Maharashtra'''  || - || - || - || - || '''{{formatnum:307129}}''' 
+! '''112,374,333'''|| 100% || '''314.42''' || '''42.43''' || '''77.27''' || '''922''' || - || -
+|}
+
+== Proposals for new districts ==
+{{anchor|Proposed|Demand}}<!---♦♦♦ Please do NOT change placenames in this article. We use the [[WP:COMMONNAME]] in English, NOT the [[WP:Official names]]. Changing the name can break wikilinks, and is confusing to our readers. ♦♦♦--->Demands for the administrative bifurcation and reorganization of existing districts in Maharashtra are driven by the challenges of governing extensive geographical territories and managing high-density urban populations. In 2015, public representatives and former ministers formally petitioned for the creation of several districts to support rural and tribal blocks, including [[Katol]], [[Chimur]], [[Pusad]], [[Khamgaon]], [[Achalpur]], and [[Aheri, Gadchiroli|Aheri]].<ref>{{Cite news |agency=Press Trust of India |date=1 September 2015 |title=Former minister demands creation of 22 new districts in Maharashtra |work=Business Standard India |url=https://www.business-standard.com/article/pti-stories/raut-demands-creation-of-22-new-districts-in-maharashtra-115090100206_1.html |access-date=18 March 2023}}</ref> 
+
+Subsequently, in 2018, the state government under then Chief Minister [[Devendra Fadnavis]] constituted a high-level committee led by the Chief Secretary to systematically evaluate these needs. The committee submitted a structural proposal to create 22 new districts across the state to streamline public utility delivery and optimize regional governance.<ref name="Marathi">{{Cite web |last=Marathi |first=TV9 |date=28 January 2020 |title=राज्यात नव्या 22 जिल्ह्यांचा प्रस्ताव, लातूरमधून उदगीर, नाशिकमधून मालेगाव, कळवण, तर नगरमध्ये 3 जिल्ह्यांचं नियोजन |url=https://www.tv9marathi.com/latest-news/proposal-of-22-new-districts-in-maharashtra-173327.html |access-date=18 March 2023 |website=TV9 Marathi |language=mr}}</ref><ref name="MahaTimes">{{Cite web |title=कल्याण, मीरा-भाईंदर, महाडसह २२ नव्या जिल्ह्यांची निर्मिती होणार? |url=https://maharashtratimes.com/maharashtra/mumbai-news/proposal-of-creation-22-new-districts-in-maharashtra/articleshow/73702559.cms |access-date=18 March 2023 |website=Maharashtra Times |language=mr}}</ref><ref>{{Cite web |last=टीम |first=एबीपी माझा वेब |date=29 January 2020 |title=लातूरनंतर महाराष्ट्रातील 'या' जिल्ह्यांमधून विभाजनाची मागणी |url=https://marathi.abplive.com/news/maharashtra/new-districts-demand-in-maharashtra-state-736711 |access-date=18 March 2023 |website=marathi.abplive.com |language=mr}}</ref>
+
+{| class="wikitable" style="width:100%; border-collapse:collapse;"
+|+ List of Proposed Districts in Maharashtra Grouped by Current District
+|-
+! style="background-color:#E6F2FF; width:25%;" | Proposed District
+! style="background-color:#E6F2FF; width:35%;" | Expected Area of Jurisdiction
+! style="background-color:#E6F2FF; width:40%;" | Rationale / Status
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Ahmednagar district|Ahmednagar]]
+|-
+| '''[[Sangamner]]'''
+| Northwestern blocks of Ahmednagar district.
+| Included in the 2018 restructuring committee report to optimize administrative focus in the northwestern upper valley area.<ref name="Marathi"/>
+|-
+| '''[[Shirdi]]'''
+| Northern transit and pilgrim tracts of the district.
+| Proposed to establish dedicated administrative machinery for handling heavy religious tourism and commercial infrastructure.<ref name="Marathi"/>
+|-
+| '''[[Shrirampur]]'''
+| Central-northern agricultural and manufacturing blocks.
+| Part of a long-standing proposal to split the expansive territory of Ahmednagar district into more manageable units.<ref name="Marathi"/>
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Amravati district|Amravati]]
+|-
+| '''[[Achalpur]]'''
+| Northern sub-divisions bordering Madhya Pradesh.
+| Demanded by regional leaders in 2015 to bring public service access closer to populations in the northern sub-mountainous blocks.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Beed district|Beed]]
+|-
+| '''[[Ambajogai]]'''
+| Southeastern blocks of Beed district.
+| Recommended by the 2018 government committee to decentralize administrative delivery away from Beed city.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Bhandara district|Bhandara]]
+|-
+| '''[[Sakoli]]'''
+| Eastern and southern blocks of Bhandara.
+| Proposed to optimize local governance and focus on the distinct forestry and agrarian challenges of the eastern sectors.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Buldhana district|Buldhana]]
+|-
+| '''[[Khamgaon]]'''
+| Eastern commercial and industrial blocks of Buldhana.
+| Initially requested in 2015 to decouple the high-density market centers of the east from Buldhana town's administration.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Chandrapur district|Chandrapur]]
+|-
+| '''[[Chimur]]'''
+| Northern mineral-rich and forest blocks of Chandrapur.
+| First formally proposed in 2015 to bridge the geographical and developmental gap for northern communities.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Gadchiroli district|Gadchiroli]]
+|-
+| '''[[Aheri, Gadchiroli|Aheri]]'''
+| Expansive southern tribal and forest belt of Gadchiroli.
+| Highly localized demand aimed at establishing basic state utility presence in the extreme remote and left-wing extremism-affected southern blocks.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Jalgaon district|Jalgaon]]
+|-
+| '''[[Bhusawal]]'''
+| Central-eastern urban and major railway junction zone.
+| Proposed to create a compact urban district centered around Bhusawal to manage high demographic density.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Latur district|Latur]]
+|-
+| '''[[Udgir]]'''
+| Eastern blocks bordering Karnataka and Telangana.
+| Evaluated by the 2018 panel to streamline border-area administration and reduce transit times for peripheral residents.<ref name="Marathi"/>
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Nagpur district|Nagpur]]
+|-
+| '''[[Katol]]'''
+| Western citrus-growing agricultural belt of Nagpur.
+| Demanded in 2015 to better serve the logistical and economic requirements of the agrarian rural blocks.
+|-
+| '''[[Parseoni]]'''
+| Northern industrial and mining blocks.
+| Included in the 2018 executive framework to accommodate rapid regional expansion north of Nagpur city.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Nanded district|Nanded]]
+|-
+| '''[[Kinwat]]'''
+| Remote northern forest blocks bordering Telangana.
+| Proposed to improve infrastructure coordination and administrative oversight in isolated tribal tracts.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Nashik district|Nashik]]
+|-
+| '''[[Kalwan]]'''
+| Northern tribal and agricultural blocks of Nashik.
+| Included in the 2018 committee recommendations to streamline development planning for northern hill communities.<ref name="Marathi"/>
+|-
+| '''[[Malegaon]]'''
+| High-density textile industrial center and northeastern blocks.
+| A long-standing regional proposal aimed at separating the major urban industrial ecosystem of Malegaon from Nashik's primary core.<ref name="Marathi"/>
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Palghar district|Palghar]]
+|-
+| '''[[Jawhar]]'''
+| Inland tribal and mountainous sub-divisions of eastern Palghar.
+| Proposed to create a dedicated administrative unit for the interior blocks, which were left distant following Palghar's bifurcation from Thane.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Pune district|Pune]]
+|-
+| '''[[Shivneri]]'''
+| Northern blocks of Pune district, centered around Junnar.
+| Recommended by the 2018 panel to optimize historical tourism management and agrarian development in the north.
+|-
+| '''[[Baramati]]'''
+| Southeastern high-growth industrial and agricultural blocks.
+| Proposed to decouple the dense corporate, sugar-industrial, and educational hubs of the southeast from Pune city's executive infrastructure.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Raigad district|Raigad]]
+|-
+| '''[[Mahad]]'''
+| Southern Konkan coastal and hilly tracts of Raigad.
+| Evaluated in the 2018 state plan to improve public access and mitigate heavy monsoon transport disruptions in the south.<ref name="MahaTimes"/>
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Ratnagiri district|Ratnagiri]]
+|-
+| '''[[Mandangad]]'''
+| Extreme northern blocks of Ratnagiri district.
+| Proposed to address geographical isolation caused by the rugged Konkan terrain, bringing district offices closer to remote residents.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Satara district|Satara]]
+|-
+| '''[[Mandesh]]'''
+| Eastern drought-prone arid blocks of Satara and adjacent boundaries.
+| Formulated to create a dedicated administrative focus toward managing irrigation, water security, and rural livelihood challenges.
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Thane district|Thane]]
+|-
+| '''[[Mira-Bhayandar]]'''
+| High-density municipal corporation area bordering Mumbai.
+| Part of the 2018 government plan to separate rapidly expanding satellite city infrastructure from suburban Thane's jurisdiction.<ref name="MahaTimes"/>
+|-
+| '''[[Navi Mumbai]]'''
+| Planned metropolitan nodes along the harbor.
+| Demanded to consolidate the complex metropolitan urban infrastructure under a singular, localized district administration.
+|-
+| '''[[Kalyan]]'''
+| Urban-industrial municipal conglomerate of Kalyan-Dombivli and peripheral blocks.
+| Proposed to streamline heavy civic and industrial governance separate from Thane's central administrative loop.<ref name="MahaTimes"/>
+
+|-
+! colspan="3" style="background-color:#D5E8F5; text-align:center; font-size:110%;" | Proposed from [[Yavatmal district|Yavatmal]]
+|-
+| '''[[Pusad]]'''
+| Western blocks of Yavatmal district.
+| A long-standing regional demand re-evaluated in 2015 to optimize public services in the western agricultural belts.
+|}
+
+==See also==
+*[[Tehsils in Maharashtra]]
+
+==References==
+{{Reflist}}
+*[https://web.archive.org/web/20100111052456/http://www.censusindiamaps.net/page/India_WhizMap/IndiaMap.htm Census of India]
+
+{{Maharashtra}}
+{{Districts of India}}
+
+{{DEFAULTSORT:Districts of Maharashtra, List of}}
+[[Category:Districts of Maharashtra| ]]
+[[Category:Maharashtra-related lists]]
+[[Category:Lists of districts in India|Maharashtra]]

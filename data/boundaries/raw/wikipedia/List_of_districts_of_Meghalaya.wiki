@@ -1,0 +1,67 @@
+{{Short description|none}}
+{{Use dmy dates|date=February 2023}}
+
+{{Infobox subdivision type
+| name = Districts of Meghalaya
+| map = MeghalayaDistrictsMap.png
+| caption = Districts of Meghalaya (Eastern West Khasi Hills district not shown)
+| territory = [[Meghalaya]]
+| start_date = 
+| current_number = 12
+| number_date = 
+| population_range = 110,152 ([[South West Khasi Hills district|South West Khasi Hills]]) &ndash; 825,922 ([[East Khasi Hills district|East Khasi Hills]])
+| area_range = 822 km2 ([[South West Garo Hills district|South West Garo Hills]]) &ndash; 3,890 km2 ([[West Khasi Hills district|West Khasi Hills]])
+| government = [[Government of Meghalaya]]
+| subdivision = Revenue divisions
+}}The [[India]]n state of '''[[Meghalaya]]''' is divided into 12 districts.<ref name=":0">{{cite web |url=https://meghalaya.gov.in/districts |title=Districts - Meghalaya Government Portal |access-date= 7 July 2022}}</ref> Meghalaya is divided into 2 administrative divisions, namely the Garo Hills Division (Western Division), having its headquarters in West Garo Hills District and the Khasi Hills Division (Eastern Division), having its head quarters in the East Khasi Hills District.
+
+== Districts ==
+Meghalaya currently has 12 districts:<ref name=":0" /><ref>{{Cite web |date=2021-01-30 |title=List of Districts in Meghalaya 2023 |url=https://www.findeasy.in/list-of-districts-in-meghalaya/ |access-date=2023-02-15 |website=Find Easy |language=en-US}}</ref><ref>{{Cite web |title=About Meghalaya {{!}} Meghalaya Government Portal |url=https://meghalaya.gov.in/about |access-date=2023-02-15 |website=meghalaya.gov.in}}</ref>
+{{static row numbers}}
+{|class="wikitable sortable static-row-numbers" style="text-align:left;"style="font-size: 100%"
+|-
+! District
+! Headquarter
+!Region
+! Area<br/>(km²)
+! Population<br/>(2011)
+! Established
+|-
+| [[North Garo Hills]] || [[Resubelpara]] 
+| rowspan="5" |[[Garo Hills]]<ref>{{Cite web |title=Garo Hills {{!}} region, India {{!}} Britannica |url=https://www.britannica.com/place/Garo-Hills |access-date=2023-02-15 |website=www.britannica.com |language=en}}</ref>|| 1,113 || 118,325 || 2012
+|-
+| [[East Garo Hills]] || [[Williamnagar]] || 1,490 || 199,592 || 1976
+|-
+| [[South Garo Hills]] || [[Baghmara, India|Baghmara]] || 1,850 || 142,334 || 1992
+|-
+| [[West Garo Hills]] || [[Tura, India|Tura]] || 2,855  || 472,497 || 1976
+|-
+| [[South West Garo Hills]] || [[Ampati]] || 822 || 172,495 || 2012
+|-
+| [[West Jaintia Hills district|West Jaintia Hills]] || [[Jowai]] 
+| rowspan="2" |Jaintia Hills<ref>{{Cite web |title=Jaintia Hills {{!}} region, India {{!}} Britannica |url=https://www.britannica.com/place/Jaintia-Hills |access-date=2023-02-15 |website=www.britannica.com |language=en}}</ref>|| 1,693 || 270,352 || 2012
+|-
+| [[East Jaintia Hills district|East Jaintia Hills]] || [[Khliehriat]] || 2,040 || 122,939 || 2012
+|-
+| [[East Khasi Hills]] || [[Shillong]] 
+| rowspan="5" |[[Khasi Hills]]<ref>{{Cite web |title=Khasi Hills {{!}} region, India {{!}} Britannica |url=https://www.britannica.com/place/Khasi-Hills |access-date=2023-02-15 |website=www.britannica.com |language=en}}</ref>|| 2,752 || 825,922 || 1976
+|-
+| [[West Khasi Hills]] || [[Nongstoin]] || 3,890 || 252,010 || 1976
+|-
+| [[South West Khasi Hills]] || [[Mawkyrwat]] || 1,341 || 110,152 || 2012
+|-
+| [[Eastern West Khasi Hills]] || [[Mairang]] || 1,356.77 || 131,451 || 2021
+|-
+| [[Ri-Bhoi]] || [[Nongpoh]] || 2,378 || 258,840 || 1992
+|-
+|}
+
+==References==
+{{reflist}}
+
+{{Meghalaya}}
+{{Districts of India}}
+
+[[Category:Districts of Meghalaya| ]]
+[[Category:Meghalaya-related lists|Districts]]
+[[Category:Lists of districts in India|Meghalaya]]

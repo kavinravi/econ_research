@@ -1,0 +1,83 @@
+{{short description|None}}
+
+The [[India]]n state of [[Goa]] is divided into three [[Districts of India|districts]]: [[North Goa]], [[South Goa]] and [[Kushavati district|Kushavati]].<ref>{{Cite web |date=2021-12-22 |title=About Goa - ipbgoa |url=https://www.goaipb.goa.gov.in/about-goa/ |access-date=2025-08-25 |language=en-US}}</ref>
+
+==Administrative structure==
+[[File:Talukas of Goa.png|thumb|Administrative talukas of Goa state]]
+North Goa is further divided into three subdivisions&nbsp;—&nbsp;[[Panaji]], [[Mapusa]], and [[Bicholim]]; and five ''[[taluk]]as''&nbsp;—&nbsp;[[Tiswadi]], [[Bardez]], [[Pernem taluka|Pernem]], [[Bicholim taluka|Bicholim]], and [[Sattari]].
+
+South Goa is divided into three subdivisions&nbsp;—&nbsp;[[Ponda, Goa|Ponda]], [[Vasco da Gama, Goa|Vasco da Gama]], and [[Margao]]; and three ''talukas''&nbsp;—&nbsp;[[Ponda taluk|Ponda]], [[Mormugao]], and [[Salcete]]. The [[Ponda taluka]] was moved from North Goa to South Goa in January 2015.<ref>{{Cite web |title=State to raise contingency fund from Rs 200 cr to Rs 230 cr |url=https://www.heraldgoa.in/Goa/State-to-raise-contingency-fund-from-Rs-200-cr-to-Rs-230-cr/83610 |access-date=2023-11-30 |website=oHeraldo}}</ref><ref>{{Cite web |title=Ponda Taluka in South Goa soon |url=https://timesofindia.indiatimes.com/city/goa/ponda-taluka-in-s-goa-soon/articleshow/45916913.cms |access-date=2025-07-26 |website=The Times of India}}</ref>
+
+Kushavati is divided into four subdivisions&nbsp;—&nbsp; [[Sanguem]], [[Dharbandora]], [[Quepem]] and [[Canacona]] ([[Chaudi]]); and four ''talukas''&nbsp;—&nbsp;[[Sanguem taluka|Sanguem]], [[Dharbandora taluka|Dharbandora]], [[Quepem taluka|Quepem]] and [[Canacona taluka|Canacona]]. The district was formed in December 2025 after being split from South Goa.
+
+==Districts==
+
+{| class="wikitable sortable"
+!Sl No
+! '''Code'''<ref>{{cite web
+ |url         = https://www.mail.nic.in/docs/MailService_e-mail_address_Policy_WithCodes.pdf
+ |title       = NIC Policy on format of e-mail Address: Appendix (2): Districts Abbreviations as per ISO 3166–2
+ |pages       = 5–10
+ |publisher   = [[Ministry of Communications and Information Technology (India)|Ministry Of Communications and Information Technology]], Government of India
+ |date        = 2004-08-18
+ |access-date  = 2012-11-27
+ |url-status     = dead
+ |archive-url  = https://web.archive.org/web/20080911133331/https://www.mail.nic.in/docs/MailService_e-mail_address_Policy_WithCodes.pdf
+ |archive-date = 2008-09-11
+}}</ref>
+! District
+! Headquarters
+! Population (2011)<ref>{{cite web
+|url = http://censusindia.gov.in/2011-prov-results/data_files/goa/table-1.xls
+|format=XLS
+|title = Distribution of Population, Decadal Growth Rate, Sex-Ratio and Population Density
+|publisher = The Registrar General & Census Commissioner, India, New Delhi-110011
+|date = 2010–2011
+|access-date = 2012-08-22
+}}</ref>
+! Area (km<sup>2</sup>)
+! Density (/km<sup>2</sup>)
+! Official website
+! Map
+|-
+|1
+| NG
+! [[North Goa]]
+| [[Panaji]]
+| 817,761
+| 1,736
+| 471
+| https://northgoa.gov.in/
+| [[File:North_Goa_district.png|100px]]
+|-
+|2
+| SG
+! [[South Goa]]
+| [[Margao]]
+| rowspan="2" | 639,962
+| rowspan="2" | 1,966
+| rowspan="2" | 326
+| https://southgoa.nic.in/
+| [[File:South_Goa_district.png|100px]]
+|-
+|3
+|
+! [[Kushavati district]]
+| [[Quepem]]
+| https://kushavati.goa.gov.in/ 
+| [[File:Kushavati_district.png|100px]]
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category|Districts of Goa}}
+* http://www.goa.gov.in/
+
+{{Districts of India}}
+{{Goa topics}}
+
+[[Category:Districts of Goa| ]]
+[[Category:Goa-related lists|Districts]]
+[[Category:Lists of districts in India|Goa]]

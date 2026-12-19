@@ -1,0 +1,787 @@
+state,source_district,census2011_code,pulse_district,method,score
+jammu and kashmir,Kupwara,1.0,kupwara district,same,0.636
+jammu and kashmir,Badgam,2.0,budgam district,same,0.885
+ladakh,Leh(Ladakh),3.0,leh ladakh district,same,0.979
+ladakh,Kargil,4.0,kargil district,same,0.87
+jammu and kashmir,Punch,5.0,poonch district,same,0.816
+jammu and kashmir,Rajouri,6.0,rajouri district,same,0.681
+jammu and kashmir,Kathua,7.0,kathua district,same,0.86
+jammu and kashmir,Baramula,8.0,baramulla district,same,0.59
+jammu and kashmir,Bandipore,9.0,bandipore district,same,0.646
+jammu and kashmir,Srinagar,10.0,srinagar district,same,0.757
+jammu and kashmir,Ganderbal,11.0,ganderbal district,same,0.517
+jammu and kashmir,Pulwama,12.0,pulwama district,same,0.704
+jammu and kashmir,Shupiyan,13.0,shopian district,same,0.757
+jammu and kashmir,Anantnag,14.0,anantnag district,same,0.924
+jammu and kashmir,Kulgam,15.0,kulgam district,same,0.887
+jammu and kashmir,Doda,16.0,doda district,same,0.808
+jammu and kashmir,Ramban,17.0,ramban district,same,0.812
+jammu and kashmir,Kishtwar,18.0,kishtwar district,same,0.939
+jammu and kashmir,Udhampur,19.0,udhampur district,same,0.901
+jammu and kashmir,Reasi,20.0,reasi district,same,0.884
+jammu and kashmir,Jammu,21.0,jammu district,same,0.824
+jammu and kashmir,Samba,22.0,samba district,same,0.792
+himachal pradesh,Chamba,23.0,chamba district,same,0.995
+himachal pradesh,Kangra,24.0,kangra district,same,0.997
+himachal pradesh,Lahul & Spiti,25.0,lahaul and spiti district,same,0.999
+himachal pradesh,Kullu,26.0,kullu district,same,0.998
+himachal pradesh,Mandi,27.0,mandi district,same,0.997
+himachal pradesh,Hamirpur,28.0,hamirpur district,same,0.996
+himachal pradesh,Una,29.0,una district,same,0.995
+himachal pradesh,Bilaspur,30.0,bilaspur district,same,0.993
+himachal pradesh,Solan,31.0,solan district,same,0.996
+himachal pradesh,Sirmaur,32.0,sirmaur district,same,0.987
+himachal pradesh,Shimla,33.0,shimla district,same,0.992
+himachal pradesh,Kinnaur,34.0,kinnaur district,same,0.994
+punjab,Gurdaspur,35.0,gurdaspur district,same,0.993
+punjab,Gurdaspur,35.0,pathankot district,carved_from_one,0.989
+punjab,Kapurthala ,36.0,kapurthala district,same,0.991
+punjab,Jalandhar,37.0,jalandhar district,same,0.991
+punjab,Hoshiarpur,38.0,hoshiarpur district,same,0.994
+punjab,Shahid Bhagat Singh Nagar ,39.0,shaheed bhagat singh nagar district,same,0.996
+punjab,Fatehgarh Sahib,40.0,fatehgarh sahib district,same,0.889
+punjab,Ludhiana,41.0,ludhiana district,same,0.954
+punjab,Moga,42.0,moga district,same,0.994
+punjab,Firozpur,43.0,fazilka district,carved_from_one,0.988
+punjab,Firozpur,43.0,ferozepur district,same,0.944
+punjab,Muktsar,44.0,sri muktsar sahib district,renamed,0.985
+punjab,Faridkot,45.0,faridkot district,same,0.986
+punjab,Bathinda,46.0,bathinda district,same,0.996
+punjab,Mansa,47.0,mansa district,same,0.995
+punjab,Patiala,48.0,patiala district,same,0.969
+punjab,Amritsar ,49.0,amritsar district,same,0.981
+punjab,Tarn Taran,50.0,tarn taran district,same,0.98
+punjab,Rupnagar,51.0,rupnagar district,same,0.973
+punjab,Sahibzada Ajit Singh Nagar,52.0,sas nagar district,renamed,0.947
+punjab,Sangrur,53.0,malerkotla district,carved_from_one,
+punjab,Sangrur,53.0,sangrur district,same,0.993
+punjab,Barnala,54.0,barnala district,same,0.996
+chandigarh,Chandigarh,55.0,chandigarh district,same,0.955
+uttarakhand,Uttarkashi,56.0,uttarkashi district,same,0.987
+uttarakhand,Chamoli,57.0,chamoli district,same,0.987
+uttarakhand,Rudraprayag,58.0,rudraprayag district,same,0.905
+uttarakhand,Tehri Garhwal,59.0,tehri garhwal district,same,0.97
+uttarakhand,Dehradun,60.0,dehradun district,same,0.966
+uttarakhand,Garhwal,61.0,pauri garhwal district,same,0.988
+uttarakhand,Pithoragarh,62.0,pithoragarh district,same,0.994
+uttarakhand,Bageshwar,63.0,bageshwar district,same,0.978
+uttarakhand,"Almora
+",64.0,almora district,same,0.981
+uttarakhand,Champawat,65.0,champawat district,same,0.92
+uttarakhand,Nainital,66.0,nainital district,same,0.99
+uttarakhand,Udham Singh Nagar,67.0,udham singh nagar district,same,0.943
+uttarakhand,Hardwar,68.0,haridwar district,same,0.989
+haryana,Panchkula,69.0,panchkula district,same,0.915
+haryana,Ambala,70.0,ambala district,same,0.986
+haryana,Yamunanagar,71.0,yamunanagar district,same,0.986
+haryana,Kurukshetra,72.0,kurukshetra district,same,0.914
+haryana,Kaithal,73.0,kaithal district,same,0.974
+haryana,Karnal,74.0,karnal district,same,0.984
+haryana,Panipat,75.0,panipat district,same,0.954
+haryana,Sonipat,76.0,sonipat district,same,0.984
+haryana,Jind,77.0,jind district,same,0.955
+haryana,Fatehabad,78.0,fatehabad district,same,0.988
+haryana,Sirsa,79.0,sirsa district,same,0.992
+haryana,Hisar,80.0,hansi district,carved_from_one,
+haryana,Hisar,80.0,hisar district,same,0.984
+haryana,Bhiwani,81.0,bhiwani district,same,0.979
+haryana,Bhiwani,81.0,charkhi dadri district,carved_from_one,
+haryana,Rohtak,82.0,rohtak district,same,0.954
+haryana,Jhajjar,83.0,jhajjar district,same,0.975
+haryana,Mahendragarh,84.0,mahendragarh district,same,0.97
+haryana,Rewari,85.0,rewari district,same,0.955
+haryana,Gurgaon,86.0,gurugram district,renamed,0.978
+haryana,Mewat ,87.0,nuh district,renamed,0.927
+haryana,Faridabad,88.0,faridabad district,same,0.981
+haryana,Palwal ,89.0,palwal district,same,0.915
+delhi,North West,90.0,north district,carved_from_one,0.955
+delhi,North West,90.0,north west district,same,0.954
+delhi,North,91.0,central district,carved_from_several,0.671
+delhi,North East,92.0,north east district,carved_from_several,0.728
+delhi,North East,92.0,shahdara district,carved_from_one,0.922
+delhi,East,93.0,east district,same,0.89
+delhi,West,96.0,west district,carved_from_several,0.859
+delhi,South West,97.0,new delhi district,carved_from_several,0.786
+delhi,South West,97.0,south west district,same,0.977
+delhi,South,98.0,south district,same,0.952
+delhi,South,98.0,south east district,carved_from_one,0.918
+rajasthan,Ganganagar ,99.0,sri ganganagar district,same,0.974
+rajasthan,Hanumangarh,100.0,hanumangarh district,same,0.967
+rajasthan,Bikaner,101.0,bikaner district,same,0.997
+rajasthan,Churu,102.0,churu district,same,0.988
+rajasthan,Jhunjhunun,103.0,jhunjhunu district,same,0.997
+rajasthan,Alwar,104.0,alwar district,same,0.993
+rajasthan,Alwar,104.0,khairthal tijara district,carved_from_one,
+rajasthan,Alwar,104.0,kotputli behror district,carved_from_several,
+rajasthan,Bharatpur,105.0,bharatpur district,same,0.993
+rajasthan,Bharatpur,105.0,deeg district,carved_from_one,
+rajasthan,Dhaulpur,106.0,dholpur district,same,0.997
+rajasthan,Karauli,107.0,karauli district,same,0.922
+rajasthan,Sawai Madhopur,108.0,sawai madhopur district,same,0.928
+rajasthan,Dausa,109.0,dausa district,same,0.971
+rajasthan,Jaipur,110.0,jaipur district,same,0.995
+rajasthan,Sikar,111.0,sikar district,same,0.997
+rajasthan,Nagaur,112.0,deedwana kuchaman district,carved_from_one,
+rajasthan,Nagaur,112.0,nagaur district,same,0.997
+rajasthan,Jodhpur,113.0,jodhpur district,same,0.998
+rajasthan,Jodhpur,113.0,phalodi district,carved_from_one,
+rajasthan,Jaisalmer,114.0,jaisalmer district,same,0.998
+rajasthan,Barmer,115.0,balotra district,carved_from_one,
+rajasthan,Barmer,115.0,barmer district,same,0.998
+rajasthan,Jalor,116.0,jalore district,same,0.997
+rajasthan,Sirohi,117.0,sirohi district,same,0.997
+rajasthan,Pali,118.0,pali district,same,0.997
+rajasthan,Ajmer,119.0,ajmer district,same,0.997
+rajasthan,Ajmer,119.0,beawar district,unresolved,
+rajasthan,Tonk,120.0,tonk district,same,0.997
+rajasthan,Bundi,121.0,bundi district,same,0.958
+rajasthan,Bhilwara,122.0,bhilwara district,same,0.997
+rajasthan,Rajsamand,123.0,rajsamand district,same,0.987
+rajasthan,Dungarpur,124.0,dungarpur district,same,0.997
+rajasthan,Banswara,125.0,banswara district,same,0.993
+rajasthan,Chittaurgarh,126.0,chittorgarh district,same,0.994
+rajasthan,Kota,127.0,kota district,same,0.997
+rajasthan,Baran,128.0,baran district,same,0.998
+rajasthan,Jhalawar,129.0,jhalawar district,same,0.996
+rajasthan,Udaipur,130.0,salumber district,carved_from_one,
+rajasthan,Udaipur,130.0,udaipur district,same,0.982
+rajasthan,Pratapgarh,131.0,pratapgarh district,same,0.965
+uttar pradesh,Saharanpur,132.0,saharanpur district,same,0.987
+uttar pradesh,Muzaffarnagar,133.0,muzaffarnagar district,same,0.992
+uttar pradesh,Muzaffarnagar,133.0,shamli district,carved_from_one,0.99
+uttar pradesh,Bijnor,134.0,bijnor district,same,0.977
+uttar pradesh,Moradabad,135.0,moradabad district,same,0.925
+uttar pradesh,Moradabad,135.0,sambhal district,carved_from_several,0.585
+uttar pradesh,Rampur,136.0,rampur district,same,0.961
+uttar pradesh,Jyotiba Phule Nagar,137.0,amroha district,renamed,0.991
+uttar pradesh,Meerut,138.0,meerut district,same,0.994
+uttar pradesh,Baghpat,139.0,bagpat district,same,0.979
+uttar pradesh,Ghaziabad,140.0,ghaziabad district,same,0.929
+uttar pradesh,Ghaziabad,140.0,hapur district,carved_from_one,0.976
+uttar pradesh,Gautam Buddha Nagar,141.0,gautambuddha nagar district,same,0.979
+uttar pradesh,Bulandshahr ,142.0,bulandshahr district,same,0.909
+uttar pradesh,Aligarh,143.0,aligarh district,same,0.998
+uttar pradesh,Mahamaya Nagar,144.0,hathras district,renamed,0.996
+uttar pradesh,Mathura,145.0,mathura district,same,0.997
+uttar pradesh,Agra,146.0,agra district,same,0.995
+uttar pradesh,Firozabad,147.0,firozabad district,same,0.996
+uttar pradesh,Mainpuri,148.0,mainpuri district,same,0.998
+uttar pradesh,Budaun,149.0,budaun district,same,0.992
+uttar pradesh,Bareilly,150.0,bareilly district,same,0.989
+uttar pradesh,Pilibhit,151.0,pilibhit district,same,0.94
+uttar pradesh,Shahjahanpur,152.0,shahjahanpur district,same,0.998
+uttar pradesh,Kheri,153.0,lakhimpur kheri district,same,0.997
+uttar pradesh,Sitapur,154.0,sitapur district,same,0.999
+uttar pradesh,Hardoi,155.0,hardoi district,same,0.999
+uttar pradesh,Unnao,156.0,unnao district,same,0.999
+uttar pradesh,Lucknow,157.0,lucknow district,same,0.999
+uttar pradesh,Rae Bareli,158.0,raebareli district,same,0.999
+uttar pradesh,Farrukhabad,159.0,farrukhabad district,same,0.998
+uttar pradesh,Kannauj,160.0,kannauj district,same,0.996
+uttar pradesh,Etawah,161.0,etawah district,same,0.971
+uttar pradesh,Auraiya,162.0,auraiya district,same,0.998
+uttar pradesh,Kanpur Dehat,163.0,kanpur dehat district,same,0.984
+uttar pradesh,Kanpur Nagar,164.0,kanpur nagar district,same,0.975
+uttar pradesh,Jalaun ,165.0,jalaun district,same,0.998
+uttar pradesh,Jhansi,166.0,jhansi district,same,0.983
+uttar pradesh,Lalitpur,167.0,lalitpur district,same,0.996
+uttar pradesh,Hamirpur,168.0,hamirpur district,same,0.977
+uttar pradesh,Mahoba,169.0,mahoba district,same,0.917
+uttar pradesh,Banda,170.0,banda district,same,0.991
+uttar pradesh,Chitrakoot,171.0,chitrakoot district,same,0.987
+uttar pradesh,Fatehpur,172.0,fatehpur district,same,0.998
+uttar pradesh,Pratapgarh,173.0,pratapgarh district,same,0.999
+uttar pradesh,Kaushambi,174.0,kaushambi district,same,0.999
+uttar pradesh,Allahabad ,175.0,prayagraj district,renamed,0.953
+uttar pradesh,Bara Banki,176.0,barabanki district,same,0.976
+uttar pradesh,Faizabad,177.0,ayodhya district,renamed,0.99
+uttar pradesh,Ambedkar Nagar,178.0,ambedkar nagar district,same,0.99
+uttar pradesh,Sultanpur,179.0,amethi district,carved_from_several,0.746
+uttar pradesh,Sultanpur,179.0,sultanpur district,same,0.999
+uttar pradesh,Bahraich,180.0,bahraich district,same,0.882
+uttar pradesh,Shrawasti,181.0,shravasti district,same,0.996
+uttar pradesh,Balrampur,182.0,balrampur district,same,0.998
+uttar pradesh,Gonda,183.0,gonda district,same,0.999
+uttar pradesh,Siddharthnagar,184.0,siddharthnagar district,same,0.969
+uttar pradesh,Basti,185.0,basti district,same,0.995
+uttar pradesh,Sant Kabir Nagar,186.0,sant kabir nagar district,same,0.909
+uttar pradesh,Mahrajganj,187.0,maharajganj district,same,0.994
+uttar pradesh,Gorakhpur,188.0,gorakhpur district,same,0.998
+uttar pradesh,Kushinagar,189.0,kushinagar district,same,0.998
+uttar pradesh,Deoria,190.0,deoria district,same,0.997
+uttar pradesh,Azamgarh,191.0,azamgarh district,same,0.971
+uttar pradesh,Mau,192.0,mau district,same,0.998
+uttar pradesh,Ballia,193.0,ballia district,same,0.996
+uttar pradesh,Jaunpur,194.0,jaunpur district,same,0.998
+uttar pradesh,Ghazipur,195.0,ghazipur district,same,0.998
+uttar pradesh,Chandauli,196.0,chandauli district,same,0.998
+uttar pradesh,Varanasi,197.0,varanasi district,same,0.998
+uttar pradesh,Sant Ravidas Nagar (Bhadohi),198.0,bhadohi district,renamed,0.996
+uttar pradesh,Mirzapur,199.0,mirzapur district,same,0.992
+uttar pradesh,Sonbhadra,200.0,sonbhadra district,same,0.982
+uttar pradesh,Etah,201.0,etah district,same,0.995
+uttar pradesh,Kanshiram Nagar,202.0,kasganj district,renamed,0.971
+bihar,Pashchim Champaran,203.0,pashchim champaran district,same,0.991
+bihar,Purba Champaran,204.0,purbi champaran district,same,0.927
+bihar,Sheohar,205.0,sheohar district,same,0.574
+bihar,Sitamarhi,206.0,sitamarhi district,same,0.982
+bihar,Madhubani,207.0,madhubani district,same,0.971
+bihar,Supaul,208.0,supaul district,same,0.957
+bihar,Araria,209.0,araria district,same,0.972
+bihar,Kishanganj,210.0,kishanganj district,same,0.966
+bihar,Purnia,211.0,purnea district,same,0.971
+bihar,Katihar,212.0,katihar district,same,0.979
+bihar,Madhepura,213.0,madhepura district,same,0.862
+bihar,Saharsa,214.0,saharsa district,same,0.943
+bihar,Darbhanga,215.0,darbhanga district,same,0.884
+bihar,Muzaffarpur,216.0,muzaffarpur district,same,0.954
+bihar,Gopalganj,217.0,gopalganj district,same,0.906
+bihar,Siwan,218.0,siwan district,same,0.988
+bihar,Saran,219.0,saran district,same,0.935
+bihar,Vaishali,220.0,vaishali district,same,0.928
+bihar,Samastipur,221.0,samastipur district,same,0.952
+bihar,Begusarai,222.0,begusarai district,same,0.889
+bihar,Khagaria,223.0,khagaria district,same,0.905
+bihar,Bhagalpur,224.0,bhagalpur district,same,0.955
+bihar,Banka,225.0,banka district,same,0.979
+bihar,Munger,226.0,munger district,same,0.924
+bihar,Lakhisarai,227.0,lakhisarai district,same,0.924
+bihar,Sheikhpura,228.0,sheikhpura district,same,0.903
+bihar,Nalanda,229.0,nalanda district,same,0.945
+bihar,Patna,230.0,patna district,same,0.886
+bihar,Bhojpur,231.0,bhojpur district,same,0.897
+bihar,Buxar,232.0,buxar district,same,0.993
+bihar,Kaimur (Bhabua),233.0,kaimur district,same,0.994
+bihar,Rohtas,234.0,rohtas district,same,0.983
+bihar,Aurangabad,235.0,aurangabad district,same,0.935
+bihar,Gaya,236.0,gaya district,same,0.959
+bihar,Nawada,237.0,nawada district,same,0.944
+bihar,Jamui,238.0,jamui district,same,0.964
+bihar,Jehanabad ,239.0,jehanabad district,same,0.95
+bihar,Arwal,240.0,arwal district,same,0.88
+sikkim,North  District,241.0,mangan district,renamed,0.993
+sikkim,West District,242.0,gyalshing district,renamed,0.956
+sikkim,West District,242.0,soreng district,carved_from_one,
+sikkim,South District,243.0,namchi district,renamed,0.989
+sikkim,East District,244.0,gangtok district,renamed,0.996
+sikkim,East District,244.0,pakyong district,carved_from_one,
+arunachal pradesh,Tawang,245.0,tawang district,same,0.938
+arunachal pradesh,West Kameng,246.0,bichom district,carved_from_several,
+arunachal pradesh,West Kameng,246.0,west kameng district,same,0.964
+arunachal pradesh,East Kameng,247.0,east kameng district,same,0.898
+arunachal pradesh,East Kameng,247.0,pakke kessang district,carved_from_one,0.908
+arunachal pradesh,Papum Pare,248.0,itanagar capital complex district,carved_from_one,
+arunachal pradesh,Papum Pare,248.0,papum pare district,same,0.984
+arunachal pradesh,Upper Subansiri,249.0,upper subansiri district,same,0.983
+arunachal pradesh,West Siang,250.0,lepa rada district,carved_from_one,0.978
+arunachal pradesh,West Siang,250.0,lower siang district,carved_from_one,0.932
+arunachal pradesh,West Siang,250.0,shi yomi district,carved_from_one,0.963
+arunachal pradesh,West Siang,250.0,west siang district,same,0.974
+arunachal pradesh,East Siang,251.0,east siang district,same,0.952
+arunachal pradesh,East Siang,251.0,siang district,carved_from_one,0.973
+arunachal pradesh,Upper Siang,252.0,upper siang district,same,0.958
+arunachal pradesh,Changlang,253.0,changlang district,same,0.985
+arunachal pradesh,Tirap,254.0,longding district,carved_from_one,0.962
+arunachal pradesh,Tirap,254.0,tirap district,same,0.96
+arunachal pradesh,Lower Subansiri,255.0,kamle district,carved_from_one,0.885
+arunachal pradesh,Lower Subansiri,255.0,keyi panyor district,carved_from_one,
+arunachal pradesh,Lower Subansiri,255.0,lower subansiri district,same,0.791
+arunachal pradesh,Kurung Kumey,256.0,kra daadi district,carved_from_one,0.959
+arunachal pradesh,Kurung Kumey,256.0,kurung kumey district,same,0.976
+arunachal pradesh,Dibang Valley,257.0,dibang valley district,same,0.753
+arunachal pradesh,Lower Dibang Valley,258.0,lower dibang valley district,same,0.943
+arunachal pradesh,Lohit,259.0,lohit district,same,0.862
+arunachal pradesh,Lohit,259.0,namsai district,carved_from_one,0.993
+arunachal pradesh,Anjaw,260.0,anjaw district,same,0.984
+nagaland,Mon,261.0,mon district,same,0.815
+nagaland,Mokokchung,262.0,mokokchung district,same,0.952
+nagaland,Zunheboto,263.0,zunheboto district,same,0.758
+nagaland,Wokha,264.0,wokha district,same,0.977
+nagaland,Dimapur ,265.0,chumoukedima district,carved_from_one,
+nagaland,Dimapur ,265.0,dimapur district,same,0.918
+nagaland,Dimapur ,265.0,niuland district,carved_from_one,
+nagaland,Phek,266.0,meluri district,carved_from_one,
+nagaland,Phek,266.0,phek district,same,0.965
+nagaland,Tuensang,267.0,noklak district,carved_from_one,
+nagaland,Tuensang,267.0,shamator district,carved_from_one,
+nagaland,Tuensang,267.0,tuensang district,same,0.913
+nagaland,Longleng,268.0,longleng district,same,0.896
+nagaland,Kiphire,269.0,kiphire district,same,0.923
+nagaland,Kohima,270.0,kohima district,same,0.881
+nagaland,Kohima,270.0,tseminyu district,carved_from_one,
+nagaland,Peren,271.0,peren district,same,0.952
+manipur,Senapati,272.0,kangpokpi district,carved_from_several,0.836
+manipur,Senapati,272.0,senapati district,same,0.974
+manipur,Tamenglong ,273.0,noney district,carved_from_one,0.977
+manipur,Tamenglong ,273.0,tamenglong district,same,0.98
+manipur,Churachandpur,274.0,churachandpur district,same,0.938
+manipur,Churachandpur,274.0,pherzawl district,carved_from_one,0.911
+manipur,Bishnupur,275.0,bishnupur district,same,0.912
+manipur,Thoubal,276.0,kakching district,carved_from_one,0.97
+manipur,Thoubal,276.0,thoubal district,same,0.897
+manipur,Imphal West,277.0,imphal west district,same,0.0
+manipur,Imphal East,278.0,imphal east district,same,0.773
+manipur,Imphal East,278.0,jiribam district,carved_from_one,0.0
+manipur,Ukhrul,279.0,kamjong district,carved_from_one,0.954
+manipur,Ukhrul,279.0,ukhrul district,same,0.963
+manipur,Chandel,280.0,chandel district,same,0.962
+manipur,Chandel,280.0,tengnoupal district,carved_from_one,0.925
+mizoram,Mamit,281.0,mamit district,same,0.971
+mizoram,Kolasib,282.0,kolasib district,same,0.784
+mizoram,Aizawl,283.0,aizawl district,same,0.94
+mizoram,Champhai,284.0,champhai district,same,0.954
+mizoram,Champhai,284.0,khawzawl district,carved_from_one,0.899
+mizoram,Champhai,284.0,saitual district,carved_from_several,0.508
+mizoram,Serchhip,285.0,serchhip district,same,0.753
+mizoram,Lunglei,286.0,hnahthial district,carved_from_one,0.974
+mizoram,Lunglei,286.0,lunglei district,same,0.973
+mizoram,Lawngtlai,287.0,lawngtlai district,same,0.761
+mizoram,Saiha,288.0,siaha district,same,0.931
+tripura,West Tripura ,289.0,khowai district,carved_from_one,0.947
+tripura,West Tripura ,289.0,sepahijala district,carved_from_one,0.955
+tripura,West Tripura ,289.0,west tripura district,same,0.988
+tripura,South Tripura ,290.0,gomati district,carved_from_one,0.982
+tripura,South Tripura ,290.0,south tripura district,same,0.982
+tripura,Dhalai,291.0,dhalai district,same,0.981
+tripura,North Tripura,292.0,north tripura district,same,0.99
+tripura,North Tripura,292.0,unakoti district,carved_from_one,0.972
+meghalaya,West Garo Hills,293.0,south west garo hills district,carved_from_one,0.991
+meghalaya,West Garo Hills,293.0,west garo hills district,same,0.919
+meghalaya,East Garo Hills,294.0,east garo hills district,same,0.964
+meghalaya,East Garo Hills,294.0,north garo hills district,carved_from_one,0.966
+meghalaya,South Garo Hills,295.0,south garo hills district,same,0.92
+meghalaya,West Khasi Hills,296.0,eastern west khasi hills district,carved_from_one,
+meghalaya,West Khasi Hills,296.0,south west khasi hills district,carved_from_one,0.937
+meghalaya,West Khasi Hills,296.0,west khasi hills district,same,0.979
+meghalaya,Ribhoi,297.0,ri bhoi district,same,0.963
+meghalaya,East Khasi Hills,298.0,east khasi hills district,same,0.944
+meghalaya,Jaintia Hills,299.0,east jaintia hills district,carved_from_one,0.998
+meghalaya,Jaintia Hills,299.0,west jaintia hills district,carved_from_one,0.975
+assam,Kokrajhar,300.0,kokrajhar district,same,0.956
+assam,Dhubri,301.0,dhubri district,same,0.847
+assam,Dhubri,301.0,south salmara mankachar district,carved_from_one,0.987
+assam,Goalpara,302.0,goalpara district,same,0.995
+assam,Barpeta,303.0,bajali district,carved_from_one,
+assam,Barpeta,303.0,barpeta district,same,0.953
+assam,Morigaon,304.0,morigaon district,same,0.985
+assam,Nagaon,305.0,hojai district,carved_from_one,0.996
+assam,Nagaon,305.0,nagaon district,same,0.993
+assam,Sonitpur,306.0,biswanath district,carved_from_one,0.966
+assam,Sonitpur,306.0,sonitpur district,same,0.985
+assam,Lakhimpur,307.0,lakhimpur district,same,0.972
+assam,Dhemaji,308.0,dhemaji district,same,0.924
+assam,Tinsukia,309.0,tinsukia district,same,0.962
+assam,Dibrugarh,310.0,dibrugarh district,same,0.958
+assam,Sivasagar,311.0,charaideo district,carved_from_one,0.975
+assam,Sivasagar,311.0,sivasagar district,same,0.98
+assam,Jorhat,312.0,jorhat district,same,0.985
+assam,Jorhat,312.0,majuli district,carved_from_several,0.853
+assam,Golaghat,313.0,golaghat district,same,0.974
+assam,Karbi Anglong,314.0,karbi anglong district,same,0.992
+assam,Karbi Anglong,314.0,west karbi anglong district,carved_from_one,0.995
+assam,Dima Hasao,315.0,dima hasao district,same,0.996
+assam,Cachar,316.0,cachar district,same,0.99
+assam,Karimganj,317.0,sribhumi district,renamed,0.978
+assam,Hailakandi,318.0,hailakandi district,same,0.991
+assam,Bongaigaon,319.0,bongaigaon district,same,0.922
+assam,Chirang,320.0,chirang district,same,0.985
+assam,Kamrup,321.0,kamrup district,same,0.939
+assam,Kamrup Metropolitan,322.0,kamrup metropolitan district,same,0.963
+assam,Nalbari,323.0,nalbari district,same,0.894
+assam,Baksa,324.0,baksa district,same,0.946
+assam,Baksa,324.0,tamulpur district,carved_from_one,
+assam,Darrang,325.0,darrang district,same,0.929
+assam,Udalguri,326.0,udalguri district,same,0.961
+west bengal,Darjiling ,327.0,darjeeling district,same,0.987
+west bengal,Darjiling ,327.0,kalimpong district,carved_from_one,0.998
+west bengal,Jalpaiguri ,328.0,alipurduar district,carved_from_one,0.998
+west bengal,Jalpaiguri ,328.0,jalpaiguri district,same,0.992
+west bengal,Koch Bihar ,329.0,cooch behar district,same,0.989
+west bengal,Uttar Dinajpur,330.0,uttar dinajpur district,same,0.984
+west bengal,Dakshin Dinajpur,331.0,dakshin dinajpur district,same,0.962
+west bengal,Maldah ,332.0,malda district,same,0.995
+west bengal,Murshidabad ,333.0,murshidabad district,same,0.957
+west bengal,Birbhum,334.0,birbhum district,same,0.996
+west bengal,Barddhaman ,335.0,paschim bardhaman district,carved_from_one,0.996
+west bengal,Barddhaman ,335.0,purba bardhaman district,carved_from_one,0.998
+west bengal,Nadia ,336.0,nadia district,same,0.995
+west bengal,North Twenty Four Parganas,337.0,north twenty four parganas district,same,0.957
+west bengal,Hugli ,338.0,hooghly district,same,0.995
+west bengal,Bankura ,339.0,bankura district,same,0.999
+west bengal,Puruliya,340.0,purulia district,same,0.998
+west bengal,Haora ,341.0,howrah district,same,0.976
+west bengal,Kolkata,342.0,kolkata district,same,0.983
+west bengal,South Twenty Four Parganas,343.0,south twenty four parganas district,same,0.573
+west bengal,Paschim Medinipur,344.0,jhargram district,carved_from_one,0.997
+west bengal,Paschim Medinipur,344.0,paschim medinipur district,same,0.993
+west bengal,Purba Medinipur,345.0,purba medinipur district,same,0.934
+jharkhand,Garhwa ,346.0,garhwa district,same,0.986
+jharkhand,Chatra,347.0,chatra district,same,0.959
+jharkhand,Kodarma,348.0,koderma district,same,0.966
+jharkhand,Giridih,349.0,giridih district,same,0.959
+jharkhand,Deoghar,350.0,deoghar district,same,0.99
+jharkhand,Godda,351.0,godda district,same,0.969
+jharkhand,Sahibganj,352.0,sahibganj district,same,0.985
+jharkhand,Pakur,353.0,pakur district,same,0.995
+jharkhand,Dhanbad,354.0,dhanbad district,same,0.998
+jharkhand,Bokaro,355.0,bokaro district,same,0.969
+jharkhand,Lohardaga,356.0,lohardaga district,same,0.807
+jharkhand,Purbi Singhbhum,357.0,east singhbhum district,same,0.998
+jharkhand,Palamu,358.0,palamu district,same,0.981
+jharkhand,Latehar,359.0,latehar district,same,0.993
+jharkhand,Hazaribagh,360.0,hazaribag district,same,0.789
+jharkhand,Ramgarh,361.0,ramgarh district,same,0.957
+jharkhand,Dumka,362.0,dumka district,same,0.998
+jharkhand,Jamtara,363.0,jamtara district,same,0.917
+jharkhand,Ranchi,364.0,ranchi district,same,0.95
+jharkhand,Khunti,365.0,khunti district,same,0.941
+jharkhand,Gumla,366.0,gumla district,same,0.988
+jharkhand,Simdega,367.0,simdega district,same,0.998
+jharkhand,Pashchimi Singhbhum,368.0,west singhbhum district,same,0.999
+jharkhand,Saraikela-Kharsawan,369.0,seraikela kharsawan district,same,0.997
+odisha,Bargarh,370.0,bargarh district,same,0.998
+odisha,Jharsuguda,371.0,jharsuguda district,same,0.997
+odisha,Sambalpur,372.0,sambalpur district,same,0.998
+odisha,Debagarh,373.0,deogarh district,same,0.934
+odisha,Sundargarh,374.0,sundargarh district,same,0.998
+odisha,Kendujhar,375.0,kendujhar district,same,0.998
+odisha,Mayurbhanj,376.0,mayurbhanj district,same,0.996
+odisha,Baleshwar,377.0,balasore district,same,0.995
+odisha,Bhadrak,378.0,bhadrak district,same,0.979
+odisha,Kendrapara ,379.0,kendrapara district,same,0.994
+odisha,Jagatsinghapur ,380.0,jagatsinghpur district,same,0.983
+odisha,Cuttack,381.0,cuttack district,same,0.996
+odisha,Jajapur  ,382.0,jajpur district,same,0.978
+odisha,Dhenkanal,383.0,dhenkanal district,same,0.998
+odisha,Anugul  ,384.0,angul district,same,0.985
+odisha,Nayagarh  ,385.0,nayagarh district,same,0.983
+odisha,Khordha ,386.0,khordha district,same,0.968
+odisha,Puri,387.0,puri district,same,0.993
+odisha,Ganjam,388.0,ganjam district,same,0.995
+odisha,Gajapati,389.0,gajapati district,same,0.987
+odisha,Kandhamal,390.0,kandhamal district,same,0.993
+odisha,Baudh,391.0,boudh district,same,0.997
+odisha,Subarnapur,392.0,subarnapur district,same,0.997
+odisha,Balangir,393.0,balangir district,same,0.997
+odisha,Nuapada,394.0,nuapada district,same,0.998
+odisha,Kalahandi,395.0,kalahandi district,same,0.998
+odisha,Rayagada  ,396.0,rayagada district,same,0.997
+odisha,Nabarangapur ,397.0,nabarangpur district,same,0.978
+odisha,Koraput,398.0,koraput district,same,0.996
+odisha,Malkangiri  ,399.0,malkangiri district,same,0.998
+chhattisgarh,Koriya,400.0,korea district,same,0.999
+chhattisgarh,Koriya,400.0,manendragarh chirmiri bharatpur district,carved_from_one,
+chhattisgarh,Surguja,401.0,balrampur ramanujganj district,carved_from_one,0.999
+chhattisgarh,Surguja,401.0,surajpur district,carved_from_one,1.0
+chhattisgarh,Surguja,401.0,surguja district,same,0.999
+chhattisgarh,Jashpur ,402.0,jashpur district,same,0.999
+chhattisgarh,Raigarh,403.0,raigarh district,same,0.987
+chhattisgarh,Raigarh,403.0,sarangarh bilaigarh district,carved_from_several,
+chhattisgarh,Korba ,404.0,korba district,same,0.995
+chhattisgarh,Janjgir - Champa,405.0,janjgir champa district,same,0.846
+chhattisgarh,Janjgir - Champa,405.0,sakti district,carved_from_one,
+chhattisgarh,Bilaspur,406.0,bilaspur district,same,0.931
+chhattisgarh,Bilaspur,406.0,gaurela pendra marwahi district,carved_from_one,0.997
+chhattisgarh,Bilaspur,406.0,mungeli district,carved_from_several,0.854
+chhattisgarh,Kabeerdham,407.0,kabirdham district,same,0.991
+chhattisgarh,Rajnandgaon,408.0,khairagarh chhuikhadan gandai district,carved_from_one,
+chhattisgarh,Rajnandgaon,408.0,mohla manpur ambagarh chouki district,carved_from_one,
+chhattisgarh,Rajnandgaon,408.0,rajnandgaon district,same,0.997
+chhattisgarh,Durg,409.0,balod district,carved_from_one,0.997
+chhattisgarh,Durg,409.0,bemetara district,carved_from_one,0.998
+chhattisgarh,Durg,409.0,durg district,same,0.999
+chhattisgarh,Raipur,410.0,balodabazar bhatapara district,carved_from_one,0.999
+chhattisgarh,Raipur,410.0,gariaband district,carved_from_one,0.998
+chhattisgarh,Raipur,410.0,raipur district,same,0.999
+chhattisgarh,Mahasamund,411.0,mahasamund district,same,0.998
+chhattisgarh,Dhamtari ,412.0,dhamtari district,same,0.998
+chhattisgarh,Uttar Bastar Kanker,413.0,north bastar kanker district,same,0.942
+chhattisgarh,Bastar,414.0,bastar district,same,0.999
+chhattisgarh,Bastar,414.0,kondagaon district,carved_from_one,0.985
+chhattisgarh,Narayanpur,415.0,narayanpur district,same,0.99
+chhattisgarh,Dakshin Bastar Dantewada,416.0,dantewada district,same,0.974
+chhattisgarh,Dakshin Bastar Dantewada,416.0,sukma district,carved_from_one,0.988
+chhattisgarh,Bijapur,417.0,bijapur district,same,0.945
+madhya pradesh,Sheopur ,418.0,sheopur district,same,0.969
+madhya pradesh,Morena,419.0,morena district,same,0.977
+madhya pradesh,Bhind,420.0,bhind district,same,0.99
+madhya pradesh,Gwalior,421.0,gwalior district,same,0.991
+madhya pradesh,Datia,422.0,datia district,same,0.737
+madhya pradesh,Shivpuri,423.0,shivpuri district,same,0.986
+madhya pradesh,Tikamgarh,424.0,niwari district,carved_from_one,0.99
+madhya pradesh,Tikamgarh,424.0,tikamgarh district,same,0.996
+madhya pradesh,Chhatarpur,425.0,chhatarpur district,same,0.98
+madhya pradesh,Panna,426.0,panna district,same,0.986
+madhya pradesh,Sagar,427.0,sagar district,same,0.99
+madhya pradesh,Damoh,428.0,damoh district,same,0.989
+madhya pradesh,Satna,429.0,maihar district,carved_from_one,
+madhya pradesh,Satna,429.0,satna district,same,0.975
+madhya pradesh,Rewa,430.0,mauganj district,carved_from_one,
+madhya pradesh,Rewa,430.0,rewa district,same,0.983
+madhya pradesh,Umaria,431.0,umaria district,same,0.971
+madhya pradesh,Neemuch ,432.0,neemuch district,same,0.952
+madhya pradesh,Mandsaur,433.0,mandsaur district,same,0.982
+madhya pradesh,Ratlam,434.0,ratlam district,same,0.983
+madhya pradesh,Ujjain,435.0,ujjain district,same,0.972
+madhya pradesh,Shajapur,436.0,agar malwa district,carved_from_one,0.989
+madhya pradesh,Shajapur,436.0,shajapur district,same,0.994
+madhya pradesh,Dewas,437.0,dewas district,same,0.976
+madhya pradesh,Dhar,438.0,dhar district,same,0.991
+madhya pradesh,Indore,439.0,indore district,same,0.987
+madhya pradesh,Khargone (West Nimar),440.0,khargone district,same,0.993
+madhya pradesh,Barwani ,441.0,barwani district,same,0.996
+madhya pradesh,Rajgarh,442.0,rajgarh district,same,0.983
+madhya pradesh,Vidisha,443.0,vidisha district,same,0.988
+madhya pradesh,Bhopal,444.0,bhopal district,same,0.953
+madhya pradesh,Sehore,445.0,sehore district,same,0.97
+madhya pradesh,Raisen,446.0,raisen district,same,0.985
+madhya pradesh,Betul,447.0,betul district,same,0.994
+madhya pradesh,Harda ,448.0,harda district,same,0.968
+madhya pradesh,Hoshangabad,449.0,narmadapuram district,renamed,0.987
+madhya pradesh,Katni ,450.0,katni district,same,0.975
+madhya pradesh,Jabalpur,451.0,jabalpur district,same,0.984
+madhya pradesh,Narsimhapur,452.0,narsinghpur district,same,0.986
+madhya pradesh,Dindori ,453.0,dindori district,same,0.949
+madhya pradesh,Mandla,454.0,mandla district,same,0.989
+madhya pradesh,Chhindwara,455.0,chhindwara district,same,0.993
+madhya pradesh,Chhindwara,455.0,pandhurna district,carved_from_one,
+madhya pradesh,Seoni,456.0,seoni district,same,0.992
+madhya pradesh,Balaghat,457.0,balaghat district,same,0.985
+madhya pradesh,Guna,458.0,guna district,same,0.985
+madhya pradesh,Ashoknagar,459.0,ashoknagar district,same,0.988
+madhya pradesh,Shahdol,460.0,shahdol district,same,0.947
+madhya pradesh,Anuppur,461.0,anuppur district,same,0.914
+madhya pradesh,Sidhi,462.0,sidhi district,same,0.982
+madhya pradesh,Singrauli,463.0,singrauli district,same,0.956
+madhya pradesh,Jhabua,464.0,jhabua district,same,0.984
+madhya pradesh,Alirajpur,465.0,alirajpur district,same,0.989
+madhya pradesh,Khandwa (East Nimar),466.0,khandwa district,same,0.972
+madhya pradesh,Burhanpur,467.0,burhanpur district,same,0.997
+gujarat,Kachchh,468.0,kachchh district,same,0.98
+gujarat,Banas Kantha,469.0,banaskantha district,same,0.997
+gujarat,Banas Kantha,469.0,vav tharad district,carved_from_one,
+gujarat,Patan  ,470.0,patan district,same,0.987
+gujarat,Mahesana,471.0,mahesana district,same,0.99
+gujarat,Sabar Kantha,472.0,aravalli district,carved_from_one,0.996
+gujarat,Sabar Kantha,472.0,sabarkantha district,same,0.997
+gujarat,Gandhinagar,473.0,gandhinagar district,same,0.976
+gujarat,Ahmadabad,474.0,ahmedabad district,same,0.952
+gujarat,Surendranagar,475.0,surendranagar district,same,0.996
+gujarat,Rajkot,476.0,morbi district,carved_from_several,0.74
+gujarat,Rajkot,476.0,rajkot district,same,0.992
+gujarat,Jamnagar,477.0,devbhumi dwarka district,carved_from_one,0.99
+gujarat,Jamnagar,477.0,jamnagar district,same,0.993
+gujarat,Porbandar ,478.0,porbandar district,same,0.989
+gujarat,Junagadh,479.0,gir somnath district,carved_from_several,0.853
+gujarat,Junagadh,479.0,junagadh district,same,0.995
+gujarat,Amreli,480.0,amreli district,same,0.992
+gujarat,Bhavnagar,481.0,bhavnagar district,same,0.988
+gujarat,Bhavnagar,481.0,botad district,carved_from_several,0.617
+gujarat,Anand  ,482.0,anand district,same,0.99
+gujarat,Kheda,483.0,kheda district,same,0.996
+gujarat,Panch Mahals,484.0,mahisagar district,carved_from_several,0.771
+gujarat,Panch Mahals,484.0,panchmahals district,same,0.991
+gujarat,Dohad  ,485.0,dahod district,same,0.979
+gujarat,Vadodara,486.0,chhotaudepur district,carved_from_one,0.991
+gujarat,Vadodara,486.0,vadodara district,same,0.973
+gujarat,Narmada,487.0,narmada district,same,0.994
+gujarat,Bharuch,488.0,bharuch district,same,0.975
+gujarat,The Dangs,489.0,dangs district,same,0.99
+gujarat,Navsari  ,490.0,navsari district,same,0.989
+gujarat,Valsad,491.0,valsad district,same,0.99
+gujarat,Surat,492.0,surat district,same,0.979
+gujarat,Tapi,493.0,tapi district,same,0.974
+dadra and nagar haveli and daman and diu,Diu,494.0,diu district,same,0.685
+dadra and nagar haveli and daman and diu,Daman,495.0,daman district,same,0.642
+dadra and nagar haveli and daman and diu,Dadra & Nagar Haveli,496.0,dadra and nagar haveli district,same,0.982
+maharashtra,Nandurbar,497.0,nandurbar district,same,0.996
+maharashtra,Dhule,498.0,dhule district,same,0.997
+maharashtra,Jalgaon,499.0,jalgaon district,same,0.997
+maharashtra,Buldana,500.0,buldhana district,same,0.998
+maharashtra,Akola,501.0,akola district,same,0.997
+maharashtra,Washim,502.0,washim district,same,0.995
+maharashtra,Amravati,503.0,amravati district,same,0.998
+maharashtra,Wardha,504.0,wardha district,same,0.998
+maharashtra,Nagpur,505.0,nagpur district,same,0.998
+maharashtra,Bhandara,506.0,bhandara district,same,0.921
+maharashtra,Gondiya,507.0,gondia district,same,0.998
+maharashtra,Gadchiroli,508.0,gadchiroli district,same,0.999
+maharashtra,Chandrapur,509.0,chandrapur district,same,0.998
+maharashtra,Yavatmal,510.0,yavatmal district,same,0.998
+maharashtra,Nanded,511.0,nanded district,same,0.997
+maharashtra,Hingoli,512.0,hingoli district,same,0.935
+maharashtra,Parbhani,513.0,parbhani district,same,0.951
+maharashtra,Jalna,514.0,jalna district,same,0.996
+maharashtra,Aurangabad,515.0,chhatrapati sambhaji nagar district,renamed,0.985
+maharashtra,Nashik,516.0,nashik district,same,0.998
+maharashtra,Thane,517.0,palghar district,carved_from_one,0.988
+maharashtra,Thane,517.0,thane district,same,0.997
+maharashtra,Mumbai Suburban,518.0,mumbai suburban district,same,0.983
+maharashtra,Mumbai,519.0,mumbai district,same,0.865
+maharashtra,Raigarh,520.0,raigad district,same,0.995
+maharashtra,Pune,521.0,pune district,same,0.997
+maharashtra,Ahmadnagar,522.0,ahilyanagar district,renamed,0.997
+maharashtra,Bid,523.0,beed district,same,0.997
+maharashtra,Latur,524.0,latur district,same,0.931
+maharashtra,Osmanabad,525.0,dharashiv district,renamed,0.996
+maharashtra,Solapur,526.0,solapur district,same,0.997
+maharashtra,Satara,527.0,satara district,same,0.989
+maharashtra,Ratnagiri,528.0,ratnagiri district,same,0.985
+maharashtra,Sindhudurg,529.0,sindhudurg district,same,0.983
+maharashtra,Kolhapur,530.0,kolhapur district,same,0.993
+maharashtra,Sangli,531.0,sangli district,same,0.992
+telangana,Adilabad,532.0,adilabad district,same,0.998
+telangana,Adilabad,532.0,kumuram bheem asifabad district,carved_from_one,0.998
+telangana,Adilabad,532.0,mancherial district,carved_from_one,0.999
+telangana,Adilabad,532.0,nirmal district,carved_from_one,0.999
+telangana,Nizamabad,533.0,kamareddy district,carved_from_one,0.998
+telangana,Nizamabad,533.0,nizamabad district,same,0.998
+telangana,Karimnagar,534.0,jagtial district,carved_from_one,0.998
+telangana,Karimnagar,534.0,jayashankar bhupalpally district,carved_from_several,0.6
+telangana,Karimnagar,534.0,karimnagar district,same,1.0
+telangana,Karimnagar,534.0,peddapalli district,carved_from_one,0.998
+telangana,Karimnagar,534.0,rajanna sircilla district,carved_from_one,0.999
+telangana,Medak,535.0,medak district,same,0.998
+telangana,Medak,535.0,sangareddy district,carved_from_one,0.996
+telangana,Medak,535.0,siddipet district,carved_from_several,0.689
+telangana,Hyderabad,536.0,hyderabad district,same,0.567
+telangana,Rangareddy,537.0,medchal malkajgiri district,carved_from_one,0.986
+telangana,Rangareddy,537.0,rangareddy district,same,0.628
+telangana,Rangareddy,537.0,vikarabad district,carved_from_several,0.798
+telangana,Mahbubnagar,538.0,jogulamba gadwal district,carved_from_one,0.999
+telangana,Mahbubnagar,538.0,mahabubnagar district,same,0.893
+telangana,Mahbubnagar,538.0,nagarkurnool district,carved_from_one,0.998
+telangana,Mahbubnagar,538.0,narayanpet district,carved_from_one,0.998
+telangana,Mahbubnagar,538.0,wanaparthy district,carved_from_one,1.0
+telangana,Nalgonda,539.0,nalgonda district,same,0.999
+telangana,Nalgonda,539.0,suryapet district,carved_from_one,0.996
+telangana,Nalgonda,539.0,yadadri bhuvanagiri district,carved_from_one,0.997
+telangana,Warangal,540.0,hanumakonda district,carved_from_several,0.843
+telangana,Warangal,540.0,jangaon district,carved_from_several,0.878
+telangana,Warangal,540.0,mahabubabad district,carved_from_several,0.871
+telangana,Warangal,540.0,mulugu district,carved_from_one,0.996
+telangana,Warangal,540.0,warangal district,same,1.0
+telangana,Khammam,541.0,bhadradri kothagudem district,carved_from_one,0.997
+telangana,Khammam,541.0,khammam district,same,0.998
+andhra pradesh,Srikakulam,542.0,srikakulam district,same,0.99
+andhra pradesh,Vizianagaram,543.0,parvathipuram manyam district,carved_from_several,
+andhra pradesh,Vizianagaram,543.0,vizianagaram district,same,0.903
+andhra pradesh,Visakhapatnam,544.0,alluri sitharama raju district,carved_from_several,
+andhra pradesh,Visakhapatnam,544.0,anakapalli district,carved_from_one,
+andhra pradesh,Visakhapatnam,544.0,visakhapatnam district,same,0.996
+andhra pradesh,East Godavari,545.0,dr br ambedkar konaseema district,carved_from_one,
+andhra pradesh,East Godavari,545.0,east godavari district,same,0.988
+andhra pradesh,East Godavari,545.0,kakinada district,carved_from_one,
+andhra pradesh,East Godavari,545.0,polavaram district,carved_from_one,
+andhra pradesh,West Godavari,546.0,eluru district,carved_from_several,
+andhra pradesh,West Godavari,546.0,west godavari district,same,0.978
+andhra pradesh,Krishna,547.0,krishna district,same,0.977
+andhra pradesh,Krishna,547.0,ntr district,carved_from_one,
+andhra pradesh,Guntur,548.0,guntur district,same,0.989
+andhra pradesh,Guntur,548.0,palnadu district,carved_from_one,
+andhra pradesh,Prakasam,549.0,bapatla district,carved_from_several,
+andhra pradesh,Prakasam,549.0,markapuram district,carved_from_one,
+andhra pradesh,Prakasam,549.0,prakasam district,same,0.997
+andhra pradesh,Sri Potti Sriramulu Nellore,550.0,sri potti sriramulu nellore district,same,0.987
+andhra pradesh,Y.S.R.,551.0,ysr kadapa district,same,0.998
+andhra pradesh,Kurnool,552.0,kurnool district,same,0.998
+andhra pradesh,Kurnool,552.0,nandyal district,carved_from_one,
+andhra pradesh,Anantapur,553.0,ananthapuramu district,same,0.995
+andhra pradesh,Anantapur,553.0,sri sathyasai district,carved_from_one,
+andhra pradesh,Chittoor,554.0,annamayya district,carved_from_several,
+andhra pradesh,Chittoor,554.0,chittoor district,same,0.989
+andhra pradesh,Chittoor,554.0,tirupati district,carved_from_several,
+karnataka,Belgaum,555.0,belagavi district,renamed,0.995
+karnataka,Bagalkot ,556.0,bagalkote district,same,0.981
+karnataka,Bijapur,557.0,vijayapura district,renamed,0.997
+karnataka,Bidar,558.0,bidar district,same,0.997
+karnataka,Raichur,559.0,raichur district,same,0.998
+karnataka,Koppal,560.0,koppal district,same,0.982
+karnataka,Gadag,561.0,gadag district,same,0.995
+karnataka,Dharwad,562.0,dharwad district,same,0.995
+karnataka,Uttara Kannada,563.0,uttara kannada district,same,0.979
+karnataka,Haveri,564.0,haveri district,same,0.996
+karnataka,Bellary,565.0,ballari district,renamed,0.996
+karnataka,Bellary,565.0,vijayanagara district,carved_from_one,
+karnataka,Chitradurga,566.0,chitradurga district,same,0.997
+karnataka,Davanagere,567.0,davanagere district,same,0.995
+karnataka,Shimoga,568.0,shivamogga district,renamed,0.975
+karnataka,Udupi,569.0,udupi district,same,0.943
+karnataka,Chikmagalur,570.0,chikkamagaluru district,same,0.992
+karnataka,Tumkur,571.0,tumakuru district,same,0.995
+karnataka,Bangalore,572.0,bengaluru urban district,renamed,0.988
+karnataka,Mandya,573.0,mandya district,same,0.994
+karnataka,Hassan,574.0,hassan district,same,0.995
+karnataka,Dakshina Kannada,575.0,dakshina kannada district,same,0.873
+karnataka,Kodagu,576.0,kodagu district,same,0.99
+karnataka,Mysore,577.0,mysuru district,renamed,0.974
+karnataka,Chamarajanagar,578.0,chamarajanagar district,same,0.981
+karnataka,Gulbarga,579.0,kalaburagi district,renamed,0.995
+karnataka,Yadgir,580.0,yadgiri district,same,0.992
+karnataka,Kolar,581.0,kolar district,same,0.963
+karnataka,Chikkaballapura,582.0,chikkaballapur district,same,0.991
+karnataka,Bangalore Rural,583.0,bengaluru rural district,renamed,0.914
+karnataka,Ramanagara,584.0,bengaluru south district,renamed,0.994
+goa,North Goa,585.0,north goa district,same,0.967
+goa,South Goa,586.0,kushavati district,carved_from_one,
+goa,South Goa,586.0,south goa district,same,0.985
+lakshadweep,Lakshadweep,587.0,lakshadweep district,same,0.777
+kerala,Kasaragod,588.0,kasargod district,same,0.973
+kerala,Kannur,589.0,kannur district,same,0.982
+kerala,Wayanad,590.0,wayanad district,same,0.993
+kerala,Kozhikode,591.0,kozhikode district,same,0.98
+kerala,Malappuram,592.0,malappuram district,same,0.993
+kerala,Palakkad,593.0,palakkad district,same,0.992
+kerala,Thrissur,594.0,thrissur district,same,0.988
+kerala,Ernakulam,595.0,ernakulam district,same,0.781
+kerala,Idukki ,596.0,idukki district,same,0.991
+kerala,Kottayam,597.0,kottayam district,same,0.994
+kerala,Alappuzha,598.0,alappuzha district,same,0.971
+kerala,Pathanamthitta,599.0,pathanamthitta district,same,0.979
+kerala,Kollam,600.0,kollam district,same,0.982
+kerala,Thiruvananthapuram,601.0,thiruvananthapuram district,same,0.977
+tamil nadu,Thiruvallur,602.0,tiruvallur district,same,0.945
+tamil nadu,Chennai,603.0,chennai district,same,0.72
+tamil nadu,Kancheepuram,604.0,chengalpattu district,carved_from_one,0.994
+tamil nadu,Kancheepuram,604.0,kancheepuram district,same,0.997
+tamil nadu,Vellore,605.0,ranipet district,carved_from_one,0.993
+tamil nadu,Vellore,605.0,tirupathur district,carved_from_one,0.997
+tamil nadu,Vellore,605.0,vellore district,same,0.996
+tamil nadu,Tiruvannamalai,606.0,tiruvannamalai district,same,0.995
+tamil nadu,Viluppuram,607.0,kallakurichi district,carved_from_one,0.99
+tamil nadu,Viluppuram,607.0,viluppuram district,same,0.984
+tamil nadu,Salem,608.0,salem district,same,0.991
+tamil nadu,Namakkal   ,609.0,namakkal district,same,0.993
+tamil nadu,Erode,610.0,erode district,same,0.993
+tamil nadu,The Nilgiris,611.0,the nilgiris district,same,0.994
+tamil nadu,Dindigul,612.0,dindigul district,same,0.996
+tamil nadu,Karur ,613.0,karur district,same,0.992
+tamil nadu,Tiruchirappalli,614.0,tiruchirappalli district,same,0.989
+tamil nadu,Perambalur  ,615.0,perambalur district,same,0.989
+tamil nadu,Ariyalur  ,616.0,ariyalur district,same,0.986
+tamil nadu,Cuddalore,617.0,cuddalore district,same,0.992
+tamil nadu,Nagapattinam  ,618.0,mayiladuthurai district,carved_from_one,0.986
+tamil nadu,Nagapattinam  ,618.0,nagapattinam district,same,0.917
+tamil nadu,Thiruvarur,619.0,tiruvarur district,same,0.959
+tamil nadu,Thanjavur,620.0,thanjavur district,same,0.978
+tamil nadu,Pudukkottai,621.0,pudukkottai district,same,0.986
+tamil nadu,Sivaganga,622.0,sivaganga district,same,0.976
+tamil nadu,Madurai,623.0,madurai district,same,0.989
+tamil nadu,Theni  ,624.0,theni district,same,0.995
+tamil nadu,Virudhunagar,625.0,virudhunagar district,same,0.984
+tamil nadu,Ramanathapuram,626.0,ramanathapuram district,same,0.954
+tamil nadu,Thoothukkudi,627.0,thoothukudi district,same,0.965
+tamil nadu,Tirunelveli ,628.0,tenkasi district,carved_from_one,0.993
+tamil nadu,Tirunelveli ,628.0,tirunelveli district,same,0.996
+tamil nadu,Kanniyakumari,629.0,kanniyakumari district,same,0.973
+tamil nadu,Dharmapuri,630.0,dharmapuri district,same,0.955
+tamil nadu,Krishnagiri,631.0,krishnagiri district,same,0.984
+tamil nadu,Coimbatore,632.0,coimbatore district,same,0.982
+tamil nadu,Tiruppur,633.0,tiruppur district,same,0.986
+puducherry,Yanam,634.0,yanam district,same,0.366
+puducherry,Puducherry,635.0,puducherry district,same,0.691
+puducherry,Mahe,636.0,mahe district,same,0.873
+puducherry,Karaikal,637.0,karaikal district,same,0.899
+andaman and nicobar islands,Nicobars,638.0,nicobar district,same,0.989
+andaman and nicobar islands,North  & Middle Andaman,639.0,north and middle andaman district,same,0.983
+andaman and nicobar islands,South Andaman,640.0,south andaman district,same,0.987
