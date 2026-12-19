@@ -1,0 +1,17 @@
+sample,regressor,outcome,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,loo_min,loo_max,loo_most_influential
+all districts,change in share of quarter shut down,log_count,-1.73194,0.536601,-2.8213,-0.642581,0.0027106,0.127914,26614,783,36,0.0436087,,,
+without Jammu and Kashmir,change in share of quarter shut down,log_count,-1.03517,0.136397,-1.31236,-0.757979,8.1263e-09,0.051598,25866,761,35,0.0590118,,,
+without Manipur,change in share of quarter shut down,log_count,-2.34879,0.534485,-3.43499,-1.26259,0.00010315,0.117819,26070,767,35,0.065013,,,
+without either,change in share of quarter shut down,log_count,-0.335605,0.171065,-0.68364,0.0124299,0.0582597,0.00112791,25322,745,34,0.123425,,,
+all districts,known end dates only,log_count,-1.74312,0.540932,-2.84127,-0.64497,0.00274849,0.130445,26614,783,36,0.0464093,,,
+within state and quarter,change in share of quarter shut down,log_count,-1.48752,0.340223,-2.17821,-0.796829,0.000105036,0.0663744,26614,783,36,0.00020004,,,
+without either,district-specific orders only,log_count,-0.426963,0.158481,-0.749395,-0.104531,0.0110107,0.00142713,25322,745,34,0.0604121,,,
+"without either, leave one state out",,log_count,,,,,,,,,,,-0.459784,-0.252219,assam
+all districts,change in share of quarter shut down,log_value,-1.33149,0.506419,-2.35957,-0.3034,0.0126288,0.085666,26614,783,36,0.0762152,,,
+without Jammu and Kashmir,change in share of quarter shut down,log_value,-0.693077,0.0749898,-0.845475,-0.540679,8.43185e-11,0.0250659,25866,761,35,0.0588118,,,
+without Manipur,change in share of quarter shut down,log_value,-1.95977,0.432947,-2.83962,-1.07991,6.99789e-05,0.0935072,26070,767,35,0.0604121,,,
+without either,change in share of quarter shut down,log_value,-0.316488,0.142457,-0.606319,-0.0266564,0.0332799,0.00109133,25322,745,34,0.109822,,,
+all districts,known end dates only,log_value,-1.34274,0.511599,-2.38134,-0.30414,0.0127723,0.0877084,26614,783,36,0.0842168,,,
+within state and quarter,change in share of quarter shut down,log_value,-1.16059,0.267413,-1.70347,-0.617717,0.000115487,0.0384376,26614,783,36,0.00320064,,,
+without either,district-specific orders only,log_value,-0.427793,0.125037,-0.682183,-0.173404,0.0016784,0.00155873,25322,745,34,0.0312062,,,
+"without either, leave one state out",,log_value,,,,,,,,,,,-0.415637,-0.205698,haryana

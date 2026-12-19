@@ -1,0 +1,2944 @@
+{
+ "Andhra Pradesh": [
+  {
+   "fields": {
+    "district": "Godavari",
+    "state": "Andhra Pradesh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Arunachal Pradesh": [
+  {
+   "fields": {
+    "district": "Itanagar",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Siang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Upper Siang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Papum Pare",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Tirap",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Changlang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Dibang Valley",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "East Kameng",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "East Siang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Lohit",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Lower Dibang Valley",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Lower Subansiri",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Namsai",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Tawang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Upper Subansiri",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "West Kameng",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "West Siang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Anjaw",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Kra Daadi",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Kurung Kumey",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Longding",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Lower Siang",
+    "state": "Arunachal Pradesh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Assam": [
+  {
+   "fields": {
+    "district": "Chirang",
+    "state": "Assam",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Kokrajhar",
+    "state": "Assam",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Kamrup Metropolitan",
+    "state": "Assam",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Tinsukia",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Dhemaji",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Dibrugarh",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Lakhimpur",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Sivasagar",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Jorhat",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Golaghat",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Kamrup",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Cachar",
+    "state": "Assam",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Sonitpur",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Udalguri",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Darrang",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Nalbari",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Charaideo",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Majuli",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Biswanath",
+    "state": "Assam",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Baksa",
+    "state": "Assam",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Dhubri",
+    "state": "Assam",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Karimganj",
+    "state": "Assam",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Hailakandi",
+    "state": "Assam",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Nagaon",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Barpeta",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Morigaon",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Goalpara",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Hasao",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Hojai",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Mankachar",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Anglong",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Bongaigaon",
+    "state": "Assam",
+    "totalNumber": 3
+   }
+  }
+ ],
+ "Bihar": [
+  {
+   "fields": {
+    "district": "Katihar",
+    "state": "Bihar",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Saran",
+    "state": "Bihar",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Saran (chhapra)",
+    "state": "Bihar",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Aurangabad",
+    "state": "Bihar",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhojpur",
+    "state": "Bihar",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Nawada",
+    "state": "Bihar",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Jamui",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Darbhanga",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "West Champaran",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Kaimur",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Nalanda",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Saharsa",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Samastipur",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Sitamarhi",
+    "state": "Bihar",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Muzaffarpur",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Madhubani",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Rohtas",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Buxar",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Lakhisarai",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Begusarai",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Vaishali",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Jehanabad",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhagalpur",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Arwal",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Pashchim Champaran",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Madhepura",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Supaul",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Purnia",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Araria",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Kishanganj",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "East Champaran",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Gopalganj",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Purba Champaran",
+    "state": "Bihar",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Chandigarh": [
+  {
+   "fields": {
+    "district": "Chandigarh",
+    "state": "Chandigarh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Chhattisgarh": [
+  {
+   "fields": {
+    "district": "Kabeerdham",
+    "state": "Chhattisgarh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Rajnandgaon",
+    "state": "Chhattisgarh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Bametara",
+    "state": "Chhattisgarh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Delhi": [],
+ "Gujarat": [
+  {
+   "fields": {
+    "district": "Panch Mahals",
+    "state": "Gujarat",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Mahesana",
+    "state": "Gujarat",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Surat",
+    "state": "Gujarat",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Rajkot",
+    "state": "Gujarat",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Kheda",
+    "state": "Gujarat",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Surendranagar",
+    "state": "Gujarat",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Ahmadabad",
+    "state": "Gujarat",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Navsari",
+    "state": "Gujarat",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Vadodara",
+    "state": "Gujarat",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Amreli",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Anand",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Banas Kantha",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bharuch",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhavnagar",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Dohad",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Gandhinagar",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Jamnagar",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Junagadh",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Kachchh",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Narmada",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Patan",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Porbandar",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Sabar Kantha",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Tapi",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "The Dangs",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Valsad",
+    "state": "Gujarat",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mehasana",
+    "state": "Gujarat",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Haryana": [
+  {
+   "fields": {
+    "district": "Jind",
+    "state": "Haryana",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Hisar",
+    "state": "Haryana",
+    "totalNumber": 15
+   }
+  },
+  {
+   "fields": {
+    "district": "Kaithal",
+    "state": "Haryana",
+    "totalNumber": 14
+   }
+  },
+  {
+   "fields": {
+    "district": "Ambala",
+    "state": "Haryana",
+    "totalNumber": 13
+   }
+  },
+  {
+   "fields": {
+    "district": "Sirsa",
+    "state": "Haryana",
+    "totalNumber": 13
+   }
+  },
+  {
+   "fields": {
+    "district": "Fatehabad",
+    "state": "Haryana",
+    "totalNumber": 12
+   }
+  },
+  {
+   "fields": {
+    "district": "Nuh",
+    "state": "Haryana",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "Kurukshetra",
+    "state": "Haryana",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "Sonipat",
+    "state": "Haryana",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "Rohtak",
+    "state": "Haryana",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "Jhajjar",
+    "state": "Haryana",
+    "totalNumber": 10
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhiwani",
+    "state": "Haryana",
+    "totalNumber": 9
+   }
+  },
+  {
+   "fields": {
+    "district": "Panipat",
+    "state": "Haryana",
+    "totalNumber": 9
+   }
+  },
+  {
+   "fields": {
+    "district": "Palwal",
+    "state": "Haryana",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Faridabad",
+    "state": "Haryana",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Karnal",
+    "state": "Haryana",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Charkhi Dadri",
+    "state": "Haryana",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Gurugram",
+    "state": "Haryana",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Yamunanagar",
+    "state": "Haryana",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Rewari",
+    "state": "Haryana",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Gurgaon",
+    "state": "Haryana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mahendragarh",
+    "state": "Haryana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mewat",
+    "state": "Haryana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Panchkula",
+    "state": "Haryana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Fatehbad",
+    "state": "Haryana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Jassia",
+    "state": "Haryana",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Jammu & Kashmir": [
+  {
+   "fields": {
+    "district": "Doda",
+    "state": "Jammu & Kashmir",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Kishtwar",
+    "state": "Jammu & Kashmir",
+    "totalNumber": 2
+   }
+  }
+ ],
+ "Jammu and Kashmir": [
+  {
+   "fields": {
+    "district": "Pulwama",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 175
+   }
+  },
+  {
+   "fields": {
+    "district": "Anantnag",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 139
+   }
+  },
+  {
+   "fields": {
+    "district": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 130
+   }
+  },
+  {
+   "fields": {
+    "district": "Kulgam",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 103
+   }
+  },
+  {
+   "fields": {
+    "district": "Shupiyan",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 86
+   }
+  },
+  {
+   "fields": {
+    "district": "Baramula",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 83
+   }
+  },
+  {
+   "fields": {
+    "district": "Badgam",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 70
+   }
+  },
+  {
+   "fields": {
+    "district": "Kupwara",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 68
+   }
+  },
+  {
+   "fields": {
+    "district": "Ganderbal",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 60
+   }
+  },
+  {
+   "fields": {
+    "district": "Bandipore",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 55
+   }
+  },
+  {
+   "fields": {
+    "district": "Rajouri",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 28
+   }
+  },
+  {
+   "fields": {
+    "district": "Jammu",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 27
+   }
+  },
+  {
+   "fields": {
+    "district": "Kishtwar",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 25
+   }
+  },
+  {
+   "fields": {
+    "district": "Doda",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 23
+   }
+  },
+  {
+   "fields": {
+    "district": "Kathua",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 18
+   }
+  },
+  {
+   "fields": {
+    "district": "Ramban",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Samba",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Poonch",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Reasi",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Leh (ladakh)",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Udhampur",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 15
+   }
+  },
+  {
+   "fields": {
+    "district": "Kargil",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 15
+   }
+  },
+  {
+   "fields": {
+    "district": "Shopian",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 13
+   }
+  },
+  {
+   "fields": {
+    "district": "Punch",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "Budgam",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Baramulla",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Kashmir",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Bandipora",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Mirpur",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Muzaffarabad",
+    "state": "Jammu and Kashmir",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Jharkhand": [
+  {
+   "fields": {
+    "district": "Giridih",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Palamu",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Chatra",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bokaro",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Ranchi",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "East Singhbhum",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "West Singhbhum",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Koderma",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Hazaribagh",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Sahibganj",
+    "state": "Jharkhand",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Godda",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Pakur",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Dumka",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Deoghar",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Garhwa",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Jamtara",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Dhanbad",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Latehar",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Ramgarh",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Lohardaga",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Gumla",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Khunti",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Saraikela kharsawan",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Simdega",
+    "state": "Jharkhand",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Karnataka": [
+  {
+   "fields": {
+    "district": "Dakshina Kannada",
+    "state": "Karnataka",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Ladakh": [
+  {
+   "fields": {
+    "district": "Leh",
+    "state": "Ladakh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Leh (ladakh)",
+    "state": "Ladakh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Madhya Pradesh": [
+  {
+   "fields": {
+    "district": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhind",
+    "state": "Madhya Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Morena",
+    "state": "Madhya Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhopal",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Damoh",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Panna",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Chhatarpur",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Tikamgarh",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Bundi",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mandsaur",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Ratlam",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Ujjain",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Neemuch",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Dewas",
+    "state": "Madhya Pradesh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Maharashtra": [
+  {
+   "fields": {
+    "district": "Pune",
+    "state": "Maharashtra",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Aurangabad",
+    "state": "Maharashtra",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Kolhapur",
+    "state": "Maharashtra",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Nashik",
+    "state": "Maharashtra",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Thane",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Beed",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Satara",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Akola",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Amravati",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mumbai Suburban",
+    "state": "Maharashtra",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Manipur": [
+  {
+   "fields": {
+    "district": "Imphal East",
+    "state": "Manipur",
+    "totalNumber": 34
+   }
+  },
+  {
+   "fields": {
+    "district": "Imphal West",
+    "state": "Manipur",
+    "totalNumber": 33
+   }
+  },
+  {
+   "fields": {
+    "district": "Bishnupur",
+    "state": "Manipur",
+    "totalNumber": 32
+   }
+  },
+  {
+   "fields": {
+    "district": "Thoubal",
+    "state": "Manipur",
+    "totalNumber": 31
+   }
+  },
+  {
+   "fields": {
+    "district": "Churachandpur",
+    "state": "Manipur",
+    "totalNumber": 30
+   }
+  },
+  {
+   "fields": {
+    "district": "Kakching",
+    "state": "Manipur",
+    "totalNumber": 28
+   }
+  },
+  {
+   "fields": {
+    "district": "Kangpokpi",
+    "state": "Manipur",
+    "totalNumber": 22
+   }
+  },
+  {
+   "fields": {
+    "district": "Chandel",
+    "state": "Manipur",
+    "totalNumber": 19
+   }
+  },
+  {
+   "fields": {
+    "district": "Pherzawl",
+    "state": "Manipur",
+    "totalNumber": 18
+   }
+  },
+  {
+   "fields": {
+    "district": "Jiribam",
+    "state": "Manipur",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Ukhrul",
+    "state": "Manipur",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Tamenglong",
+    "state": "Manipur",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Kamjong",
+    "state": "Manipur",
+    "totalNumber": 15
+   }
+  },
+  {
+   "fields": {
+    "district": "Senapati",
+    "state": "Manipur",
+    "totalNumber": 15
+   }
+  },
+  {
+   "fields": {
+    "district": "Tengnoupal",
+    "state": "Manipur",
+    "totalNumber": 14
+   }
+  },
+  {
+   "fields": {
+    "district": "West",
+    "state": "Manipur",
+    "totalNumber": 14
+   }
+  },
+  {
+   "fields": {
+    "district": "Noney",
+    "state": "Manipur",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "East Imphal",
+    "state": "Manipur",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "West Imphal",
+    "state": "Manipur",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Meghalaya": [
+  {
+   "fields": {
+    "district": "East Khasi Hills",
+    "state": "Meghalaya",
+    "totalNumber": 14
+   }
+  },
+  {
+   "fields": {
+    "district": "West Khasi Hills",
+    "state": "Meghalaya",
+    "totalNumber": 12
+   }
+  },
+  {
+   "fields": {
+    "district": "West Garo Hills",
+    "state": "Meghalaya",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "Ri-Bhoi",
+    "state": "Meghalaya",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "South West Khasi Hills",
+    "state": "Meghalaya",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "South Garo Hills",
+    "state": "Meghalaya",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "East Garo Hills",
+    "state": "Meghalaya",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Jaintia Hills",
+    "state": "Meghalaya",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "West Jaintia Hills",
+    "state": "Meghalaya",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "East Jaintia Hills",
+    "state": "Meghalaya",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "North Garo Hills",
+    "state": "Meghalaya",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "South West Garo Hills",
+    "state": "Meghalaya",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Ri Bhoi",
+    "state": "Meghalaya",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Garo Hills",
+    "state": "Meghalaya",
+    "totalNumber": 4
+   }
+  }
+ ],
+ "NCT of Delhi": [
+  {
+   "fields": {
+    "district": "Central Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "East Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "West Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "New Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "North Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "South Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "North East Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "North West Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "South West Delhi",
+    "state": "NCT of Delhi",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "North East",
+    "state": "NCT of Delhi",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Nagaland": [
+  {
+   "fields": {
+    "district": "Kiphire",
+    "state": "Nagaland",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Mon",
+    "state": "Nagaland",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Phek",
+    "state": "Nagaland",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Wokha",
+    "state": "Nagaland",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Dimapur",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Kohima",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Longleng",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Mokokchung",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Peren",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Tuensang",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Zunheboto",
+    "state": "Nagaland",
+    "totalNumber": 2
+   }
+  }
+ ],
+ "Odisha": [
+  {
+   "fields": {
+    "district": "Malkangiri",
+    "state": "Odisha",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhadrak",
+    "state": "Odisha",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Sambalpur",
+    "state": "Odisha",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Kendrapara",
+    "state": "Odisha",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Balasore",
+    "state": "Odisha",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Sundargarh",
+    "state": "Odisha",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Cuttack",
+    "state": "Odisha",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Kendujhar",
+    "state": "Odisha",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhagalpur",
+    "state": "Odisha",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Punjab": [
+  {
+   "fields": {
+    "district": "Sangrur",
+    "state": "Punjab",
+    "totalNumber": 9
+   }
+  },
+  {
+   "fields": {
+    "district": "Patiala",
+    "state": "Punjab",
+    "totalNumber": 9
+   }
+  },
+  {
+   "fields": {
+    "district": "Kapurthala",
+    "state": "Punjab",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Sahibzada Ajit Singh Nagar",
+    "state": "Punjab",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Bathinda",
+    "state": "Punjab",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Mansa",
+    "state": "Punjab",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Fatehgarh Sahib",
+    "state": "Punjab",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Firozpur",
+    "state": "Punjab",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Tarn Taran",
+    "state": "Punjab",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Jalandhar",
+    "state": "Punjab",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Hoshiarpur",
+    "state": "Punjab",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Faridkot",
+    "state": "Punjab",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Sri Mukta Sahib",
+    "state": "Punjab",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Moga",
+    "state": "Punjab",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Amritsar",
+    "state": "Punjab",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Shahid Bhagat Singh Nagar",
+    "state": "Punjab",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Barnala",
+    "state": "Punjab",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Gurdaspur",
+    "state": "Punjab",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Ludhiana",
+    "state": "Punjab",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Muktsar",
+    "state": "Punjab",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Rupnagar",
+    "state": "Punjab",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "SAS Nagar",
+    "state": "Punjab",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Rajasthan": [
+  {
+   "fields": {
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "totalNumber": 22
+   }
+  },
+  {
+   "fields": {
+    "district": "Udaipur",
+    "state": "Rajasthan",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Bharatpur",
+    "state": "Rajasthan",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Sikar",
+    "state": "Rajasthan",
+    "totalNumber": 17
+   }
+  },
+  {
+   "fields": {
+    "district": "Hanumangarh",
+    "state": "Rajasthan",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Bhilwara",
+    "state": "Rajasthan",
+    "totalNumber": 16
+   }
+  },
+  {
+   "fields": {
+    "district": "Bikaner",
+    "state": "Rajasthan",
+    "totalNumber": 12
+   }
+  },
+  {
+   "fields": {
+    "district": "Tonk",
+    "state": "Rajasthan",
+    "totalNumber": 10
+   }
+  },
+  {
+   "fields": {
+    "district": "Karauli",
+    "state": "Rajasthan",
+    "totalNumber": 10
+   }
+  },
+  {
+   "fields": {
+    "district": "Ajmer",
+    "state": "Rajasthan",
+    "totalNumber": 9
+   }
+  },
+  {
+   "fields": {
+    "district": "Ganganagar",
+    "state": "Rajasthan",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "Kota",
+    "state": "Rajasthan",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "Jhunjhunun",
+    "state": "Rajasthan",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "Jalor",
+    "state": "Rajasthan",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "totalNumber": 8
+   }
+  },
+  {
+   "fields": {
+    "district": "Jodhpur",
+    "state": "Rajasthan",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Barmer",
+    "state": "Rajasthan",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Alwar",
+    "state": "Rajasthan",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Sirohi",
+    "state": "Rajasthan",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Bundi",
+    "state": "Rajasthan",
+    "totalNumber": 7
+   }
+  },
+  {
+   "fields": {
+    "district": "Banswara",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Baran",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Churu",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Dausa",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Dungarpur",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Nagaur",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Jaisalmer",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Rajsamand",
+    "state": "Rajasthan",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Pali",
+    "state": "Rajasthan",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Jhalawar",
+    "state": "Rajasthan",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Chittaurgarh",
+    "state": "Rajasthan",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Pratapgarh",
+    "state": "Rajasthan",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Dhaulpur",
+    "state": "Rajasthan",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Chittorgarh",
+    "state": "Rajasthan",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Dholpur",
+    "state": "Rajasthan",
+    "totalNumber": 2
+   }
+  }
+ ],
+ "Tamil Nadu": [
+  {
+   "fields": {
+    "district": "Thoothukkudi",
+    "state": "Tamil Nadu",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Telangana": [
+  {
+   "fields": {
+    "district": "Hyderabad",
+    "state": "Telangana",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Vikarabad",
+    "state": "Telangana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Asifabad",
+    "state": "Telangana",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Adilabad",
+    "state": "Telangana",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Tripura": [
+  {
+   "fields": {
+    "district": "North Tripura",
+    "state": "Tripura",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "West Tripura",
+    "state": "Tripura",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Dhalai",
+    "state": "Tripura",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "South Tripura",
+    "state": "Tripura",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Unakoti",
+    "state": "Tripura",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Dhalal",
+    "state": "Tripura",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Uttar Pradesh": [
+  {
+   "fields": {
+    "district": "Aligarh",
+    "state": "Uttar Pradesh",
+    "totalNumber": 10
+   }
+  },
+  {
+   "fields": {
+    "district": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "totalNumber": 9
+   }
+  },
+  {
+   "fields": {
+    "district": "Meerut",
+    "state": "Uttar Pradesh",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Bareilly",
+    "state": "Uttar Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Agra",
+    "state": "Uttar Pradesh",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Firozabad",
+    "state": "Uttar Pradesh",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Sambhal",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bahraich",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bijnor",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Lakhimpur Kheri",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mathura",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Moradabad",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Unnao",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Allahabad",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Baghpat",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Pilibhit",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Lucknow",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Kanpur Nagar",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Mau",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Faizabad",
+    "state": "Uttar Pradesh",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Uttarakhand": [
+  {
+   "fields": {
+    "district": "Nainital",
+    "state": "Uttarakhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Uttarkashi",
+    "state": "Uttarakhand",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Haridwar",
+    "state": "Uttarakhand",
+    "totalNumber": 1
+   }
+  }
+ ],
+ "Uttrakhand": [],
+ "West Bengal": [
+  {
+   "fields": {
+    "district": "Murshidabad",
+    "state": "West Bengal",
+    "totalNumber": 11
+   }
+  },
+  {
+   "fields": {
+    "district": "Malda",
+    "state": "West Bengal",
+    "totalNumber": 6
+   }
+  },
+  {
+   "fields": {
+    "district": "Birbhum",
+    "state": "West Bengal",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "North 24 Parganas",
+    "state": "West Bengal",
+    "totalNumber": 5
+   }
+  },
+  {
+   "fields": {
+    "district": "Uttar Dinajpur",
+    "state": "West Bengal",
+    "totalNumber": 4
+   }
+  },
+  {
+   "fields": {
+    "district": "Jalpaiguri",
+    "state": "West Bengal",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Darjeeling",
+    "state": "West Bengal",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Bardhaman",
+    "state": "West Bengal",
+    "totalNumber": 3
+   }
+  },
+  {
+   "fields": {
+    "district": "Hooghly",
+    "state": "West Bengal",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Howrah",
+    "state": "West Bengal",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Dakshin Dinajpur",
+    "state": "West Bengal",
+    "totalNumber": 2
+   }
+  },
+  {
+   "fields": {
+    "district": "Paschim Medinipur",
+    "state": "West Bengal",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Cooch Behar",
+    "state": "West Bengal",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Hugli",
+    "state": "West Bengal",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Pashchim Medinipur",
+    "state": "West Bengal",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "Koch Bihar",
+    "state": "West Bengal",
+    "totalNumber": 1
+   }
+  },
+  {
+   "fields": {
+    "district": "South 24 Parganas",
+    "state": "West Bengal",
+    "totalNumber": 1
+   }
+  }
+ ]
+}

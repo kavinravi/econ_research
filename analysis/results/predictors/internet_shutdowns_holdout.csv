@@ -1,0 +1,11 @@
+year,n_train,n_test,rmse_baseline,rmse_with_x,coef_share,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography
+2023,14870,3132,0.146621,0.165797,-0.0518327,,,,-13.0785,log_count,share,0,district
+2024,18002,3132,0.0939282,0.0923458,-0.0449283,,,,1.68464,log_count,share,0,district
+2025,21134,3132,0.0766806,0.079195,-0.0417042,,,,-3.27899,log_count,share,0,district
+2026,24266,2348,0.0799711,0.0796991,-0.0384231,,,,0.340171,log_count,share,0,district
+pooled,,11744,0.10456,0.112017,,12,36,0.0652453,-7.1314,log_count,share,0,district
+2023,14870,3132,0.146621,0.149215,0.017173,,,,-1.76931,log_count,share,1,district
+2024,18002,3132,0.0939282,0.0892203,0.0137717,,,,5.0122,log_count,share,1,district
+2025,21134,3132,0.0766806,0.0753254,0.0175382,,,,1.76731,log_count,share,1,district
+2026,24266,2348,0.0799711,0.0799292,0.0169906,,,,0.0525106,log_count,share,1,district
+pooled,,11744,0.10456,0.104169,,26,36,0.011331,0.3737,log_count,share,1,district
