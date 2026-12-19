@@ -315,7 +315,7 @@ def main():
     xwalk.to_csv(FOLDER / "india_district_crosswalk.csv", index=False)
     points = centroids(xwalk, polygon)
     assert len(points) == 790 and points.polygon_source.eq("own").sum() == len(polygon)
-    points.to_csv(FOLDER / "india_district_centroids.csv", index=False)
+    points.to_csv(FOLDER / "pulse_district_centroids.csv", index=False)
     print(xwalk.relation.value_counts().to_dict(), xwalk.method.value_counts().to_dict())
     print(points.polygon_source.value_counts().to_dict(), "clusters:", xwalk.census2011_cluster.nunique())
 
