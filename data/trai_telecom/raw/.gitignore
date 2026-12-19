@@ -1,0 +1,4 @@
+# The 36 quarterly reports (131 MB) are not kept in the repository; sources_rows.csv lists each
+# address and hash, and analysis/fetch_trai_telecom.py downloads them again.
+*
+!.gitignore

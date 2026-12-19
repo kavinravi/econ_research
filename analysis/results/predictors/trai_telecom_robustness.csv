@@ -1,0 +1,13 @@
+sample,outcome,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,loo_min,loo_max,loo_most_influential
+through 2026 Q3,log_users,-0.032012,0.0604807,-0.159077,0.0950532,0.603069,0.0025727,589,19,19,0.729946,,,
+without Jammu and Kashmir,log_users,-0.174175,0.061563,-0.304062,-0.0442887,0.0115707,0.0511573,486,18,18,0.0154031,,,
+without 2020 and 2021,log_users,-0.029011,0.150597,-0.345403,0.287381,0.849397,0.00292203,285,19,19,0.987798,,,
+leave one group out,log_users,,,,,,,,,,,-0.174175,-0.0251441,Jammu & Kashmir
+through 2026 Q3,log_count,1.52337,1.01392,-0.606801,3.65354,0.150321,0.143728,589,19,19,0.976595,,,
+without Jammu and Kashmir,log_count,-0.389036,0.245854,-0.907743,0.129671,0.131987,0.00985922,486,18,18,0.0716143,,,
+without 2020 and 2021,log_count,1.36705,1.19457,-1.14265,3.87675,0.267454,0.114186,285,19,19,0.974995,,,
+leave one group out,log_count,,,,,,,,,,,-0.389036,1.97742,Jammu & Kashmir
+through 2026 Q3,log_value,1.0664,0.665247,-0.331232,2.46403,0.126334,0.165317,589,19,19,0.979796,,,
+without Jammu and Kashmir,log_value,-0.17614,0.107374,-0.402679,0.0503983,0.119284,0.0056726,486,18,18,0.0592118,,,
+without 2020 and 2021,log_value,1.02034,0.841377,-0.747331,2.788,0.240922,0.153348,285,19,19,0.996399,,,
+leave one group out,log_value,,,,,,,,,,,-0.17614,1.3893,Jammu & Kashmir

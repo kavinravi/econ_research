@@ -1,0 +1,19 @@
+sample,outcome,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,series,loo_min,loo_max,loo_most_influential
+states above 1.5 million users,log_count,-0.0328597,0.08879,-0.217509,0.151789,0.715026,9.37434e-05,682,22,22,0.706341,log_energy_met,,,
+without 2020 and 2021,log_count,0.0396849,0.143484,-0.251909,0.331279,0.783776,0.000162257,805,35,35,0.817363,log_energy_met,,,
+leave one state out,log_count,,,,,,,,,,,log_energy_met,0.0655947,0.200786,manipur
+states above 1.5 million users,log_value,-0.021125,0.0731096,-0.173165,0.130915,0.775454,8.73287e-05,682,22,22,0.779156,log_energy_met,,,
+without 2020 and 2021,log_value,0.0321481,0.0975838,-0.166166,0.230462,0.743844,0.00023971,805,35,35,0.80016,log_energy_met,,,
+leave one state out,log_value,,,,,,,,,,,log_energy_met,0.0326756,0.147924,manipur
+states above 1.5 million users,log_count,-0.0573965,0.0936049,-0.252059,0.137266,0.546343,0.000244337,594,22,22,0.537508,log_daily_energy_met,,,
+without 2020 and 2021,log_count,0.0802475,0.210236,-0.347988,0.508483,0.705205,0.000601473,722,33,33,0.79796,log_daily_energy_met,,,
+leave one state out,log_count,,,,,,,,,,,log_daily_energy_met,0.0606498,0.24082,manipur
+states above 1.5 million users,log_value,-0.0397505,0.0640159,-0.172879,0.0933778,0.541316,0.000257088,594,22,22,0.539708,log_daily_energy_met,,,
+without 2020 and 2021,log_value,0.0564818,0.147818,-0.244614,0.357578,0.704911,0.000642137,722,33,33,0.845569,log_daily_energy_met,,,
+leave one state out,log_value,,,,,,,,,,,log_daily_energy_met,0.0353453,0.159445,manipur
+states above 1.5 million users,log_count,0.126069,0.132271,-0.149003,0.401142,0.351374,0.00126618,638,22,22,0.374475,log_peak_met,,,
+without 2020 and 2021,log_count,0.23775,0.158027,-0.0834004,0.5589,0.14169,0.00517477,770,35,35,0.138628,log_peak_met,,,
+leave one state out,log_count,,,,,,,,,,,log_peak_met,0.155895,0.313222,manipur
+states above 1.5 million users,log_value,0.165107,0.0886475,-0.0192451,0.34946,0.0765809,0.00492606,638,22,22,0.10242,log_peak_met,,,
+without 2020 and 2021,log_value,0.160891,0.0952762,-0.0327339,0.354515,0.100434,0.00534902,770,35,35,0.0810162,log_peak_met,,,
+leave one state out,log_value,,,,,,,,,,,log_peak_met,0.168573,0.262997,manipur

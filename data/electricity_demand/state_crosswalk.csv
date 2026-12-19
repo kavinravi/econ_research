@@ -1,0 +1,102 @@
+source,source_name,state,entity_type,pulse_states
+cea_monthly,All India,india,country,
+cea_monthly,Andaman And Nicobar Islands,andaman and nicobar islands,state,andaman and nicobar islands
+cea_monthly,Andhra Pradesh,andhra pradesh,state,andhra pradesh
+cea_monthly,Arunachal Pradesh,arunachal pradesh,state,arunachal pradesh
+cea_monthly,Assam,assam,state,assam
+cea_monthly,Bihar,bihar,state,bihar
+cea_monthly,Chandigarh,chandigarh,state,chandigarh
+cea_monthly,Chhattisgarh,chhattisgarh,state,chhattisgarh
+cea_monthly,Damodar Valley Corporation (Jharkhand And West Bengal),damodar valley corporation,utility,
+cea_monthly,Delhi,delhi,state,delhi
+cea_monthly,Eastern Region,eastern region,region,
+cea_monthly,Goa,goa,state,goa
+cea_monthly,Gujarat,gujarat,state,gujarat
+cea_monthly,Haryana,haryana,state,haryana
+cea_monthly,Himachal Pradesh,himachal pradesh,state,himachal pradesh
+cea_monthly,Jammu And Kashmir,jammu and kashmir and ladakh,state_group,jammu and kashmir; ladakh
+cea_monthly,Jammu And Kashmir And Ladakh,jammu and kashmir and ladakh,state_group,jammu and kashmir; ladakh
+cea_monthly,Jharkhand,jharkhand,state,jharkhand
+cea_monthly,Karnataka,karnataka,state,karnataka
+cea_monthly,Kerala,kerala,state,kerala
+cea_monthly,Lakshadweep,lakshadweep,state,lakshadweep
+cea_monthly,Madhya Pradesh,madhya pradesh,state,madhya pradesh
+cea_monthly,Maharashtra,maharashtra,state,maharashtra
+cea_monthly,Manipur,manipur,state,manipur
+cea_monthly,Meghalaya,meghalaya,state,meghalaya
+cea_monthly,Mizoram,mizoram,state,mizoram
+cea_monthly,Nagaland,nagaland,state,nagaland
+cea_monthly,North Eastern Region,north eastern region,region,
+cea_monthly,Northern Region,northern region,region,
+cea_monthly,Odisha,odisha,state,odisha
+cea_monthly,Others (Eastern Region),others eastern region,other,
+cea_monthly,Others (North Eastern Region),others north eastern region,other,
+cea_monthly,Others (Northern Region),others northern region,other,
+cea_monthly,Others (Southern Region),others southern region,other,
+cea_monthly,Others (Western Region),others western region,other,
+cea_monthly,Puducherry,puducherry,state,puducherry
+cea_monthly,Punjab,punjab,state,punjab
+cea_monthly,Rajasthan,rajasthan,state,rajasthan
+cea_monthly,Sikkim,sikkim,state,sikkim
+cea_monthly,Southern Region,southern region,region,
+cea_monthly,Tamil Nadu,tamil nadu,state,tamil nadu
+cea_monthly,Telangana,telangana,state,telangana
+cea_monthly,The Dadra And Nagar Haveli And Daman And Diu,dadra and nagar haveli and daman and diu,state,dadra and nagar haveli and daman and diu
+cea_monthly,Tripura,tripura,state,tripura
+cea_monthly,Uttar Pradesh,uttar pradesh,state,uttar pradesh
+cea_monthly,Uttarakhand,uttarakhand,state,uttarakhand
+cea_monthly,West Bengal,west bengal,state,west bengal
+cea_monthly,Western Region,western region,region,
+grid_india_daily,AMNSIL,amnsil,other,
+grid_india_daily,Andhra Pradesh,andhra pradesh,state,andhra pradesh
+grid_india_daily,Arunachal Pradesh,arunachal pradesh,state,arunachal pradesh
+grid_india_daily,Assam,assam,state,assam
+grid_india_daily,BALCO,balco,other,
+grid_india_daily,Bihar,bihar,state,bihar
+grid_india_daily,Bulk Consumer_ER ISTS,bulk consumer er ists,other,
+grid_india_daily,Bulk Consumer_NER ISTS,bulk consumer ner ists,other,
+grid_india_daily,Bulk Consumer_NR ISTS,bulk consumer nr ists,other,
+grid_india_daily,Bulk Consumer_SR ISTS,bulk consumer sr ists,other,
+grid_india_daily,Bulk Consumer_WR ISTS,bulk consumer wr ists,other,
+grid_india_daily,Chandigarh,chandigarh,state,chandigarh
+grid_india_daily,Chhattisgarh,chhattisgarh,state,chhattisgarh
+grid_india_daily,DD,dadra and nagar haveli and daman and diu,state,dadra and nagar haveli and daman and diu
+grid_india_daily,DNH,dadra and nagar haveli and daman and diu,state,dadra and nagar haveli and daman and diu
+grid_india_daily,DNHDDPDCL,dadra and nagar haveli and daman and diu,state,dadra and nagar haveli and daman and diu
+grid_india_daily,DVC,damodar valley corporation,utility,
+grid_india_daily,Delhi,delhi,state,delhi
+grid_india_daily,ER,eastern region,region,
+grid_india_daily,Essar steel,essar steel,other,
+grid_india_daily,Goa,goa,state,goa
+grid_india_daily,Gujarat,gujarat,state,gujarat
+grid_india_daily,HP,himachal pradesh,state,himachal pradesh
+grid_india_daily,Haryana,haryana,state,haryana
+grid_india_daily,India,india,country,
+grid_india_daily,J&K(UT) & Ladakh(UT),jammu and kashmir and ladakh,state_group,jammu and kashmir; ladakh
+grid_india_daily,Jharkhand,jharkhand,state,jharkhand
+grid_india_daily,Karnataka,karnataka,state,karnataka
+grid_india_daily,Kerala,kerala,state,kerala
+grid_india_daily,MP,madhya pradesh,state,madhya pradesh
+grid_india_daily,Maharashtra,maharashtra,state,maharashtra
+grid_india_daily,Manipur,manipur,state,manipur
+grid_india_daily,Meghalaya,meghalaya,state,meghalaya
+grid_india_daily,Mizoram,mizoram,state,mizoram
+grid_india_daily,NER,north eastern region,region,
+grid_india_daily,NR,northern region,region,
+grid_india_daily,Nagaland,nagaland,state,nagaland
+grid_india_daily,Odisha,odisha,state,odisha
+grid_india_daily,Puducherry,puducherry,state,puducherry
+grid_india_daily,Punjab,punjab,state,punjab
+grid_india_daily,RIL JAMNAGAR,ril jamnagar,other,
+grid_india_daily,Railways_ER ISTS,railways er ists,other,
+grid_india_daily,Railways_NR ISTS,railways nr ists,other,
+grid_india_daily,Rajasthan,rajasthan,state,rajasthan
+grid_india_daily,SR,southern region,region,
+grid_india_daily,Sikkim,sikkim,state,sikkim
+grid_india_daily,Tamil Nadu,tamil nadu,state,tamil nadu
+grid_india_daily,Telangana,telangana,state,telangana
+grid_india_daily,Tripura,tripura,state,tripura
+grid_india_daily,UP,uttar pradesh,state,uttar pradesh
+grid_india_daily,Uttarakhand,uttarakhand,state,uttarakhand
+grid_india_daily,WR,western region,region,
+grid_india_daily,West Bengal,west bengal,state,west bengal

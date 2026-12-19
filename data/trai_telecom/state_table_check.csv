@@ -1,0 +1,685 @@
+year,quarter,area_group,service_area_wireless_million,member_states_wireless_million
+2017,4,Andhra Pradesh,84.32,84.31
+2017,4,Assam,22.6,22.6
+2017,4,Bihar,84.29,84.29
+2017,4,Delhi,55.55,38.93
+2017,4,Gujarat,70.59,70.59
+2017,4,Haryana,25.47,33.25
+2017,4,Himachal Pradesh,10.57,10.57
+2017,4,Jammu & Kashmir,13.12,13.12
+2017,4,Karnataka,67.2,67.2
+2017,4,Kerala,41.01,41.01
+2017,4,Madhya Pradesh,73.1,73.1
+2017,4,Maharashtra + Mumbai,131.71,131.71
+2017,4,North East,12.81,12.82
+2017,4,Orissa,34.02,34.02
+2017,4,Punjab,38.07,37.88
+2017,4,Rajasthan,65.81,65.81
+2017,4,Tamil Nadu,87.03,87.03
+2017,4,UP (East) + UP (West),163.09,172.12
+2017,4,West Bengal + Kolkata,87.07,87.07
+2018,1,Andhra Pradesh,85.63,85.63
+2018,1,Assam,24.64,24.64
+2018,1,Bihar,88.59,88.59
+2018,1,Delhi,53.91,38.75
+2018,1,Gujarat,71.92,71.93
+2018,1,Haryana,26.39,33.98
+2018,1,Himachal Pradesh,9.64,9.64
+2018,1,Jammu & Kashmir,13.65,13.65
+2018,1,Karnataka,66.98,66.98
+2018,1,Kerala,42.0,42.01
+2018,1,Madhya Pradesh,70.49,70.48
+2018,1,Maharashtra + Mumbai,130.98,130.98
+2018,1,North East,13.77,13.77
+2018,1,Orissa,34.34,34.34
+2018,1,Punjab,38.09,37.91
+2018,1,Rajasthan,64.37,64.37
+2018,1,Tamil Nadu,94.07,94.07
+2018,1,UP (East) + UP (West),167.24,175.01
+2018,1,West Bengal + Kolkata,86.69,86.68
+2018,2,Andhra Pradesh,85.68,85.68
+2018,2,Assam,21.01,21.01
+2018,2,Bihar,84.6,84.6
+2018,2,Delhi,49.61,38.77
+2018,2,Gujarat,70.81,70.82
+2018,2,Haryana,27.13,32.21
+2018,2,Himachal Pradesh,10.09,10.09
+2018,2,Jammu & Kashmir,11.01,11.01
+2018,2,Karnataka,66.72,66.72
+2018,2,Kerala,43.01,43.02
+2018,2,Madhya Pradesh,73.64,73.64
+2018,2,Maharashtra + Mumbai,129.61,129.6
+2018,2,North East,11.52,11.52
+2018,2,Orissa,31.95,31.95
+2018,2,Punjab,38.49,38.38
+2018,2,Rajasthan,61.97,61.97
+2018,2,Tamil Nadu,81.24,81.24
+2018,2,UP (East) + UP (West),164.84,170.7
+2018,2,West Bengal + Kolkata,83.57,83.57
+2018,3,Andhra Pradesh,86.45,86.46
+2018,3,Assam,21.56,21.56
+2018,3,Bihar,87.52,87.52
+2018,3,Delhi,50.6,37.31
+2018,3,Gujarat,70.3,72.43
+2018,3,Haryana,27.54,32.78
+2018,3,Himachal Pradesh,10.38,10.38
+2018,3,Jammu & Kashmir,11.33,11.33
+2018,3,Karnataka,68.32,68.32
+2018,3,Kerala,43.32,43.32
+2018,3,Madhya Pradesh,76.59,76.59
+2018,3,Maharashtra + Mumbai,131.65,131.65
+2018,3,North East,11.69,11.69
+2018,3,Orissa,33.12,33.12
+2018,3,Punjab,39.09,39.0
+2018,3,Rajasthan,65.86,65.86
+2018,3,Tamil Nadu,82.18,82.18
+2018,3,UP (East) + UP (West),166.48,172.5
+2018,3,West Bengal + Kolkata,85.31,85.31
+2018,4,Andhra Pradesh,87.21,87.21
+2018,4,Assam,21.74,21.74
+2018,4,Bihar,88.08,88.08
+2018,4,Delhi,51.13,36.95
+2018,4,Gujarat,70.65,70.65
+2018,4,Haryana,27.68,33.6
+2018,4,Himachal Pradesh,10.5,10.5
+2018,4,Jammu & Kashmir,11.51,11.51
+2018,4,Karnataka,68.62,68.62
+2018,4,Kerala,43.65,43.65
+2018,4,Madhya Pradesh,76.9,76.9
+2018,4,Maharashtra + Mumbai,132.55,132.56
+2018,4,North East,11.67,11.68
+2018,4,Orissa,33.14,33.14
+2018,4,Punjab,39.32,39.29
+2018,4,Rajasthan,66.39,66.39
+2018,4,Tamil Nadu,82.75,82.75
+2018,4,UP (East) + UP (West),166.54,174.82
+2018,4,West Bengal + Kolkata,85.95,85.95
+2019,1,Andhra Pradesh,86.73,86.73
+2019,1,Assam,22.97,22.97
+2019,1,Bihar,85.08,85.08
+2019,1,Delhi,52.14,37.4
+2019,1,Gujarat,69.3,69.3
+2019,1,Haryana,27.72,33.98
+2019,1,Himachal Pradesh,10.52,10.52
+2019,1,Jammu & Kashmir,11.33,11.33
+2019,1,Karnataka,68.24,68.24
+2019,1,Kerala,43.96,43.95
+2019,1,Madhya Pradesh,74.8,74.79
+2019,1,Maharashtra + Mumbai,131.04,131.04
+2019,1,North East,11.99,11.99
+2019,1,Orissa,32.69,32.69
+2019,1,Punjab,39.24,39.21
+2019,1,Rajasthan,64.23,64.23
+2019,1,Tamil Nadu,82.37,82.37
+2019,1,UP (East) + UP (West),163.59,172.09
+2019,1,West Bengal + Kolkata,83.88,83.88
+2019,2,Andhra Pradesh,86.97,86.97
+2019,2,Assam,23.54,23.54
+2019,2,Bihar,85.57,85.57
+2019,2,Delhi,52.96,38.7
+2019,2,Gujarat,68.93,68.93
+2019,2,Haryana,27.9,34.63
+2019,2,Himachal Pradesh,10.56,10.56
+2019,2,Jammu & Kashmir,11.48,11.48
+2019,2,Karnataka,68.15,68.15
+2019,2,Kerala,44.27,44.26
+2019,2,Madhya Pradesh,75.4,75.4
+2019,2,Maharashtra + Mumbai,130.97,130.97
+2019,2,North East,12.04,12.05
+2019,2,Orissa,32.73,32.73
+2019,2,Punjab,39.32,39.3
+2019,2,Rajasthan,65.16,65.16
+2019,2,Tamil Nadu,82.11,82.11
+2019,2,UP (East) + UP (West),164.69,172.24
+2019,2,West Bengal + Kolkata,82.71,82.71
+2019,3,Andhra Pradesh,87.59,87.6
+2019,3,Assam,24.04,24.04
+2019,3,Bihar,85.24,85.23
+2019,3,Delhi,53.66,39.68
+2019,3,Gujarat,68.74,68.74
+2019,3,Haryana,28.26,34.62
+2019,3,Himachal Pradesh,10.77,10.77
+2019,3,Jammu & Kashmir,11.34,11.34
+2019,3,Karnataka,69.11,69.11
+2019,3,Kerala,44.89,44.88
+2019,3,Madhya Pradesh,75.42,75.43
+2019,3,Maharashtra + Mumbai,132.49,132.48
+2019,3,North East,12.3,12.3
+2019,3,Orissa,32.87,32.87
+2019,3,Punjab,40.07,40.04
+2019,3,Rajasthan,65.67,65.67
+2019,3,Tamil Nadu,82.74,82.75
+2019,3,UP (East) + UP (West),165.44,173.1
+2019,3,West Bengal + Kolkata,83.11,83.12
+2019,4,Andhra Pradesh,87.02,86.77
+2019,4,Assam,23.61,23.6
+2019,4,Bihar,84.32,84.09
+2019,4,Delhi,52.95,39.38
+2019,4,Gujarat,67.45,67.35
+2019,4,Haryana,27.8,33.5
+2019,4,Himachal Pradesh,10.6,10.6
+2019,4,Jammu & Kashmir,10.32,10.32
+2019,4,Karnataka,67.39,67.39
+2019,4,Kerala,43.5,43.43
+2019,4,Madhya Pradesh,74.88,74.56
+2019,4,Maharashtra + Mumbai,130.72,130.85
+2019,4,North East,12.11,12.11
+2019,4,Orissa,33.01,33.01
+2019,4,Punjab,39.1,39.02
+2019,4,Rajasthan,65.33,65.29
+2019,4,Tamil Nadu,81.8,81.8
+2019,4,UP (East) + UP (West),158.59,167.5
+2019,4,West Bengal + Kolkata,80.93,80.88
+2020,1,Andhra Pradesh,87.86,87.86
+2020,1,Assam,23.6,23.6
+2020,1,Bihar,84.72,84.73
+2020,1,Delhi,53.4,47.27
+2020,1,Gujarat,67.93,67.94
+2020,1,Haryana,27.67,30.66
+2020,1,Himachal Pradesh,10.79,10.79
+2020,1,Jammu & Kashmir,11.86,11.86
+2020,1,Karnataka,67.63,67.63
+2020,1,Kerala,43.43,43.43
+2020,1,Madhya Pradesh,75.23,75.24
+2020,1,Maharashtra + Mumbai,130.63,130.63
+2020,1,North East,12.02,12.02
+2020,1,Orissa,33.33,33.33
+2020,1,Punjab,39.17,39.16
+2020,1,Rajasthan,65.53,65.53
+2020,1,Tamil Nadu,81.98,81.98
+2020,1,UP (East) + UP (West),160.14,163.3
+2020,1,West Bengal + Kolkata,80.8,80.81
+2020,2,Andhra Pradesh,86.35,86.35
+2020,2,Assam,23.49,23.49
+2020,2,Bihar,83.67,83.67
+2020,2,Delhi,52.03,38.73
+2020,2,Gujarat,66.24,66.24
+2020,2,Haryana,27.26,32.94
+2020,2,Himachal Pradesh,10.74,10.74
+2020,2,Jammu & Kashmir,11.79,11.79
+2020,2,Karnataka,66.68,66.68
+2020,2,Kerala,43.59,43.59
+2020,2,Madhya Pradesh,74.56,74.57
+2020,2,Maharashtra + Mumbai,127.75,127.75
+2020,2,North East,11.88,11.88
+2020,2,Orissa,32.97,32.97
+2020,2,Punjab,38.52,38.51
+2020,2,Rajasthan,64.37,64.37
+2020,2,Tamil Nadu,78.63,78.63
+2020,2,UP (East) + UP (West),160.02,167.65
+2020,2,West Bengal + Kolkata,80.17,80.17
+2020,3,Andhra Pradesh,86.97,86.96
+2020,3,Assam,23.64,23.64
+2020,3,Bihar,84.28,84.29
+2020,3,Delhi,52.49,38.95
+2020,3,Gujarat,66.79,66.78
+2020,3,Haryana,27.36,33.13
+2020,3,Himachal Pradesh,10.91,10.91
+2020,3,Jammu & Kashmir,11.73,11.73
+2020,3,Karnataka,67.06,67.06
+2020,3,Kerala,44.05,44.05
+2020,3,Madhya Pradesh,75.78,75.78
+2020,3,Maharashtra + Mumbai,127.95,127.96
+2020,3,North East,11.99,11.99
+2020,3,Orissa,33.31,33.31
+2020,3,Punjab,38.83,38.81
+2020,3,Rajasthan,65.16,65.16
+2020,3,Tamil Nadu,79.55,79.54
+2020,3,UP (East) + UP (West),159.73,167.52
+2020,3,West Bengal + Kolkata,80.99,81.0
+2020,4,Andhra Pradesh,87.62,87.62
+2020,4,Assam,24.05,24.05
+2020,4,Bihar,84.89,84.89
+2020,4,Delhi,52.59,38.8
+2020,4,Gujarat,67.78,67.79
+2020,4,Haryana,27.13,33.02
+2020,4,Himachal Pradesh,11.05,11.05
+2020,4,Jammu & Kashmir,11.8,11.8
+2020,4,Karnataka,67.23,67.23
+2020,4,Kerala,44.68,44.68
+2020,4,Madhya Pradesh,75.51,75.51
+2020,4,Maharashtra + Mumbai,128.26,128.26
+2020,4,North East,12.21,12.22
+2020,4,Orissa,33.51,33.51
+2020,4,Punjab,37.73,37.71
+2020,4,Rajasthan,65.16,65.16
+2020,4,Tamil Nadu,80.46,80.46
+2020,4,UP (East) + UP (West),161.02,168.94
+2020,4,West Bengal + Kolkata,81.08,81.07
+2021,1,Andhra Pradesh,88.73,88.74
+2021,1,Assam,24.72,24.72
+2021,1,Bihar,86.47,86.47
+2021,1,Delhi,54.55,40.23
+2021,1,Gujarat,69.41,69.41
+2021,1,Haryana,27.88,33.99
+2021,1,Himachal Pradesh,11.19,11.19
+2021,1,Jammu & Kashmir,12.04,12.03
+2021,1,Karnataka,68.64,68.64
+2021,1,Kerala,44.84,44.84
+2021,1,Madhya Pradesh,77.87,77.87
+2021,1,Maharashtra + Mumbai,132.56,132.57
+2021,1,North East,12.45,12.45
+2021,1,Orissa,34.34,34.34
+2021,1,Punjab,38.84,38.83
+2021,1,Rajasthan,66.3,66.3
+2021,1,Tamil Nadu,82.76,82.77
+2021,1,UP (East) + UP (West),164.38,172.59
+2021,1,West Bengal + Kolkata,82.98,83.0
+2021,2,Andhra Pradesh,87.68,87.68
+2021,2,Assam,25.06,25.06
+2021,2,Bihar,86.67,86.67
+2021,2,Delhi,54.43,40.08
+2021,2,Gujarat,70.0,70.0
+2021,2,Haryana,28.04,34.15
+2021,2,Himachal Pradesh,10.86,10.86
+2021,2,Jammu & Kashmir,11.91,11.91
+2021,2,Karnataka,67.82,67.82
+2021,2,Kerala,45.09,45.09
+2021,2,Madhya Pradesh,78.48,78.48
+2021,2,Maharashtra + Mumbai,131.87,131.86
+2021,2,North East,12.49,12.5
+2021,2,Orissa,34.77,34.77
+2021,2,Punjab,38.9,38.9
+2021,2,Rajasthan,65.55,65.55
+2021,2,Tamil Nadu,82.59,82.59
+2021,2,UP (East) + UP (West),165.21,173.45
+2021,2,West Bengal + Kolkata,83.41,83.39
+2021,3,Andhra Pradesh,86.4,86.39
+2021,3,Assam,24.35,24.35
+2021,3,Bihar,86.94,86.94
+2021,3,Delhi,52.4,38.7
+2021,3,Gujarat,68.69,68.68
+2021,3,Haryana,28.01,33.84
+2021,3,Himachal Pradesh,10.39,10.39
+2021,3,Jammu & Kashmir,11.69,11.7
+2021,3,Karnataka,66.83,66.83
+2021,3,Kerala,44.11,44.11
+2021,3,Madhya Pradesh,78.86,78.86
+2021,3,Maharashtra + Mumbai,129.03,129.03
+2021,3,North East,12.03,12.02
+2021,3,Orissa,33.75,33.75
+2021,3,Punjab,37.98,37.97
+2021,3,Rajasthan,64.69,64.69
+2021,3,Tamil Nadu,81.56,81.56
+2021,3,UP (East) + UP (West),166.33,174.2
+2021,3,West Bengal + Kolkata,81.98,81.99
+2021,4,Andhra Pradesh,84.91,84.91
+2021,4,Assam,24.23,24.23
+2021,4,Bihar,87.41,87.41
+2021,4,Delhi,52.6,38.82
+2021,4,Gujarat,67.47,67.47
+2021,4,Haryana,27.64,33.51
+2021,4,Himachal Pradesh,10.35,10.35
+2021,4,Jammu & Kashmir,11.8,11.8
+2021,4,Karnataka,66.28,66.28
+2021,4,Kerala,44.37,44.37
+2021,4,Madhya Pradesh,77.37,77.37
+2021,4,Maharashtra + Mumbai,126.59,126.58
+2021,4,North East,12.0,12.0
+2021,4,Orissa,33.18,33.18
+2021,4,Punjab,37.8,37.8
+2021,4,Rajasthan,63.33,63.33
+2021,4,Tamil Nadu,80.95,80.95
+2021,4,UP (East) + UP (West),164.67,172.58
+2021,4,West Bengal + Kolkata,81.66,81.66
+2022,1,Andhra Pradesh,83.12,83.12
+2022,1,Assam,24.05,24.05
+2022,1,Bihar,86.32,86.32
+2022,1,Delhi,52.27,38.59
+2022,1,Gujarat,67.3,67.3
+2022,1,Haryana,27.22,33.02
+2022,1,Himachal Pradesh,10.17,10.17
+2022,1,Jammu & Kashmir,11.95,11.95
+2022,1,Karnataka,64.67,64.67
+2022,1,Kerala,43.37,43.37
+2022,1,Madhya Pradesh,76.76,76.76
+2022,1,Maharashtra + Mumbai,126.57,126.57
+2022,1,North East,11.92,11.92
+2022,1,Orissa,32.53,32.53
+2022,1,Punjab,36.99,36.98
+2022,1,Rajasthan,63.19,63.19
+2022,1,Tamil Nadu,78.85,78.85
+2022,1,UP (East) + UP (West),164.7,172.58
+2022,1,West Bengal + Kolkata,80.16,80.17
+2022,2,Andhra Pradesh,83.21,83.21
+2022,2,Assam,24.11,24.11
+2022,2,Bihar,88.95,88.95
+2022,2,Delhi,53.0,39.16
+2022,2,Gujarat,67.37,67.37
+2022,2,Haryana,27.12,32.98
+2022,2,Himachal Pradesh,9.78,9.78
+2022,2,Jammu & Kashmir,11.75,11.75
+2022,2,Karnataka,65.21,65.21
+2022,2,Kerala,42.88,42.88
+2022,2,Madhya Pradesh,77.27,77.26
+2022,2,Maharashtra + Mumbai,126.51,126.5
+2022,2,North East,11.97,11.97
+2022,2,Orissa,32.81,32.81
+2022,2,Punjab,36.35,36.35
+2022,2,Rajasthan,63.13,63.13
+2022,2,Tamil Nadu,78.96,78.97
+2022,2,UP (East) + UP (West),166.2,174.19
+2022,2,West Bengal + Kolkata,80.79,80.8
+2022,3,Andhra Pradesh,82.69,82.7
+2022,3,Assam,24.44,24.44
+2022,3,Bihar,90.92,90.92
+2022,3,Delhi,53.06,38.97
+2022,3,Gujarat,66.6,66.6
+2022,3,Haryana,26.75,32.7
+2022,3,Himachal Pradesh,9.8,9.8
+2022,3,Jammu & Kashmir,12.07,12.06
+2022,3,Karnataka,65.73,65.73
+2022,3,Kerala,42.69,42.69
+2022,3,Madhya Pradesh,76.8,76.8
+2022,3,Maharashtra + Mumbai,125.59,125.59
+2022,3,North East,12.13,12.13
+2022,3,Orissa,33.07,33.07
+2022,3,Punjab,35.82,35.82
+2022,3,Rajasthan,63.34,63.34
+2022,3,Tamil Nadu,77.95,77.95
+2022,3,UP (East) + UP (West),164.99,173.12
+2022,3,West Bengal + Kolkata,81.02,81.02
+2022,4,Andhra Pradesh,82.37,82.38
+2022,4,Assam,24.71,24.71
+2022,4,Bihar,90.87,90.87
+2022,4,Delhi,53.88,39.52
+2022,4,Gujarat,66.07,66.07
+2022,4,Haryana,26.7,32.76
+2022,4,Himachal Pradesh,9.59,9.59
+2022,4,Jammu & Kashmir,12.06,12.06
+2022,4,Karnataka,66.31,66.31
+2022,4,Kerala,42.5,42.5
+2022,4,Madhya Pradesh,76.25,76.25
+2022,4,Maharashtra + Mumbai,125.5,125.5
+2022,4,North East,12.13,12.12
+2022,4,Orissa,33.29,33.29
+2022,4,Punjab,35.81,35.82
+2022,4,Rajasthan,63.13,63.13
+2022,4,Tamil Nadu,78.45,78.45
+2022,4,UP (East) + UP (West),162.84,171.15
+2022,4,West Bengal + Kolkata,80.47,80.47
+2023,1,Andhra Pradesh,82.45,82.45
+2023,1,Assam,24.99,24.99
+2023,1,Bihar,91.22,91.23
+2023,1,Delhi,54.48,39.82
+2023,1,Gujarat,66.23,66.23
+2023,1,Haryana,26.64,32.82
+2023,1,Himachal Pradesh,8.8,8.8
+2023,1,Jammu & Kashmir,12.02,12.03
+2023,1,Karnataka,65.91,65.91
+2023,1,Kerala,42.41,42.41
+2023,1,Madhya Pradesh,76.67,76.67
+2023,1,Maharashtra + Mumbai,125.81,125.81
+2023,1,North East,12.35,12.36
+2023,1,Orissa,33.16,33.16
+2023,1,Punjab,35.66,35.67
+2023,1,Rajasthan,63.59,63.59
+2023,1,Tamil Nadu,78.62,78.62
+2023,1,UP (East) + UP (West),162.16,170.64
+2023,1,West Bengal + Kolkata,80.74,80.75
+2023,2,Andhra Pradesh,82.34,82.34
+2023,2,Assam,25.2,25.2
+2023,2,Bihar,92.46,92.45
+2023,2,Delhi,54.41,39.53
+2023,2,Gujarat,66.16,66.15
+2023,2,Haryana,26.48,32.77
+2023,2,Himachal Pradesh,8.79,8.79
+2023,2,Jammu & Kashmir,12.22,12.22
+2023,2,Karnataka,65.85,65.85
+2023,2,Kerala,42.29,42.29
+2023,2,Madhya Pradesh,77.13,77.13
+2023,2,Maharashtra + Mumbai,125.79,125.79
+2023,2,North East,12.3,12.31
+2023,2,Orissa,33.41,33.41
+2023,2,Punjab,35.25,35.25
+2023,2,Rajasthan,63.76,63.76
+2023,2,Tamil Nadu,76.75,76.74
+2023,2,UP (East) + UP (West),162.52,171.12
+2023,2,West Bengal + Kolkata,80.47,80.46
+2023,3,Andhra Pradesh,82.17,82.18
+2023,3,Assam,25.51,25.51
+2023,3,Bihar,93.04,93.04
+2023,3,Delhi,55.39,40.15
+2023,3,Gujarat,66.03,66.03
+2023,3,Haryana,26.34,32.79
+2023,3,Himachal Pradesh,8.91,8.91
+2023,3,Jammu & Kashmir,12.26,12.26
+2023,3,Karnataka,65.66,65.66
+2023,3,Kerala,42.58,42.57
+2023,3,Madhya Pradesh,77.62,77.62
+2023,3,Maharashtra + Mumbai,127.25,127.25
+2023,3,North East,12.37,12.37
+2023,3,Orissa,33.21,33.21
+2023,3,Punjab,35.01,35.01
+2023,3,Rajasthan,65.53,65.53
+2023,3,Tamil Nadu,77.67,77.66
+2023,3,UP (East) + UP (West),162.65,171.45
+2023,3,West Bengal + Kolkata,80.95,80.95
+2023,4,Andhra Pradesh,83.05,83.05
+2023,4,Assam,25.73,25.73
+2023,4,Bihar,94.06,94.05
+2023,4,Delhi,56.01,36.31
+2023,4,Gujarat,66.41,66.4
+2023,4,Haryana,26.67,35.52
+2023,4,Himachal Pradesh,8.85,8.85
+2023,4,Jammu & Kashmir,12.17,12.16
+2023,4,Karnataka,66.25,66.25
+2023,4,Kerala,42.39,42.38
+2023,4,Madhya Pradesh,78.36,78.36
+2023,4,Maharashtra + Mumbai,127.74,127.74
+2023,4,North East,12.47,12.47
+2023,4,Orissa,33.27,33.27
+2023,4,Punjab,35.13,35.01
+2023,4,Rajasthan,66.03,66.03
+2023,4,Tamil Nadu,78.22,78.22
+2023,4,UP (East) + UP (West),164.51,175.48
+2023,4,West Bengal + Kolkata,81.18,81.19
+2024,1,Andhra Pradesh,83.83,83.83
+2024,1,Assam,26.37,26.37
+2024,1,Bihar,95.48,95.48
+2024,1,Delhi,56.7,36.27
+2024,1,Gujarat,65.97,65.97
+2024,1,Haryana,26.62,35.64
+2024,1,Himachal Pradesh,8.8,8.8
+2024,1,Jammu & Kashmir,12.08,12.08
+2024,1,Karnataka,66.91,66.91
+2024,1,Kerala,42.26,42.25
+2024,1,Madhya Pradesh,79.5,79.5
+2024,1,Maharashtra + Mumbai,127.61,127.6
+2024,1,North East,12.55,12.56
+2024,1,Orissa,33.71,33.71
+2024,1,Punjab,35.14,35.01
+2024,1,Rajasthan,66.33,66.33
+2024,1,Tamil Nadu,78.44,78.44
+2024,1,UP (East) + UP (West),165.66,177.18
+2024,1,West Bengal + Kolkata,81.57,81.56
+2024,2,Andhra Pradesh,84.15,84.15
+2024,2,Assam,26.5,26.5
+2024,2,Bihar,96.16,96.16
+2024,2,Delhi,57.05,36.55
+2024,2,Gujarat,65.67,65.66
+2024,2,Haryana,26.59,35.65
+2024,2,Himachal Pradesh,8.83,8.83
+2024,2,Jammu & Kashmir,12.42,12.42
+2024,2,Karnataka,67.51,67.51
+2024,2,Kerala,42.01,42.0
+2024,2,Madhya Pradesh,80.49,80.49
+2024,2,Maharashtra + Mumbai,127.68,127.68
+2024,2,North East,12.74,12.74
+2024,2,Orissa,34.17,34.17
+2024,2,Punjab,34.97,34.86
+2024,2,Rajasthan,66.86,66.86
+2024,2,Tamil Nadu,78.73,78.73
+2024,2,UP (East) + UP (West),166.67,178.24
+2024,2,West Bengal + Kolkata,81.36,81.36
+2024,3,Andhra Pradesh,82.61,82.61
+2024,3,Assam,25.99,25.99
+2024,3,Bihar,94.65,94.65
+2024,3,Delhi,56.52,36.18
+2024,3,Gujarat,65.09,65.09
+2024,3,Haryana,26.15,35.12
+2024,3,Himachal Pradesh,8.83,8.83
+2024,3,Jammu & Kashmir,12.36,12.36
+2024,3,Karnataka,66.99,66.99
+2024,3,Kerala,41.49,41.48
+2024,3,Madhya Pradesh,80.14,80.13
+2024,3,Maharashtra + Mumbai,125.67,125.67
+2024,3,North East,12.41,12.42
+2024,3,Orissa,34.08,34.08
+2024,3,Punjab,34.21,34.09
+2024,3,Rajasthan,64.77,64.77
+2024,3,Tamil Nadu,77.78,77.78
+2024,3,UP (East) + UP (West),164.16,175.66
+2024,3,West Bengal + Kolkata,79.84,79.83
+2024,4,Andhra Pradesh,82.51,82.51
+2024,4,Assam,26.08,26.08
+2024,4,Bihar,94.86,94.86
+2024,4,Delhi,55.73,34.96
+2024,4,Gujarat,64.97,64.96
+2024,4,Haryana,25.95,35.21
+2024,4,Himachal Pradesh,8.83,8.83
+2024,4,Jammu & Kashmir,12.16,12.16
+2024,4,Karnataka,67.87,67.87
+2024,4,Kerala,41.29,41.29
+2024,4,Madhya Pradesh,79.82,79.82
+2024,4,Maharashtra + Mumbai,124.61,124.6
+2024,4,North East,12.44,12.45
+2024,4,Orissa,34.35,34.35
+2024,4,Punjab,33.91,33.77
+2024,4,Rajasthan,64.31,64.31
+2024,4,Tamil Nadu,77.4,77.4
+2024,4,UP (East) + UP (West),164.05,175.68
+2024,4,West Bengal + Kolkata,79.54,79.53
+2025,1,Andhra Pradesh,82.93,82.93
+2025,1,Assam,26.49,26.5
+2025,1,Bihar,96.75,96.75
+2025,1,Delhi,56.45,35.29
+2025,1,Gujarat,65.8,65.79
+2025,1,Haryana,26.33,35.7
+2025,1,Himachal Pradesh,8.9,8.9
+2025,1,Jammu & Kashmir,12.3,12.3
+2025,1,Karnataka,68.74,68.74
+2025,1,Kerala,41.44,41.45
+2025,1,Madhya Pradesh,80.99,80.99
+2025,1,Maharashtra + Mumbai,125.69,125.69
+2025,1,North East,12.72,12.71
+2025,1,Orissa,35.1,35.1
+2025,1,Punjab,34.45,34.36
+2025,1,Rajasthan,65.0,65.0
+2025,1,Tamil Nadu,77.73,77.73
+2025,1,UP (East) + UP (West),165.92,177.78
+2025,1,West Bengal + Kolkata,80.01,80.01
+2025,2,Andhra Pradesh,83.35,83.35
+2025,2,Assam,26.61,26.62
+2025,2,Bihar,97.74,97.74
+2025,2,Delhi,56.13,35.09
+2025,2,Gujarat,66.97,66.97
+2025,2,Haryana,26.48,35.78
+2025,2,Himachal Pradesh,8.96,8.96
+2025,2,Jammu & Kashmir,12.6,12.6
+2025,2,Karnataka,69.47,69.47
+2025,2,Kerala,41.68,41.68
+2025,2,Madhya Pradesh,81.92,81.91
+2025,2,Maharashtra + Mumbai,125.87,125.87
+2025,2,North East,12.81,12.8
+2025,2,Orissa,35.55,35.55
+2025,2,Punjab,34.37,34.29
+2025,2,Rajasthan,65.28,65.28
+2025,2,Tamil Nadu,78.05,78.05
+2025,2,UP (East) + UP (West),166.77,178.59
+2025,2,West Bengal + Kolkata,80.28,80.27
+2025,3,Andhra Pradesh,83.77,83.78
+2025,3,Assam,26.89,26.89
+2025,3,Bihar,98.61,98.61
+2025,3,Delhi,57.16,35.79
+2025,3,Gujarat,67.81,67.81
+2025,3,Haryana,26.83,36.39
+2025,3,Himachal Pradesh,9.22,9.22
+2025,3,Jammu & Kashmir,12.94,12.95
+2025,3,Karnataka,70.67,70.67
+2025,3,Kerala,42.06,42.06
+2025,3,Madhya Pradesh,82.88,82.88
+2025,3,Maharashtra + Mumbai,127.11,127.12
+2025,3,North East,12.88,12.87
+2025,3,Orissa,36.15,36.15
+2025,3,Punjab,34.58,34.5
+2025,3,Rajasthan,65.34,65.34
+2025,3,Tamil Nadu,78.61,78.61
+2025,3,UP (East) + UP (West),168.03,179.91
+2025,3,West Bengal + Kolkata,80.78,80.78
+2025,4,Andhra Pradesh,87.17,87.17
+2025,4,Assam,28.51,28.51
+2025,4,Bihar,105.54,105.54
+2025,4,Delhi,75.47,38.89
+2025,4,Gujarat,70.78,70.78
+2025,4,Haryana,26.98,43.04
+2025,4,Himachal Pradesh,9.29,9.29
+2025,4,Jammu & Kashmir,13.27,13.27
+2025,4,Karnataka,82.15,82.15
+2025,4,Kerala,42.44,42.44
+2025,4,Madhya Pradesh,85.08,85.09
+2025,4,Maharashtra + Mumbai,141.21,141.2
+2025,4,North East,13.15,13.15
+2025,4,Orissa,37.67,37.67
+2025,4,Punjab,35.94,35.86
+2025,4,Rajasthan,67.41,67.41
+2025,4,Tamil Nadu,80.45,80.44
+2025,4,UP (East) + UP (West),174.77,195.37
+2025,4,West Bengal + Kolkata,81.49,81.49
+2026,1,Andhra Pradesh,88.61,88.61
+2026,1,Assam,29.53,29.53
+2026,1,Bihar,108.73,108.73
+2026,1,Delhi,76.33,42.16
+2026,1,Gujarat,72.37,72.37
+2026,1,Haryana,27.34,43.76
+2026,1,Himachal Pradesh,9.5,9.5
+2026,1,Jammu & Kashmir,13.78,13.78
+2026,1,Karnataka,83.75,83.75
+2026,1,Kerala,42.74,42.74
+2026,1,Madhya Pradesh,86.66,86.66
+2026,1,Maharashtra + Mumbai,143.97,143.97
+2026,1,North East,13.42,13.43
+2026,1,Orissa,38.62,38.62
+2026,1,Punjab,36.51,36.42
+2026,1,Rajasthan,68.79,68.79
+2026,1,Tamil Nadu,81.53,81.53
+2026,1,UP (East) + UP (West),178.14,195.98
+2026,1,West Bengal + Kolkata,82.0,81.99
+2026,2,Andhra Pradesh,89.82,89.82
+2026,2,Assam,29.98,29.98
+2026,2,Bihar,109.75,109.75
+2026,2,Delhi,78.23,43.1
+2026,2,Gujarat,73.73,73.73
+2026,2,Haryana,27.63,44.17
+2026,2,Himachal Pradesh,9.54,9.54
+2026,2,Jammu & Kashmir,14.36,14.36
+2026,2,Karnataka,84.93,84.93
+2026,2,Kerala,43.05,43.05
+2026,2,Madhya Pradesh,87.82,87.83
+2026,2,Maharashtra + Mumbai,146.39,146.4
+2026,2,North East,13.56,13.57
+2026,2,Orissa,39.11,39.11
+2026,2,Punjab,36.62,36.54
+2026,2,Rajasthan,69.63,69.63
+2026,2,Tamil Nadu,82.03,82.03
+2026,2,UP (East) + UP (West),181.04,199.72
+2026,2,West Bengal + Kolkata,83.04,83.04
+2026,3,Andhra Pradesh,91.38,91.39
+2026,3,Assam,30.43,30.43
+2026,3,Bihar,111.0,111.01
+2026,3,Delhi,80.27,43.63
+2026,3,Gujarat,75.43,75.43
+2026,3,Haryana,27.96,44.94
+2026,3,Himachal Pradesh,9.63,9.63
+2026,3,Jammu & Kashmir,14.72,14.73
+2026,3,Karnataka,86.6,86.6
+2026,3,Kerala,43.59,43.59
+2026,3,Madhya Pradesh,89.27,89.26
+2026,3,Maharashtra + Mumbai,148.34,148.35
+2026,3,North East,13.73,13.74
+2026,3,Orissa,39.95,39.95
+2026,3,Punjab,37.0,36.91
+2026,3,Rajasthan,70.67,70.67
+2026,3,Tamil Nadu,82.94,82.94
+2026,3,UP (East) + UP (West),182.68,202.42
+2026,3,West Bengal + Kolkata,83.58,83.58

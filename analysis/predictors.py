@@ -196,6 +196,21 @@ def held_out_state_r2(df, y, xs, group="state"):
     return 1 - error / float(Z[:, 0] @ Z[:, 0])
 
 
+def grouped_state_panel(groups):
+    """State Pulse panel summed to groups of states (`groups` maps a state to its group's name).
+
+    For sources that report several states as one row. Clusters are the groups.
+    """
+    d = pd.read_csv(DATA / "phonepe_pulse" / "state_quarter.csv.gz")
+    d["state"] = d.state.map(lambda s: groups.get(s, s))
+    sums = ["transaction_count", "transaction_value_inr", "registered_users"]
+    d = d.groupby(["state", "year", "quarter"], as_index=False)[sums].sum(min_count=1)
+    d["unit"], d["t"] = d.state, d.year * 4 + d.quarter - 1
+    d["log_count"], d["log_value"], d["log_users"] = np.log(d.transaction_count), np.log(d.transaction_value_inr), np.log(d.registered_users)
+    d["log_count_per_user"] = d.log_count - d.log_users
+    return d.sort_values(["unit", "t"], ignore_index=True)
+
+
 def earlier(df, cols, k):
     """Values of `cols` k quarters earlier for the same unit (k < 0 looks ahead)."""
     cols = [cols] if isinstance(cols, str) else list(cols)
