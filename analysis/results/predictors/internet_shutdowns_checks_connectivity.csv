@@ -1,0 +1,17 @@
+sample,measure,regressor,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+"all districts, 2019 onward",log_tests,full shutdown,-0.65254,0.198771,-1.05607,-0.249013,0.00233558,0.00718226,22257,773,36,0.458692
+"all districts, 2019 onward",log_tests,speed restricted to 2G,-0.402466,0.0769903,-0.558764,-0.246167,8.05915e-06,0.00102278,22257,773,36,0.181836
+without Jammu and Kashmir and Manipur,log_tests,full shutdown,0.494508,0.197985,0.0917043,0.897311,0.0176623,0.00078757,21388,738,34,0.156831
+without Jammu and Kashmir and Manipur,log_tests,speed restricted to 2G,-3.94174,0.120056,-4.186,-3.69749,8.84857e-27,0.00196694,21388,738,34,0.513903
+"all districts, 2019 onward",log_devices,full shutdown,-0.650499,0.181995,-1.01997,-0.28103,0.00104829,0.0121076,22257,773,36,0.45209
+"all districts, 2019 onward",log_devices,speed restricted to 2G,-0.342217,0.0560038,-0.45591,-0.228523,5.52231e-07,0.00126038,22257,773,36,0.19784
+without Jammu and Kashmir and Manipur,log_devices,full shutdown,0.414102,0.169922,0.0683927,0.759811,0.0203669,0.000956843,21388,738,34,0.205441
+without Jammu and Kashmir and Manipur,log_devices,speed restricted to 2G,-2.93848,0.100535,-3.14302,-2.73394,3.62667e-25,0.00189429,21388,738,34,0.518104
+"all districts, 2019 onward",log_download,full shutdown,-0.232646,0.127697,-0.491884,0.0265915,0.07703,0.000759749,22257,773,36,0.485897
+"all districts, 2019 onward",log_download,speed restricted to 2G,-1.30712,0.0217863,-1.35135,-1.26289,6.94759e-37,0.0088505,22257,773,36,0.356471
+without Jammu and Kashmir and Manipur,log_download,full shutdown,-0.0962813,0.422162,-0.955176,0.762614,0.821001,2.29711e-05,21388,738,34,0.830166
+without Jammu and Kashmir and Manipur,log_download,speed restricted to 2G,-0.704374,0.21714,-1.14615,-0.2626,0.00270062,4.83813e-05,21388,738,34,0.502901
+"all districts, 2019 onward",log_count,full shutdown,-1.26848,0.254136,-1.78441,-0.752557,1.64679e-05,0.119033,23172,778,36,0.0212042
+"all districts, 2019 onward",log_count,speed restricted to 2G,0.468649,0.0193866,0.429292,0.508006,1.99883e-23,0.00757848,23172,778,36,0.931786
+without Jammu and Kashmir and Manipur,log_count,full shutdown,-0.405745,0.154486,-0.720049,-0.0914411,0.0129831,0.00273833,22228,742,34,0.0768154
+without Jammu and Kashmir and Manipur,log_count,speed restricted to 2G,-0.380209,0.077171,-0.537215,-0.223204,2.28801e-05,9.31275e-05,22228,742,34,0.612523

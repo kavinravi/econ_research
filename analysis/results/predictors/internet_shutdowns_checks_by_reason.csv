@@ -1,0 +1,21 @@
+outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,compared_within,reason,district_quarters,district_days,states
+log_count,d_planned,-0.242118,0.449399,-1.15643,0.672191,0.593669,0.000112607,25322,745,34,0.634727,district and quarter,"exam, festival, election or official visit",374,795,13
+log_count,d_unrest,-0.420279,0.136878,-0.698759,-0.141798,0.00425736,0.000989638,25322,745,34,0.0584117,district and quarter,"violence, protest or conflict",491,1589,24
+log_count,d_reactive,-0.697414,0.513147,-1.74142,0.346592,0.183334,0.000254305,25322,745,34,0.581316,district and quarter,after trouble began (other tracker),96,265,14
+log_count,d_preventive,0.0232249,0.545375,-1.08635,1.1328,0.966289,7.02225e-07,25322,745,34,0.973795,district and quarter,"precaution, reason not given (other tracker)",318,626,19
+log_count,d_other,-1.09364,0.756402,-2.63255,0.445272,0.157652,1.52509e-05,25322,745,34,0.319864,district and quarter,other or unknown,13,16,5
+log_value,d_planned,0.0567077,0.255276,-0.462656,0.576071,0.825572,6.72291e-06,25322,745,34,0.856771,district and quarter,"exam, festival, election or official visit",374,795,13
+log_value,d_unrest,-0.489925,0.122841,-0.739847,-0.240003,0.000347833,0.00146274,25322,745,34,0.0304061,district and quarter,"violence, protest or conflict",491,1589,24
+log_value,d_reactive,-0.167664,0.386733,-0.954479,0.61915,0.667443,1.59982e-05,25322,745,34,0.690138,district and quarter,after trouble began (other tracker),96,265,14
+log_value,d_preventive,-0.190201,0.319056,-0.839325,0.458923,0.555151,5.12491e-05,25322,745,34,0.613723,district and quarter,"precaution, reason not given (other tracker)",318,626,19
+log_value,d_other,-1.39422,0.720635,-2.86037,0.0719187,0.0616358,2.69724e-05,25322,745,34,0.115623,district and quarter,other or unknown,13,16,5
+log_count,d_planned,-0.222353,0.165677,-0.559426,0.11472,0.18873,3.61574e-05,25322,745,34,0.343869,"district, and state by quarter","exam, festival, election or official visit",374,795,13
+log_count,d_unrest,-0.413973,0.148963,-0.717041,-0.110905,0.00892919,0.000997098,25322,745,34,0.0030006,"district, and state by quarter","violence, protest or conflict",491,1589,24
+log_count,d_reactive,-0.15674,0.258443,-0.682547,0.369066,0.548346,1.70387e-05,25322,745,34,0.571914,"district, and state by quarter",after trouble began (other tracker),96,265,14
+log_count,d_preventive,-0.804014,0.438112,-1.69536,0.0873314,0.0755063,0.000260704,25322,745,34,0.160632,"district, and state by quarter","precaution, reason not given (other tracker)",318,626,19
+log_count,d_other,-0.506442,0.836471,-2.20826,1.19537,0.549021,5.00654e-06,25322,745,34,0.592118,"district, and state by quarter",other or unknown,13,16,5
+log_value,d_planned,-0.150595,0.120259,-0.395263,0.094073,0.219278,1.66006e-05,25322,745,34,0.24765,"district, and state by quarter","exam, festival, election or official visit",374,795,13
+log_value,d_unrest,-0.357831,0.12158,-0.605188,-0.110475,0.00590671,0.000745833,25322,745,34,0.00080016,"district, and state by quarter","violence, protest or conflict",491,1589,24
+log_value,d_reactive,0.298039,0.422117,-0.560765,1.15684,0.485108,6.16572e-05,25322,745,34,0.861772,"district, and state by quarter",after trouble began (other tracker),96,265,14
+log_value,d_preventive,-0.65866,0.372514,-1.41655,0.0992261,0.0862815,0.000175131,25322,745,34,0.103421,"district, and state by quarter","precaution, reason not given (other tracker)",318,626,19
+log_value,d_other,-1.23628,0.921025,-3.11012,0.637557,0.188664,2.98598e-05,25322,745,34,0.182236,"district, and state by quarter",other or unknown,13,16,5
