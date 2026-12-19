@@ -30,7 +30,7 @@ The first weather panel contains all 35 quarters for 11 states and union territo
 | Same geographies, through 2024 Q4 | 264 | +1.30% | −0.04% to +2.66% |
 | Nine mainland states, 2019 Q1–2026 Q3 | 279 | +0.11% | −0.59% to +0.80% |
 
-The full-sample interval includes declines and increases. Removing Andaman & Nicobar Islands and Lakshadweep brings the estimate close to zero. This broad quarterly measure offers little evidence of a consistent average response and can conceal a short local flood or drought.
+The full-sample interval includes declines and increases. Removing Andaman & Nicobar Islands and Lakshadweep brings the estimate close to zero. This broad quarterly measure offers little evidence of a consistent average response and can conceal a short local flood or drought. The [district test](#rainfall-and-payments-across-indias-districts) below replaces this panel for the rainfall question.
 
 The model relates the year-over-year change in log payment frequency to the change in quarterly rainfall. Subtracting each place’s fixed 1971–2020 seasonal normal gives the same year-over-year rainfall difference. State and year-by-quarter fixed effects absorb persistent differences in growth and common shocks. Intervals use state-clustered errors and a t reference with 10 degrees of freedom for the full sample. With few clusters, read these as approximate. The first four quarters supply the comparison year. [Weather panel](results/exploratory/state_quarter_rainfall.csv) · [All specifications](results/exploratory/rainfall_fits.csv)
 
@@ -85,6 +85,43 @@ python3 analysis/bihar_rain_rice.py   # estimates, bootstrap and placebo tests (
 python3 analysis/bihar_bayes.py       # prior sensitivity and the PyMC network
 python3 analysis/bihar_report.py      # figures and the PDF
 ```
+
+## Rainfall and payments across India’s districts
+
+**Rainfall does not move district PhonePe transactions by any amount worth modelling.** The [report](results/india_rain/india_rain_payments.pdf) tests the hypothesis in 788 districts with rainfall measured for each district. Every model compares a district with its own trend and with the other districts of its state in the same year. Significance is judged against placebo rainfall: each test is re-run 2,000 times with every year’s rainfall map swapped for that of a random year from 1981–2016.
+
+| Rainfall | Effect on transactions | 95% interval | Placebo p |
+| --- | ---: | ---: | ---: |
+| Monsoon, each SD wetter, next 12 months | −0.5% | −1.3% to +0.3% | 0.20 |
+| Monsoon 1 SD drier than normal, next 12 months | −0.1% | −1.3% to +1.2% | 0.87 |
+| Monsoon 1 SD wetter than normal, next 12 months | −0.8% | −2.1% to +0.4% | 0.17 |
+| Quarter 1 SD drier than normal, same quarter | +0.4% | −0.6% to +1.4% | 0.47 |
+| Quarter 1 SD wetter than normal, same quarter | 0.0% | −0.8% to +0.8% | 0.90 |
+
+A joint test of the 26 effects fixed before the real rainfall was used gives p = 0.59. Eleven other designs, samples, outcomes and rainfall sources agree.
+
+- **Rain does register in farming.** A monsoon one SD drier than normal cuts kharif output by 5.7% (placebo p = 0.002). Extra rain adds nothing. The loss is not visible in farm wages, night lights or payments.
+- **The slide deck’s dry-quarter effect of 2–4% does not hold.** It lies outside the same-quarter interval. Rebuilt here, the deck’s one significant rung has p = 0.16 against placebo rainfall, and its subdivision-clustered 5% test calls placebo rainfall significant 14–19% of the time.
+- **One question stays open.** Lost farm income alone would predict about −0.3% per dry SD, assuming monsoon crops are 5% of district income. That is too small for these data to confirm or exclude.
+
+[Pre-specified tests](results/india_rain/family_tests.csv) · [Twelve-month averages](results/india_rain/year_average.csv) · [Robustness](results/india_rain/robustness.csv) · [Crops](results/india_rain/mechanism_crops.csv) · [Wages](results/india_rain/mechanism_farm_wages.csv) · [Public works](results/india_rain/mechanism_public_works.csv) · [Night lights](results/india_rain/mechanism_night_lights.csv) · [Deck ladder](results/india_rain/deck_ladder_placebo.csv) · [Verdict quantities](results/india_rain/verdict.csv)
+
+```sh
+python3 analysis/prepare_india.py fetch     # 2.3 GB of rainfall grids, boundaries and public-works rows into .cache_raw/
+python3 analysis/prepare_india.py           # district rainfall, centroids, census match and public works
+python3 analysis/prepare_crops.py           # district crops from the saved report pages
+python3 analysis/prepare_awi.py             # district wages from the ten volumes
+python3 analysis/india_rain.py select       # choose the design on placebo rainfall only
+python3 analysis/india_rain.py              # the 26 pre-specified tests (about ten minutes)
+python3 analysis/india_rain.py robustness   # other designs, samples, outcomes and rainfall sources
+python3 analysis/india_rain.py exploratory  # extreme seasons and lags, added afterwards
+python3 analysis/deck_ladder.py             # the slide deck's ladder against placebo rainfall
+python3 analysis/india_mechanism.py         # crops, public works, wages and night lights
+python3 analysis/india_verdict.py           # effect sizes ruled out and Bayes factors
+python3 analysis/india_report.py            # figures and the PDF
+```
+
+`prepare_crops.py` and `prepare_awi.py` each write a `sources_addendum` file whose rows belong in `data/sources.csv`.
 
 ## Reproduce
 

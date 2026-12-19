@@ -1,0 +1,778 @@
+state,district,pulse_state,pulse_district,how
+andhra pradesh,alluri sitharama raju,andhra pradesh,alluri sitharama raju district,exact
+andhra pradesh,anakapalli,andhra pradesh,anakapalli district,exact
+andhra pradesh,anantapur,andhra pradesh,ananthapuramu district,alias
+andhra pradesh,annamayya,andhra pradesh,annamayya district,exact
+andhra pradesh,bapatla,andhra pradesh,bapatla district,exact
+andhra pradesh,chittoor,andhra pradesh,chittoor district,exact
+andhra pradesh,chittor,andhra pradesh,chittoor district,alias
+andhra pradesh,cuddapha,andhra pradesh,ysr kadapa district,alias
+andhra pradesh,east godavari,andhra pradesh,east godavari district,exact
+andhra pradesh,eluru,andhra pradesh,eluru district,exact
+andhra pradesh,guntur,andhra pradesh,guntur district,exact
+andhra pradesh,kadapa,andhra pradesh,ysr kadapa district,alias
+andhra pradesh,kakinada,andhra pradesh,kakinada district,exact
+andhra pradesh,konaseema,andhra pradesh,dr br ambedkar konaseema district,alias
+andhra pradesh,krishna,andhra pradesh,krishna district,exact
+andhra pradesh,kurnool,andhra pradesh,kurnool district,exact
+andhra pradesh,nandyal,andhra pradesh,nandyal district,exact
+andhra pradesh,nellore,andhra pradesh,sri potti sriramulu nellore district,alias
+andhra pradesh,ntr,andhra pradesh,ntr district,exact
+andhra pradesh,palnadu,andhra pradesh,palnadu district,exact
+andhra pradesh,parvathipuram manyam,andhra pradesh,parvathipuram manyam district,exact
+andhra pradesh,prakasam,andhra pradesh,prakasam district,exact
+andhra pradesh,s p s r nellor,andhra pradesh,sri potti sriramulu nellore district,alias
+andhra pradesh,spsr nellore,andhra pradesh,sri potti sriramulu nellore district,alias
+andhra pradesh,sri sathya sai,andhra pradesh,sri sathyasai district,alias
+andhra pradesh,srikakulam,andhra pradesh,srikakulam district,exact
+andhra pradesh,tirupati,andhra pradesh,tirupati district,exact
+andhra pradesh,visakhapatanam,andhra pradesh,visakhapatnam district,alias
+andhra pradesh,visakhapatnam,andhra pradesh,visakhapatnam district,exact
+andhra pradesh,vizianagaram,andhra pradesh,vizianagaram district,exact
+andhra pradesh,west godavari,andhra pradesh,west godavari district,exact
+andhra pradesh,y s r,andhra pradesh,ysr kadapa district,alias
+assam,baksa,assam,baksa district,exact
+assam,barpeta,assam,barpeta district,exact
+assam,barpetta,assam,barpeta district,alias
+assam,biswanath,assam,biswanath district,exact
+assam,bongaigaon,assam,bongaigaon district,exact
+assam,cachar,assam,cachar district,exact
+assam,charaideo,assam,charaideo district,exact
+assam,chirang,assam,chirang district,exact
+assam,darrang,assam,darrang district,exact
+assam,dhemaji,assam,dhemaji district,exact
+assam,dhubri,assam,dhubri district,exact
+assam,dibbrugarh,assam,dibrugarh district,alias
+assam,dibrugarh,assam,dibrugarh district,exact
+assam,dima hasao,assam,dima hasao district,exact
+assam,goalpara,assam,goalpara district,exact
+assam,golaghat,assam,golaghat district,exact
+assam,hailakandi,assam,hailakandi district,exact
+assam,hailkandi,assam,hailakandi district,alias
+assam,jorhat,assam,jorhat district,exact
+assam,kamrup,assam,kamrup district,exact
+assam,kamrup metro,assam,kamrup metropolitan district,alias
+assam,karbi anglong,assam,karbi anglong district,exact
+assam,karimganj,assam,sribhumi district,alias
+assam,kokrajhar,assam,kokrajhar district,exact
+assam,kokrajhat,assam,kokrajhar district,alias
+assam,lakhimpur,assam,lakhimpur district,exact
+assam,marigaon,assam,morigaon district,alias
+assam,morigaon,assam,morigaon district,exact
+assam,nagaon,assam,nagaon district,exact
+assam,north lakhimpur,assam,lakhimpur district,alias
+assam,nowgaon,assam,nagaon district,alias
+assam,sibbsagar,assam,sivasagar district,alias
+assam,sivasagar,assam,sivasagar district,exact
+assam,sivsagar,assam,sivasagar district,alias
+assam,sonitpur,assam,sonitpur district,exact
+assam,south salmara mancachar,assam,south salmara mankachar district,alias
+assam,tinsukia,assam,tinsukia district,exact
+assam,tinsukiya,assam,tinsukia district,alias
+assam,udalguri,assam,udalguri district,exact
+assam,west karbi anglong,assam,west karbi anglong district,exact
+bihar,araria,bihar,araria district,exact
+bihar,arwal,bihar,arwal district,exact
+bihar,aurangabad,bihar,aurangabad district,exact
+bihar,banka,bihar,banka district,exact
+bihar,begusarai,bihar,begusarai district,exact
+bihar,bhabhua,bihar,kaimur district,alias
+bihar,bhagalpur,bihar,bhagalpur district,exact
+bihar,bhojpur,bihar,bhojpur district,exact
+bihar,buxar,bihar,buxar district,exact
+bihar,darbhanga,bihar,darbhanga district,exact
+bihar,east champaran,bihar,purbi champaran district,alias
+bihar,gaya,bihar,gaya district,exact
+bihar,gopal ganj,bihar,gopalganj district,alias
+bihar,gopalganj,bihar,gopalganj district,exact
+bihar,jamui,bihar,jamui district,exact
+bihar,jehanabad,bihar,jehanabad district,exact
+bihar,kaimur,bihar,kaimur district,exact
+bihar,kaimur bhabua,bihar,kaimur district,alias
+bihar,katihar,bihar,katihar district,exact
+bihar,khagaria,bihar,khagaria district,exact
+bihar,kishanganj,bihar,kishanganj district,exact
+bihar,lakhisarai,bihar,lakhisarai district,exact
+bihar,madhepura,bihar,madhepura district,exact
+bihar,madhubani,bihar,madhubani district,exact
+bihar,monghyr,bihar,munger district,alias
+bihar,munger,bihar,munger district,exact
+bihar,muzaffarpur,bihar,muzaffarpur district,exact
+bihar,nalanda,bihar,nalanda district,exact
+bihar,nawada,bihar,nawada district,exact
+bihar,pashchim champaran,bihar,pashchim champaran district,exact
+bihar,patna,bihar,patna district,exact
+bihar,purbi champaran,bihar,purbi champaran district,exact
+bihar,purena,bihar,purnea district,alias
+bihar,purnia,bihar,purnea district,alias
+bihar,rohtas,bihar,rohtas district,exact
+bihar,saharsa,bihar,saharsa district,exact
+bihar,samastipur,bihar,samastipur district,exact
+bihar,saran,bihar,saran district,exact
+bihar,sheikhpura,bihar,sheikhpura district,exact
+bihar,shekhpura,bihar,sheikhpura district,alias
+bihar,sheohar,bihar,sheohar district,exact
+bihar,sitamarhi,bihar,sitamarhi district,exact
+bihar,siwan,bihar,siwan district,exact
+bihar,supaul,bihar,supaul district,exact
+bihar,vaishali,bihar,vaishali district,exact
+bihar,west champaran,bihar,pashchim champaran district,alias
+chhattisgarh,balod,chhattisgarh,balod district,exact
+chhattisgarh,baloda bazar,chhattisgarh,balodabazar bhatapara district,alias
+chhattisgarh,balrampur,chhattisgarh,balrampur ramanujganj district,alias
+chhattisgarh,bastar,chhattisgarh,bastar district,exact
+chhattisgarh,bemetara,chhattisgarh,bemetara district,exact
+chhattisgarh,bijapur,chhattisgarh,bijapur district,exact
+chhattisgarh,bilaspur,chhattisgarh,bilaspur district,exact
+chhattisgarh,dantewada,chhattisgarh,dantewada district,exact
+chhattisgarh,dantewara,chhattisgarh,dantewada district,alias
+chhattisgarh,dhamtari,chhattisgarh,dhamtari district,exact
+chhattisgarh,durg,chhattisgarh,durg district,exact
+chhattisgarh,gariaband,chhattisgarh,gariaband district,exact
+chhattisgarh,gariyaband,chhattisgarh,gariaband district,alias
+chhattisgarh,gaurella pendra marwahi,chhattisgarh,gaurela pendra marwahi district,alias
+chhattisgarh,jajgir champa,chhattisgarh,janjgir champa district,alias
+chhattisgarh,janjgir champa,chhattisgarh,janjgir champa district,exact
+chhattisgarh,janjgirchaupa,chhattisgarh,janjgir champa district,alias
+chhattisgarh,jashpur,chhattisgarh,jashpur district,exact
+chhattisgarh,kabirdham,chhattisgarh,kabirdham district,exact
+chhattisgarh,kanker,chhattisgarh,north bastar kanker district,alias
+chhattisgarh,kawardha,chhattisgarh,kabirdham district,alias
+chhattisgarh,khairgarh chhuikhadan gandai,chhattisgarh,khairagarh chhuikhadan gandai district,alias
+chhattisgarh,kondagaon,chhattisgarh,kondagaon district,exact
+chhattisgarh,korba,chhattisgarh,korba district,exact
+chhattisgarh,korea,chhattisgarh,korea district,exact
+chhattisgarh,koriya,chhattisgarh,korea district,alias
+chhattisgarh,mahasamund,chhattisgarh,mahasamund district,exact
+chhattisgarh,mohla manpur ambagarh chouki,chhattisgarh,mohla manpur ambagarh chouki district,exact
+chhattisgarh,mungeli,chhattisgarh,mungeli district,exact
+chhattisgarh,narayanpur,chhattisgarh,narayanpur district,exact
+chhattisgarh,raigarh,chhattisgarh,raigarh district,exact
+chhattisgarh,raipur,chhattisgarh,raipur district,exact
+chhattisgarh,rajnandgaon,chhattisgarh,rajnandgaon district,exact
+chhattisgarh,sakti,chhattisgarh,sakti district,exact
+chhattisgarh,sarangarh bilaigarh,chhattisgarh,sarangarh bilaigarh district,exact
+chhattisgarh,sarguja,chhattisgarh,surguja district,alias
+chhattisgarh,sukma,chhattisgarh,sukma district,exact
+chhattisgarh,surajpur,chhattisgarh,surajpur district,exact
+chhattisgarh,surguja,chhattisgarh,surguja district,exact
+goa,north goa,goa,north goa district,exact
+goa,south goa,goa,south goa district,exact
+gujarat,ahmadabad,gujarat,ahmedabad district,alias
+gujarat,ahmedabad,gujarat,ahmedabad district,exact
+gujarat,amredi,gujarat,amreli district,alias
+gujarat,amreli,gujarat,amreli district,exact
+gujarat,anand,gujarat,anand district,exact
+gujarat,aravalli,gujarat,aravalli district,exact
+gujarat,arvalli,gujarat,aravalli district,alias
+gujarat,banas kantha,gujarat,banaskantha district,alias
+gujarat,banaskantha,gujarat,banaskantha district,exact
+gujarat,bharuch,gujarat,bharuch district,exact
+gujarat,bhavnagar,gujarat,bhavnagar district,exact
+gujarat,botad,gujarat,botad district,exact
+gujarat,chhota udepur,gujarat,chhotaudepur district,alias
+gujarat,chhotaudepur,gujarat,chhotaudepur district,exact
+gujarat,dahod,gujarat,dahod district,exact
+gujarat,dang,gujarat,dangs district,alias
+gujarat,dangs,gujarat,dangs district,exact
+gujarat,devbhumi dwarka,gujarat,devbhumi dwarka district,exact
+gujarat,dohad,gujarat,dahod district,alias
+gujarat,gandhinagar,gujarat,gandhinagar district,exact
+gujarat,gir somnath,gujarat,gir somnath district,exact
+gujarat,jamnagar,gujarat,jamnagar district,exact
+gujarat,junagadh,gujarat,junagadh district,exact
+gujarat,kachchh,gujarat,kachchh district,exact
+gujarat,kheda,gujarat,kheda district,exact
+gujarat,mahesana,gujarat,mahesana district,exact
+gujarat,mahisagar,gujarat,mahisagar district,exact
+gujarat,mehsana,gujarat,mahesana district,alias
+gujarat,morbi,gujarat,morbi district,exact
+gujarat,narmada,gujarat,narmada district,exact
+gujarat,navsari,gujarat,navsari district,exact
+gujarat,panch mahals,gujarat,panchmahals district,alias
+gujarat,panchmahal,gujarat,panchmahals district,alias
+gujarat,parbudar,gujarat,porbandar district,alias
+gujarat,patan,gujarat,patan district,exact
+gujarat,porbandar,gujarat,porbandar district,exact
+gujarat,rajkot,gujarat,rajkot district,exact
+gujarat,sabar kantha,gujarat,sabarkantha district,alias
+gujarat,sabarkantha,gujarat,sabarkantha district,exact
+gujarat,surat,gujarat,surat district,exact
+gujarat,surendranagar,gujarat,surendranagar district,exact
+gujarat,surendranananagar,gujarat,surendranagar district,alias
+gujarat,tapi,gujarat,tapi district,exact
+gujarat,vadodara,gujarat,vadodara district,exact
+gujarat,valsad,gujarat,valsad district,exact
+haryana,ambala,haryana,ambala district,exact
+haryana,bhiwani,haryana,bhiwani district,exact
+haryana,charkhi dadri,haryana,charkhi dadri district,exact
+haryana,charki dadri,haryana,charkhi dadri district,alias
+haryana,faridabad,haryana,faridabad district,exact
+haryana,fatehabad,haryana,fatehabad district,exact
+haryana,gurgaon,haryana,gurugram district,alias
+haryana,gurugram,haryana,gurugram district,exact
+haryana,hisar,haryana,hisar district,exact
+haryana,hissar,haryana,hisar district,alias
+haryana,jhajjar,haryana,jhajjar district,exact
+haryana,jind,haryana,jind district,exact
+haryana,kaithal,haryana,kaithal district,exact
+haryana,karnal,haryana,karnal district,exact
+haryana,kurkshetra,haryana,kurukshetra district,alias
+haryana,kurukshetra,haryana,kurukshetra district,exact
+haryana,mahendargarh,haryana,mahendragarh district,alias
+haryana,mahendragarh,haryana,mahendragarh district,exact
+haryana,mewat,haryana,nuh district,alias
+haryana,nuh,haryana,nuh district,exact
+haryana,palwal,haryana,palwal district,exact
+haryana,panchkula,haryana,panchkula district,exact
+haryana,panipat,haryana,panipat district,exact
+haryana,rewari,haryana,rewari district,exact
+haryana,rohtak,haryana,rohtak district,exact
+haryana,sirsa,haryana,sirsa district,exact
+haryana,sonepat,haryana,sonipat district,alias
+haryana,sonipat,haryana,sonipat district,exact
+haryana,yamunanagar,haryana,yamunanagar district,exact
+himachal pradesh,bilaspur,himachal pradesh,bilaspur district,exact
+himachal pradesh,chamba,himachal pradesh,chamba district,exact
+himachal pradesh,hamirpur,himachal pradesh,hamirpur district,exact
+himachal pradesh,kangra,himachal pradesh,kangra district,exact
+himachal pradesh,kinnaur,himachal pradesh,kinnaur district,exact
+himachal pradesh,kullu,himachal pradesh,kullu district,exact
+himachal pradesh,kulu,himachal pradesh,kullu district,alias
+himachal pradesh,lahaul spiti,himachal pradesh,lahaul and spiti district,alias
+himachal pradesh,lahul and spiti,himachal pradesh,lahaul and spiti district,alias
+himachal pradesh,mandi,himachal pradesh,mandi district,exact
+himachal pradesh,shimla,himachal pradesh,shimla district,exact
+himachal pradesh,sirmaur,himachal pradesh,sirmaur district,exact
+himachal pradesh,sirmour,himachal pradesh,sirmaur district,alias
+himachal pradesh,solan,himachal pradesh,solan district,exact
+himachal pradesh,una,himachal pradesh,una district,exact
+jharkhand,bokaro,jharkhand,bokaro district,exact
+jharkhand,chatra,jharkhand,chatra district,exact
+jharkhand,deoghar,jharkhand,deoghar district,exact
+jharkhand,dhanbad,jharkhand,dhanbad district,exact
+jharkhand,dumka,jharkhand,dumka district,exact
+jharkhand,east singhbhum,jharkhand,east singhbhum district,exact
+jharkhand,east singhbum,jharkhand,east singhbhum district,alias
+jharkhand,garhwa,jharkhand,garhwa district,exact
+jharkhand,giridih,jharkhand,giridih district,exact
+jharkhand,godda,jharkhand,godda district,exact
+jharkhand,gumla,jharkhand,gumla district,exact
+jharkhand,hazaribagh,jharkhand,hazaribag district,alias
+jharkhand,jamtara,jharkhand,jamtara district,exact
+jharkhand,khunti,jharkhand,khunti district,exact
+jharkhand,koderma,jharkhand,koderma district,exact
+jharkhand,latehar,jharkhand,latehar district,exact
+jharkhand,lohardaga,jharkhand,lohardaga district,exact
+jharkhand,pakur,jharkhand,pakur district,exact
+jharkhand,palamu,jharkhand,palamu district,exact
+jharkhand,ramgarh,jharkhand,ramgarh district,exact
+jharkhand,ranchi,jharkhand,ranchi district,exact
+jharkhand,sahebganj,jharkhand,sahibganj district,alias
+jharkhand,sahibganj,jharkhand,sahibganj district,exact
+jharkhand,saraikela kharsanwa,jharkhand,seraikela kharsawan district,alias
+jharkhand,saraikela kharsawan,jharkhand,seraikela kharsawan district,alias
+jharkhand,simdega,jharkhand,simdega district,exact
+jharkhand,w singhbhum,jharkhand,west singhbhum district,alias
+jharkhand,west singhbhum,jharkhand,west singhbhum district,exact
+karnataka,bagalkot,karnataka,bagalkote district,alias
+karnataka,bangalore,,,unmatched
+karnataka,bangalore rural,karnataka,bengaluru rural district,alias
+karnataka,belgaum,karnataka,belagavi district,alias
+karnataka,bellary,karnataka,ballari district,alias
+karnataka,bengaluru urban,karnataka,bengaluru urban district,exact
+karnataka,bidar,karnataka,bidar district,exact
+karnataka,bijapur,karnataka,vijayapura district,alias
+karnataka,chamarajanagar,karnataka,chamarajanagar district,exact
+karnataka,chickmagalur,karnataka,chikkamagaluru district,alias
+karnataka,chikballapur,karnataka,chikkaballapur district,alias
+karnataka,chikmagalur,karnataka,chikkamagaluru district,alias
+karnataka,chitradurga,karnataka,chitradurga district,exact
+karnataka,dakshin kannad,karnataka,dakshina kannada district,alias
+karnataka,davangere,karnataka,davanagere district,alias
+karnataka,dharwad,karnataka,dharwad district,exact
+karnataka,gadag,karnataka,gadag district,exact
+karnataka,gulbarga,karnataka,kalaburagi district,alias
+karnataka,hassan,karnataka,hassan district,exact
+karnataka,haveri,karnataka,haveri district,exact
+karnataka,kodagu,karnataka,kodagu district,exact
+karnataka,kolar,karnataka,kolar district,exact
+karnataka,koppal,karnataka,koppal district,exact
+karnataka,mandya,karnataka,mandya district,exact
+karnataka,mysore,karnataka,mysuru district,alias
+karnataka,raichur,karnataka,raichur district,exact
+karnataka,ramanagara,karnataka,bengaluru south district,alias
+karnataka,shimoga,karnataka,shivamogga district,alias
+karnataka,tumkur,karnataka,tumakuru district,alias
+karnataka,udupi,karnataka,udupi district,exact
+karnataka,uttar kannad,karnataka,uttara kannada district,alias
+karnataka,vijayanagar,karnataka,vijayanagara district,alias
+karnataka,yadgir,karnataka,yadgiri district,alias
+kerala,alappuzha,kerala,alappuzha district,exact
+kerala,ernakulam,kerala,ernakulam district,exact
+kerala,idukki,kerala,idukki district,exact
+kerala,kannur,kerala,kannur district,exact
+kerala,kasaragod,kerala,kasargod district,alias
+kerala,kasargod,kerala,kasargod district,exact
+kerala,kollam,kerala,kollam district,exact
+kerala,kottayam,kerala,kottayam district,exact
+kerala,kozhikode,kerala,kozhikode district,exact
+kerala,malappuram,kerala,malappuram district,exact
+kerala,palakkad,kerala,palakkad district,exact
+kerala,pathanamthitta,kerala,pathanamthitta district,exact
+kerala,pathanmthit,kerala,pathanamthitta district,alias
+kerala,thiruvananthapuram,kerala,thiruvananthapuram district,exact
+kerala,thrissur,kerala,thrissur district,exact
+kerala,trivandrum,kerala,thiruvananthapuram district,alias
+kerala,wayanad,kerala,wayanad district,exact
+madhya pradesh,agar,madhya pradesh,agar malwa district,alias
+madhya pradesh,agar malwa,madhya pradesh,agar malwa district,exact
+madhya pradesh,alirajpur,madhya pradesh,alirajpur district,exact
+madhya pradesh,annuppur,madhya pradesh,anuppur district,alias
+madhya pradesh,anuppur,madhya pradesh,anuppur district,exact
+madhya pradesh,ashok nagar,madhya pradesh,ashoknagar district,alias
+madhya pradesh,ashoknagar,madhya pradesh,ashoknagar district,exact
+madhya pradesh,badvani,madhya pradesh,barwani district,alias
+madhya pradesh,balaghat,madhya pradesh,balaghat district,exact
+madhya pradesh,barwani,madhya pradesh,barwani district,exact
+madhya pradesh,betul,madhya pradesh,betul district,exact
+madhya pradesh,bhind,madhya pradesh,bhind district,exact
+madhya pradesh,bhopal,madhya pradesh,bhopal district,exact
+madhya pradesh,burhanpur,madhya pradesh,burhanpur district,exact
+madhya pradesh,chattarpur,madhya pradesh,chhatarpur district,alias
+madhya pradesh,chhatarpur,madhya pradesh,chhatarpur district,exact
+madhya pradesh,chhindwara,madhya pradesh,chhindwara district,exact
+madhya pradesh,chindwada,madhya pradesh,chhindwara district,alias
+madhya pradesh,chinndwada,madhya pradesh,chhindwara district,alias
+madhya pradesh,damoh,madhya pradesh,damoh district,exact
+madhya pradesh,datia,madhya pradesh,datia district,exact
+madhya pradesh,datiya,madhya pradesh,datia district,alias
+madhya pradesh,devas,madhya pradesh,dewas district,alias
+madhya pradesh,dewas,madhya pradesh,dewas district,exact
+madhya pradesh,dhar,madhya pradesh,dhar district,exact
+madhya pradesh,dindhori,madhya pradesh,dindori district,alias
+madhya pradesh,dindori,madhya pradesh,dindori district,exact
+madhya pradesh,dumoh,madhya pradesh,damoh district,alias
+madhya pradesh,guna,madhya pradesh,guna district,exact
+madhya pradesh,gwalior,madhya pradesh,gwalior district,exact
+madhya pradesh,harda,madhya pradesh,harda district,exact
+madhya pradesh,hoshangabad,madhya pradesh,narmadapuram district,alias
+madhya pradesh,indore,madhya pradesh,indore district,exact
+madhya pradesh,jabalpur,madhya pradesh,jabalpur district,exact
+madhya pradesh,jhabua,madhya pradesh,jhabua district,exact
+madhya pradesh,katni,madhya pradesh,katni district,exact
+madhya pradesh,khandwa,madhya pradesh,khandwa district,exact
+madhya pradesh,khargoan,madhya pradesh,khargone district,alias
+madhya pradesh,khargone,madhya pradesh,khargone district,exact
+madhya pradesh,mandla,madhya pradesh,mandla district,exact
+madhya pradesh,mandsaur,madhya pradesh,mandsaur district,exact
+madhya pradesh,morena,madhya pradesh,morena district,exact
+madhya pradesh,narsinghpur,madhya pradesh,narsinghpur district,exact
+madhya pradesh,narsingpur,madhya pradesh,narsinghpur district,alias
+madhya pradesh,neemach,madhya pradesh,neemuch district,alias
+madhya pradesh,neemuch,madhya pradesh,neemuch district,exact
+madhya pradesh,niwari,madhya pradesh,niwari district,exact
+madhya pradesh,panna,madhya pradesh,panna district,exact
+madhya pradesh,raisen,madhya pradesh,raisen district,exact
+madhya pradesh,rajgarh,madhya pradesh,rajgarh district,exact
+madhya pradesh,ratlam,madhya pradesh,ratlam district,exact
+madhya pradesh,rewa,madhya pradesh,rewa district,exact
+madhya pradesh,riva,madhya pradesh,rewa district,alias
+madhya pradesh,sagar,madhya pradesh,sagar district,exact
+madhya pradesh,satna,madhya pradesh,satna district,exact
+madhya pradesh,sehore,madhya pradesh,sehore district,exact
+madhya pradesh,seoni,madhya pradesh,seoni district,exact
+madhya pradesh,shahdol,madhya pradesh,shahdol district,exact
+madhya pradesh,shajapur,madhya pradesh,shajapur district,exact
+madhya pradesh,sheopur,madhya pradesh,sheopur district,exact
+madhya pradesh,sheopurkala,madhya pradesh,sheopur district,alias
+madhya pradesh,shivpuri,madhya pradesh,shivpuri district,exact
+madhya pradesh,sidhi,madhya pradesh,sidhi district,exact
+madhya pradesh,sihor,madhya pradesh,sehore district,alias
+madhya pradesh,singrauli,madhya pradesh,singrauli district,exact
+madhya pradesh,syopurkala,madhya pradesh,sheopur district,alias
+madhya pradesh,tikamgarh,madhya pradesh,tikamgarh district,exact
+madhya pradesh,ujjain,madhya pradesh,ujjain district,exact
+madhya pradesh,umaria,madhya pradesh,umaria district,exact
+madhya pradesh,umariya,madhya pradesh,umaria district,alias
+madhya pradesh,vidisha,madhya pradesh,vidisha district,exact
+maharashtra,ahmednagar,maharashtra,ahilyanagar district,alias
+maharashtra,akola,maharashtra,akola district,exact
+maharashtra,aurangabad,maharashtra,chhatrapati sambhaji nagar district,alias
+maharashtra,bhandara,maharashtra,bhandara district,exact
+maharashtra,buldana,maharashtra,buldhana district,alias
+maharashtra,buldhana,maharashtra,buldhana district,exact
+maharashtra,chandrapur,maharashtra,chandrapur district,exact
+maharashtra,dhule,maharashtra,dhule district,exact
+maharashtra,gadchiroli,maharashtra,gadchiroli district,exact
+maharashtra,jalgaon,maharashtra,jalgaon district,exact
+maharashtra,jalna,maharashtra,jalna district,exact
+maharashtra,latur,maharashtra,latur district,exact
+maharashtra,nagpur,maharashtra,nagpur district,exact
+maharashtra,nanded,maharashtra,nanded district,exact
+maharashtra,nashik,maharashtra,nashik district,exact
+maharashtra,osmanabad,maharashtra,dharashiv district,alias
+maharashtra,palghar,maharashtra,palghar district,exact
+maharashtra,raigad,maharashtra,raigad district,exact
+maharashtra,ratanagiri,maharashtra,ratnagiri district,alias
+maharashtra,sangli,maharashtra,sangli district,exact
+maharashtra,satara,maharashtra,satara district,exact
+maharashtra,solapur,maharashtra,solapur district,exact
+maharashtra,wardha,maharashtra,wardha district,exact
+maharashtra,washim,maharashtra,washim district,exact
+maharashtra,yavatmal,maharashtra,yavatmal district,exact
+odisha,angul,odisha,angul district,exact
+odisha,anugul,odisha,angul district,alias
+odisha,balangir,odisha,balangir district,exact
+odisha,balasore,odisha,balasore district,exact
+odisha,baleshwar,odisha,balasore district,alias
+odisha,balesore,odisha,balasore district,alias
+odisha,baragarh,odisha,bargarh district,alias
+odisha,bargarh,odisha,bargarh district,exact
+odisha,bhadrak,odisha,bhadrak district,exact
+odisha,bolangir,odisha,balangir district,alias
+odisha,boudh,odisha,boudh district,exact
+odisha,cuttack,odisha,cuttack district,exact
+odisha,deogarh,odisha,deogarh district,exact
+odisha,dhenkanal,odisha,dhenkanal district,exact
+odisha,gajapati,odisha,gajapati district,exact
+odisha,ganjam,odisha,ganjam district,exact
+odisha,jagatsinghapur,odisha,jagatsinghpur district,alias
+odisha,jagatsinghpur,odisha,jagatsinghpur district,exact
+odisha,jajapur,odisha,jajpur district,alias
+odisha,jajpur,odisha,jajpur district,exact
+odisha,jharsuguda,odisha,jharsuguda district,exact
+odisha,kalahandi,odisha,kalahandi district,exact
+odisha,kandhamal,odisha,kandhamal district,exact
+odisha,kendrapara,odisha,kendrapara district,exact
+odisha,kendujhar,odisha,kendujhar district,exact
+odisha,keonjhar,odisha,kendujhar district,alias
+odisha,khordha,odisha,khordha district,exact
+odisha,khurda,odisha,khordha district,alias
+odisha,koraput,odisha,koraput district,exact
+odisha,malkangiri,odisha,malkangiri district,exact
+odisha,mayurbhanj,odisha,mayurbhanj district,exact
+odisha,nabarangpur,odisha,nabarangpur district,exact
+odisha,nawapara,odisha,nuapada district,alias
+odisha,nawarangpur,odisha,nabarangpur district,alias
+odisha,nayagarh,odisha,nayagarh district,exact
+odisha,nuapada,odisha,nuapada district,exact
+odisha,phulbani,odisha,kandhamal district,alias
+odisha,puri,odisha,puri district,exact
+odisha,rayagada,odisha,rayagada district,exact
+odisha,sambalpur,odisha,sambalpur district,exact
+odisha,sonepur,odisha,subarnapur district,alias
+odisha,sundargarh,odisha,sundargarh district,exact
+punjab,amritsar,punjab,amritsar district,exact
+punjab,barnala,punjab,barnala district,exact
+punjab,bathinda,punjab,bathinda district,exact
+punjab,bhatinda,punjab,bathinda district,alias
+punjab,faridkot,punjab,faridkot district,exact
+punjab,fatehgarh,punjab,fatehgarh sahib district,alias
+punjab,fatehgarh sahib,punjab,fatehgarh sahib district,exact
+punjab,fazilka,punjab,fazilka district,exact
+punjab,firozepur,punjab,ferozepur district,alias
+punjab,firozpur,punjab,ferozepur district,alias
+punjab,gurdaspur,punjab,gurdaspur district,exact
+punjab,hoshiarpur,punjab,hoshiarpur district,exact
+punjab,jalandhar,punjab,jalandhar district,exact
+punjab,kapurthala,punjab,kapurthala district,exact
+punjab,ludhiana,punjab,ludhiana district,exact
+punjab,mansa,punjab,mansa district,exact
+punjab,mansha,punjab,mansa district,alias
+punjab,moga,punjab,moga district,exact
+punjab,mogha,punjab,moga district,alias
+punjab,muktasar,punjab,sri muktsar sahib district,alias
+punjab,muktsar,punjab,sri muktsar sahib district,alias
+punjab,nawanshahr,punjab,shaheed bhagat singh nagar district,alias
+punjab,nawanshehar,punjab,shaheed bhagat singh nagar district,alias
+punjab,pathankot,punjab,pathankot district,exact
+punjab,patiala,punjab,patiala district,exact
+punjab,roop nagar,punjab,rupnagar district,alias
+punjab,rupnagar,punjab,rupnagar district,exact
+punjab,s a s nagar,punjab,sas nagar district,alias
+punjab,sangrur,punjab,sangrur district,exact
+punjab,sas nagar,punjab,sas nagar district,exact
+punjab,sbs nagar,punjab,shaheed bhagat singh nagar district,alias
+punjab,srimutsarsahib,punjab,sri muktsar sahib district,alias
+punjab,tarn taran,punjab,tarn taran district,exact
+rajasthan,ajmer,rajasthan,ajmer district,exact
+rajasthan,alwar,rajasthan,alwar district,exact
+rajasthan,banswara,rajasthan,banswara district,exact
+rajasthan,baran,rajasthan,baran district,exact
+rajasthan,baren,rajasthan,baran district,alias
+rajasthan,barmer,rajasthan,barmer district,exact
+rajasthan,bharatpur,rajasthan,bharatpur district,exact
+rajasthan,bhilwara,rajasthan,bhilwara district,exact
+rajasthan,bikaner,rajasthan,bikaner district,exact
+rajasthan,bundi,rajasthan,bundi district,exact
+rajasthan,chittorgarh,rajasthan,chittorgarh district,exact
+rajasthan,churu,rajasthan,churu district,exact
+rajasthan,dausa,rajasthan,dausa district,exact
+rajasthan,dholpur,rajasthan,dholpur district,exact
+rajasthan,dungarpur,rajasthan,dungarpur district,exact
+rajasthan,ganga nagar,rajasthan,sri ganganagar district,alias
+rajasthan,ganganagar,rajasthan,sri ganganagar district,alias
+rajasthan,hanumangarh,rajasthan,hanumangarh district,exact
+rajasthan,jaipur,rajasthan,jaipur district,exact
+rajasthan,jaisalmer,rajasthan,jaisalmer district,exact
+rajasthan,jalore,rajasthan,jalore district,exact
+rajasthan,jhalawar,rajasthan,jhalawar district,exact
+rajasthan,jhunjhunu,rajasthan,jhunjhunu district,exact
+rajasthan,jodhpur,rajasthan,jodhpur district,exact
+rajasthan,karauli,rajasthan,karauli district,exact
+rajasthan,kota,rajasthan,kota district,exact
+rajasthan,nagaur,rajasthan,nagaur district,exact
+rajasthan,pali,rajasthan,pali district,exact
+rajasthan,pratapgarh,rajasthan,pratapgarh district,exact
+rajasthan,rajsamand,rajasthan,rajsamand district,exact
+rajasthan,s madhopur,rajasthan,sawai madhopur district,alias
+rajasthan,sawai madhopur,rajasthan,sawai madhopur district,exact
+rajasthan,sikar,rajasthan,sikar district,exact
+rajasthan,sirohi,rajasthan,sirohi district,exact
+rajasthan,tonk,rajasthan,tonk district,exact
+rajasthan,udaipur,rajasthan,udaipur district,exact
+tamil nadu,ariyalur,tamil nadu,ariyalur district,exact
+tamil nadu,chengalpattu,tamil nadu,chengalpattu district,exact
+tamil nadu,coimbatore,tamil nadu,coimbatore district,exact
+tamil nadu,cuddalore,tamil nadu,cuddalore district,exact
+tamil nadu,dharmapuri,tamil nadu,dharmapuri district,exact
+tamil nadu,didugul,tamil nadu,dindigul district,alias
+tamil nadu,dindigul,tamil nadu,dindigul district,exact
+tamil nadu,erode,tamil nadu,erode district,exact
+tamil nadu,kallakurichi,tamil nadu,kallakurichi district,exact
+tamil nadu,kancheepuram,tamil nadu,kancheepuram district,exact
+tamil nadu,kanchipuram,tamil nadu,kancheepuram district,alias
+tamil nadu,kanniyakumari,tamil nadu,kanniyakumari district,exact
+tamil nadu,kanyakumari,tamil nadu,kanniyakumari district,alias
+tamil nadu,karur,tamil nadu,karur district,exact
+tamil nadu,krishnagiri,tamil nadu,krishnagiri district,exact
+tamil nadu,madurai,tamil nadu,madurai district,exact
+tamil nadu,mayiladuthurai,tamil nadu,mayiladuthurai district,exact
+tamil nadu,nagapattinam,tamil nadu,nagapattinam district,exact
+tamil nadu,namakkal,tamil nadu,namakkal district,exact
+tamil nadu,nanakkal,tamil nadu,namakkal district,alias
+tamil nadu,nilgiris,tamil nadu,the nilgiris district,alias
+tamil nadu,perambalur,tamil nadu,perambalur district,exact
+tamil nadu,pudukkottai,tamil nadu,pudukkottai district,exact
+tamil nadu,ramananthapuram,tamil nadu,ramanathapuram district,alias
+tamil nadu,ramanathapuram,tamil nadu,ramanathapuram district,exact
+tamil nadu,ranipet,tamil nadu,ranipet district,exact
+tamil nadu,salem,tamil nadu,salem district,exact
+tamil nadu,sivaganga,tamil nadu,sivaganga district,exact
+tamil nadu,sivagangai,tamil nadu,sivaganga district,alias
+tamil nadu,thanjavur,tamil nadu,thanjavur district,exact
+tamil nadu,the nilgiris,tamil nadu,the nilgiris district,exact
+tamil nadu,theni,tamil nadu,theni district,exact
+tamil nadu,thenkasi,tamil nadu,tenkasi district,alias
+tamil nadu,thiruuvallur,tamil nadu,tiruvallur district,alias
+tamil nadu,thiruvallur,tamil nadu,tiruvallur district,alias
+tamil nadu,thiruvannamalai,tamil nadu,tiruvannamalai district,alias
+tamil nadu,thiruvarur,tamil nadu,tiruvarur district,alias
+tamil nadu,thoothukudi,tamil nadu,thoothukudi district,exact
+tamil nadu,tirpur,tamil nadu,tiruppur district,alias
+tamil nadu,tiruchirapalli,tamil nadu,tiruchirappalli district,alias
+tamil nadu,tiruchirappalli,tamil nadu,tiruchirappalli district,exact
+tamil nadu,tirunelveli,tamil nadu,tirunelveli district,exact
+tamil nadu,tirupathur,tamil nadu,tirupathur district,exact
+tamil nadu,tiruppur,tamil nadu,tiruppur district,exact
+tamil nadu,tiruvannamalai,tamil nadu,tiruvannamalai district,exact
+tamil nadu,vellore,tamil nadu,vellore district,exact
+tamil nadu,villupuram,tamil nadu,viluppuram district,alias
+tamil nadu,virudhnagar,tamil nadu,virudhunagar district,alias
+tamil nadu,virudhunagar,tamil nadu,virudhunagar district,exact
+telangana,adilabad,telangana,adilabad district,exact
+telangana,bhadradri,telangana,bhadradri kothagudem district,alias
+telangana,gadwal jogulamba,telangana,jogulamba gadwal district,alias
+telangana,jagital,telangana,jagtial district,alias
+telangana,jagitial,telangana,jagtial district,alias
+telangana,jangaon,telangana,jangaon district,exact
+telangana,jangoan,telangana,jangaon district,alias
+telangana,jayashankar,telangana,jayashankar bhupalpally district,alias
+telangana,jogulamba,telangana,jogulamba gadwal district,alias
+telangana,kamareddy,telangana,kamareddy district,exact
+telangana,karimnagar,telangana,karimnagar district,exact
+telangana,khammam,telangana,khammam district,exact
+telangana,komaram bheem asifabad,telangana,kumuram bheem asifabad district,alias
+telangana,komarambheem,telangana,kumuram bheem asifabad district,alias
+telangana,mahaboobabad,telangana,mahabubabad district,alias
+telangana,mahaboobnagar,telangana,mahabubnagar district,alias
+telangana,mahabubabad,telangana,mahabubabad district,exact
+telangana,mahbubnagar,telangana,mahabubnagar district,alias
+telangana,mancherial,telangana,mancherial district,exact
+telangana,medak,telangana,medak district,exact
+telangana,medchal,telangana,medchal malkajgiri district,alias
+telangana,medchal malkajgiri,telangana,medchal malkajgiri district,exact
+telangana,mulugu,telangana,mulugu district,exact
+telangana,nagarkurnool,telangana,nagarkurnool district,exact
+telangana,nalgonda,telangana,nalgonda district,exact
+telangana,narayanapet,telangana,narayanpet district,alias
+telangana,nirmal,telangana,nirmal district,exact
+telangana,nizamabad,telangana,nizamabad district,exact
+telangana,peddapalli,telangana,peddapalli district,exact
+telangana,peddapally,telangana,peddapalli district,alias
+telangana,rajanna,telangana,rajanna sircilla district,alias
+telangana,rangareddi,telangana,rangareddy district,alias
+telangana,rangareddy,telangana,rangareddy district,exact
+telangana,sangareddy,telangana,sangareddy district,exact
+telangana,siddipet,telangana,siddipet district,exact
+telangana,suryapet,telangana,suryapet district,exact
+telangana,vikarabad,telangana,vikarabad district,exact
+telangana,wanaparthy,telangana,wanaparthy district,exact
+telangana,warangal,telangana,warangal district,exact
+telangana,warangal rural,telangana,warangal district,alias
+telangana,yadadri,telangana,yadadri bhuvanagiri district,alias
+tripura,agartala,,,unmatched
+tripura,dhalai,tripura,dhalai district,exact
+tripura,gomati,tripura,gomati district,exact
+tripura,khowai,tripura,khowai district,exact
+tripura,north tripura,tripura,north tripura district,exact
+tripura,sepahijala,tripura,sepahijala district,exact
+tripura,south tripura,tripura,south tripura district,exact
+tripura,unakoti,tripura,unakoti district,exact
+tripura,west tripura,tripura,west tripura district,exact
+uttar pradesh,agra,uttar pradesh,agra district,exact
+uttar pradesh,ajamgarh,uttar pradesh,azamgarh district,alias
+uttar pradesh,aligarh,uttar pradesh,aligarh district,exact
+uttar pradesh,allahabad,uttar pradesh,prayagraj district,alias
+uttar pradesh,ambedkar nagar,uttar pradesh,ambedkar nagar district,exact
+uttar pradesh,amethi,uttar pradesh,amethi district,exact
+uttar pradesh,amroha,uttar pradesh,amroha district,exact
+uttar pradesh,auraiya,uttar pradesh,auraiya district,exact
+uttar pradesh,aurraiya,uttar pradesh,auraiya district,alias
+uttar pradesh,azamgarh,uttar pradesh,azamgarh district,exact
+uttar pradesh,badaun,uttar pradesh,budaun district,alias
+uttar pradesh,baghpat,uttar pradesh,bagpat district,alias
+uttar pradesh,bagpat,uttar pradesh,bagpat district,exact
+uttar pradesh,bahraich,uttar pradesh,bahraich district,exact
+uttar pradesh,ballia,uttar pradesh,ballia district,exact
+uttar pradesh,balram pur,uttar pradesh,balrampur district,alias
+uttar pradesh,balrampur,uttar pradesh,balrampur district,exact
+uttar pradesh,banda,uttar pradesh,banda district,exact
+uttar pradesh,barabanki,uttar pradesh,barabanki district,exact
+uttar pradesh,bareilly,uttar pradesh,bareilly district,exact
+uttar pradesh,basti,uttar pradesh,basti district,exact
+uttar pradesh,bijnor,uttar pradesh,bijnor district,exact
+uttar pradesh,budaun,uttar pradesh,budaun district,exact
+uttar pradesh,bulandshahar,uttar pradesh,bulandshahr district,alias
+uttar pradesh,bulandshahr,uttar pradesh,bulandshahr district,exact
+uttar pradesh,chandauli,uttar pradesh,chandauli district,exact
+uttar pradesh,chitrakoot,uttar pradesh,chitrakoot district,exact
+uttar pradesh,deoria,uttar pradesh,deoria district,exact
+uttar pradesh,etah,uttar pradesh,etah district,exact
+uttar pradesh,etawah,uttar pradesh,etawah district,exact
+uttar pradesh,faizabad,uttar pradesh,ayodhya district,alias
+uttar pradesh,farrukhabad,uttar pradesh,farrukhabad district,exact
+uttar pradesh,farukhabad,uttar pradesh,farrukhabad district,alias
+uttar pradesh,fatehpur,uttar pradesh,fatehpur district,exact
+uttar pradesh,firozabad,uttar pradesh,firozabad district,exact
+uttar pradesh,gautam buddha nagar,uttar pradesh,gautambuddha nagar district,alias
+uttar pradesh,ghaziabad,uttar pradesh,ghaziabad district,exact
+uttar pradesh,ghazipur,uttar pradesh,ghazipur district,exact
+uttar pradesh,gonda,uttar pradesh,gonda district,exact
+uttar pradesh,gorakhpur,uttar pradesh,gorakhpur district,exact
+uttar pradesh,hamirpur,uttar pradesh,hamirpur district,exact
+uttar pradesh,hapur,uttar pradesh,hapur district,exact
+uttar pradesh,hardoi,uttar pradesh,hardoi district,exact
+uttar pradesh,hathras,uttar pradesh,hathras district,exact
+uttar pradesh,jalaun,uttar pradesh,jalaun district,exact
+uttar pradesh,jaunpur,uttar pradesh,jaunpur district,exact
+uttar pradesh,jhansi,uttar pradesh,jhansi district,exact
+uttar pradesh,jyotiba phoole nagar,uttar pradesh,amroha district,alias
+uttar pradesh,kannauj,uttar pradesh,kannauj district,exact
+uttar pradesh,kanpur dehat,uttar pradesh,kanpur dehat district,exact
+uttar pradesh,kanpur nagar,uttar pradesh,kanpur nagar district,exact
+uttar pradesh,kasganj,uttar pradesh,kasganj district,exact
+uttar pradesh,kashiram,uttar pradesh,kasganj district,alias
+uttar pradesh,kaushambi,uttar pradesh,kaushambi district,exact
+uttar pradesh,kheri,uttar pradesh,lakhimpur kheri district,alias
+uttar pradesh,kushi nagar,uttar pradesh,kushinagar district,alias
+uttar pradesh,lakhimpur kheri,uttar pradesh,lakhimpur kheri district,exact
+uttar pradesh,lalitpur,uttar pradesh,lalitpur district,exact
+uttar pradesh,lucknow,uttar pradesh,lucknow district,exact
+uttar pradesh,maharaj ganj,uttar pradesh,maharajganj district,alias
+uttar pradesh,maharajganj,uttar pradesh,maharajganj district,exact
+uttar pradesh,mahoba,uttar pradesh,mahoba district,exact
+uttar pradesh,mainpuri,uttar pradesh,mainpuri district,exact
+uttar pradesh,mathura,uttar pradesh,mathura district,exact
+uttar pradesh,mau,uttar pradesh,mau district,exact
+uttar pradesh,meerut,uttar pradesh,meerut district,exact
+uttar pradesh,mirzapur,uttar pradesh,mirzapur district,exact
+uttar pradesh,moradabad,uttar pradesh,moradabad district,exact
+uttar pradesh,muzaffar nagar,uttar pradesh,muzaffarnagar district,alias
+uttar pradesh,muzaffarnagar,uttar pradesh,muzaffarnagar district,exact
+uttar pradesh,pilibhit,uttar pradesh,pilibhit district,exact
+uttar pradesh,pratapgarh,uttar pradesh,pratapgarh district,exact
+uttar pradesh,rae bareli,uttar pradesh,raebareli district,alias
+uttar pradesh,raebareli,uttar pradesh,raebareli district,exact
+uttar pradesh,raebarreilly,uttar pradesh,raebareli district,alias
+uttar pradesh,rampur,uttar pradesh,rampur district,exact
+uttar pradesh,saharanpur,uttar pradesh,saharanpur district,exact
+uttar pradesh,sambhal,uttar pradesh,sambhal district,exact
+uttar pradesh,sant kabeer nagar,uttar pradesh,sant kabir nagar district,alias
+uttar pradesh,sant kabir nagar,uttar pradesh,sant kabir nagar district,exact
+uttar pradesh,sant ravidas nagar,uttar pradesh,bhadohi district,alias
+uttar pradesh,shahjahanpur,uttar pradesh,shahjahanpur district,exact
+uttar pradesh,shamli,uttar pradesh,shamli district,exact
+uttar pradesh,shravasti,uttar pradesh,shravasti district,exact
+uttar pradesh,shrawasti,uttar pradesh,shravasti district,alias
+uttar pradesh,siddhart nagar,uttar pradesh,siddharthnagar district,alias
+uttar pradesh,siddharth nagar,uttar pradesh,siddharthnagar district,alias
+uttar pradesh,sitapur,uttar pradesh,sitapur district,exact
+uttar pradesh,sonbhadra,uttar pradesh,sonbhadra district,exact
+uttar pradesh,sultanpur,uttar pradesh,sultanpur district,exact
+uttar pradesh,unnao,uttar pradesh,unnao district,exact
+uttar pradesh,varanasi,uttar pradesh,varanasi district,exact
+uttarakhand,almora,uttarakhand,almora district,exact
+uttarakhand,bageshwar,uttarakhand,bageshwar district,exact
+uttarakhand,chamoli,uttarakhand,chamoli district,exact
+uttarakhand,champawat,uttarakhand,champawat district,exact
+uttarakhand,dehradun,uttarakhand,dehradun district,exact
+uttarakhand,haridwar,uttarakhand,haridwar district,exact
+uttarakhand,nainital,uttarakhand,nainital district,exact
+uttarakhand,pauri garhwal,uttarakhand,pauri garhwal district,exact
+uttarakhand,pithauragarh,uttarakhand,pithoragarh district,alias
+uttarakhand,pithoragarh,uttarakhand,pithoragarh district,exact
+uttarakhand,rudra prayag,uttarakhand,rudraprayag district,alias
+uttarakhand,rudraprayag,uttarakhand,rudraprayag district,exact
+uttarakhand,tehri garhwal,uttarakhand,tehri garhwal district,exact
+uttarakhand,udam singh nagar,uttarakhand,udham singh nagar district,alias
+uttarakhand,udham singh nagar,uttarakhand,udham singh nagar district,exact
+uttarakhand,uttar kashi,uttarakhand,uttarkashi district,alias
+uttarakhand,uttarkashi,uttarakhand,uttarkashi district,exact
+west bengal,24 paraganas north,west bengal,north twenty four parganas district,alias
+west bengal,24 paraganas south,west bengal,south twenty four parganas district,alias
+west bengal,24 parganas n,west bengal,north twenty four parganas district,alias
+west bengal,24 parganas s,west bengal,south twenty four parganas district,alias
+west bengal,alipurduar,west bengal,alipurduar district,exact
+west bengal,bankura,west bengal,bankura district,exact
+west bengal,birbhum,west bengal,birbhum district,exact
+west bengal,burdwan,,,unmatched
+west bengal,coochbehar,west bengal,cooch behar district,alias
+west bengal,dakhin dinajpur,west bengal,dakshin dinajpur district,alias
+west bengal,dakshin dinajpur,west bengal,dakshin dinajpur district,exact
+west bengal,darjeeling,west bengal,darjeeling district,exact
+west bengal,darzeeling,west bengal,darjeeling district,alias
+west bengal,dinajpur dakshin,west bengal,dakshin dinajpur district,alias
+west bengal,dinajpur uttar,west bengal,uttar dinajpur district,alias
+west bengal,hooghly,west bengal,hooghly district,exact
+west bengal,howrah,west bengal,howrah district,exact
+west bengal,jalpaiguri,west bengal,jalpaiguri district,exact
+west bengal,jhargram,west bengal,jhargram district,exact
+west bengal,kalimpong,west bengal,kalimpong district,exact
+west bengal,malda,west bengal,malda district,exact
+west bengal,maldah,west bengal,malda district,alias
+west bengal,medinipur east,west bengal,purba medinipur district,alias
+west bengal,medinipur west,west bengal,paschim medinipur district,alias
+west bengal,midnapur east,west bengal,purba medinipur district,alias
+west bengal,murshidabad,west bengal,murshidabad district,exact
+west bengal,nadia,west bengal,nadia district,exact
+west bengal,paschim bardhaman,west bengal,paschim bardhaman district,exact
+west bengal,paschim bardhman,west bengal,paschim bardhaman district,alias
+west bengal,paschim medinipur,west bengal,paschim medinipur district,exact
+west bengal,paschim midnapur,west bengal,paschim medinipur district,alias
+west bengal,purab bardhman,west bengal,purba bardhaman district,alias
+west bengal,purab medinipur,west bengal,purba medinipur district,alias
+west bengal,purba bardhaman,west bengal,purba bardhaman district,exact
+west bengal,purulia,west bengal,purulia district,exact
+west bengal,uttar dinajpur,west bengal,uttar dinajpur district,exact

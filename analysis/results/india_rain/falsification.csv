@@ -1,0 +1,2 @@
+test,term,outcome_quarter,sample,n,clusters,estimate_pct,se_state_cluster,p_state_cluster,placebo_sd,ci_low,ci_high,p_placebo,p_placebo_t,cluster_test_false_positive_rate,z_stat
+falsification,1 SD wetter,Jan-Mar before the monsoon,all districts,7026,36,-0.1536140662748688,0.5118543889850699,0.7658664118269496,0.4754392542022045,-1.0851452220269993,0.7989835104235198,0.7581209395302348,0.7731134432783608,0.067,-0.32309924962472003
