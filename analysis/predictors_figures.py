@@ -314,9 +314,11 @@ def forecast_gains():
     rows = [("Goods arriving, same quarter", g[0]), ("Goods arriving, previous quarter", g[1]), ("Smartphone activity, same quarter", o[("growth_devices", 0)]),
             ("Smartphone activity, previous quarter", o[("growth_devices", 1)]), ("Shutdown days, same quarter", s[0]), ("Shutdown days, previous quarter", s[1]),
             ("Vehicle purchases, same quarter", v[0]), ("Foot traffic, same quarter", m)]
+    c = read("combined_leads_holdout").query("year == 'pooled' and geography == 'district areas' and outcome == 'log_count' and leads == 'all three together'").set_index("timing").gain_pct
+    rows += [("Three leads together, same quarter", c["same quarter"]), ("Three leads together, previous quarter", c["previous quarter"])]
     rows = sorted(rows, key=lambda r: -r[1])
-    fig, ax = plt.subplots(figsize=(WIDE, 2.2))
-    fig.subplots_adjust(left=0.36, right=0.97, top=0.98, bottom=0.21)
+    fig, ax = plt.subplots(figsize=(WIDE, 2.5))
+    fig.subplots_adjust(left=0.36, right=0.97, top=0.98, bottom=0.19)
     y = np.arange(len(rows))[::-1]
     values = np.array([v for _, v in rows])
     ax.barh(y, values, height=0.46, color=[BLUE if v >= 0 else FADE for v in values], zorder=2)

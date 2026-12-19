@@ -176,6 +176,7 @@ def build():
     offices_placed = int(offices.pulse_district.notna().sum())
     share_placed = offices[offices.pulse_district.notna()].registrations_2025.sum() / offices.registrations_2025.sum()
     fuel_value = read("ppac_fuel_tests").query("sample == '33 states' and term == 'log_all_products' and outcome == 'log_value' and shift == 0").estimate.iloc[0]
+    both = read("combined_leads_holdout").query("geography == 'district areas' and outcome == 'log_count' and leads == 'all three together'").set_index(["timing", "year"]).gain_pct
     usual_error = 100 * read("eway_bills_checks_holdout").query("outcome == 'log_count' and shift == 0 and year == 'pooled'").rmse_baseline.iloc[0]
 
     g0, g1 = goods.loc[("log_count", 0)], goods.loc[("log_count", 1)]
@@ -196,7 +197,7 @@ def build():
         Paragraph("Five outside measures move with digital payments. None yet improves a forecast by much.", HEAD),
         B("We tested about twenty public datasets to see which rise and fall with PhonePe payments, district by district and state by state. "
           "Five show a real link, and each helps explain <i>why</i> payments grew faster in one place than another. But payments are already very predictable "
-          f"from their own recent history (a simple forecast of a state's next quarter is typically within about {usual_error:.0f}%), and none of the five sharpens that forecast reliably."),
+          f"from their own recent history (a simple forecast of a state's next quarter is typically within about {usual_error:.0f}%), and none of the five, alone or combined, sharpens that forecast reliably."),
         bullet(f"<b>Foot traffic is the strongest link.</b> Where visits to shops rose 10 points more than in the rest of the state, transactions rose "
                f"{plain(pct(mob_all.estimate))}% more. The link holds outside the lockdowns too. Google stopped publishing the data in October 2022."),
         bullet(f"<b>Goods arriving in a state come first.</b> Where 10% more consignments arrived, transactions grew {plain(per10(g0.estimate))}% faster, "
@@ -465,25 +466,24 @@ def build():
 
         # ------------------------------------------------------------------ forecasting
         *section("THE HARDEST TEST", "Can any of this forecast next quarter?",
-                 "Not yet. The best gain is a few percent, and it does not repeat from year to year. Payments are so steady that their own history is very hard to beat."),
-        *figure("forecast_gains", "<b>Forecast error with each lead added</b> to last quarter's payments, the trend and the season. Years predicted: 2023–26 (vehicles 2024–26, foot traffic 2022), each from the years before it."),
+                 "Not yet. The best gain is a few percent and does not repeat from year to year, and combining the leads does not help. Payments are so steady that their own history is very hard to beat."),
+        *figure("forecast_gains", "<b>Forecast error with each lead added</b> to last quarter's payments, the trend and the season. Years predicted: 2023–26 (vehicles and the combination 2024–26, foot traffic 2022), each from the years before it."),
         reading("Zero means the lead adds nothing to what the history of payments already tells us. A bar to the right means better forecasts. A bar to the left means the lead made the forecast <i>worse</i>, "
                 "which happens when a link's size in the years we learn from differs from its size in the years we predict.",
                 "Foot traffic is the clearest case: a strong, real link whose strength during the pandemic waves misleads a rule applied to 2022. "
-                "The gain for goods arriving comes entirely from one year. The small but steady gains come from smartphone activity and from last quarter's shutdown days."),
-        Spacer(1, 5),
+                "The gain for goods arriving comes entirely from one year. The small but steady gains come from smartphone activity and from last quarter's shutdown days.",
+                f"<b>Three leads together.</b> Adding the three well-timed leads at once (goods arriving, two-wheelers, active phones) makes district forecasts worse: the error is {error(both[('same quarter', 'pooled')])} "
+                f"using the same quarter's figures and {error(both[('previous quarter', 'pooled')])} a quarter ahead. Only 2026, the year with the most history to learn from, shows a gain "
+                f"({num(both[('same quarter', '2026')])}% and {num(both[('previous quarter', '2026')])}%)."),
         Paragraph("Why strong links make weak forecasts", SUB),
-        B(f"A state's payments next quarter are, to within roughly {usual_error:.0f}%, what its last quarter, its trend and the season say they will be. "
-          "A lead can only help with the remaining few percent, and three things stand in its way."),
+        B(f"A state's payments next quarter are, to within roughly {usual_error:.0f}%, what its last quarter, its trend and the season say. A lead can only help with the rest, and three things stand in its way."),
         bullet("<b>History already knows.</b> If a state had a strong quarter for goods and vehicles, its payments were probably strong last quarter too, and the forecast has already used that."),
         bullet("<b>Links change size.</b> Foot traffic, vehicles and smartphone activity were all much more strongly tied to payments in 2020–22 than since. A rule fitted in one period misjudges the next."),
-        bullet("<b>Timing.</b> Three of the five leads move in the same quarter as payments. They can help <i>estimate the current quarter early</i>, "
-               "since e-way bill and vehicle figures come out monthly, but not look a quarter ahead."),
+        bullet("<b>Timing.</b> Three of the five leads move in the same quarter as payments, so they say little about the next one."),
         Paragraph("What we would do next", SUB),
-        bullet("<b>Combine the correctly timed leads</b> (goods arriving, two-wheelers, active phones) in one model and test whether together they beat history, especially for estimating the current quarter early."),
-        bullet("<b>Get finer payments data.</b> Monthly figures would settle the exam-shutdown question and turn a one-quarter lead into three chances to see it. "
-               "Pin-code-level figures could be matched directly to the speed-test grid, which is already far finer than a district."),
-        bullet("<b>Replace foot traffic.</b> Collect airport passenger traffic, or find another count of people moving that continues past 2022."),
+        B("<b>Re-test each year, and on finer data.</b> Vehicle data start in 2021, so the combined rule is learned from two to four years that include the pandemic recovery. "
+          "Monthly payment figures would triple the evidence and settle the exam-shutdown question; pin-code figures could be matched to the speed-test grid. "
+          "The other gap is a successor to foot traffic (Lead 1)."),
         PageBreak(),
 
         # ------------------------------------------------------------------ back pages
