@@ -1,0 +1,13 @@
+sample,measure,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,shift,loo_min,loo_max,loo_most_influential
+before 5G (changes through 2022 Q3),download speed,log_count,log_download,-0.0381993,0.0246507,-0.0882955,0.0118969,0.130491,0.00275883,7583,706,35,0.107021,0,,,
+5G arrives (2022 Q4 to 2023 Q4),download speed,log_count,log_download,0.00810557,0.00269694,0.00262473,0.0135864,0.0049547,0.00848399,3508,715,35,0.00860172,0,,,
+after (2024 onward),download speed,log_count,log_download,0.0059121,0.00454137,-0.00330736,0.0151316,0.201477,0.000980773,7682,712,36,0.20084,0,,,
+leave one state out,download speed,,,,,,,,,,,,,,-0.0027826,0.000175375,uttar pradesh
+before 5G (changes through 2022 Q3),Speedtest runs,log_count,log_tests,0.0615337,0.016138,0.0287374,0.0943301,0.000551586,0.0169588,7583,706,35,0,0,,,
+5G arrives (2022 Q4 to 2023 Q4),Speedtest runs,log_count,log_tests,0.0177551,0.00645037,0.00464634,0.0308638,0.00941756,0.0153131,3508,715,35,0.00320064,0,,,
+after (2024 onward),Speedtest runs,log_count,log_tests,0.0104559,0.00448917,0.00134245,0.0195694,0.0257489,0.00240344,7682,712,36,0.0256051,0,,,
+leave one state out,Speedtest runs,,,,,,,,,,,,,,0.0294793,0.0366593,telangana
+before 5G (changes through 2022 Q3),devices running a test,log_count,log_devices,0.120456,0.0247811,0.0700951,0.170818,2.60063e-05,0.0334678,7583,706,35,0,0,,,
+5G arrives (2022 Q4 to 2023 Q4),devices running a test,log_count,log_devices,0.0225463,0.0078237,0.00664666,0.038446,0.0068045,0.0134461,3508,715,35,0.00520104,0,,,
+after (2024 onward),devices running a test,log_count,log_devices,0.0161588,0.00580794,0.00436802,0.0279495,0.00864136,0.00300711,7682,712,36,0.0116023,0,,,
+leave one state out,devices running a test,,,,,,,,,,,,,,0.0564862,0.0670311,telangana

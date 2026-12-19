@@ -1,0 +1,55 @@
+compared_within,measure,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,shift
+district and quarter,download speed,log_count,log_download,0.0697891,0.0368238,-0.00496717,0.144545,0.066347,0.0281547,18773,719,36,0.0516103,0
+district and quarter,download speed,log_count,log_download,0.0043448,0.0191829,-0.0345985,0.0432881,0.822135,0.000101386,18073,719,36,0.615923,1
+district and quarter,download speed,log_count,log_download,0.0185726,0.0172586,-0.0164642,0.0536094,0.289228,0.00105016,18773,719,36,0.625325,-4
+"district, and state by quarter",download speed,log_count,log_download,-0.00162544,0.00336144,-0.00844952,0.00519864,0.631713,2.5282e-05,18773,719,36,0.639328,0
+"district, and state by quarter",download speed,log_count,log_download,0.00336593,0.00333609,-0.0034067,0.0101386,0.319926,0.000102653,18073,719,36,0.335667,1
+"district, and state by quarter",download speed,log_count,log_download,0.00175282,0.00417117,-0.0067151,0.0102207,0.676892,1.51445e-05,18773,719,36,0.682937,-4
+district and quarter,download speed,log_value,log_download,0.0428627,0.0219179,-0.00163294,0.0873583,0.0585322,0.0186442,18773,719,36,,0
+district and quarter,download speed,log_value,log_download,-0.00594082,0.0205994,-0.0477598,0.0358782,0.774743,0.000320048,18073,719,36,,1
+district and quarter,download speed,log_value,log_download,-0.00281556,0.00760334,-0.0182512,0.01262,0.713386,4.44543e-05,18773,719,36,,-4
+"district, and state by quarter",download speed,log_value,log_download,0.00267773,0.00282202,-0.00305129,0.00840674,0.349194,0.000104777,18773,719,36,,0
+"district, and state by quarter",download speed,log_value,log_download,0.00489633,0.00274892,-0.000684286,0.0104769,0.0835637,0.000304268,18073,719,36,,1
+"district, and state by quarter",download speed,log_value,log_download,-0.00589924,0.00332642,-0.0126522,0.000853761,0.0848568,0.000284769,18773,719,36,,-4
+district and quarter,download speed,log_users,log_download,0.0111893,0.00674704,-0.00250791,0.0248865,0.106173,0.0136373,18773,719,36,,0
+district and quarter,download speed,log_users,log_download,0.0106708,0.00612623,-0.00176609,0.0231077,0.0903225,0.0137598,18073,719,36,,1
+district and quarter,download speed,log_users,log_download,-0.00624838,0.00693267,-0.0203224,0.00782568,0.373592,0.00301639,18773,719,36,,-4
+"district, and state by quarter",download speed,log_users,log_download,-0.000705582,0.000650756,-0.00202669,0.000615522,0.285666,9.24725e-05,18773,719,36,,0
+"district, and state by quarter",download speed,log_users,log_download,3.65119e-05,0.000478528,-0.000934952,0.00100798,0.939615,2.66637e-07,18073,719,36,,1
+"district, and state by quarter",download speed,log_users,log_download,0.000689126,0.000912579,-0.00116351,0.00254176,0.455216,6.74405e-05,18773,719,36,,-4
+district and quarter,Speedtest runs,log_count,log_tests,0.0869951,0.0350462,0.0158476,0.158143,0.0179985,0.0295275,18773,719,36,0.00940188,0
+district and quarter,Speedtest runs,log_count,log_tests,0.0570625,0.0288819,-0.00157098,0.115696,0.056113,0.0115203,18073,719,36,0.020004,1
+district and quarter,Speedtest runs,log_count,log_tests,-0.0123203,0.0108889,-0.0344259,0.00978533,0.265557,0.000311897,18773,719,36,0.305061,-4
+"district, and state by quarter",Speedtest runs,log_count,log_tests,0.0332036,0.00788748,0.0171911,0.049216,0.000169511,0.00878134,18773,719,36,0,0
+"district, and state by quarter",Speedtest runs,log_count,log_tests,0.0242728,0.00636088,0.0113596,0.0371861,0.000529812,0.00434113,18073,719,36,0.00020004,1
+"district, and state by quarter",Speedtest runs,log_count,log_tests,-0.0265119,0.00857594,-0.043922,-0.0091018,0.00389471,0.00288393,18773,719,36,0.00280056,-4
+district and quarter,Speedtest runs,log_value,log_tests,0.0649536,0.0249609,0.0142802,0.115627,0.0134889,0.0288971,18773,719,36,,0
+district and quarter,Speedtest runs,log_value,log_tests,0.0322844,0.0210102,-0.0103684,0.0749373,0.13338,0.0062263,18073,719,36,,1
+district and quarter,Speedtest runs,log_value,log_tests,-0.0191083,0.0153805,-0.0503324,0.0121159,0.222361,0.00138194,18773,719,36,,-4
+"district, and state by quarter",Speedtest runs,log_value,log_tests,0.031473,0.00785404,0.0155284,0.0474175,0.000305733,0.0120485,18773,719,36,,0
+"district, and state by quarter",Speedtest runs,log_value,log_tests,0.0207999,0.00509618,0.0104541,0.0311457,0.000246483,0.00446516,18073,719,36,,1
+"district, and state by quarter",Speedtest runs,log_value,log_tests,-0.0113232,0.00747587,-0.0265,0.0038536,0.138844,0.0008733,18773,719,36,,-4
+district and quarter,Speedtest runs,log_users,log_tests,0.0124885,0.00419778,0.00396654,0.0210104,0.00528057,0.0114657,18773,719,36,,0
+district and quarter,Speedtest runs,log_users,log_tests,0.0117169,0.00433139,0.00292366,0.02051,0.0104756,0.0109286,18073,719,36,,1
+district and quarter,Speedtest runs,log_users,log_tests,0.00523344,0.00518211,-0.00528679,0.0157537,0.319471,0.0014282,18773,719,36,,-4
+"district, and state by quarter",Speedtest runs,log_users,log_tests,0.00445509,0.00131898,0.00177743,0.00713276,0.00180478,0.00306869,18773,719,36,,0
+"district, and state by quarter",Speedtest runs,log_users,log_tests,0.00448029,0.00120629,0.0020314,0.00692919,0.000707596,0.00326485,18073,719,36,,1
+"district, and state by quarter",Speedtest runs,log_users,log_tests,0.00119369,0.00114979,-0.0011405,0.00352789,0.306304,0.000168435,18773,719,36,,-4
+district and quarter,devices running a test,log_count,log_devices,0.145611,0.0505662,0.0429557,0.248265,0.00675075,0.0492178,18773,719,36,0.00060012,0
+district and quarter,devices running a test,log_count,log_devices,0.101939,0.042805,0.0150406,0.188838,0.0228136,0.0219236,18073,719,36,0.00480096,1
+district and quarter,devices running a test,log_count,log_devices,-0.0296635,0.0213148,-0.0729347,0.0136078,0.172799,0.00107575,18773,719,36,0.264053,-4
+"district, and state by quarter",devices running a test,log_count,log_devices,0.0621171,0.0120714,0.0376109,0.0866233,1.03216e-05,0.0164923,18773,719,36,0,0
+"district, and state by quarter",devices running a test,log_count,log_devices,0.0486725,0.00891023,0.0305837,0.0667612,3.949e-06,0.00937113,18073,719,36,0,1
+"district, and state by quarter",devices running a test,log_count,log_devices,-0.0425155,0.0114333,-0.0657263,-0.0193048,0.0006987,0.00397985,18773,719,36,0.00060012,-4
+district and quarter,devices running a test,log_value,log_devices,0.112265,0.0353005,0.0406011,0.183929,0.00307688,0.0513611,18773,719,36,,0
+district and quarter,devices running a test,log_value,log_devices,0.0613089,0.0289963,0.00244334,0.120175,0.0416791,0.0133892,18073,719,36,,1
+district and quarter,devices running a test,log_value,log_devices,-0.0358323,0.0270737,-0.0907948,0.0191303,0.194247,0.00289129,18773,719,36,,-4
+"district, and state by quarter",devices running a test,log_value,log_devices,0.0610134,0.0120674,0.0365152,0.0855116,1.35435e-05,0.0242982,18773,719,36,,0
+"district, and state by quarter",devices running a test,log_value,log_devices,0.041816,0.00828131,0.025004,0.0586279,1.38164e-05,0.00968864,18073,719,36,,1
+"district, and state by quarter",devices running a test,log_value,log_devices,-0.017834,0.00929927,-0.0367125,0.00104454,0.0633276,0.00116249,18773,719,36,,-4
+district and quarter,devices running a test,log_users,log_devices,0.0202206,0.00595069,0.00814003,0.0323011,0.00170708,0.0178842,18773,719,36,,0
+district and quarter,devices running a test,log_users,log_devices,0.0193246,0.0064872,0.00615493,0.0324944,0.00522791,0.0177267,18073,719,36,,1
+district and quarter,devices running a test,log_users,log_devices,0.00765682,0.00724288,-0.00704699,0.0223606,0.297684,0.00181891,18773,719,36,,-4
+"district, and state by quarter",devices running a test,log_users,log_devices,0.00882571,0.002001,0.00476347,0.012888,9.37344e-05,0.0064626,18773,719,36,,0
+"district, and state by quarter",devices running a test,log_users,log_devices,0.00909575,0.00171003,0.00562421,0.0125673,6.10461e-06,0.00722423,18073,719,36,,1
+"district, and state by quarter",devices running a test,log_users,log_devices,0.00148316,0.00185747,-0.0022877,0.00525402,0.429975,0.000139537,18773,719,36,,-4
