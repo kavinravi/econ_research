@@ -7,6 +7,7 @@ analysis/results/feature_groups/district_quarter_pca.csv.gz filter=lfs diff=lfs 
 data/chirps_rainfall/raw/*.nc filter=lfs diff=lfs merge=lfs -text
 data/awi_wages/raw/*.pdf filter=lfs diff=lfs merge=lfs -text
 data/mgnrega_employment/raw/*.csv filter=lfs diff=lfs merge=lfs -text
+data/awi_wages/raw_full/*.pdf filter=lfs diff=lfs merge=lfs -text
 data/google_mobility/raw/*.zip filter=lfs diff=lfs merge=lfs -text
 data/boundaries/raw/*.geojson filter=lfs diff=lfs merge=lfs -text
 data/boundaries/raw/*.shp filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,6481 @@
+<!--div class="row">
+    <div class="col-md-12">
+      <h4 class="card-title mb-2">Results</h4>
+      <p class="card-description">
+                Based on selected filters
+              </p>
+  </div>
+</div -->
+<!-- div class="row">
+  <div class="col-lg-12">
+    <p class="clr_red">Area, Production & Yield (APY) Statistics</p>
+    <p class="clr_green">Format of report (Horizontal Crop and Vertical Year)</p>
+  </div>
+</div -->
+<div class="row">
+  <div class="col-lg-12">
+    <div class="table-responsive">
+      <table border="2px" id="apyreport" class="table table-hover table-bordered text-center">
+
+      <thead>
+        <!--tr>
+          <th rowspan="3">S.No.</th>
+          <th rowspan="3">State</th>
+          <th rowspan="3">District</th>
+          <th rowspan="3">Year</th>
+          <pre>Array
+(
+    [4] => Array
+        (
+            [crop_name] => Bajra
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [7] => Array
+        (
+            [crop_name] => Barley
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [19] => Array
+        (
+            [crop_name] => Castor seed
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [43] => Array
+        (
+            [crop_name] => Coriander
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [26] => Array
+        (
+            [crop_name] => Cotton(lint)
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [39] => Array
+        (
+            [crop_name] => Dry chillies
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [47] => Array
+        (
+            [crop_name] => Garlic
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [13] => Array
+        (
+            [crop_name] => Gram
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [15] => Array
+        (
+            [crop_name] => Groundnut
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [64] => Array
+        (
+            [crop_name] => Guar seed
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [3] => Array
+        (
+            [crop_name] => Jowar
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [18] => Array
+        (
+            [crop_name] => Linseed
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [5] => Array
+        (
+            [crop_name] => Maize
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [73] => Array
+        (
+            [crop_name] => Masoor
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [65] => Array
+        (
+            [crop_name] => Moong(Green Gram)
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [75] => Array
+        (
+            [crop_name] => Moth
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [49] => Array
+        (
+            [crop_name] => Onion
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [80] => Array
+        (
+            [crop_name] => Other Kharif pulses
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [25] => Array
+        (
+            [crop_name] => other oilseeds
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [78] => Array
+        (
+            [crop_name] => Peas & beans (Pulses)
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [45] => Array
+        (
+            [crop_name] => Potato
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [17] => Array
+        (
+            [crop_name] => Rapeseed &Mustard
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [1] => Array
+        (
+            [crop_name] => Rice
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [16] => Array
+        (
+            [crop_name] => Sesamum
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [24] => Array
+        (
+            [crop_name] => Soyabean
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [62] => Array
+        (
+            [crop_name] => Sugarcane
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [48] => Array
+        (
+            [crop_name] => Sweet potato
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [55] => Array
+        (
+            [crop_name] => Urad
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [2] => Array
+        (
+            [crop_name] => Wheat
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [14] => Array
+        (
+            [crop_name] => Arhar/Tur
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [29] => Array
+        (
+            [crop_name] => Sannhamp
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                )
+
+        )
+
+    [63] => Array
+        (
+            [crop_name] => Tobacco
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [124] => Array
+        (
+            [crop_name] => Banana
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [122] => Array
+        (
+            [crop_name] => Ginger
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+    [84] => Array
+        (
+            [crop_name] => Other  Rabi pulses
+            [session] => Array
+                (
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [9] => Array
+        (
+            [crop_name] => Small millets
+            [session] => Array
+                (
+                    [K] => Array
+                        (
+                            [session_id] => K
+                            [session_name] => Kharif
+                        )
+
+                    [R] => Array
+                        (
+                            [session_id] => R
+                            [session_name] => Rabi
+                        )
+
+                )
+
+        )
+
+    [41] => Array
+        (
+            [crop_name] => Turmeric
+            [session] => Array
+                (
+                    [Y] => Array
+                        (
+                            [session_id] => Y
+                            [session_name] => Whole Year
+                        )
+
+                )
+
+        )
+
+)
+</pre>          <th colspan="3" class="text-center">Bajra</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Barley</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Castor seed</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Coriander</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Cotton(lint)</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Dry chillies</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Garlic</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Gram</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Groundnut</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Guar seed</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Jowar</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Linseed</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Maize</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Masoor</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Moong(Green Gram)</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Moth</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Onion</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Other Kharif pulses</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">other oilseeds</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Peas & beans (Pulses)</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Potato</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Rapeseed &Mustard</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Rice</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Sesamum</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Soyabean</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Sugarcane</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Sweet potato</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Urad</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Wheat</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Arhar/Tur</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Sannhamp</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Tobacco</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Banana</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Ginger</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Other  Rabi pulses</th>
+
+                              <tr>
+                
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="4" class="text-center">Small millets</th>
+
+                              <tr>
+                
+              <th colspan="3">Kharif</th>
+                            <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+              <th colspan="3">Rabi</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                  <th colspan="3" class="text-center">Turmeric</th>
+
+                              <tr>
+                
+              <th colspan="3">Whole Year</th>
+                            </tr>
+                          <tr>
+                <th>A</th>
+                <th>P</th>
+                <th>Y</th>
+              </tr>
+
+
+            
+
+            
+
+                </tr-->
+        <!-- tr>
+          <th colspan="3">Season 1</th>
+          <th colspan="3">Season 2</th>
+        </tr>
+        <tr scope="">
+          <th scope="colgroup">A</th>
+          <th scope="colgroup">P</th>
+          <th scope="colgroup">Y</th>
+
+          <th scope="colgroup">A</th>
+          <th scope="colgroup">P</th>
+          <th scope="colgroup">Y</th>
+        </tr -->
+		<tr>
+			<!-- th rowspan="3">S.No.</th -->
+			<th rowspan="3">State</th>
+			<th rowspan="3">District</th>
+			<th rowspan="3">Year</th>
+							<th colspan="3">Bajra</th><th colspan="3">Barley</th><th colspan="3">Castor seed</th><th colspan="3">Coriander</th><th colspan="3">Cotton(lint)</th><th colspan="3">Dry chillies</th><th colspan="3">Garlic</th><th colspan="3">Gram</th><th colspan="3">Groundnut</th><th colspan="3">Guar seed</th><th colspan="3">Jowar</th><th colspan="3">Linseed</th><th colspan="3">Maize</th><th colspan="3">Masoor</th><th colspan="3">Moong(Green Gram)</th><th colspan="3">Moth</th><th colspan="3">Onion</th><th colspan="3">Other Kharif pulses</th><th colspan="3">other oilseeds</th><th colspan="3">Peas & beans (Pulses)</th><th colspan="3">Potato</th><th colspan="3">Rapeseed &Mustard</th><th colspan="3">Rice</th><th colspan="3">Sesamum</th><th colspan="3">Soyabean</th><th colspan="3">Sugarcane</th><th colspan="3">Sweet potato</th><th colspan="3">Urad</th><th colspan="3">Wheat</th><th colspan="3">Arhar/Tur</th><th colspan="3">Sannhamp</th><th colspan="3">Tobacco</th><th colspan="3">Banana</th><th colspan="3">Ginger</th><th colspan="3">Other  Rabi pulses</th><th colspan="6">Small millets</th><th colspan="3">Turmeric</th>					  </tr>
+		  <tr>
+							<th colspan="3">Kharif</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Whole Year</th><th colspan="3">Kharif</th><th colspan="3">Whole Year</th><th colspan="3">Whole Year</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Whole Year</th><th colspan="3">Kharif</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Kharif</th><th colspan="3">Whole Year</th><th colspan="3">Kharif</th><th colspan="3">Rabi</th><th colspan="3">Rabi</th><th colspan="3">Whole Year</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Kharif</th><th colspan="3">Kharif</th><th colspan="3">Whole Year</th><th colspan="3">Whole Year</th><th colspan="3">Kharif</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Kharif</th><th colspan="3">Whole Year</th><th colspan="3">Whole Year</th><th colspan="3">Whole Year</th><th colspan="3">Rabi</th><th colspan="3">Kharif</th><th colspan="3">Rabi</th><th colspan="3">Whole Year</th>						</tr>
+			<tr>
+							<th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Bales)</th><th count="1">Yield (Bales/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th><th count="2">Area (Hectare)</th><th count="2">Production (Tonnes)</th><th count="2">Yield (Tonne/Hectare)</th><th count="1">Area (Hectare)</th><th count="1">Production (Tonnes)</th><th count="1">Yield (Tonne/Hectare)</th>						</tr>
+      </thead>
+
+      <tbody>
+        
+        <tr>
+          <!-- td rowspan="33">1</td -->
+          <td rowspan="33">1. Rajasthan</td>
+          <td rowspan="1">1. Ajmer</td>
+
+          <td>2018 - 2019</td>
+                    <td>61,482.00</td>
+          <td>102,438.00</td>
+          <td>
+            1.67          </td>
+                  <td>13,866.00</td>
+          <td>42,626.00</td>
+          <td>
+            3.07          </td>
+                  <td>207.00</td>
+          <td>210.00</td>
+          <td>
+            1.01          </td>
+                  <td>207.00</td>
+          <td>58.00</td>
+          <td>
+            0.28          </td>
+                  <td>10,771.00</td>
+          <td>47,235.00</td>
+          <td>
+            4.39          </td>
+                  <td>273.00</td>
+          <td>395.00</td>
+          <td>
+            1.45          </td>
+                  <td>4.00</td>
+          <td>10.00</td>
+          <td>
+            2.50          </td>
+                  <td>91,332.00</td>
+          <td>86,129.00</td>
+          <td>
+            0.94          </td>
+                  <td>1,243.00</td>
+          <td>1,322.00</td>
+          <td>
+            1.06          </td>
+                  <td>13,498.00</td>
+          <td>11,131.00</td>
+          <td>
+            0.82          </td>
+                  <td>134,615.00</td>
+          <td>101,153.00</td>
+          <td>
+            0.75          </td>
+                  <td>4.00</td>
+          <td>3.00</td>
+          <td>
+            0.75          </td>
+                  <td>22,687.00</td>
+          <td>38,887.00</td>
+          <td>
+            1.71          </td>
+                  <td>8.00</td>
+          <td>9.00</td>
+          <td>
+            1.13          </td>
+                  <td>121,094.00</td>
+          <td>84,061.00</td>
+          <td>
+            0.69          </td>
+                  <td>76.00</td>
+          <td>17.00</td>
+          <td>
+            0.22          </td>
+                  <td>889.00</td>
+          <td>1,689.00</td>
+          <td>
+            1.90          </td>
+                  <td>763.00</td>
+          <td>443.00</td>
+          <td>
+            0.58          </td>
+                  <td>4,002.00</td>
+          <td>3,385.00</td>
+          <td>
+            0.85          </td>
+                  <td>576.00</td>
+          <td>1,605.00</td>
+          <td>
+            2.79          </td>
+                  <td>2.00</td>
+          <td>16.00</td>
+          <td>
+            8.00          </td>
+                  <td>27,980.00</td>
+          <td>50,785.00</td>
+          <td>
+            1.82          </td>
+                  <td>6.00</td>
+          <td>14.00</td>
+          <td>
+            2.33          </td>
+                  <td>6,287.00</td>
+          <td>2,403.00</td>
+          <td>
+            0.38          </td>
+                  <td>1.00</td>
+          <td>1.00</td>
+          <td>
+            1.00          </td>
+                  <td>4.00</td>
+          <td>248.00</td>
+          <td>
+            62.00          </td>
+                  <td>1.00</td>
+          <td>2.00</td>
+          <td>
+            2.00          </td>
+                  <td>42,848.00</td>
+          <td>30,722.00</td>
+          <td>
+            0.72          </td>
+                  <td>34,787.00</td>
+          <td>120,782.00</td>
+          <td>
+            3.47          </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+                  <td></td>
+          <td></td>
+          <td>
+                      </td>
+        
+
+        </tr>
+        
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">2. Alwar</td>
+                      <td>2018 - 2019</td>
+                        <td>273,830.00</td>
+            <td>569,708.00</td>
+            <td>
+              2.08            </td>
+                      <td>5,741.00</td>
+            <td>23,316.00</td>
+            <td>
+              4.06            </td>
+                      <td>5.00</td>
+            <td>3.00</td>
+            <td>
+              0.60            </td>
+                      <td>11.00</td>
+            <td>14.00</td>
+            <td>
+              1.27            </td>
+                      <td>63,293.00</td>
+            <td>136,964.00</td>
+            <td>
+              2.16            </td>
+                      <td>83.00</td>
+            <td>78.00</td>
+            <td>
+              0.94            </td>
+                      <td>4.00</td>
+            <td>2.00</td>
+            <td>
+              0.50            </td>
+                      <td>11,770.00</td>
+            <td>16,654.00</td>
+            <td>
+              1.41            </td>
+                      <td>265.00</td>
+            <td>544.00</td>
+            <td>
+              2.05            </td>
+                      <td>14,254.00</td>
+            <td>15,339.00</td>
+            <td>
+              1.08            </td>
+                      <td>24,667.00</td>
+            <td>23,664.00</td>
+            <td>
+              0.96            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2,758.00</td>
+            <td>4,323.00</td>
+            <td>
+              1.57            </td>
+                      <td>2.00</td>
+            <td>2.00</td>
+            <td>
+              1.00            </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>2.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>5,348.00</td>
+            <td>1,727.00</td>
+            <td>
+              0.32            </td>
+                      <td>2.00</td>
+            <td>1.00</td>
+            <td>
+              0.50            </td>
+                      <td>473.00</td>
+            <td>336.00</td>
+            <td>
+              0.71            </td>
+                      <td>288.00</td>
+            <td>844.00</td>
+            <td>
+              2.93            </td>
+                      <td>41.00</td>
+            <td>312.00</td>
+            <td>
+              7.61            </td>
+                      <td>250,197.00</td>
+            <td>534,464.00</td>
+            <td>
+              2.14            </td>
+                      <td>61.00</td>
+            <td>140.00</td>
+            <td>
+              2.30            </td>
+                      <td>1,795.00</td>
+            <td>625.00</td>
+            <td>
+              0.35            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>13.00</td>
+            <td>1,121.00</td>
+            <td>
+              86.23            </td>
+                      <td>3.00</td>
+            <td>24.00</td>
+            <td>
+              8.00            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>192,419.00</td>
+            <td>883,624.00</td>
+            <td>
+              4.59            </td>
+                      <td>641.00</td>
+            <td>770.00</td>
+            <td>
+              1.20            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>68.00</td>
+            <td>508.00</td>
+            <td>
+              7.47            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">3. Banswara</td>
+                      <td>2018 - 2019</td>
+                        <td>148.00</td>
+            <td>132.00</td>
+            <td>
+              0.89            </td>
+                      <td>783.00</td>
+            <td>2,817.00</td>
+            <td>
+              3.60            </td>
+                      <td>16.00</td>
+            <td>6.00</td>
+            <td>
+              0.38            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>10,709.00</td>
+            <td>23,976.00</td>
+            <td>
+              2.24            </td>
+                      <td>260.00</td>
+            <td>181.00</td>
+            <td>
+              0.70            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>14,877.00</td>
+            <td>16,989.00</td>
+            <td>
+              1.14            </td>
+                      <td>267.00</td>
+            <td>548.00</td>
+            <td>
+              2.05            </td>
+                      <td>57.00</td>
+            <td>19.00</td>
+            <td>
+              0.33            </td>
+                      <td>220.00</td>
+            <td>183.00</td>
+            <td>
+              0.83            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>114,713.00</td>
+            <td>190,121.00</td>
+            <td>
+              1.66            </td>
+                      <td>6.00</td>
+            <td>7.00</td>
+            <td>
+              1.17            </td>
+                      <td>4.00</td>
+            <td>2.00</td>
+            <td>
+              0.50            </td>
+                      <td>41.00</td>
+            <td>9.00</td>
+            <td>
+              0.22            </td>
+                      <td>16.00</td>
+            <td>166.00</td>
+            <td>
+              10.38            </td>
+                      <td>27.00</td>
+            <td>15.00</td>
+            <td>
+              0.56            </td>
+                      <td>19.00</td>
+            <td>14.00</td>
+            <td>
+              0.74            </td>
+                      <td>19.00</td>
+            <td>145.00</td>
+            <td>
+              7.63            </td>
+                      <td>5.00</td>
+            <td>25.00</td>
+            <td>
+              5.00            </td>
+                      <td>7.00</td>
+            <td>12.00</td>
+            <td>
+              1.71            </td>
+                      <td>27,953.00</td>
+            <td>22,518.00</td>
+            <td>
+              0.81            </td>
+                      <td>264.00</td>
+            <td>92.00</td>
+            <td>
+              0.35            </td>
+                      <td>69,412.00</td>
+            <td>80,459.00</td>
+            <td>
+              1.16            </td>
+                      <td>44.00</td>
+            <td>2,749.00</td>
+            <td>
+              62.48            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>8,681.00</td>
+            <td>6,820.00</td>
+            <td>
+              0.79            </td>
+                      <td>101,344.00</td>
+            <td>259,066.00</td>
+            <td>
+              2.56            </td>
+                      <td>4,046.00</td>
+            <td>3,303.00</td>
+            <td>
+              0.82            </td>
+                      <td>152.00</td>
+            <td>46.00</td>
+            <td>
+              0.30            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>3.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>285.00</td>
+            <td>194.00</td>
+            <td>
+              0.68            </td>
+                      <td>2,989.00</td>
+            <td>1,284.00</td>
+            <td>
+              0.43            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">4. Baran</td>
+                      <td>2018 - 2019</td>
+                        <td>971.00</td>
+            <td>866.00</td>
+            <td>
+              0.89            </td>
+                      <td>71.00</td>
+            <td>255.00</td>
+            <td>
+              3.59            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>10,488.00</td>
+            <td>18,545.00</td>
+            <td>
+              1.77            </td>
+                      <td>9.00</td>
+            <td>29.41</td>
+            <td>
+              3.27            </td>
+                      <td>17.00</td>
+            <td>27.00</td>
+            <td>
+              1.59            </td>
+                      <td>23,380.00</td>
+            <td>161,579.00</td>
+            <td>
+              6.91            </td>
+                      <td>37,642.00</td>
+            <td>77,254.00</td>
+            <td>
+              2.05            </td>
+                      <td>627.00</td>
+            <td>1,287.00</td>
+            <td>
+              2.05            </td>
+                      <td>2.00</td>
+            <td>1.00</td>
+            <td>
+              0.50            </td>
+                      <td>61.00</td>
+            <td>51.00</td>
+            <td>
+              0.84            </td>
+                      <td>38.00</td>
+            <td>46.00</td>
+            <td>
+              1.21            </td>
+                      <td>17,955.00</td>
+            <td>39,991.00</td>
+            <td>
+              2.23            </td>
+                      <td>19.00</td>
+            <td>22.00</td>
+            <td>
+              1.16            </td>
+                      <td>145.00</td>
+            <td>72.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>55.00</td>
+            <td>307.00</td>
+            <td>
+              5.58            </td>
+                      <td>2.00</td>
+            <td>1.00</td>
+            <td>
+              0.50            </td>
+                      <td>82.00</td>
+            <td>58.00</td>
+            <td>
+              0.71            </td>
+                      <td>11.00</td>
+            <td>23.00</td>
+            <td>
+              2.09            </td>
+                      <td>8.00</td>
+            <td>22.00</td>
+            <td>
+              2.75            </td>
+                      <td>111,490.00</td>
+            <td>236,101.00</td>
+            <td>
+              2.12            </td>
+                      <td>17,842.00</td>
+            <td>48,651.00</td>
+            <td>
+              2.73            </td>
+                      <td>610.00</td>
+            <td>248.00</td>
+            <td>
+              0.41            </td>
+                      <td>185,895.00</td>
+            <td>229,651.00</td>
+            <td>
+              1.24            </td>
+                      <td>3.00</td>
+            <td>250.00</td>
+            <td>
+              83.33            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>104,211.00</td>
+            <td>49,279.00</td>
+            <td>
+              0.47            </td>
+                      <td>145,939.00</td>
+            <td>724,978.00</td>
+            <td>
+              4.97            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>22.00</td>
+            <td>22.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">5. Barmer</td>
+                      <td>2018 - 2019</td>
+                        <td>900,424.00</td>
+            <td>126,747.00</td>
+            <td>
+              0.14            </td>
+                      <td>39.00</td>
+            <td>140.00</td>
+            <td>
+              3.59            </td>
+                      <td>22,235.00</td>
+            <td>28,941.00</td>
+            <td>
+              1.30            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>5.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>278.00</td>
+            <td>320.00</td>
+            <td>
+              1.15            </td>
+                      <td>3,478.00</td>
+            <td>4,675.00</td>
+            <td>
+              1.34            </td>
+                      <td>295,665.00</td>
+            <td>22,166.00</td>
+            <td>
+              0.07            </td>
+                      <td>4,745.00</td>
+            <td>111.00</td>
+            <td>
+              0.02            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>8.00</td>
+            <td>18.00</td>
+            <td>
+              2.25            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>71,974.00</td>
+            <td>4,040.00</td>
+            <td>
+              0.06            </td>
+                      <td>220,775.00</td>
+            <td>9,059.00</td>
+            <td>
+              0.04            </td>
+                      <td>87.00</td>
+            <td>78.00</td>
+            <td>
+              0.90            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>734.00</td>
+            <td>522.00</td>
+            <td>
+              0.71            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>11,866.00</td>
+            <td>12,996.00</td>
+            <td>
+              1.10            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>4,159.00</td>
+            <td>586.00</td>
+            <td>
+              0.14            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>39.00</td>
+            <td>39.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>16,188.00</td>
+            <td>27,939.00</td>
+            <td>
+              1.73            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">6. Bharatpur</td>
+                      <td>2018 - 2019</td>
+                        <td>128,924.00</td>
+            <td>226,214.00</td>
+            <td>
+              1.75            </td>
+                      <td>1,733.00</td>
+            <td>6,234.00</td>
+            <td>
+              3.60            </td>
+                      <td>10.00</td>
+            <td>10.00</td>
+            <td>
+              1.00            </td>
+                      <td>7.00</td>
+            <td>9.00</td>
+            <td>
+              1.29            </td>
+                      <td>7,563.00</td>
+            <td>14,370.00</td>
+            <td>
+              1.90            </td>
+                      <td>83.00</td>
+            <td>393.00</td>
+            <td>
+              4.73            </td>
+                      <td>24.00</td>
+            <td>150.00</td>
+            <td>
+              6.25            </td>
+                      <td>3,850.00</td>
+            <td>5,753.00</td>
+            <td>
+              1.49            </td>
+                      <td>4.00</td>
+            <td>8.00</td>
+            <td>
+              2.00            </td>
+                      <td>5,685.00</td>
+            <td>6,269.00</td>
+            <td>
+              1.10            </td>
+                      <td>50,787.00</td>
+            <td>43,616.00</td>
+            <td>
+              0.86            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>370.00</td>
+            <td>431.00</td>
+            <td>
+              1.16            </td>
+                      <td>83.00</td>
+            <td>41.00</td>
+            <td>
+              0.49            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>14.00</td>
+            <td>101.00</td>
+            <td>
+              7.21            </td>
+                      <td>5.00</td>
+            <td>3.00</td>
+            <td>
+              0.60            </td>
+                      <td>103.00</td>
+            <td>73.00</td>
+            <td>
+              0.71            </td>
+                      <td>98.00</td>
+            <td>550.00</td>
+            <td>
+              5.61            </td>
+                      <td>2,487.00</td>
+            <td>37,483.00</td>
+            <td>
+              15.07            </td>
+                      <td>218,330.00</td>
+            <td>485,598.00</td>
+            <td>
+              2.22            </td>
+                      <td>1,136.00</td>
+            <td>2,794.00</td>
+            <td>
+              2.46            </td>
+                      <td>1,779.00</td>
+            <td>188.00</td>
+            <td>
+              0.11            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>4.00</td>
+            <td>345.00</td>
+            <td>
+              86.25            </td>
+                      <td>9.00</td>
+            <td>73.00</td>
+            <td>
+              8.11            </td>
+                      <td>94.00</td>
+            <td>47.00</td>
+            <td>
+              0.50            </td>
+                      <td>142,726.00</td>
+            <td>675,635.00</td>
+            <td>
+              4.73            </td>
+                      <td>18.00</td>
+            <td>18.00</td>
+            <td>
+              1.00            </td>
+                      <td>48.00</td>
+            <td>48.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>26.00</td>
+            <td>65.00</td>
+            <td>
+              2.50            </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">7. Bhilwara</td>
+                      <td>2018 - 2019</td>
+                        <td>2,248.00</td>
+            <td>3,543.00</td>
+            <td>
+              1.58            </td>
+                      <td>19,124.00</td>
+            <td>60,018.00</td>
+            <td>
+              3.14            </td>
+                      <td>38.00</td>
+            <td>38.00</td>
+            <td>
+              1.00            </td>
+                      <td>16.00</td>
+            <td>21.00</td>
+            <td>
+              1.31            </td>
+                      <td>42,344.00</td>
+            <td>146,217.00</td>
+            <td>
+              3.45            </td>
+                      <td>834.00</td>
+            <td>1,162.00</td>
+            <td>
+              1.39            </td>
+                      <td>456.00</td>
+            <td>1,733.00</td>
+            <td>
+              3.80            </td>
+                      <td>52,857.00</td>
+            <td>62,404.00</td>
+            <td>
+              1.18            </td>
+                      <td>10,923.00</td>
+            <td>16,522.00</td>
+            <td>
+              1.51            </td>
+                      <td>9,144.00</td>
+            <td>7,521.00</td>
+            <td>
+              0.82            </td>
+                      <td>55,400.00</td>
+            <td>74,450.00</td>
+            <td>
+              1.34            </td>
+                      <td>4.00</td>
+            <td>4.00</td>
+            <td>
+              1.00            </td>
+                      <td>155,346.00</td>
+            <td>382,348.00</td>
+            <td>
+              2.46            </td>
+                      <td>3,962.00</td>
+            <td>4,420.00</td>
+            <td>
+              1.12            </td>
+                      <td>14,294.00</td>
+            <td>7,377.00</td>
+            <td>
+              0.52            </td>
+                      <td>3.00</td>
+            <td>1.00</td>
+            <td>
+              0.33            </td>
+                      <td>47.00</td>
+            <td>206.00</td>
+            <td>
+              4.38            </td>
+                      <td>583.00</td>
+            <td>372.00</td>
+            <td>
+              0.64            </td>
+                      <td>841.00</td>
+            <td>598.00</td>
+            <td>
+              0.71            </td>
+                      <td>18.00</td>
+            <td>98.00</td>
+            <td>
+              5.44            </td>
+                      <td>11.00</td>
+            <td>56.00</td>
+            <td>
+              5.09            </td>
+                      <td>32,744.00</td>
+            <td>40,322.00</td>
+            <td>
+              1.23            </td>
+                      <td>524.00</td>
+            <td>1,200.00</td>
+            <td>
+              2.29            </td>
+                      <td>9,035.00</td>
+            <td>2,787.00</td>
+            <td>
+              0.31            </td>
+                      <td>4,888.00</td>
+            <td>7,404.00</td>
+            <td>
+              1.51            </td>
+                      <td>23.00</td>
+            <td>1,797.00</td>
+            <td>
+              78.13            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>77,755.00</td>
+            <td>38,327.00</td>
+            <td>
+              0.49            </td>
+                      <td>91,237.00</td>
+            <td>340,531.00</td>
+            <td>
+              3.73            </td>
+                      <td>2.00</td>
+            <td>2.00</td>
+            <td>
+              1.00            </td>
+                      <td>36.00</td>
+            <td>39.00</td>
+            <td>
+              1.08            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td>2.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">8. Bikaner</td>
+                      <td>2018 - 2019</td>
+                        <td>124,132.00</td>
+            <td>43,645.00</td>
+            <td>
+              0.35            </td>
+                      <td>3,095.00</td>
+            <td>7,837.00</td>
+            <td>
+              2.53            </td>
+                      <td>256.00</td>
+            <td>272.00</td>
+            <td>
+              1.06            </td>
+                      <td>184.00</td>
+            <td>239.00</td>
+            <td>
+              1.30            </td>
+                      <td>5,434.00</td>
+            <td>17,641.00</td>
+            <td>
+              3.25            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td>2.00</td>
+            <td>
+              1.00            </td>
+                      <td>244,225.00</td>
+            <td>244,478.00</td>
+            <td>
+              1.00            </td>
+                      <td>238,858.00</td>
+            <td>531,099.00</td>
+            <td>
+              2.22            </td>
+                      <td>717,713.00</td>
+            <td>192,929.00</td>
+            <td>
+              0.27            </td>
+                      <td>428.00</td>
+            <td>356.00</td>
+            <td>
+              0.83            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>4.00</td>
+            <td>5.00</td>
+            <td>
+              1.25            </td>
+                      <td>69,188.00</td>
+            <td>20,404.00</td>
+            <td>
+              0.29            </td>
+                      <td>304,188.00</td>
+            <td>85,862.00</td>
+            <td>
+              0.28            </td>
+                      <td>692.00</td>
+            <td>830.00</td>
+            <td>
+              1.20            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>2,337.00</td>
+            <td>1,662.00</td>
+            <td>
+              0.71            </td>
+                      <td>11.00</td>
+            <td>14.00</td>
+            <td>
+              1.27            </td>
+                      <td>38.00</td>
+            <td>46.00</td>
+            <td>
+              1.21            </td>
+                      <td>161,496.00</td>
+            <td>202,522.00</td>
+            <td>
+              1.25            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>14,637.00</td>
+            <td>2,449.00</td>
+            <td>
+              0.17            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td>167.00</td>
+            <td>
+              83.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>105,603.00</td>
+            <td>287,989.00</td>
+            <td>
+              2.73            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">9. Bundi</td>
+                      <td>2018 - 2019</td>
+                        <td>1,116.00</td>
+            <td>995.00</td>
+            <td>
+              0.89            </td>
+                      <td>1,599.00</td>
+            <td>5,752.00</td>
+            <td>
+              3.60            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>784.00</td>
+            <td>1,070.00</td>
+            <td>
+              1.36            </td>
+                      <td>295.00</td>
+            <td>958.00</td>
+            <td>
+              3.25            </td>
+                      <td>22.00</td>
+            <td>17.00</td>
+            <td>
+              0.77            </td>
+                      <td>2,006.00</td>
+            <td>8,931.00</td>
+            <td>
+              4.45            </td>
+                      <td>24,572.00</td>
+            <td>35,361.00</td>
+            <td>
+              1.44            </td>
+                      <td>330.00</td>
+            <td>678.00</td>
+            <td>
+              2.05            </td>
+                      <td>97.00</td>
+            <td>32.00</td>
+            <td>
+              0.33            </td>
+                      <td>120.00</td>
+            <td>100.00</td>
+            <td>
+              0.83            </td>
+                      <td>22.00</td>
+            <td>33.00</td>
+            <td>
+              1.50            </td>
+                      <td>23,759.00</td>
+            <td>111,752.00</td>
+            <td>
+              4.70            </td>
+                      <td>2,433.00</td>
+            <td>2,554.00</td>
+            <td>
+              1.05            </td>
+                      <td>117.00</td>
+            <td>58.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>13.00</td>
+            <td>298.00</td>
+            <td>
+              22.92            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>236.00</td>
+            <td>168.00</td>
+            <td>
+              0.71            </td>
+                      <td>855.00</td>
+            <td>2,360.00</td>
+            <td>
+              2.76            </td>
+                      <td>64.00</td>
+            <td>623.00</td>
+            <td>
+              9.73            </td>
+                      <td>59,073.00</td>
+            <td>96,594.00</td>
+            <td>
+              1.64            </td>
+                      <td>50,218.00</td>
+            <td>125,013.00</td>
+            <td>
+              2.49            </td>
+                      <td>983.00</td>
+            <td>209.00</td>
+            <td>
+              0.21            </td>
+                      <td>27,245.00</td>
+            <td>31,254.00</td>
+            <td>
+              1.15            </td>
+                      <td>575.00</td>
+            <td>47,764.00</td>
+            <td>
+              83.07            </td>
+                      <td>93.00</td>
+            <td>602.00</td>
+            <td>
+              6.47            </td>
+                      <td>139,511.00</td>
+            <td>31,957.00</td>
+            <td>
+              0.23            </td>
+                      <td>147,557.00</td>
+            <td>658,540.00</td>
+            <td>
+              4.46            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td>4.00</td>
+            <td>
+              2.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>104.00</td>
+            <td>284.00</td>
+            <td>
+              2.73            </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">10. Chittorgarh</td>
+                      <td>2018 - 2019</td>
+                        <td>66.00</td>
+            <td>59.00</td>
+            <td>
+              0.89            </td>
+                      <td>8,312.00</td>
+            <td>28,540.00</td>
+            <td>
+              3.43            </td>
+                      <td>5.00</td>
+            <td>5.00</td>
+            <td>
+              1.00            </td>
+                      <td>1,598.00</td>
+            <td>1,987.00</td>
+            <td>
+              1.24            </td>
+                      <td>15,153.00</td>
+            <td>50,852.00</td>
+            <td>
+              3.36            </td>
+                      <td>71.00</td>
+            <td>77.00</td>
+            <td>
+              1.08            </td>
+                      <td>5,448.00</td>
+            <td>28,046.00</td>
+            <td>
+              5.15            </td>
+                      <td>38,202.00</td>
+            <td>65,872.00</td>
+            <td>
+              1.72            </td>
+                      <td>25,784.00</td>
+            <td>51,068.00</td>
+            <td>
+              1.98            </td>
+                      <td>5,351.00</td>
+            <td>1,787.00</td>
+            <td>
+              0.33            </td>
+                      <td>15,338.00</td>
+            <td>22,267.00</td>
+            <td>
+              1.45            </td>
+                      <td>200.00</td>
+            <td>178.00</td>
+            <td>
+              0.89            </td>
+                      <td>106,625.00</td>
+            <td>326,152.00</td>
+            <td>
+              3.06            </td>
+                      <td>354.00</td>
+            <td>412.00</td>
+            <td>
+              1.16            </td>
+                      <td>575.00</td>
+            <td>285.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>502.00</td>
+            <td>6,716.00</td>
+            <td>
+              13.38            </td>
+                      <td>8.00</td>
+            <td>4.00</td>
+            <td>
+              0.50            </td>
+                      <td>421.00</td>
+            <td>300.00</td>
+            <td>
+              0.71            </td>
+                      <td>158.00</td>
+            <td>635.00</td>
+            <td>
+              4.02            </td>
+                      <td>25.00</td>
+            <td>223.00</td>
+            <td>
+              8.92            </td>
+                      <td>40,156.00</td>
+            <td>64,373.00</td>
+            <td>
+              1.60            </td>
+                      <td>1,215.00</td>
+            <td>1,986.00</td>
+            <td>
+              1.63            </td>
+                      <td>1,498.00</td>
+            <td>521.00</td>
+            <td>
+              0.35            </td>
+                      <td>106,073.00</td>
+            <td>139,384.00</td>
+            <td>
+              1.31            </td>
+                      <td>1,709.00</td>
+            <td>141,369.00</td>
+            <td>
+              82.72            </td>
+                      <td>14.00</td>
+            <td>120.00</td>
+            <td>
+              8.57            </td>
+                      <td>12,546.00</td>
+            <td>6,656.00</td>
+            <td>
+              0.53            </td>
+                      <td>136,383.00</td>
+            <td>596,674.00</td>
+            <td>
+              4.37            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>10.00</td>
+            <td>9.00</td>
+            <td>
+              0.90            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>122.00</td>
+            <td>176.00</td>
+            <td>
+              1.44            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">11. Churu</td>
+                      <td>2018 - 2019</td>
+                        <td>265,899.00</td>
+            <td>117,853.00</td>
+            <td>
+              0.44            </td>
+                      <td>6,236.00</td>
+            <td>15,813.00</td>
+            <td>
+              2.54            </td>
+                      <td>3.00</td>
+            <td>6.00</td>
+            <td>
+              2.00            </td>
+                      <td>86.00</td>
+            <td>112.00</td>
+            <td>
+              1.30            </td>
+                      <td>3,128.00</td>
+            <td>6,211.00</td>
+            <td>
+              1.99            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td>4.00</td>
+            <td>
+              4.00            </td>
+                      <td>155,947.00</td>
+            <td>65,325.00</td>
+            <td>
+              0.42            </td>
+                      <td>72,915.00</td>
+            <td>178,801.00</td>
+            <td>
+              2.45            </td>
+                      <td>238,000.00</td>
+            <td>76,240.00</td>
+            <td>
+              0.32            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>15.00</td>
+            <td>15.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>245,715.00</td>
+            <td>89,010.00</td>
+            <td>
+              0.36            </td>
+                      <td>269,355.00</td>
+            <td>66,350.00</td>
+            <td>
+              0.25            </td>
+                      <td>323.00</td>
+            <td>4,277.00</td>
+            <td>
+              13.24            </td>
+                      <td>4,500.00</td>
+            <td>2,208.00</td>
+            <td>
+              0.49            </td>
+                      <td>2,181.00</td>
+            <td>1,551.00</td>
+            <td>
+              0.71            </td>
+                      <td>7.00</td>
+            <td>25.00</td>
+            <td>
+              3.57            </td>
+                      <td>2.00</td>
+            <td>8.00</td>
+            <td>
+              4.00            </td>
+                      <td>91,185.00</td>
+            <td>119,105.00</td>
+            <td>
+              1.31            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>6,054.00</td>
+            <td>651.00</td>
+            <td>
+              0.11            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>33,554.00</td>
+            <td>77,768.00</td>
+            <td>
+              2.32            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">12. Dausa</td>
+                      <td>2018 - 2019</td>
+                        <td>153,930.00</td>
+            <td>267,110.00</td>
+            <td>
+              1.74            </td>
+                      <td>4,675.00</td>
+            <td>17,709.00</td>
+            <td>
+              3.79            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>4.00</td>
+            <td>11.00</td>
+            <td>
+              2.75            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>16,456.00</td>
+            <td>26,415.00</td>
+            <td>
+              1.61            </td>
+                      <td>10,416.00</td>
+            <td>18,152.00</td>
+            <td>
+              1.74            </td>
+                      <td>9,877.00</td>
+            <td>10,472.00</td>
+            <td>
+              1.06            </td>
+                      <td>4,021.00</td>
+            <td>3,616.00</td>
+            <td>
+              0.90            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>336.00</td>
+            <td>750.00</td>
+            <td>
+              2.23            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>26.00</td>
+            <td>13.00</td>
+            <td>
+              0.50            </td>
+                      <td>23.00</td>
+            <td>5.00</td>
+            <td>
+              0.22            </td>
+                      <td>64.00</td>
+            <td>174.00</td>
+            <td>
+              2.72            </td>
+                      <td>6.00</td>
+            <td>3.00</td>
+            <td>
+              0.50            </td>
+                      <td>562.00</td>
+            <td>400.00</td>
+            <td>
+              0.71            </td>
+                      <td>25.00</td>
+            <td>48.00</td>
+            <td>
+              1.92            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>51,803.00</td>
+            <td>93,975.00</td>
+            <td>
+              1.81            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>7,313.00</td>
+            <td>3,097.00</td>
+            <td>
+              0.42            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>62.00</td>
+            <td>31.00</td>
+            <td>
+              0.50            </td>
+                      <td>85,773.00</td>
+            <td>371,052.00</td>
+            <td>
+              4.33            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>35.00</td>
+            <td>35.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">13. Dholpur</td>
+                      <td>2018 - 2019</td>
+                        <td>91,498.00</td>
+            <td>205,245.00</td>
+            <td>
+              2.24            </td>
+                      <td>496.00</td>
+            <td>1,784.00</td>
+            <td>
+              3.60            </td>
+                      <td>5.00</td>
+            <td>5.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>38.00</td>
+            <td>123.00</td>
+            <td>
+              3.24            </td>
+                      <td>138.00</td>
+            <td>445.00</td>
+            <td>
+              3.22            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>623.00</td>
+            <td>718.00</td>
+            <td>
+              1.15            </td>
+                      <td>35.00</td>
+            <td>72.00</td>
+            <td>
+              2.06            </td>
+                      <td>597.00</td>
+            <td>745.00</td>
+            <td>
+              1.25            </td>
+                      <td>429.00</td>
+            <td>357.00</td>
+            <td>
+              0.83            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>80.00</td>
+            <td>39.00</td>
+            <td>
+              0.49            </td>
+                      <td>13.00</td>
+            <td>3.00</td>
+            <td>
+              0.23            </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>78.00</td>
+            <td>141.00</td>
+            <td>
+              1.81            </td>
+                      <td>8,580.00</td>
+            <td>163,166.00</td>
+            <td>
+              19.02            </td>
+                      <td>69,195.00</td>
+            <td>152,436.00</td>
+            <td>
+              2.20            </td>
+                      <td>652.00</td>
+            <td>1,494.00</td>
+            <td>
+              2.29            </td>
+                      <td>2,604.00</td>
+            <td>1,355.00</td>
+            <td>
+              0.52            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>3.00</td>
+            <td>212.00</td>
+            <td>
+              70.67            </td>
+                      <td>32.00</td>
+            <td>386.00</td>
+            <td>
+              12.06            </td>
+                      <td>125.00</td>
+            <td>62.00</td>
+            <td>
+              0.50            </td>
+                      <td>61,259.00</td>
+            <td>271,830.00</td>
+            <td>
+              4.44            </td>
+                      <td>431.00</td>
+            <td>693.00</td>
+            <td>
+              1.61            </td>
+                      <td>13.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">14. Dungarpur</td>
+                      <td>2018 - 2019</td>
+                        <td>35.00</td>
+            <td>31.00</td>
+            <td>
+              0.89            </td>
+                      <td>837.00</td>
+            <td>3,011.00</td>
+            <td>
+              3.60            </td>
+                      <td>93.00</td>
+            <td>93.00</td>
+            <td>
+              1.00            </td>
+                      <td>2.00</td>
+            <td>3.00</td>
+            <td>
+              1.50            </td>
+                      <td>588.00</td>
+            <td>1,911.00</td>
+            <td>
+              3.25            </td>
+                      <td>102.00</td>
+            <td>82.00</td>
+            <td>
+              0.80            </td>
+                      <td>17.00</td>
+            <td>85.00</td>
+            <td>
+              5.00            </td>
+                      <td>13,343.00</td>
+            <td>16,720.00</td>
+            <td>
+              1.25            </td>
+                      <td>32.00</td>
+            <td>66.00</td>
+            <td>
+              2.06            </td>
+                      <td>876.00</td>
+            <td>879.00</td>
+            <td>
+              1.00            </td>
+                      <td>248.00</td>
+            <td>206.00</td>
+            <td>
+              0.83            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>60,869.00</td>
+            <td>88,143.00</td>
+            <td>
+              1.45            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>7.00</td>
+            <td>3.00</td>
+            <td>
+              0.43            </td>
+                      <td>3.00</td>
+            <td>1.00</td>
+            <td>
+              0.33            </td>
+                      <td>38.00</td>
+            <td>190.00</td>
+            <td>
+              5.00            </td>
+                      <td>57.00</td>
+            <td>43.00</td>
+            <td>
+              0.75            </td>
+                      <td>9.00</td>
+            <td>6.00</td>
+            <td>
+              0.67            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>315.00</td>
+            <td>544.00</td>
+            <td>
+              1.73            </td>
+                      <td>14,577.00</td>
+            <td>13,894.00</td>
+            <td>
+              0.95            </td>
+                      <td>772.00</td>
+            <td>269.00</td>
+            <td>
+              0.35            </td>
+                      <td>34,648.00</td>
+            <td>45,693.00</td>
+            <td>
+              1.32            </td>
+                      <td>14.00</td>
+            <td>816.00</td>
+            <td>
+              58.29            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>11,055.00</td>
+            <td>8,882.00</td>
+            <td>
+              0.80            </td>
+                      <td>47,295.00</td>
+            <td>101,283.00</td>
+            <td>
+              2.14            </td>
+                      <td>1,256.00</td>
+            <td>1,005.00</td>
+            <td>
+              0.80            </td>
+                      <td>3.00</td>
+            <td>4.00</td>
+            <td>
+              1.33            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>47.00</td>
+            <td>282.00</td>
+            <td>
+              6.00            </td>
+                      <td>45.00</td>
+            <td>45.00</td>
+            <td>
+              1.00            </td>
+                      <td>3,532.00</td>
+            <td>2,826.00</td>
+            <td>
+              0.80            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">15. Ganganagar</td>
+                      <td>2018 - 2019</td>
+                        <td>7,686.00</td>
+            <td>11,771.00</td>
+            <td>
+              1.53            </td>
+                      <td>41,616.00</td>
+            <td>193,905.00</td>
+            <td>
+              4.66            </td>
+                      <td>290.00</td>
+            <td>609.00</td>
+            <td>
+              2.10            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>138,409.00</td>
+            <td>497,464.00</td>
+            <td>
+              3.59            </td>
+                      <td>8.00</td>
+            <td>94.00</td>
+            <td>
+              11.75            </td>
+                      <td>33.00</td>
+            <td>500.00</td>
+            <td>
+              15.15            </td>
+                      <td>73,080.00</td>
+            <td>88,269.00</td>
+            <td>
+              1.21            </td>
+                      <td>7,070.00</td>
+            <td>15,358.00</td>
+            <td>
+              2.17            </td>
+                      <td>347,963.00</td>
+            <td>184,785.00</td>
+            <td>
+              0.53            </td>
+                      <td>1,527.00</td>
+            <td>1,271.00</td>
+            <td>
+              0.83            </td>
+                      <td>27.00</td>
+            <td>38.00</td>
+            <td>
+              1.41            </td>
+                      <td>20.00</td>
+            <td>45.00</td>
+            <td>
+              2.25            </td>
+                      <td>2.00</td>
+            <td>2.00</td>
+            <td>
+              1.00            </td>
+                      <td>101,961.00</td>
+            <td>44,758.00</td>
+            <td>
+              0.44            </td>
+                      <td>1,566.00</td>
+            <td>511.00</td>
+            <td>
+              0.33            </td>
+                      <td>44.00</td>
+            <td>1,284.00</td>
+            <td>
+              29.18            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1,545.00</td>
+            <td>773.00</td>
+            <td>
+              0.50            </td>
+                      <td>105.00</td>
+            <td>107.00</td>
+            <td>
+              1.02            </td>
+                      <td>261.00</td>
+            <td>2,956.00</td>
+            <td>
+              11.33            </td>
+                      <td>247,699.00</td>
+            <td>463,200.00</td>
+            <td>
+              1.87            </td>
+                      <td>10,452.00</td>
+            <td>31,654.00</td>
+            <td>
+              3.03            </td>
+                      <td>2,519.00</td>
+            <td>908.00</td>
+            <td>
+              0.36            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2,347.00</td>
+            <td>198,106.00</td>
+            <td>
+              84.41            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>134.00</td>
+            <td>67.00</td>
+            <td>
+              0.50            </td>
+                      <td>261,633.00</td>
+            <td>1,094,919.00</td>
+            <td>
+              4.18            </td>
+                      <td>49.00</td>
+            <td>67.00</td>
+            <td>
+              1.37            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">16. Hanumangarh</td>
+                      <td>2018 - 2019</td>
+                        <td>30,474.00</td>
+            <td>19,709.00</td>
+            <td>
+              0.65            </td>
+                      <td>7,762.00</td>
+            <td>28,025.00</td>
+            <td>
+              3.61            </td>
+                      <td>3,542.00</td>
+            <td>7,951.00</td>
+            <td>
+              2.24            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>180,806.00</td>
+            <td>655,676.00</td>
+            <td>
+              3.63            </td>
+                      <td>39.00</td>
+            <td>27.00</td>
+            <td>
+              0.69            </td>
+                      <td>11.00</td>
+            <td>35.00</td>
+            <td>
+              3.18            </td>
+                      <td>110,432.00</td>
+            <td>106,885.00</td>
+            <td>
+              0.97            </td>
+                      <td>16,423.00</td>
+            <td>32,167.00</td>
+            <td>
+              1.96            </td>
+                      <td>439,406.00</td>
+            <td>148,255.00</td>
+            <td>
+              0.34            </td>
+                      <td>21.00</td>
+            <td>18.00</td>
+            <td>
+              0.86            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>22.00</td>
+            <td>49.00</td>
+            <td>
+              2.23            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>36,961.00</td>
+            <td>18,879.00</td>
+            <td>
+              0.51            </td>
+                      <td>33,327.00</td>
+            <td>8,671.00</td>
+            <td>
+              0.26            </td>
+                      <td>39.00</td>
+            <td>780.00</td>
+            <td>
+              20.00            </td>
+                      <td>3.00</td>
+            <td>2.00</td>
+            <td>
+              0.67            </td>
+                      <td>1,733.00</td>
+            <td>869.00</td>
+            <td>
+              0.50            </td>
+                      <td>63.00</td>
+            <td>869.00</td>
+            <td>
+              13.79            </td>
+                      <td>376.00</td>
+            <td>8,810.00</td>
+            <td>
+              23.43            </td>
+                      <td>130,445.00</td>
+            <td>230,298.00</td>
+            <td>
+              1.77            </td>
+                      <td>33,485.00</td>
+            <td>105,225.00</td>
+            <td>
+              3.14            </td>
+                      <td>1,923.00</td>
+            <td>669.00</td>
+            <td>
+              0.35            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>27.00</td>
+            <td>2,253.00</td>
+            <td>
+              83.44            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>12.00</td>
+            <td>6.00</td>
+            <td>
+              0.50            </td>
+                      <td>245,123.00</td>
+            <td>1,195,063.00</td>
+            <td>
+              4.88            </td>
+                      <td>22.00</td>
+            <td>17.00</td>
+            <td>
+              0.77            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">17. Jaipur</td>
+                      <td>2018 - 2019</td>
+                        <td>298,195.00</td>
+            <td>458,727.00</td>
+            <td>
+              1.54            </td>
+                      <td>50,339.00</td>
+            <td>184,130.00</td>
+            <td>
+              3.66            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>50.00</td>
+            <td>65.00</td>
+            <td>
+              1.30            </td>
+                      <td>502.00</td>
+            <td>1,629.00</td>
+            <td>
+              3.25            </td>
+                      <td>461.00</td>
+            <td>398.00</td>
+            <td>
+              0.86            </td>
+                      <td>15.00</td>
+            <td>22.00</td>
+            <td>
+              1.47            </td>
+                      <td>79,750.00</td>
+            <td>88,884.00</td>
+            <td>
+              1.11            </td>
+                      <td>31,080.00</td>
+            <td>65,321.00</td>
+            <td>
+              2.10            </td>
+                      <td>45,196.00</td>
+            <td>45,120.00</td>
+            <td>
+              1.00            </td>
+                      <td>34,461.00</td>
+            <td>30,898.00</td>
+            <td>
+              0.90            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>1,505.00</td>
+            <td>2,390.00</td>
+            <td>
+              1.59            </td>
+                      <td>116.00</td>
+            <td>135.00</td>
+            <td>
+              1.16            </td>
+                      <td>126,756.00</td>
+            <td>76,622.00</td>
+            <td>
+              0.60            </td>
+                      <td>57.00</td>
+            <td>13.00</td>
+            <td>
+              0.23            </td>
+                      <td>4,139.00</td>
+            <td>7,006.00</td>
+            <td>
+              1.69            </td>
+                      <td>5,313.00</td>
+            <td>2,257.00</td>
+            <td>
+              0.42            </td>
+                      <td>15,670.00</td>
+            <td>10,032.00</td>
+            <td>
+              0.64            </td>
+                      <td>9,416.00</td>
+            <td>13,112.00</td>
+            <td>
+              1.39            </td>
+                      <td>8.00</td>
+            <td>28.00</td>
+            <td>
+              3.50            </td>
+                      <td>85,321.00</td>
+            <td>121,993.00</td>
+            <td>
+              1.43            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>4,684.00</td>
+            <td>1,932.00</td>
+            <td>
+              0.41            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>43.00</td>
+            <td>3,588.00</td>
+            <td>
+              83.44            </td>
+                      <td>97.00</td>
+            <td>115.00</td>
+            <td>
+              1.19            </td>
+                      <td>1,676.00</td>
+            <td>1,213.00</td>
+            <td>
+              0.72            </td>
+                      <td>139,519.00</td>
+            <td>530,407.00</td>
+            <td>
+              3.80            </td>
+                      <td>41.00</td>
+            <td>26.00</td>
+            <td>
+              0.63            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>10.00</td>
+            <td>10.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">18. Jaisalmer</td>
+                      <td>2018 - 2019</td>
+                        <td>125,839.00</td>
+            <td>16,172.00</td>
+            <td>
+              0.13            </td>
+                      <td>7.00</td>
+            <td>25.00</td>
+            <td>
+              3.57            </td>
+                      <td>4,323.00</td>
+            <td>8,505.00</td>
+            <td>
+              1.97            </td>
+                      <td>5.00</td>
+            <td>7.00</td>
+            <td>
+              1.40            </td>
+                      <td>199.00</td>
+            <td>647.00</td>
+            <td>
+              3.25            </td>
+                      <td>14.00</td>
+            <td>7.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>162,658.00</td>
+            <td>181,000.00</td>
+            <td>
+              1.11            </td>
+                      <td>34,474.00</td>
+            <td>55,298.00</td>
+            <td>
+              1.60            </td>
+                      <td>467,471.00</td>
+            <td>26,811.00</td>
+            <td>
+              0.06            </td>
+                      <td>3,485.00</td>
+            <td>2,141.00</td>
+            <td>
+              0.61            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>59,386.00</td>
+            <td>16,153.00</td>
+            <td>
+              0.27            </td>
+                      <td>4,868.00</td>
+            <td>1,235.00</td>
+            <td>
+              0.25            </td>
+                      <td>15.00</td>
+            <td>13.00</td>
+            <td>
+              0.87            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>859.00</td>
+            <td>611.00</td>
+            <td>
+              0.71            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>46,939.00</td>
+            <td>50,691.00</td>
+            <td>
+              1.08            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>7,308.00</td>
+            <td>1,689.00</td>
+            <td>
+              0.23            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>7,882.00</td>
+            <td>14,209.00</td>
+            <td>
+              1.80            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">19. Jalore</td>
+                      <td>2018 - 2019</td>
+                        <td>330,811.00</td>
+            <td>50,324.00</td>
+            <td>
+              0.15            </td>
+                      <td>263.00</td>
+            <td>946.00</td>
+            <td>
+              3.60            </td>
+                      <td>41,846.00</td>
+            <td>83,015.00</td>
+            <td>
+              1.98            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>1,008.00</td>
+            <td>3,270.00</td>
+            <td>
+              3.24            </td>
+                      <td>1,367.00</td>
+            <td>2,734.00</td>
+            <td>
+              2.00            </td>
+                      <td>7.00</td>
+            <td>22.00</td>
+            <td>
+              3.14            </td>
+                      <td>379.00</td>
+            <td>424.00</td>
+            <td>
+              1.12            </td>
+                      <td>17,501.00</td>
+            <td>27,365.00</td>
+            <td>
+              1.56            </td>
+                      <td>45,238.00</td>
+            <td>4,930.00</td>
+            <td>
+              0.11            </td>
+                      <td>3,271.00</td>
+            <td>734.00</td>
+            <td>
+              0.22            </td>
+                      <td>3.00</td>
+            <td>5.00</td>
+            <td>
+              1.67            </td>
+                      <td>52.00</td>
+            <td>116.00</td>
+            <td>
+              2.23            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>124,922.00</td>
+            <td>24,882.00</td>
+            <td>
+              0.20            </td>
+                      <td>4,096.00</td>
+            <td>3.00</td>
+            <td>
+              0.00            </td>
+                      <td>280.00</td>
+            <td>961.00</td>
+            <td>
+              3.43            </td>
+                      <td>36.00</td>
+            <td>16.00</td>
+            <td>
+              0.44            </td>
+                      <td>723.00</td>
+            <td>446.00</td>
+            <td>
+              0.62            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>76.00</td>
+            <td>304.00</td>
+            <td>
+              4.00            </td>
+                      <td>74,657.00</td>
+            <td>101,804.00</td>
+            <td>
+              1.36            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>9,727.00</td>
+            <td>1,232.00</td>
+            <td>
+              0.13            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>83.00</td>
+            <td>410.00</td>
+            <td>
+              4.94            </td>
+                      <td>7.00</td>
+            <td>3.00</td>
+            <td>
+              0.43            </td>
+                      <td>42,824.00</td>
+            <td>101,948.00</td>
+            <td>
+              2.38            </td>
+                      <td>2.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>55.00</td>
+            <td>72.00</td>
+            <td>
+              1.31            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>588.00</td>
+            <td>1,800.00</td>
+            <td>
+              3.06            </td>
+                      <td>1,546.00</td>
+            <td>2,857.00</td>
+            <td>
+              1.85            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">20. Jhalawar</td>
+                      <td>2018 - 2019</td>
+                        <td>9.00</td>
+            <td>8.00</td>
+            <td>
+              0.89            </td>
+                      <td>132.00</td>
+            <td>475.00</td>
+            <td>
+              3.60            </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>43,828.00</td>
+            <td>46,289.00</td>
+            <td>
+              1.06            </td>
+                      <td>1.00</td>
+            <td>5.80</td>
+            <td>
+              5.80            </td>
+                      <td>152.00</td>
+            <td>164.00</td>
+            <td>
+              1.08            </td>
+                      <td>19,411.00</td>
+            <td>48,528.00</td>
+            <td>
+              2.50            </td>
+                      <td>58,077.00</td>
+            <td>78,026.00</td>
+            <td>
+              1.34            </td>
+                      <td>1,153.00</td>
+            <td>2,368.00</td>
+            <td>
+              2.05            </td>
+                      <td>2.00</td>
+            <td>1.00</td>
+            <td>
+              0.50            </td>
+                      <td>452.00</td>
+            <td>376.00</td>
+            <td>
+              0.83            </td>
+                      <td>694.00</td>
+            <td>278.00</td>
+            <td>
+              0.40            </td>
+                      <td>43,343.00</td>
+            <td>123,862.00</td>
+            <td>
+              2.86            </td>
+                      <td>5,905.00</td>
+            <td>6,829.00</td>
+            <td>
+              1.16            </td>
+                      <td>87.00</td>
+            <td>43.00</td>
+            <td>
+              0.49            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>3,321.00</td>
+            <td>9,412.00</td>
+            <td>
+              2.83            </td>
+                      <td>18.00</td>
+            <td>10.00</td>
+            <td>
+              0.56            </td>
+                      <td>195.00</td>
+            <td>139.00</td>
+            <td>
+              0.71            </td>
+                      <td>3.00</td>
+            <td>5.00</td>
+            <td>
+              1.67            </td>
+                      <td>57.00</td>
+            <td>181.00</td>
+            <td>
+              3.18            </td>
+                      <td>69,174.00</td>
+            <td>113,814.00</td>
+            <td>
+              1.65            </td>
+                      <td>4,825.00</td>
+            <td>10,681.00</td>
+            <td>
+              2.21            </td>
+                      <td>467.00</td>
+            <td>162.00</td>
+            <td>
+              0.35            </td>
+                      <td>220,071.00</td>
+            <td>271,821.00</td>
+            <td>
+              1.24            </td>
+                      <td>6.00</td>
+            <td>501.00</td>
+            <td>
+              83.50            </td>
+                      <td>22.00</td>
+            <td>43.00</td>
+            <td>
+              1.95            </td>
+                      <td>50,183.00</td>
+            <td>22,152.00</td>
+            <td>
+              0.44            </td>
+                      <td>105,638.00</td>
+            <td>426,073.00</td>
+            <td>
+              4.03            </td>
+                      <td>55.00</td>
+            <td>44.00</td>
+            <td>
+              0.80            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>31.00</td>
+            <td>27.00</td>
+            <td>
+              0.87            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">21. Jhunjhunu</td>
+                      <td>2018 - 2019</td>
+                        <td>212,165.00</td>
+            <td>309,621.00</td>
+            <td>
+              1.46            </td>
+                      <td>6,890.00</td>
+            <td>23,201.00</td>
+            <td>
+              3.37            </td>
+                      <td>43.00</td>
+            <td>22.00</td>
+            <td>
+              0.51            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>14,063.00</td>
+            <td>45,511.00</td>
+            <td>
+              3.24            </td>
+                      <td>83.00</td>
+            <td>42.00</td>
+            <td>
+              0.51            </td>
+                      <td>330.00</td>
+            <td>660.00</td>
+            <td>
+              2.00            </td>
+                      <td>82,898.00</td>
+            <td>118,035.00</td>
+            <td>
+              1.42            </td>
+                      <td>6,487.00</td>
+            <td>14,896.00</td>
+            <td>
+              2.30            </td>
+                      <td>57,766.00</td>
+            <td>59,524.00</td>
+            <td>
+              1.03            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>90.00</td>
+            <td>105.00</td>
+            <td>
+              1.17            </td>
+                      <td>56,547.00</td>
+            <td>36,885.00</td>
+            <td>
+              0.65            </td>
+                      <td>575.00</td>
+            <td>142.00</td>
+            <td>
+              0.25            </td>
+                      <td>3,654.00</td>
+            <td>24,179.00</td>
+            <td>
+              6.62            </td>
+                      <td>27,828.00</td>
+            <td>17,648.00</td>
+            <td>
+              0.63            </td>
+                      <td>1,515.00</td>
+            <td>1,078.00</td>
+            <td>
+              0.71            </td>
+                      <td>203.00</td>
+            <td>203.00</td>
+            <td>
+              1.00            </td>
+                      <td>5.00</td>
+            <td>10.00</td>
+            <td>
+              2.00            </td>
+                      <td>68,866.00</td>
+            <td>114,813.00</td>
+            <td>
+              1.67            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>333.00</td>
+            <td>116.00</td>
+            <td>
+              0.35            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>77,477.00</td>
+            <td>323,290.00</td>
+            <td>
+              4.17            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>16.00</td>
+            <td>80.00</td>
+            <td>
+              5.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">22. Jodhpur</td>
+                      <td>2018 - 2019</td>
+                        <td>374,443.00</td>
+            <td>234,587.00</td>
+            <td>
+              0.63            </td>
+                      <td>314.00</td>
+            <td>1,130.00</td>
+            <td>
+              3.60            </td>
+                      <td>18,148.00</td>
+            <td>9,083.00</td>
+            <td>
+              0.50            </td>
+                      <td>410.00</td>
+            <td>532.00</td>
+            <td>
+              1.30            </td>
+                      <td>52,102.00</td>
+            <td>149,247.00</td>
+            <td>
+              2.86            </td>
+                      <td>856.00</td>
+            <td>426.00</td>
+            <td>
+              0.50            </td>
+                      <td>4,164.00</td>
+            <td>62,460.00</td>
+            <td>
+              15.00            </td>
+                      <td>34,901.00</td>
+            <td>41,675.00</td>
+            <td>
+              1.19            </td>
+                      <td>111,784.00</td>
+            <td>214,701.00</td>
+            <td>
+              1.92            </td>
+                      <td>147,864.00</td>
+            <td>56,005.00</td>
+            <td>
+              0.38            </td>
+                      <td>40,865.00</td>
+            <td>25,108.00</td>
+            <td>
+              0.61            </td>
+                      <td>10.00</td>
+            <td>8.00</td>
+            <td>
+              0.80            </td>
+                      <td>1.00</td>
+            <td>2.00</td>
+            <td>
+              2.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>342,295.00</td>
+            <td>173,873.00</td>
+            <td>
+              0.51            </td>
+                      <td>76,953.00</td>
+            <td>23,789.00</td>
+            <td>
+              0.31            </td>
+                      <td>17,142.00</td>
+            <td>2,980.00</td>
+            <td>
+              0.17            </td>
+                      <td>5.00</td>
+            <td>3.00</td>
+            <td>
+              0.60            </td>
+                      <td>1,245.00</td>
+            <td>796.00</td>
+            <td>
+              0.64            </td>
+                      <td>3.00</td>
+            <td>12.00</td>
+            <td>
+              4.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>170,793.00</td>
+            <td>232,367.00</td>
+            <td>
+              1.36            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>23,462.00</td>
+            <td>9,112.00</td>
+            <td>
+              0.39            </td>
+                      <td>2.00</td>
+            <td>2.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>3.00</td>
+            <td>30.00</td>
+            <td>
+              10.00            </td>
+                      <td>15.00</td>
+            <td>8.00</td>
+            <td>
+              0.53            </td>
+                      <td>63,675.00</td>
+            <td>149,730.00</td>
+            <td>
+              2.35            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">23. Karauli</td>
+                      <td>2018 - 2019</td>
+                        <td>129,701.00</td>
+            <td>250,016.00</td>
+            <td>
+              1.93            </td>
+                      <td>127.00</td>
+            <td>457.00</td>
+            <td>
+              3.60            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>3.00</td>
+            <td>4.00</td>
+            <td>
+              1.33            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>11.00</td>
+            <td>26.00</td>
+            <td>
+              2.36            </td>
+                      <td>8.00</td>
+            <td>26.00</td>
+            <td>
+              3.25            </td>
+                      <td>9,235.00</td>
+            <td>17,006.00</td>
+            <td>
+              1.84            </td>
+                      <td>261.00</td>
+            <td>536.00</td>
+            <td>
+              2.05            </td>
+                      <td>1,852.00</td>
+            <td>2,651.00</td>
+            <td>
+              1.43            </td>
+                      <td>504.00</td>
+            <td>419.00</td>
+            <td>
+              0.83            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>18.00</td>
+            <td>40.00</td>
+            <td>
+              2.22            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>24.00</td>
+            <td>12.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>34.00</td>
+            <td>122.00</td>
+            <td>
+              3.59            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>675.00</td>
+            <td>480.00</td>
+            <td>
+              0.71            </td>
+                      <td>9.00</td>
+            <td>25.00</td>
+            <td>
+              2.78            </td>
+                      <td>48.00</td>
+            <td>246.00</td>
+            <td>
+              5.13            </td>
+                      <td>83,224.00</td>
+            <td>165,832.00</td>
+            <td>
+              1.99            </td>
+                      <td>1,725.00</td>
+            <td>2,909.00</td>
+            <td>
+              1.69            </td>
+                      <td>17,609.00</td>
+            <td>7,725.00</td>
+            <td>
+              0.44            </td>
+                      <td>4.00</td>
+            <td>5.00</td>
+            <td>
+              1.25            </td>
+                      <td>12.00</td>
+            <td>615.00</td>
+            <td>
+              51.25            </td>
+                      <td>4.00</td>
+            <td>12.00</td>
+            <td>
+              3.00            </td>
+                      <td>684.00</td>
+            <td>343.00</td>
+            <td>
+              0.50            </td>
+                      <td>77,846.00</td>
+            <td>346,048.00</td>
+            <td>
+              4.45            </td>
+                      <td>114.00</td>
+            <td>125.00</td>
+            <td>
+              1.10            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>15.00</td>
+            <td>5.00</td>
+            <td>
+              0.33            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">24. Kota</td>
+                      <td>2018 - 2019</td>
+                        <td>33.00</td>
+            <td>29.00</td>
+            <td>
+              0.88            </td>
+                      <td>191.00</td>
+            <td>687.00</td>
+            <td>
+              3.60            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>10,169.00</td>
+            <td>18,869.00</td>
+            <td>
+              1.86            </td>
+                      <td>9.00</td>
+            <td>29.00</td>
+            <td>
+              3.22            </td>
+                      <td>3.00</td>
+            <td>2.00</td>
+            <td>
+              0.67            </td>
+                      <td>13,093.00</td>
+            <td>89,032.00</td>
+            <td>
+              6.80            </td>
+                      <td>35,940.00</td>
+            <td>62,189.00</td>
+            <td>
+              1.73            </td>
+                      <td>234.00</td>
+            <td>481.00</td>
+            <td>
+              2.06            </td>
+                      <td>8.00</td>
+            <td>3.00</td>
+            <td>
+              0.38            </td>
+                      <td>1,334.00</td>
+            <td>2,126.00</td>
+            <td>
+              1.59            </td>
+                      <td>46.00</td>
+            <td>46.00</td>
+            <td>
+              1.00            </td>
+                      <td>2,650.00</td>
+            <td>4,332.00</td>
+            <td>
+              1.63            </td>
+                      <td>7.00</td>
+            <td>8.00</td>
+            <td>
+              1.14            </td>
+                      <td>101.00</td>
+            <td>50.00</td>
+            <td>
+              0.50            </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>57.00</td>
+            <td>282.00</td>
+            <td>
+              4.95            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>42.00</td>
+            <td>30.00</td>
+            <td>
+              0.71            </td>
+                      <td>39.00</td>
+            <td>78.00</td>
+            <td>
+              2.00            </td>
+                      <td>185.00</td>
+            <td>450.00</td>
+            <td>
+              2.43            </td>
+                      <td>61,363.00</td>
+            <td>118,583.00</td>
+            <td>
+              1.93            </td>
+                      <td>26,139.00</td>
+            <td>74,124.00</td>
+            <td>
+              2.84            </td>
+                      <td>619.00</td>
+            <td>314.00</td>
+            <td>
+              0.51            </td>
+                      <td>127,923.00</td>
+            <td>150,568.00</td>
+            <td>
+              1.18            </td>
+                      <td>10.00</td>
+            <td>834.00</td>
+            <td>
+              83.40            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>98,729.00</td>
+            <td>58,003.00</td>
+            <td>
+              0.59            </td>
+                      <td>142,148.00</td>
+            <td>666,856.00</td>
+            <td>
+              4.69            </td>
+                      <td>7.00</td>
+            <td>7.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td>14.00</td>
+            <td>
+              7.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">25. Nagaur</td>
+                      <td>2018 - 2019</td>
+                        <td>303,692.00</td>
+            <td>309,390.00</td>
+            <td>
+              1.02            </td>
+                      <td>6,109.00</td>
+            <td>15,998.00</td>
+            <td>
+              2.62            </td>
+                      <td>49.00</td>
+            <td>40.00</td>
+            <td>
+              0.82            </td>
+                      <td>21.00</td>
+            <td>27.00</td>
+            <td>
+              1.29            </td>
+                      <td>54,079.00</td>
+            <td>138,358.00</td>
+            <td>
+              2.56            </td>
+                      <td>43.00</td>
+            <td>130.00</td>
+            <td>
+              3.02            </td>
+                      <td>4.00</td>
+            <td>7.00</td>
+            <td>
+              1.75            </td>
+                      <td>21,312.00</td>
+            <td>24,790.00</td>
+            <td>
+              1.16            </td>
+                      <td>17,784.00</td>
+            <td>32,721.00</td>
+            <td>
+              1.84            </td>
+                      <td>85,919.00</td>
+            <td>58,430.00</td>
+            <td>
+              0.68            </td>
+                      <td>33,822.00</td>
+            <td>20,512.00</td>
+            <td>
+              0.61            </td>
+                      <td>265.00</td>
+            <td>320.00</td>
+            <td>
+              1.21            </td>
+                      <td>14.00</td>
+            <td>31.00</td>
+            <td>
+              2.21            </td>
+                      <td>94.00</td>
+            <td>109.00</td>
+            <td>
+              1.16            </td>
+                      <td>652,408.00</td>
+            <td>408,688.00</td>
+            <td>
+              0.63            </td>
+                      <td>61,198.00</td>
+            <td>26,540.00</td>
+            <td>
+              0.43            </td>
+                      <td>6,436.00</td>
+            <td>134,192.00</td>
+            <td>
+              20.85            </td>
+                      <td>4,251.00</td>
+            <td>2,203.00</td>
+            <td>
+              0.52            </td>
+                      <td>3,635.00</td>
+            <td>2,794.00</td>
+            <td>
+              0.77            </td>
+                      <td>583.00</td>
+            <td>1,109.00</td>
+            <td>
+              1.90            </td>
+                      <td>3.00</td>
+            <td>12.00</td>
+            <td>
+              4.00            </td>
+                      <td>65,474.00</td>
+            <td>88,293.00</td>
+            <td>
+              1.35            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>5,789.00</td>
+            <td>1,954.00</td>
+            <td>
+              0.34            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>33.00</td>
+            <td>74.00</td>
+            <td>
+              2.24            </td>
+                      <td>7.00</td>
+            <td>3.00</td>
+            <td>
+              0.43            </td>
+                      <td>51,378.00</td>
+            <td>145,883.00</td>
+            <td>
+              2.84            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">26. Pali</td>
+                      <td>2018 - 2019</td>
+                        <td>34,297.00</td>
+            <td>39,827.00</td>
+            <td>
+              1.16            </td>
+                      <td>3,759.00</td>
+            <td>9,659.00</td>
+            <td>
+              2.57            </td>
+                      <td>6,060.00</td>
+            <td>5,953.00</td>
+            <td>
+              0.98            </td>
+                      <td>6.00</td>
+            <td>8.00</td>
+            <td>
+              1.33            </td>
+                      <td>17,471.00</td>
+            <td>68,894.00</td>
+            <td>
+              3.94            </td>
+                      <td>222.00</td>
+            <td>224.00</td>
+            <td>
+              1.01            </td>
+                      <td>1.00</td>
+            <td>15.00</td>
+            <td>
+              15.00            </td>
+                      <td>19,638.00</td>
+            <td>21,956.00</td>
+            <td>
+              1.12            </td>
+                      <td>819.00</td>
+            <td>1,410.00</td>
+            <td>
+              1.72            </td>
+                      <td>25,687.00</td>
+            <td>14,317.00</td>
+            <td>
+              0.56            </td>
+                      <td>78,945.00</td>
+            <td>40,336.00</td>
+            <td>
+              0.51            </td>
+                      <td>7.00</td>
+            <td>6.00</td>
+            <td>
+              0.86            </td>
+                      <td>12,932.00</td>
+            <td>20,627.00</td>
+            <td>
+              1.60            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>279,808.00</td>
+            <td>126,223.00</td>
+            <td>
+              0.45            </td>
+                      <td>214.00</td>
+            <td>49.00</td>
+            <td>
+              0.23            </td>
+                      <td>221.00</td>
+            <td>618.00</td>
+            <td>
+              2.80            </td>
+                      <td>457.00</td>
+            <td>281.00</td>
+            <td>
+              0.61            </td>
+                      <td>1,793.00</td>
+            <td>940.00</td>
+            <td>
+              0.52            </td>
+                      <td>12.00</td>
+            <td>16.00</td>
+            <td>
+              1.33            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>32,425.00</td>
+            <td>39,649.00</td>
+            <td>
+              1.22            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>50,390.00</td>
+            <td>21,232.00</td>
+            <td>
+              0.42            </td>
+                      <td>10.00</td>
+            <td>13.00</td>
+            <td>
+              1.30            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>2.00</td>
+            <td>4.00</td>
+            <td>
+              2.00            </td>
+                      <td>1,008.00</td>
+            <td>505.00</td>
+            <td>
+              0.50            </td>
+                      <td>50,085.00</td>
+            <td>146,542.00</td>
+            <td>
+              2.93            </td>
+                      <td>49.00</td>
+            <td>49.00</td>
+            <td>
+              1.00            </td>
+                      <td>8.00</td>
+            <td>8.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>5.00</td>
+            <td>5.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">27. Pratapgarh</td>
+                      <td>2018 - 2019</td>
+                        <td>3.00</td>
+            <td>3.00</td>
+            <td>
+              1.00            </td>
+                      <td>1,304.00</td>
+            <td>3,150.00</td>
+            <td>
+              2.42            </td>
+                      <td>4.00</td>
+            <td>5.00</td>
+            <td>
+              1.25            </td>
+                      <td>882.00</td>
+            <td>1,145.00</td>
+            <td>
+              1.30            </td>
+                      <td>815.00</td>
+            <td>2,647.00</td>
+            <td>
+              3.25            </td>
+                      <td>96.00</td>
+            <td>30.00</td>
+            <td>
+              0.31            </td>
+                      <td>6,193.00</td>
+            <td>49,544.00</td>
+            <td>
+              8.00            </td>
+                      <td>25,931.00</td>
+            <td>34,802.00</td>
+            <td>
+              1.34            </td>
+                      <td>1,543.00</td>
+            <td>3,169.00</td>
+            <td>
+              2.05            </td>
+                      <td>38.00</td>
+            <td>13.00</td>
+            <td>
+              0.34            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>1,975.00</td>
+            <td>2,370.00</td>
+            <td>
+              1.20            </td>
+                      <td>42,743.00</td>
+            <td>90,011.00</td>
+            <td>
+              2.11            </td>
+                      <td>5,907.00</td>
+            <td>7,383.00</td>
+            <td>
+              1.25            </td>
+                      <td>6.00</td>
+            <td>3.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>328.00</td>
+            <td>2,398.00</td>
+            <td>
+              7.31            </td>
+                      <td>4.00</td>
+            <td>2.00</td>
+            <td>
+              0.50            </td>
+                      <td>94.00</td>
+            <td>67.00</td>
+            <td>
+              0.71            </td>
+                      <td>53.00</td>
+            <td>56.00</td>
+            <td>
+              1.06            </td>
+                      <td>40.00</td>
+            <td>200.00</td>
+            <td>
+              5.00            </td>
+                      <td>17,087.00</td>
+            <td>28,507.00</td>
+            <td>
+              1.67            </td>
+                      <td>804.00</td>
+            <td>1,842.00</td>
+            <td>
+              2.29            </td>
+                      <td>391.00</td>
+            <td>136.00</td>
+            <td>
+              0.35            </td>
+                      <td>129,394.00</td>
+            <td>179,554.00</td>
+            <td>
+              1.39            </td>
+                      <td>1.00</td>
+            <td>83.00</td>
+            <td>
+              83.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>5,914.00</td>
+            <td>6,964.00</td>
+            <td>
+              1.18            </td>
+                      <td>70,294.00</td>
+            <td>286,092.00</td>
+            <td>
+              4.07            </td>
+                      <td>315.00</td>
+            <td>473.00</td>
+            <td>
+              1.50            </td>
+                      <td>21.00</td>
+            <td>17.00</td>
+            <td>
+              0.81            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>8.00</td>
+            <td>12.00</td>
+            <td>
+              1.50            </td>
+                      <td>568.00</td>
+            <td>852.00</td>
+            <td>
+              1.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>4.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">28. Rajsamand</td>
+                      <td>2018 - 2019</td>
+                        <td>348.00</td>
+            <td>310.00</td>
+            <td>
+              0.89            </td>
+                      <td>5,688.00</td>
+            <td>14,655.00</td>
+            <td>
+              2.58            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>25.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td>4,531.00</td>
+            <td>18,647.00</td>
+            <td>
+              4.12            </td>
+                      <td>264.00</td>
+            <td>528.00</td>
+            <td>
+              2.00            </td>
+                      <td>82.00</td>
+            <td>246.00</td>
+            <td>
+              3.00            </td>
+                      <td>1,431.00</td>
+            <td>1,649.00</td>
+            <td>
+              1.15            </td>
+                      <td>1,200.00</td>
+            <td>2,464.00</td>
+            <td>
+              2.05            </td>
+                      <td>3,302.00</td>
+            <td>3,770.00</td>
+            <td>
+              1.14            </td>
+                      <td>9,798.00</td>
+            <td>23,988.00</td>
+            <td>
+              2.45            </td>
+                      <td>1.00</td>
+            <td>3.00</td>
+            <td>
+              3.00            </td>
+                      <td>62,990.00</td>
+            <td>131,626.00</td>
+            <td>
+              2.09            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>708.00</td>
+            <td>351.00</td>
+            <td>
+              0.50            </td>
+                      <td>6.00</td>
+            <td>1.00</td>
+            <td>
+              0.17            </td>
+                      <td>8.00</td>
+            <td>24.00</td>
+            <td>
+              3.00            </td>
+                      <td>263.00</td>
+            <td>245.00</td>
+            <td>
+              0.93            </td>
+                      <td>38.00</td>
+            <td>27.00</td>
+            <td>
+              0.71            </td>
+                      <td>11.00</td>
+            <td>33.00</td>
+            <td>
+              3.00            </td>
+                      <td>19.00</td>
+            <td>79.00</td>
+            <td>
+              4.16            </td>
+                      <td>1,035.00</td>
+            <td>1,050.00</td>
+            <td>
+              1.01            </td>
+                      <td>25.00</td>
+            <td>57.00</td>
+            <td>
+              2.28            </td>
+                      <td>945.00</td>
+            <td>329.00</td>
+            <td>
+              0.35            </td>
+                      <td>413.00</td>
+            <td>518.00</td>
+            <td>
+              1.25            </td>
+                      <td>282.00</td>
+            <td>24,316.00</td>
+            <td>
+              86.23            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1,171.00</td>
+            <td>586.00</td>
+            <td>
+              0.50            </td>
+                      <td>22,479.00</td>
+            <td>66,677.00</td>
+            <td>
+              2.97            </td>
+                      <td>83.00</td>
+            <td>83.00</td>
+            <td>
+              1.00            </td>
+                      <td>5.00</td>
+            <td>10.00</td>
+            <td>
+              2.00            </td>
+                      <td>21.00</td>
+            <td>42.00</td>
+            <td>
+              2.00            </td>
+                      <td>1.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">29. Sawai madhopur</td>
+                      <td>2018 - 2019</td>
+                        <td>65,112.00</td>
+            <td>99,954.00</td>
+            <td>
+              1.54            </td>
+                      <td>490.00</td>
+            <td>1,763.00</td>
+            <td>
+              3.60            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>161.00</td>
+            <td>267.00</td>
+            <td>
+              1.66            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1,921.00</td>
+            <td>5,763.00</td>
+            <td>
+              3.00            </td>
+                      <td>9.00</td>
+            <td>18.00</td>
+            <td>
+              2.00            </td>
+                      <td>34,817.00</td>
+            <td>66,805.00</td>
+            <td>
+              1.92            </td>
+                      <td>2,410.00</td>
+            <td>3,205.00</td>
+            <td>
+              1.33            </td>
+                      <td>1,605.00</td>
+            <td>1,464.00</td>
+            <td>
+              0.91            </td>
+                      <td>550.00</td>
+            <td>458.00</td>
+            <td>
+              0.83            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>310.00</td>
+            <td>692.00</td>
+            <td>
+              2.23            </td>
+                      <td>55.00</td>
+            <td>71.00</td>
+            <td>
+              1.29            </td>
+                      <td>345.00</td>
+            <td>171.00</td>
+            <td>
+              0.50            </td>
+                      <td>5.00</td>
+            <td>1.00</td>
+            <td>
+              0.20            </td>
+                      <td>215.00</td>
+            <td>314.00</td>
+            <td>
+              1.46            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>237.00</td>
+            <td>169.00</td>
+            <td>
+              0.71            </td>
+                      <td>84.00</td>
+            <td>84.00</td>
+            <td>
+              1.00            </td>
+                      <td>13.00</td>
+            <td>39.00</td>
+            <td>
+              3.00            </td>
+                      <td>158,916.00</td>
+            <td>300,838.00</td>
+            <td>
+              1.89            </td>
+                      <td>1,531.00</td>
+            <td>4,342.00</td>
+            <td>
+              2.84            </td>
+                      <td>28,650.00</td>
+            <td>11,450.00</td>
+            <td>
+              0.40            </td>
+                      <td>1,683.00</td>
+            <td>2,278.00</td>
+            <td>
+              1.35            </td>
+                      <td>8.00</td>
+            <td>640.00</td>
+            <td>
+              80.00            </td>
+                      <td>18.00</td>
+            <td>18.00</td>
+            <td>
+              1.00            </td>
+                      <td>70,554.00</td>
+            <td>38,360.00</td>
+            <td>
+              0.54            </td>
+                      <td>70,181.00</td>
+            <td>300,227.00</td>
+            <td>
+              4.28            </td>
+                      <td>26.00</td>
+            <td>21.00</td>
+            <td>
+              0.81            </td>
+                      <td>11.00</td>
+            <td>7.00</td>
+            <td>
+              0.64            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">30. Sikar</td>
+                      <td>2018 - 2019</td>
+                        <td>266,367.00</td>
+            <td>243,895.00</td>
+            <td>
+              0.92            </td>
+                      <td>22,291.00</td>
+            <td>88,078.00</td>
+            <td>
+              3.95            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>34.00</td>
+            <td>111.00</td>
+            <td>
+              3.26            </td>
+                      <td>7.00</td>
+            <td>1.00</td>
+            <td>
+              0.14            </td>
+                      <td>41.00</td>
+            <td>400.00</td>
+            <td>
+              9.76            </td>
+                      <td>53,019.00</td>
+            <td>68,067.00</td>
+            <td>
+              1.28            </td>
+                      <td>25,171.00</td>
+            <td>57,745.00</td>
+            <td>
+              2.29            </td>
+                      <td>80,826.00</td>
+            <td>57,124.00</td>
+            <td>
+              0.71            </td>
+                      <td>3.00</td>
+            <td>2.00</td>
+            <td>
+              0.67            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>5.00</td>
+            <td>11.00</td>
+            <td>
+              2.20            </td>
+                      <td>4.00</td>
+            <td>5.00</td>
+            <td>
+              1.25            </td>
+                      <td>67,443.00</td>
+            <td>28,166.00</td>
+            <td>
+              0.42            </td>
+                      <td>817.00</td>
+            <td>318.00</td>
+            <td>
+              0.39            </td>
+                      <td>12,586.00</td>
+            <td>262,906.00</td>
+            <td>
+              20.89            </td>
+                      <td>25,918.00</td>
+            <td>12,828.00</td>
+            <td>
+              0.49            </td>
+                      <td>4,830.00</td>
+            <td>3,436.00</td>
+            <td>
+              0.71            </td>
+                      <td>401.00</td>
+            <td>3,220.00</td>
+            <td>
+              8.03            </td>
+                      <td>16.00</td>
+            <td>440.00</td>
+            <td>
+              27.50            </td>
+                      <td>38,717.00</td>
+            <td>54,974.00</td>
+            <td>
+              1.42            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>390.00</td>
+            <td>136.00</td>
+            <td>
+              0.35            </td>
+                      <td>7.00</td>
+            <td>9.00</td>
+            <td>
+              1.29            </td>
+                      <td>7.00</td>
+            <td>584.00</td>
+            <td>
+              83.43            </td>
+                      <td>660.00</td>
+            <td>19,738.00</td>
+            <td>
+              29.91            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td>83,288.00</td>
+            <td>321,575.00</td>
+            <td>
+              3.86            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>1.00</td>
+            <td>4.00</td>
+            <td>
+              4.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">31. Sirohi</td>
+                      <td>2018 - 2019</td>
+                        <td>11,760.00</td>
+            <td>7,810.00</td>
+            <td>
+              0.66            </td>
+                      <td>724.00</td>
+            <td>2,604.00</td>
+            <td>
+              3.60            </td>
+                      <td>43,296.00</td>
+            <td>62,747.00</td>
+            <td>
+              1.45            </td>
+                      <td>4.00</td>
+            <td>5.00</td>
+            <td>
+              1.25            </td>
+                      <td>3,673.00</td>
+            <td>7,170.00</td>
+            <td>
+              1.95            </td>
+                      <td>126.00</td>
+            <td>69.00</td>
+            <td>
+              0.55            </td>
+                      <td>3.00</td>
+            <td>33.00</td>
+            <td>
+              11.00            </td>
+                      <td>708.00</td>
+            <td>626.00</td>
+            <td>
+              0.88            </td>
+                      <td>16,060.00</td>
+            <td>27,334.00</td>
+            <td>
+              1.70            </td>
+                      <td>12,912.00</td>
+            <td>7,243.00</td>
+            <td>
+              0.56            </td>
+                      <td>4,228.00</td>
+            <td>2,646.00</td>
+            <td>
+              0.63            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>20,605.00</td>
+            <td>35,466.00</td>
+            <td>
+              1.72            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>6,419.00</td>
+            <td>1,964.00</td>
+            <td>
+              0.31            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>61.00</td>
+            <td>1,205.00</td>
+            <td>
+              19.75            </td>
+                      <td>547.00</td>
+            <td>227.00</td>
+            <td>
+              0.41            </td>
+                      <td>4.00</td>
+            <td>3.00</td>
+            <td>
+              0.75            </td>
+                      <td>25.00</td>
+            <td>190.00</td>
+            <td>
+              7.60            </td>
+                      <td>467.00</td>
+            <td>14,010.00</td>
+            <td>
+              30.00            </td>
+                      <td>10,953.00</td>
+            <td>11,987.00</td>
+            <td>
+              1.09            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>17,708.00</td>
+            <td>4,129.00</td>
+            <td>
+              0.23            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>5.00</td>
+            <td>60.00</td>
+            <td>
+              12.00            </td>
+                      <td>3,717.00</td>
+            <td>1,661.00</td>
+            <td>
+              0.45            </td>
+                      <td>29,066.00</td>
+            <td>87,890.00</td>
+            <td>
+              3.02            </td>
+                      <td>66.00</td>
+            <td>33.00</td>
+            <td>
+              0.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>11.00</td>
+            <td>6.00</td>
+            <td>
+              0.55            </td>
+                      <td>634.00</td>
+            <td>272.00</td>
+            <td>
+              0.43            </td>
+                      <td>897.00</td>
+            <td>1,346.00</td>
+            <td>
+              1.50            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">32. Tonk</td>
+                      <td>2018 - 2019</td>
+                        <td>43,469.00</td>
+            <td>62,660.00</td>
+            <td>
+              1.44            </td>
+                      <td>2,801.00</td>
+            <td>7,382.00</td>
+            <td>
+              2.64            </td>
+                      <td>41.00</td>
+            <td>20.00</td>
+            <td>
+              0.49            </td>
+                      <td>13.00</td>
+            <td>17.00</td>
+            <td>
+              1.31            </td>
+                      <td>782.00</td>
+            <td>2,541.00</td>
+            <td>
+              3.25            </td>
+                      <td>286.00</td>
+            <td>429.00</td>
+            <td>
+              1.50            </td>
+                      <td>7.00</td>
+            <td>2.00</td>
+            <td>
+              0.29            </td>
+                      <td>77,320.00</td>
+            <td>106,348.00</td>
+            <td>
+              1.38            </td>
+                      <td>15,387.00</td>
+            <td>20,238.00</td>
+            <td>
+              1.32            </td>
+                      <td>3,651.00</td>
+            <td>3,645.00</td>
+            <td>
+              1.00            </td>
+                      <td>55,788.00</td>
+            <td>46,330.00</td>
+            <td>
+              0.83            </td>
+                      <td>22.00</td>
+            <td>22.00</td>
+            <td>
+              1.00            </td>
+                      <td>6,057.00</td>
+            <td>8,978.00</td>
+            <td>
+              1.48            </td>
+                      <td>433.00</td>
+            <td>504.00</td>
+            <td>
+              1.16            </td>
+                      <td>85,571.00</td>
+            <td>57,883.00</td>
+            <td>
+              0.68            </td>
+                      <td>12.00</td>
+            <td>3.00</td>
+            <td>
+              0.25            </td>
+                      <td>166.00</td>
+            <td>961.00</td>
+            <td>
+              5.79            </td>
+                      <td>36.00</td>
+            <td>20.00</td>
+            <td>
+              0.56            </td>
+                      <td>7,402.00</td>
+            <td>6,816.00</td>
+            <td>
+              0.92            </td>
+                      <td>187.00</td>
+            <td>187.00</td>
+            <td>
+              1.00            </td>
+                      <td>24.00</td>
+            <td>144.00</td>
+            <td>
+              6.00            </td>
+                      <td>270,128.00</td>
+            <td>444,994.00</td>
+            <td>
+              1.65            </td>
+                      <td>2.00</td>
+            <td>4.00</td>
+            <td>
+              2.00            </td>
+                      <td>10,209.00</td>
+            <td>5,123.00</td>
+            <td>
+              0.50            </td>
+                      <td>46.00</td>
+            <td>58.00</td>
+            <td>
+              1.26            </td>
+                      <td>14.00</td>
+            <td>868.00</td>
+            <td>
+              62.00            </td>
+                      <td>4.00</td>
+            <td>16.00</td>
+            <td>
+              4.00            </td>
+                      <td>112,479.00</td>
+            <td>67,914.00</td>
+            <td>
+              0.60            </td>
+                      <td>40,139.00</td>
+            <td>143,883.00</td>
+            <td>
+              3.58            </td>
+                      <td>1.00</td>
+            <td>1.00</td>
+            <td>
+              1.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>7.00</td>
+            <td></td>
+            <td>
+              0.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>229.00</td>
+            <td>458.00</td>
+            <td>
+              2.00            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>8.00</td>
+            <td>2.00</td>
+            <td>
+              0.25            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+          
+
+          </tr>
+                          <tr>
+                        <td rowspan="1">33. Udaipur</td>
+                      <td>2018 - 2019</td>
+                        <td>36.00</td>
+            <td>32.00</td>
+            <td>
+              0.89            </td>
+                      <td>8,472.00</td>
+            <td>20,469.00</td>
+            <td>
+              2.42            </td>
+                      <td>55.00</td>
+            <td>45.00</td>
+            <td>
+              0.82            </td>
+                      <td>7.00</td>
+            <td>9.00</td>
+            <td>
+              1.29            </td>
+                      <td>1,431.00</td>
+            <td>4,647.00</td>
+            <td>
+              3.25            </td>
+                      <td>633.00</td>
+            <td>405.00</td>
+            <td>
+              0.64            </td>
+                      <td>68.00</td>
+            <td>184.00</td>
+            <td>
+              2.71            </td>
+                      <td>9,181.00</td>
+            <td>12,116.00</td>
+            <td>
+              1.32            </td>
+                      <td>1,348.00</td>
+            <td>1,247.00</td>
+            <td>
+              0.93            </td>
+                      <td>10,344.00</td>
+            <td>11,852.00</td>
+            <td>
+              1.15            </td>
+                      <td>4,269.00</td>
+            <td>2,270.00</td>
+            <td>
+              0.53            </td>
+                      <td>57.00</td>
+            <td>45.00</td>
+            <td>
+              0.79            </td>
+                      <td>158,849.00</td>
+            <td>312,367.00</td>
+            <td>
+              1.97            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>178.00</td>
+            <td>88.00</td>
+            <td>
+              0.49            </td>
+                      <td>2.00</td>
+            <td>1.00</td>
+            <td>
+              0.50            </td>
+                      <td>39.00</td>
+            <td>49.00</td>
+            <td>
+              1.26            </td>
+                      <td>129.00</td>
+            <td>121.00</td>
+            <td>
+              0.94            </td>
+                      <td>80.00</td>
+            <td>57.00</td>
+            <td>
+              0.71            </td>
+                      <td>29.00</td>
+            <td>48.00</td>
+            <td>
+              1.66            </td>
+                      <td>12.00</td>
+            <td>22.00</td>
+            <td>
+              1.83            </td>
+                      <td>6,198.00</td>
+            <td>5,531.00</td>
+            <td>
+              0.89            </td>
+                      <td>4,641.00</td>
+            <td>4,629.00</td>
+            <td>
+              1.00            </td>
+                      <td>1,358.00</td>
+            <td>473.00</td>
+            <td>
+              0.35            </td>
+                      <td>24,195.00</td>
+            <td>29,895.00</td>
+            <td>
+              1.24            </td>
+                      <td>219.00</td>
+            <td>18,889.00</td>
+            <td>
+              86.25            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>7,539.00</td>
+            <td>5,355.00</td>
+            <td>
+              0.71            </td>
+                      <td>74,793.00</td>
+            <td>217,764.00</td>
+            <td>
+              2.91            </td>
+                      <td>2,441.00</td>
+            <td>2,358.00</td>
+            <td>
+              0.97            </td>
+                      <td>55.00</td>
+            <td>93.00</td>
+            <td>
+              1.69            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>82.00</td>
+            <td>166.00</td>
+            <td>
+              2.02            </td>
+                      <td>303.00</td>
+            <td>286.00</td>
+            <td>
+              0.94            </td>
+                      <td>209.00</td>
+            <td>203.00</td>
+            <td>
+              0.97            </td>
+                      <td></td>
+            <td></td>
+            <td>
+                          </td>
+                      <td>60.00</td>
+            <td>101.00</td>
+            <td>
+              1.68            </td>
+          
+
+          </tr>
+                      
+      </tbody>
+      </table>
+    </div>
+  </div>
+</div>

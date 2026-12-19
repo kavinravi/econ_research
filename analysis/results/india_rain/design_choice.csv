@@ -1,0 +1,41 @@
+design,horizon,n,placebo_sd_pct,cluster_false_positive
+district + year,Jul-Sep,7033,2.1222349930529445,0.192
+district + year,Oct-Dec,6248,2.2872304416799225,0.124
+district + year,Jan-Mar next,7026,1.9244659139012255,0.198
+district + year,Apr-Jun next,7028,1.784829990556693,0.182
+district + state-year,Jul-Sep,7033,1.306423542313445,0.17
+district + state-year,Oct-Dec,6248,1.1588196985643446,0.108
+district + state-year,Jan-Mar next,7026,1.1797846389117257,0.188
+district + state-year,Apr-Jun next,7028,1.1535596692413237,0.186
+district + year + district trend,Jul-Sep,7033,2.121404536913782,0.282
+district + year + district trend,Oct-Dec,6248,2.265551558784987,0.188
+district + year + district trend,Jan-Mar next,7026,1.7515745683942252,0.212
+district + year + district trend,Apr-Jun next,7028,1.6612068707208938,0.244
+district + state-year + district trend,Jul-Sep,7033,0.7904408158150437,0.152
+district + state-year + district trend,Oct-Dec,6248,0.68340533313698,0.07
+district + state-year + district trend,Jan-Mar next,7026,0.612474490530133,0.088
+district + state-year + district trend,Apr-Jun next,7028,0.6330208138538863,0.112
+district + state-year + district quadratic trend,Jul-Sep,7033,0.5637418441016194,0.112
+district + state-year + district quadratic trend,Oct-Dec,6248,0.6644742653281082,0.052
+district + state-year + district quadratic trend,Jan-Mar next,7026,0.490024185797585,0.062
+district + state-year + district quadratic trend,Apr-Jun next,7028,0.4935582701412599,0.074
+growth on a year earlier: district + state-year,Jul-Sep,6245,0.8209689289827722,0.112
+growth on a year earlier: district + state-year,Oct-Dec,5467,0.9622973592693292,0.058
+growth on a year earlier: district + state-year,Jan-Mar next,6245,0.6272212450407901,0.054
+growth on a year earlier: district + state-year,Apr-Jun next,6247,0.7069800167149459,0.09
+change since Apr-Jun: district + state-year,Jul-Sep,7026,0.41633734318201915,0.07
+change since Apr-Jun: district + state-year,Oct-Dec,6247,0.6111717761206845,0.026
+change since Apr-Jun: district + state-year,Jan-Mar next,6247,0.5870773438237064,0.066
+change since Apr-Jun: district + state-year,Apr-Jun next,6247,0.7069800167149459,0.09
+change since Apr-Jun: district + state-year + district trend,Jul-Sep,7026,0.3973569015086461,0.062
+change since Apr-Jun: district + state-year + district trend,Oct-Dec,6247,0.5904409505578689,0.032
+change since Apr-Jun: district + state-year + district trend,Jan-Mar next,6247,0.5669534843707943,0.052
+change since Apr-Jun: district + state-year + district trend,Apr-Jun next,6247,0.6767660287885202,0.068
+change since Jan-Mar: district + state-year,Jul-Sep,7025,0.5399003587606231,0.078
+change since Jan-Mar: district + state-year,Oct-Dec,6245,0.6486196892860346,0.02
+change since Jan-Mar: district + state-year,Jan-Mar next,6245,0.6272212450407901,0.054
+change since Jan-Mar: district + state-year,Apr-Jun next,6245,0.7182356430313556,0.064
+change since Jan-Mar: district + state-year + district trend,Jul-Sep,7025,0.5709977087027274,0.068
+change since Jan-Mar: district + state-year + district trend,Oct-Dec,6245,0.6334628412482829,0.018
+change since Jan-Mar: district + state-year + district trend,Jan-Mar next,6245,0.6267350872644526,0.05
+change since Jan-Mar: district + state-year + district trend,Apr-Jun next,6245,0.6609950634349693,0.05

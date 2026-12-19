@@ -1,0 +1,789 @@
+state,district,lon,lat
+andaman and nicobar islands,nicobar district,93.5975,7.5277
+andaman and nicobar islands,north and middle andaman district,92.8692,12.841
+andaman and nicobar islands,south andaman district,92.642,11.5057
+andhra pradesh,alluri sitharama raju district,82.3648,17.5553
+andhra pradesh,anakapalli district,82.6924,17.8928
+andhra pradesh,ananthapuramu district,77.5789,14.4826
+andhra pradesh,annamayya district,78.8963,13.9657
+andhra pradesh,bapatla district,79.7463,15.8872
+andhra pradesh,chittoor district,79.012,13.4691
+andhra pradesh,dr br ambedkar konaseema district,82.0141,17.1941
+andhra pradesh,east godavari district,82.0141,17.1941
+andhra pradesh,eluru district,81.0938,16.7251
+andhra pradesh,guntur district,80.0972,16.2947
+andhra pradesh,kakinada district,82.0141,17.1941
+andhra pradesh,krishna district,80.8057,16.5656
+andhra pradesh,kurnool district,78.0068,15.5351
+andhra pradesh,markapuram district,79.5176,15.6215
+andhra pradesh,nandyal district,78.0068,15.5351
+andhra pradesh,ntr district,80.8057,16.5656
+andhra pradesh,palnadu district,80.0972,16.2947
+andhra pradesh,parvathipuram manyam district,83.6948,18.5288
+andhra pradesh,polavaram district,82.0141,17.1941
+andhra pradesh,prakasam district,79.5176,15.6215
+andhra pradesh,sri potti sriramulu nellore district,79.7358,14.4228
+andhra pradesh,sri sathyasai district,77.5789,14.4826
+andhra pradesh,srikakulam district,84.0192,18.5969
+andhra pradesh,tirupati district,79.3499,13.9143
+andhra pradesh,visakhapatnam district,82.6924,17.8928
+andhra pradesh,vizianagaram district,83.3834,18.4634
+andhra pradesh,west godavari district,81.4094,16.8998
+andhra pradesh,ysr kadapa district,78.7798,14.4656
+arunachal pradesh,anjaw district,96.8426,28.0707
+arunachal pradesh,bichom district,92.6387,27.4349
+arunachal pradesh,changlang district,96.3545,27.3742
+arunachal pradesh,dibang valley district,95.9117,28.8571
+arunachal pradesh,east kameng district,92.9257,27.5937
+arunachal pradesh,east siang district,95.2557,28.0051
+arunachal pradesh,itanagar capital complex district,93.6132,27.2835
+arunachal pradesh,kamle district,94.0847,27.7166
+arunachal pradesh,keyi panyor district,93.7707,27.5535
+arunachal pradesh,kra daadi district,93.7152,28.0077
+arunachal pradesh,kurung kumey district,93.2298,28.0023
+arunachal pradesh,lepa rada district,94.7171,27.9645
+arunachal pradesh,lohit district,96.3146,27.8886
+arunachal pradesh,longding district,95.3165,26.8643
+arunachal pradesh,lower dibang valley district,95.8606,28.246
+arunachal pradesh,lower siang district,94.5534,27.7292
+arunachal pradesh,lower subansiri district,93.7707,27.5535
+arunachal pradesh,namsai district,96.0564,27.6958
+arunachal pradesh,pakke kessang district,93.0592,27.1081
+arunachal pradesh,papum pare district,93.6132,27.2835
+arunachal pradesh,shi yomi district,94.3348,28.6753
+arunachal pradesh,siang district,94.9945,28.2991
+arunachal pradesh,tawang district,91.9526,27.6526
+arunachal pradesh,tirap district,95.5338,27.0189
+arunachal pradesh,upper siang district,94.926,28.8201
+arunachal pradesh,upper subansiri district,93.9253,28.294
+arunachal pradesh,west kameng district,92.3864,27.2953
+arunachal pradesh,west siang district,94.6576,28.2587
+assam,bajali district,91.0033,26.3425
+assam,baksa district,91.3608,26.6619
+assam,barpeta district,91.0033,26.3425
+assam,biswanath district,93.4017,26.8286
+assam,bongaigaon district,90.6238,26.3715
+assam,cachar district,92.8541,24.8114
+assam,charaideo district,95.054,27.0633
+assam,chirang district,90.6269,26.6519
+assam,darrang district,92.0506,26.4491
+assam,dhemaji district,94.7633,27.574
+assam,dhubri district,90.05,26.1817
+assam,dibrugarh district,95.0457,27.3504
+assam,dima hasao district,93.0329,25.3773
+assam,goalpara district,90.6048,26.055
+assam,golaghat district,93.828,26.4425
+assam,hailakandi district,92.5888,24.4927
+assam,hojai district,92.9819,25.9775
+assam,jorhat district,94.276,26.6971
+assam,kamrup district,91.4025,26.1083
+assam,kamrup metropolitan district,91.8446,26.0976
+assam,karbi anglong district,93.407,26.1519
+assam,kokrajhar district,90.1422,26.5331
+assam,lakhimpur district,94.1188,27.1654
+assam,majuli district,94.1889,26.9429
+assam,morigaon district,92.2803,26.278
+assam,nagaon district,92.7621,26.3629
+assam,nalbari district,91.3905,26.3699
+assam,sivasagar district,94.6607,26.9609
+assam,sonitpur district,92.711,26.7595
+assam,south salmara mankachar district,89.9679,25.8287
+assam,sribhumi district,92.3813,24.577
+assam,tamulpur district,91.3608,26.6619
+assam,tinsukia district,95.6178,27.5854
+assam,udalguri district,92.0362,26.7275
+assam,west karbi anglong district,92.5338,25.8529
+bihar,araria district,87.3532,26.1901
+bihar,arwal district,84.7063,25.1758
+bihar,aurangabad district,84.4231,24.7984
+bihar,banka district,86.8351,24.851
+bihar,begusarai district,86.113,25.4883
+bihar,bhagalpur district,87.0805,25.2648
+bihar,bhojpur district,84.5382,25.4788
+bihar,buxar district,84.0827,25.4829
+bihar,darbhanga district,86.0478,26.0872
+bihar,gaya district,84.9496,24.7057
+bihar,gopalganj district,84.3644,26.4355
+bihar,jamui district,86.2888,24.7818
+bihar,jehanabad district,85.03,25.1596
+bihar,kaimur district,83.6038,24.9899
+bihar,katihar district,87.6469,25.5466
+bihar,khagaria district,86.5863,25.5129
+bihar,kishanganj district,87.9336,26.2984
+bihar,lakhisarai district,86.1204,25.1483
+bihar,madhepura district,86.8959,25.8067
+bihar,madhubani district,86.2223,26.4023
+bihar,munger district,86.5133,25.2045
+bihar,muzaffarpur district,85.3188,26.1575
+bihar,nalanda district,85.4567,25.2171
+bihar,nawada district,85.5912,24.8232
+bihar,pashchim champaran district,84.3421,27.0794
+bihar,patna district,85.2278,25.4573
+bihar,purbi champaran district,84.9169,26.6062
+bihar,purnea district,87.416,25.814
+bihar,rohtas district,84.0246,24.9816
+bihar,saharsa district,86.5716,25.8176
+bihar,samastipur district,85.8579,25.7756
+bihar,saran district,84.8156,25.9132
+bihar,sheikhpura district,85.8528,25.1152
+bihar,sheohar district,85.312,26.4915
+bihar,sitamarhi district,85.5585,26.5877
+bihar,siwan district,84.3599,26.1561
+bihar,supaul district,86.8058,26.2468
+bihar,vaishali district,85.3607,25.7777
+chandigarh,chandigarh district,76.7812,30.7266
+chhattisgarh,balod district,81.1887,20.7385
+chhattisgarh,balodabazar bhatapara district,82.3081,21.554
+chhattisgarh,balrampur ramanujganj district,83.3643,23.6029
+chhattisgarh,bastar district,81.876,19.1065
+chhattisgarh,bemetara district,81.4982,21.685
+chhattisgarh,bijapur district,80.7943,18.8555
+chhattisgarh,bilaspur district,82.0815,22.1779
+chhattisgarh,dantewada district,81.3896,18.8321
+chhattisgarh,dhamtari district,81.8111,20.5566
+chhattisgarh,durg district,81.3853,21.2134
+chhattisgarh,gariaband district,82.2354,20.451
+chhattisgarh,gaurela pendra marwahi district,82.0025,22.8052
+chhattisgarh,janjgir champa district,82.7321,21.8948
+chhattisgarh,jashpur district,83.8662,22.8008
+chhattisgarh,kabirdham district,81.2248,22.0909
+chhattisgarh,khairagarh chhuikhadan gandai district,80.8197,21.0387
+chhattisgarh,kondagaon district,81.6623,19.7409
+chhattisgarh,korba district,82.6118,22.5318
+chhattisgarh,korea district,82.2383,23.4675
+chhattisgarh,mahasamund district,82.6045,21.2042
+chhattisgarh,manendragarh chirmiri bharatpur district,82.2383,23.4675
+chhattisgarh,mohla manpur ambagarh chouki district,80.8197,21.0387
+chhattisgarh,mungeli district,81.7139,22.189
+chhattisgarh,narayanpur district,81.0892,19.5673
+chhattisgarh,north bastar kanker district,81.1209,20.1372
+chhattisgarh,raigarh district,83.3082,22.086
+chhattisgarh,raipur district,81.8202,21.2845
+chhattisgarh,rajnandgaon district,80.8197,21.0387
+chhattisgarh,sakti district,82.7321,21.8948
+chhattisgarh,sarangarh bilaigarh district,82.9477,21.8942
+chhattisgarh,sukma district,81.384,18.292
+chhattisgarh,surajpur district,83.0154,23.4044
+chhattisgarh,surguja district,83.1235,22.9406
+dadra and nagar haveli and daman and diu,dadra and nagar haveli district,73.0731,20.1953
+dadra and nagar haveli and daman and diu,daman district,72.8634,20.4112
+dadra and nagar haveli and daman and diu,diu district,70.9375,20.7238
+delhi,central district,77.2106,28.7002
+delhi,central north district,77.1324,28.7723
+delhi,east district,77.2927,28.6308
+delhi,new delhi district,77.1455,28.5734
+delhi,north district,77.1121,28.7911
+delhi,north east district,77.2509,28.7219
+delhi,north west district,77.0352,28.7282
+delhi,old delhi district,77.2106,28.7002
+delhi,outer north district,77.0849,28.7688
+delhi,shahdara district,77.2897,28.6875
+delhi,south district,77.1952,28.4769
+delhi,south east district,77.2689,28.5454
+delhi,south west district,76.9637,28.5747
+delhi,west district,77.0635,28.6535
+goa,kushavati district,74.1184,15.1954
+goa,north goa district,73.9821,15.5507
+goa,south goa district,74.1184,15.1954
+gujarat,ahmedabad district,72.2477,22.7611
+gujarat,amreli district,71.2534,21.4216
+gujarat,anand district,72.7923,22.4572
+gujarat,aravalli district,73.3304,23.4715
+gujarat,banaskantha district,72.0333,24.2839
+gujarat,bharuch district,72.9224,21.7794
+gujarat,bhavnagar district,71.9007,21.5717
+gujarat,botad district,71.6956,22.1156
+gujarat,chhotaudepur district,73.8748,22.2184
+gujarat,dahod district,74.1152,22.8614
+gujarat,dangs district,73.699,20.7979
+gujarat,devbhumi dwarka district,69.4555,22.1285
+gujarat,gandhinagar district,72.6987,23.2529
+gujarat,gir somnath district,70.7771,20.9639
+gujarat,jamnagar district,70.2038,22.3146
+gujarat,junagadh district,70.4136,21.3729
+gujarat,kachchh district,69.9589,23.6241
+gujarat,kheda district,72.9545,22.8376
+gujarat,mahesana district,72.4661,23.6084
+gujarat,mahisagar district,73.6471,23.1884
+gujarat,morbi district,70.9183,22.8312
+gujarat,narmada district,73.6484,21.7352
+gujarat,navsari district,73.0929,20.8134
+gujarat,panchmahals district,73.6293,22.7204
+gujarat,patan district,71.7675,23.7708
+gujarat,porbandar district,69.7798,21.6531
+gujarat,rajkot district,70.7455,22.0199
+gujarat,sabarkantha district,73.0353,23.8073
+gujarat,surat district,73.0695,21.2623
+gujarat,surendranagar district,71.5919,22.772
+gujarat,tapi district,73.6341,21.1903
+gujarat,vadodara district,73.2328,22.2454
+gujarat,valsad district,73.1217,20.4179
+gujarat,vav tharad district,72.0333,24.2839
+haryana,ambala district,76.9424,30.3247
+haryana,bhiwani district,75.9662,28.7177
+haryana,charkhi dadri district,75.9662,28.7177
+haryana,faridabad district,77.3451,28.3511
+haryana,fatehabad district,75.5806,29.5759
+haryana,gurugram district,76.9401,28.3701
+haryana,hansi district,75.8159,29.2155
+haryana,hisar district,75.8159,29.2155
+haryana,jhajjar district,76.6509,28.6077
+haryana,jind district,76.3079,29.4336
+haryana,kaithal district,76.4171,29.8121
+haryana,karnal district,76.8949,29.688
+haryana,kurukshetra district,76.7851,30.0392
+haryana,mahendragarh district,76.1394,28.1705
+haryana,nuh district,77.051,27.9876
+haryana,palwal district,77.3373,28.0629
+haryana,panchkula district,76.977,30.6813
+haryana,panipat district,76.9269,29.3333
+haryana,rewari district,76.5417,28.2372
+haryana,rohtak district,76.5281,28.9122
+haryana,sirsa district,74.9014,29.6146
+haryana,sonipat district,76.8783,29.0602
+haryana,yamunanagar district,77.3031,30.234
+himachal pradesh,bilaspur district,76.6729,31.3719
+himachal pradesh,chamba district,76.3539,32.6767
+himachal pradesh,hamirpur district,76.5265,31.6677
+himachal pradesh,kangra district,76.3189,32.1086
+himachal pradesh,kinnaur district,78.4136,31.5952
+himachal pradesh,kullu district,77.4009,31.9041
+himachal pradesh,lahaul and spiti district,77.6168,32.4801
+himachal pradesh,mandi district,76.9938,31.6381
+himachal pradesh,shimla district,77.6349,31.1962
+himachal pradesh,sirmaur district,77.4324,30.6657
+himachal pradesh,solan district,76.9103,31.0447
+himachal pradesh,una district,76.2112,31.5801
+jammu and kashmir,anantnag district,75.3344,33.81
+jammu and kashmir,bandipore district,74.8364,34.4862
+jammu and kashmir,baramulla district,74.3356,34.113
+jammu and kashmir,budgam district,74.6798,33.8801
+jammu and kashmir,doda district,75.7177,33.093
+jammu and kashmir,ganderbal district,75.0287,34.261
+jammu and kashmir,jammu district,74.7471,32.7861
+jammu and kashmir,kathua district,75.5701,32.5764
+jammu and kashmir,kishtwar district,75.965,33.5493
+jammu and kashmir,kulgam district,74.8749,33.5782
+jammu and kashmir,kupwara district,74.1891,34.4933
+jammu and kashmir,poonch district,74.2897,33.6812
+jammu and kashmir,pulwama district,75.0367,33.9104
+jammu and kashmir,rajouri district,74.392,33.2439
+jammu and kashmir,ramban district,75.2202,33.3159
+jammu and kashmir,reasi district,74.8514,33.2199
+jammu and kashmir,samba district,75.0598,32.6082
+jammu and kashmir,shopian district,74.8331,33.7019
+jammu and kashmir,srinagar district,74.9198,34.0829
+jammu and kashmir,udhampur district,75.2857,32.8984
+jharkhand,bokaro district,85.9771,23.6942
+jharkhand,chatra district,84.8872,24.1687
+jharkhand,deoghar district,86.7442,24.3369
+jharkhand,dhanbad district,86.4716,23.8296
+jharkhand,dumka district,87.2661,24.32
+jharkhand,east singhbhum district,86.4522,22.583
+jharkhand,garhwa district,83.7003,24.0989
+jharkhand,giridih district,86.0953,24.2954
+jharkhand,godda district,87.3169,24.8667
+jharkhand,gumla district,84.5245,23.088
+jharkhand,hazaribag district,85.412,24.04
+jharkhand,jamtara district,86.893,23.9889
+jharkhand,khunti district,85.2532,22.985
+jharkhand,koderma district,85.6333,24.485
+jharkhand,latehar district,84.4387,23.7157
+jharkhand,lohardaga district,84.6545,23.4682
+jharkhand,pakur district,87.6635,24.5637
+jharkhand,palamu district,84.1693,24.2031
+jharkhand,ramgarh district,85.5607,23.6289
+jharkhand,ranchi district,85.3741,23.3265
+jharkhand,sahibganj district,87.6867,25.0044
+jharkhand,seraikela kharsawan district,85.9511,22.8453
+jharkhand,simdega district,84.5673,22.5774
+jharkhand,west singhbhum district,85.5192,22.4201
+karnataka,bagalkote district,75.6248,16.2251
+karnataka,ballari district,76.5361,15.1095
+karnataka,belagavi district,74.8248,16.1202
+karnataka,bengaluru rural district,77.574,13.2232
+karnataka,bengaluru south district,77.3375,12.6786
+karnataka,bengaluru urban district,77.5828,12.9491
+karnataka,bidar district,77.227,17.9529
+karnataka,chamarajanagar district,77.0918,11.9537
+karnataka,chikkaballapur district,77.8371,13.5806
+karnataka,chikkamagaluru district,75.704,13.4609
+karnataka,chitradurga district,76.5172,14.1686
+karnataka,dakshina kannada district,75.2515,12.8677
+karnataka,davanagere district,75.9553,14.4089
+karnataka,dharwad district,75.1589,15.3901
+karnataka,gadag district,75.667,15.4322
+karnataka,hassan district,76.1117,12.9972
+karnataka,haveri district,75.4186,14.7391
+karnataka,kalaburagi district,76.8702,17.2608
+karnataka,kodagu district,75.8054,12.325
+karnataka,kolar district,78.2085,13.137
+karnataka,koppal district,76.2236,15.5578
+karnataka,mandya district,76.7979,12.6133
+karnataka,mysuru district,76.4453,12.2038
+karnataka,raichur district,76.8939,16.0904
+karnataka,shivamogga district,75.2268,14.0411
+karnataka,tumakuru district,76.9484,13.5211
+karnataka,udupi district,74.8753,13.5222
+karnataka,uttara kannada district,74.6223,14.7934
+karnataka,vijayanagara district,76.5361,15.1095
+karnataka,vijayapura district,75.9581,16.7978
+karnataka,yadgiri district,76.9143,16.6271
+kerala,alappuzha district,76.4477,9.4293
+kerala,ernakulam district,76.5463,10.0841
+kerala,idukki district,77.0588,9.8388
+kerala,kannur district,75.5255,12.001
+kerala,kasargod district,75.1532,12.4599
+kerala,kollam district,76.8727,8.9621
+kerala,kottayam district,76.6519,9.6382
+kerala,kozhikode district,75.8344,11.4843
+kerala,malappuram district,76.1563,11.1328
+kerala,palakkad district,76.559,10.796
+kerala,pathanamthitta district,76.9286,9.2852
+kerala,thiruvananthapuram district,77.0126,8.6086
+kerala,thrissur district,76.3158,10.472
+kerala,wayanad district,76.0874,11.7109
+ladakh,kargil district,76.4708,33.9085
+ladakh,leh ladakh district,78.429,34.333
+lakshadweep,lakshadweep district,72.3929,11.1656
+madhya pradesh,agar malwa district,76.073,23.825
+madhya pradesh,alirajpur district,74.3651,22.3125
+madhya pradesh,anuppur district,81.6748,23.0398
+madhya pradesh,ashoknagar district,77.8765,24.6081
+madhya pradesh,balaghat district,80.3551,21.8808
+madhya pradesh,barwani district,75.0217,21.787
+madhya pradesh,betul district,77.8744,21.8777
+madhya pradesh,bhind district,78.7232,26.4202
+madhya pradesh,bhopal district,77.393,23.4677
+madhya pradesh,burhanpur district,76.3727,21.3634
+madhya pradesh,chhatarpur district,79.6671,24.7974
+madhya pradesh,chhindwara district,78.8566,22.1224
+madhya pradesh,damoh district,79.5313,23.8088
+madhya pradesh,datia district,78.6151,25.8384
+madhya pradesh,dewas district,76.4591,22.7418
+madhya pradesh,dhar district,75.1058,22.4948
+madhya pradesh,dindori district,81.0385,22.8779
+madhya pradesh,guna district,77.2027,24.5519
+madhya pradesh,gwalior district,78.1487,26.0377
+madhya pradesh,harda district,77.1238,22.2281
+madhya pradesh,indore district,75.7855,22.7086
+madhya pradesh,jabalpur district,79.978,23.2319
+madhya pradesh,jhabua district,74.6727,22.8889
+madhya pradesh,katni district,80.4083,23.7513
+madhya pradesh,khandwa district,76.5648,21.9268
+madhya pradesh,khargone district,75.7739,21.9185
+madhya pradesh,maihar district,80.8312,24.5304
+madhya pradesh,mandla district,80.5014,22.6376
+madhya pradesh,mandsaur district,75.4093,24.2064
+madhya pradesh,mauganj district,81.5893,24.7515
+madhya pradesh,morena district,77.8672,26.4089
+madhya pradesh,narmadapuram district,77.993,22.5883
+madhya pradesh,narsinghpur district,79.0905,22.9352
+madhya pradesh,neemuch district,75.1466,24.5945
+madhya pradesh,niwari district,78.7495,25.2803
+madhya pradesh,pandhurna district,78.8566,22.1224
+madhya pradesh,panna district,80.187,24.4122
+madhya pradesh,raisen district,78.1225,23.217
+madhya pradesh,rajgarh district,76.7334,23.8603
+madhya pradesh,ratlam district,75.0926,23.5012
+madhya pradesh,rewa district,81.5893,24.7515
+madhya pradesh,sagar district,78.7608,23.8483
+madhya pradesh,satna district,80.8312,24.5304
+madhya pradesh,sehore district,77.1285,22.9854
+madhya pradesh,seoni district,79.6889,22.3206
+madhya pradesh,shahdol district,81.4745,23.6205
+madhya pradesh,shajapur district,76.5627,23.3809
+madhya pradesh,sheopur district,77.012,25.7407
+madhya pradesh,shivpuri district,77.8111,25.3609
+madhya pradesh,sidhi district,81.8259,24.2135
+madhya pradesh,singrauli district,82.4073,24.2168
+madhya pradesh,tikamgarh district,79.0186,24.8795
+madhya pradesh,ujjain district,75.672,23.3276
+madhya pradesh,umaria district,80.9723,23.5539
+madhya pradesh,vidisha district,77.8147,23.89
+maharashtra,ahilyanagar district,74.6779,19.2042
+maharashtra,akola district,77.054,20.7495
+maharashtra,amravati district,77.5724,21.1886
+maharashtra,beed district,75.8396,18.9477
+maharashtra,bhandara district,79.7675,21.1101
+maharashtra,buldhana district,76.4091,20.5117
+maharashtra,chandrapur district,79.4442,20.1186
+maharashtra,chhatrapati sambhaji nagar district,75.2816,20.0291
+maharashtra,dharashiv district,76.0396,18.1896
+maharashtra,dhule district,74.6015,21.1102
+maharashtra,gadchiroli district,80.2414,19.7855
+maharashtra,gondia district,80.2208,21.1667
+maharashtra,hingoli district,77.1061,19.6453
+maharashtra,jalgaon district,75.4882,20.9386
+maharashtra,jalna district,75.9833,19.8145
+maharashtra,kolhapur district,74.1612,16.4704
+maharashtra,latur district,76.7617,18.3748
+maharashtra,mumbai district,72.8338,18.9808
+maharashtra,mumbai suburban district,72.8824,19.1393
+maharashtra,nagpur district,79.088,21.1769
+maharashtra,nanded district,77.6246,19.1166
+maharashtra,nandurbar district,74.2197,21.5502
+maharashtra,nashik district,74.0726,20.2597
+maharashtra,palghar district,73.0166,19.7913
+maharashtra,parbhani district,76.6969,19.2695
+maharashtra,pune district,74.07,18.5717
+maharashtra,raigad district,73.2241,18.5095
+maharashtra,ratnagiri district,73.4573,17.2734
+maharashtra,sangli district,74.7831,17.1109
+maharashtra,satara district,74.1734,17.6661
+maharashtra,sindhudurg district,73.74,16.1333
+maharashtra,solapur district,75.4847,17.792
+maharashtra,thane district,73.3279,19.36
+maharashtra,wardha district,78.5881,20.7963
+maharashtra,washim district,77.2205,20.2401
+maharashtra,yavatmal district,78.1628,20.0845
+manipur,bishnupur district,93.7953,24.5334
+manipur,chandel district,94.016,24.1377
+manipur,churachandpur district,93.6016,24.2857
+manipur,imphal east district,94.0102,24.8383
+manipur,imphal west district,93.8667,24.7723
+manipur,jiribam district,93.1359,24.719
+manipur,kakching district,93.9194,24.4384
+manipur,kamjong district,94.4335,24.8167
+manipur,kangpokpi district,93.9428,25.0027
+manipur,noney district,93.4593,24.6837
+manipur,pherzawl district,93.222,24.3204
+manipur,senapati district,94.1325,25.397
+manipur,tamenglong district,93.5425,25.0462
+manipur,tengnoupal district,94.2317,24.4213
+manipur,thoubal district,94.013,24.6192
+manipur,ukhrul district,94.4327,25.2306
+meghalaya,east garo hills district,90.6353,25.642
+meghalaya,east jaintia hills district,92.4652,25.2729
+meghalaya,east khasi hills district,91.8117,25.386
+meghalaya,eastern west khasi hills district,91.2607,25.5935
+meghalaya,north garo hills district,90.6989,25.8708
+meghalaya,ri bhoi district,91.8821,25.87
+meghalaya,south garo hills district,90.5774,25.3093
+meghalaya,south west garo hills district,89.9502,25.4456
+meghalaya,south west khasi hills district,91.2643,25.3175
+meghalaya,west garo hills district,90.1911,25.6293
+meghalaya,west jaintia hills district,92.275,25.4838
+meghalaya,west khasi hills district,91.2607,25.5935
+mizoram,aizawl district,92.8452,23.8012
+mizoram,champhai district,93.2722,23.3818
+mizoram,hnahthial district,92.9851,22.9451
+mizoram,khawzawl district,93.1626,23.5055
+mizoram,kolasib district,92.7186,24.144
+mizoram,lawngtlai district,92.7713,22.444
+mizoram,lunglei district,92.6495,22.9795
+mizoram,mamit district,92.4542,23.7517
+mizoram,saitual district,93.1464,23.8873
+mizoram,serchhip district,92.9368,23.289
+mizoram,siaha district,92.9983,22.2904
+nagaland,chumoukedima district,93.7967,25.7942
+nagaland,dimapur district,93.7967,25.7942
+nagaland,kiphire district,94.8351,25.8344
+nagaland,kohima district,94.1069,25.7739
+nagaland,longleng district,94.8095,26.5713
+nagaland,meluri district,94.545,25.6491
+nagaland,mokokchung district,94.5379,26.4796
+nagaland,mon district,95.023,26.6724
+nagaland,niuland district,93.7967,25.7942
+nagaland,noklak district,94.8909,26.1694
+nagaland,peren district,93.6214,25.4987
+nagaland,phek district,94.545,25.6491
+nagaland,shamator district,94.8909,26.1694
+nagaland,tseminyu district,94.1069,25.7739
+nagaland,tuensang district,94.8909,26.1694
+nagaland,wokha district,94.2016,26.2034
+nagaland,zunheboto district,94.489,26.0061
+odisha,angul district,84.9133,20.9849
+odisha,balangir district,83.1742,20.591
+odisha,balasore district,86.9132,21.4967
+odisha,bargarh district,83.3533,21.2206
+odisha,bhadrak district,86.6196,20.9868
+odisha,boudh district,84.1775,20.6474
+odisha,cuttack district,85.7041,20.4515
+odisha,deogarh district,84.7808,21.463
+odisha,dhenkanal district,85.5307,20.8269
+odisha,gajapati district,84.1612,19.1748
+odisha,ganjam district,84.6737,19.6278
+odisha,jagatsinghpur district,86.3399,20.2191
+odisha,jajpur district,86.1487,20.8522
+odisha,jharsuguda district,83.9546,21.8064
+odisha,kalahandi district,83.109,19.8683
+odisha,kandhamal district,84.0478,20.1275
+odisha,kendrapara district,86.6057,20.5534
+odisha,kendujhar district,85.7048,21.5376
+odisha,khordha district,85.5195,20.0973
+odisha,koraput district,82.721,18.8148
+odisha,malkangiri district,81.9564,18.2588
+odisha,mayurbhanj district,86.412,21.8949
+odisha,nabarangpur district,82.3355,19.5811
+odisha,nayagarh district,85.0031,20.2161
+odisha,nuapada district,82.5782,20.4667
+odisha,puri district,85.7212,19.8786
+odisha,rayagada district,83.5136,19.3628
+odisha,sambalpur district,84.2758,21.4536
+odisha,subarnapur district,83.8253,20.9324
+odisha,sundargarh district,84.5103,22.0802
+puducherry,karaikal district,79.8326,10.9234
+puducherry,mahe district,75.5407,11.726
+puducherry,puducherry district,79.7472,11.7642
+puducherry,yanam district,82.2748,16.6966
+punjab,amritsar district,74.9005,31.7062
+punjab,barnala district,75.5007,30.3865
+punjab,bathinda district,75.0416,30.1825
+punjab,faridkot district,74.7817,30.6102
+punjab,fatehgarh sahib district,76.3767,30.6422
+punjab,fazilka district,74.1889,30.3263
+punjab,ferozepur district,74.7636,30.9492
+punjab,gurdaspur district,75.2937,31.9162
+punjab,hoshiarpur district,75.86,31.6259
+punjab,jalandhar district,75.5684,31.2121
+punjab,kapurthala district,75.4034,31.3531
+punjab,ludhiana district,75.8361,30.8047
+punjab,malerkotla district,75.87,30.2128
+punjab,mansa district,75.4399,29.9082
+punjab,moga district,75.1742,30.7624
+punjab,pathankot district,75.6219,32.2986
+punjab,patiala district,76.3517,30.2803
+punjab,rupnagar district,76.4893,31.0623
+punjab,sangrur district,75.87,30.2128
+punjab,sas nagar district,76.7411,30.6763
+punjab,shaheed bhagat singh nagar district,76.1548,31.1105
+punjab,sri muktsar sahib district,74.5406,30.298
+punjab,tarn taran district,74.8418,31.3369
+rajasthan,ajmer district,74.7791,26.2318
+rajasthan,alwar district,76.6061,27.5921
+rajasthan,balotra district,71.4741,25.7356
+rajasthan,banswara district,74.3652,23.476
+rajasthan,baran district,76.742,24.9847
+rajasthan,barmer district,71.4741,25.7356
+rajasthan,beawar district,74.7791,26.2318
+rajasthan,bharatpur district,77.279,27.2473
+rajasthan,bhilwara district,74.729,25.4805
+rajasthan,bikaner district,73.1742,28.1795
+rajasthan,bundi district,75.7976,25.4815
+rajasthan,chittorgarh district,74.7816,24.8315
+rajasthan,churu district,74.6939,28.3419
+rajasthan,dausa district,76.5275,26.858
+rajasthan,deedwana kuchaman district,74.1882,27.0648
+rajasthan,deeg district,77.279,27.2473
+rajasthan,dholpur district,77.7038,26.6809
+rajasthan,dungarpur district,73.8561,23.7328
+rajasthan,hanumangarh district,74.5428,29.2609
+rajasthan,jaipur district,75.7258,26.9794
+rajasthan,jaisalmer district,70.9036,27.0772
+rajasthan,jalore district,72.2132,25.0976
+rajasthan,jhalawar district,76.1975,24.3291
+rajasthan,jhunjhunu district,75.5514,28.0912
+rajasthan,jodhpur district,72.7893,26.7509
+rajasthan,karauli district,76.9637,26.527
+rajasthan,khairthal tijara district,76.6061,27.5921
+rajasthan,kota district,76.1246,25.0964
+rajasthan,kotputli behror district,76.1,27.2399
+rajasthan,nagaur district,74.1882,27.0648
+rajasthan,pali district,73.5218,25.708
+rajasthan,phalodi district,72.7893,26.7509
+rajasthan,pratapgarh district,74.6758,24.0337
+rajasthan,rajsamand district,73.9023,25.2314
+rajasthan,salumber district,73.7064,24.4134
+rajasthan,sawai madhopur district,76.4681,26.2023
+rajasthan,sikar district,75.2871,27.6363
+rajasthan,sirohi district,72.7763,24.7593
+rajasthan,sri ganganagar district,73.5637,29.4055
+rajasthan,tonk district,75.6726,26.1454
+rajasthan,udaipur district,73.7064,24.4134
+sikkim,gangtok district,88.6773,27.2928
+sikkim,gyalshing district,88.1794,27.3517
+sikkim,mangan district,88.5308,27.7432
+sikkim,namchi district,88.3918,27.2794
+sikkim,pakyong district,88.6773,27.2928
+sikkim,soreng district,88.1794,27.3517
+tamil nadu,ariyalur district,79.2434,11.1624
+tamil nadu,chengalpattu district,79.8456,12.8368
+tamil nadu,chennai district,80.2438,13.0635
+tamil nadu,coimbatore district,76.9781,10.8777
+tamil nadu,cuddalore district,79.4526,11.5361
+tamil nadu,dharmapuri district,78.1906,12.109
+tamil nadu,dindigul district,77.8206,10.391
+tamil nadu,erode district,77.4139,11.5172
+tamil nadu,kallakurichi district,79.0092,11.7927
+tamil nadu,kancheepuram district,80.0057,12.5846
+tamil nadu,kanniyakumari district,77.3635,8.3078
+tamil nadu,karur district,78.1341,10.8443
+tamil nadu,krishnagiri district,78.0336,12.4911
+tamil nadu,madurai district,78.0076,9.9211
+tamil nadu,mayiladuthurai district,79.7104,11.1533
+tamil nadu,nagapattinam district,79.7636,10.5778
+tamil nadu,namakkal district,78.1368,11.3177
+tamil nadu,perambalur district,78.8915,11.2757
+tamil nadu,pudukkottai district,78.8797,10.3605
+tamil nadu,ramanathapuram district,78.6909,9.4328
+tamil nadu,ranipet district,79.4484,12.9576
+tamil nadu,salem district,78.2227,11.6759
+tamil nadu,sivaganga district,78.6019,9.9143
+tamil nadu,tenkasi district,77.4559,9.0845
+tamil nadu,thanjavur district,79.2443,10.6684
+tamil nadu,the nilgiris district,76.6459,11.4507
+tamil nadu,theni district,77.44,9.8916
+tamil nadu,thoothukudi district,77.9997,8.9026
+tamil nadu,tiruchirappalli district,78.5709,10.8901
+tamil nadu,tirunelveli district,77.6001,8.5734
+tamil nadu,tirupathur district,78.6558,12.5787
+tamil nadu,tiruppur district,77.408,10.8385
+tamil nadu,tiruvallur district,79.9446,13.2396
+tamil nadu,tiruvannamalai district,79.1687,12.4336
+tamil nadu,tiruvarur district,79.5369,10.6804
+tamil nadu,vellore district,78.9269,12.8921
+tamil nadu,viluppuram district,79.519,12.1218
+tamil nadu,virudhunagar district,77.9096,9.4915
+telangana,adilabad district,78.574,19.5158
+telangana,bhadradri kothagudem district,80.8466,17.7621
+telangana,hanumakonda district,79.5213,18.0079
+telangana,hyderabad district,78.4771,17.417
+telangana,jagtial district,78.885,18.8337
+telangana,jangaon district,79.2944,17.7915
+telangana,jayashankar bhupalpally district,79.9311,18.5066
+telangana,jogulamba gadwal district,77.7822,16.0666
+telangana,kamareddy district,78.0624,18.3243
+telangana,karimnagar district,79.2449,18.376
+telangana,khammam district,80.3654,17.2094
+telangana,kumuram bheem asifabad district,79.421,19.3589
+telangana,mahabubabad district,79.9836,17.6681
+telangana,mahabubnagar district,77.9956,16.7533
+telangana,mancherial district,79.5179,18.9989
+telangana,medak district,78.2569,17.9554
+telangana,medchal malkajgiri district,78.5613,17.5466
+telangana,mulugu district,80.234,18.2537
+telangana,nagarkurnool district,78.598,16.3928
+telangana,nalgonda district,79.2009,16.876
+telangana,narayanpet district,77.5792,16.6407
+telangana,nirmal district,78.3186,19.111
+telangana,nizamabad district,78.2131,18.696
+telangana,peddapalli district,79.4575,18.6248
+telangana,rajanna sircilla district,78.7653,18.42
+telangana,rangareddy district,78.4112,17.1316
+telangana,sangareddy district,77.8743,17.786
+telangana,siddipet district,78.8543,18.0114
+telangana,suryapet district,79.7577,17.0843
+telangana,vikarabad district,77.7419,17.2512
+telangana,wanaparthy district,78.0352,16.2921
+telangana,warangal district,79.7582,17.9218
+telangana,yadadri bhuvanagiri district,79.0015,17.4538
+tripura,dhalai district,91.9269,23.845
+tripura,gomati district,91.6339,23.5207
+tripura,khowai district,91.6637,23.9412
+tripura,north tripura district,92.208,24.1039
+tripura,sepahijala district,91.3324,23.5847
+tripura,south tripura district,91.5826,23.2013
+tripura,unakoti district,92.0362,24.1971
+tripura,west tripura district,91.4025,23.8903
+uttar pradesh,agra district,78.0809,27.0374
+uttar pradesh,aligarh district,78.0637,27.9169
+uttar pradesh,ambedkar nagar district,82.6709,26.4202
+uttar pradesh,amethi district,81.6874,26.3328
+uttar pradesh,amroha district,78.3298,28.8122
+uttar pradesh,auraiya district,79.4831,26.6608
+uttar pradesh,ayodhya district,81.9989,26.6537
+uttar pradesh,azamgarh district,83.0797,26.0462
+uttar pradesh,bagpat district,77.3117,29.0555
+uttar pradesh,bahraich district,81.4947,27.7006
+uttar pradesh,ballia district,84.1052,25.8752
+uttar pradesh,balrampur district,82.3745,27.4907
+uttar pradesh,banda district,80.5619,25.4636
+uttar pradesh,barabanki district,81.3342,26.9377
+uttar pradesh,bareilly district,79.4238,28.4536
+uttar pradesh,basti district,82.6172,26.8212
+uttar pradesh,bhadohi district,82.4642,25.3483
+uttar pradesh,bijnor district,78.3984,29.3901
+uttar pradesh,budaun district,79.04,28.0801
+uttar pradesh,bulandshahr district,77.9969,28.3492
+uttar pradesh,chandauli district,83.261,25.1377
+uttar pradesh,chitrakoot district,81.0894,25.2034
+uttar pradesh,deoria district,83.8366,26.4227
+uttar pradesh,etah district,78.7096,27.5098
+uttar pradesh,etawah district,79.0932,26.7651
+uttar pradesh,farrukhabad district,79.462,27.4304
+uttar pradesh,fatehpur district,80.8073,25.8736
+uttar pradesh,firozabad district,78.5405,27.1814
+uttar pradesh,gautambuddha nagar district,77.535,28.4014
+uttar pradesh,ghaziabad district,77.4856,28.7643
+uttar pradesh,ghazipur district,83.5562,25.6226
+uttar pradesh,gonda district,82.0256,27.0842
+uttar pradesh,gorakhpur district,83.3613,26.6579
+uttar pradesh,hamirpur district,79.871,25.7461
+uttar pradesh,hapur district,77.8762,28.7116
+uttar pradesh,hardoi district,80.1629,27.329
+uttar pradesh,hathras district,78.1621,27.5775
+uttar pradesh,jalaun district,79.3829,26.094
+uttar pradesh,jaunpur district,82.5759,25.7462
+uttar pradesh,jhansi district,78.952,25.5044
+uttar pradesh,kannauj district,79.6888,27.0121
+uttar pradesh,kanpur dehat district,79.8587,26.4378
+uttar pradesh,kanpur nagar district,80.2123,26.3892
+uttar pradesh,kasganj district,78.848,27.7733
+uttar pradesh,kaushambi district,81.4181,25.4975
+uttar pradesh,kushinagar district,83.9347,26.8618
+uttar pradesh,lakhimpur kheri district,80.6672,28.122
+uttar pradesh,lalitpur district,78.5625,24.6544
+uttar pradesh,lucknow district,80.9069,26.8416
+uttar pradesh,maharajganj district,83.5328,27.2035
+uttar pradesh,mahoba district,79.7194,25.3549
+uttar pradesh,mainpuri district,79.0622,27.1859
+uttar pradesh,mathura district,77.628,27.5971
+uttar pradesh,mau district,83.5749,26.0405
+uttar pradesh,meerut district,77.795,29.0356
+uttar pradesh,mirzapur district,82.6095,24.9872
+uttar pradesh,moradabad district,78.7853,28.9143
+uttar pradesh,muzaffarnagar district,77.7433,29.4146
+uttar pradesh,pilibhit district,79.9753,28.5348
+uttar pradesh,pratapgarh district,81.8316,25.8728
+uttar pradesh,prayagraj district,81.9614,25.3031
+uttar pradesh,raebareli district,81.191,26.2032
+uttar pradesh,rampur district,79.1231,28.7944
+uttar pradesh,saharanpur district,77.5487,29.9486
+uttar pradesh,sambhal district,78.5539,28.4376
+uttar pradesh,sant kabir nagar district,83.0228,26.7882
+uttar pradesh,shahjahanpur district,79.829,27.9598
+uttar pradesh,shamli district,77.2864,29.4898
+uttar pradesh,shravasti district,81.8999,27.7213
+uttar pradesh,siddharthnagar district,82.8633,27.2734
+uttar pradesh,sitapur district,80.8576,27.5178
+uttar pradesh,sonbhadra district,83.053,24.4083
+uttar pradesh,sultanpur district,82.2267,26.2425
+uttar pradesh,unnao district,80.5596,26.6093
+uttar pradesh,varanasi district,82.9177,25.3887
+uttarakhand,almora district,79.5041,29.6864
+uttarakhand,bageshwar district,79.8596,29.9891
+uttarakhand,chamoli district,79.5761,30.4901
+uttarakhand,champawat district,80.0718,29.279
+uttarakhand,dehradun district,77.9699,30.4675
+uttarakhand,haridwar district,78.0001,29.8754
+uttarakhand,nainital district,79.4674,29.3113
+uttarakhand,pauri garhwal district,78.7658,29.8771
+uttarakhand,pithoragarh district,80.3451,30.1108
+uttarakhand,rudraprayag district,79.0529,30.5093
+uttarakhand,tehri garhwal district,78.5372,30.4341
+uttarakhand,udham singh nagar district,79.4856,29.0367
+uttarakhand,uttarkashi district,78.6076,30.9686
+west bengal,alipurduar district,89.4673,26.6329
+west bengal,bankura district,87.1344,23.1414
+west bengal,birbhum district,87.6655,23.9537
+west bengal,cooch behar district,89.351,26.294
+west bengal,dakshin dinajpur district,88.574,25.3665
+west bengal,darjeeling district,88.2628,26.8518
+west bengal,hooghly district,88.0795,22.8853
+west bengal,howrah district,88.0653,22.5242
+west bengal,jalpaiguri district,88.7699,26.6866
+west bengal,jhargram district,86.957,22.3637
+west bengal,kalimpong district,88.6349,27.0344
+west bengal,kolkata district,88.3552,22.5557
+west bengal,malda district,88.0901,25.1395
+west bengal,murshidabad district,88.232,24.1731
+west bengal,nadia district,88.5163,23.4753
+west bengal,north twenty four parganas district,88.7257,22.7301
+west bengal,paschim bardhaman district,87.1651,23.6588
+west bengal,paschim medinipur district,87.418,22.4409
+west bengal,purba bardhaman district,87.9508,23.3577
+west bengal,purba medinipur district,87.7887,22.0326
+west bengal,purulia district,86.4178,23.2777
+west bengal,south twenty four parganas district,88.526,22.0065
+west bengal,uttar dinajpur district,88.1546,25.8885
