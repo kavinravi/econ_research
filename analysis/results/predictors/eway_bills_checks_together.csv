@@ -1,0 +1,7 @@
+flow,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,shift,k
+bills for goods arriving from other states,log_count,log_arriving,0.178688,0.132796,-0.090903,0.448278,0.187092,0.00766399,1016,36,36,0.240448,0,4
+bills for goods arriving from other states,log_value,log_arriving,0.179492,0.100802,-0.0251479,0.384132,0.0836549,0.0154255,1016,36,36,0.0712142,0,4
+bills for goods leaving for other states,log_count,log_leaving,-0.0732623,0.062758,-0.200668,0.0541432,0.250949,0.00435757,1016,36,36,0.343869,0,4
+bills for goods leaving for other states,log_value,log_leaving,-0.0386523,0.0419217,-0.123758,0.0464533,0.362835,0.00244321,1016,36,36,0.471494,0,4
+bills for goods moving within the state,log_count,log_within,0.220173,0.146492,-0.0772216,0.517567,0.141817,0.0288756,1016,36,36,0.278856,0,4
+bills for goods moving within the state,log_value,log_within,0.16076,0.106285,-0.0550109,0.376531,0.139377,0.0308853,1016,36,36,0.268254,0,4

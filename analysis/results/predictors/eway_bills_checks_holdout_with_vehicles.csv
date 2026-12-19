@@ -1,0 +1,7 @@
+year,n_train,n_test,rmse_baseline,rmse_with_x,coef_growth_arriving,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography,coef_growth_vehicles
+pooled,,276,0.062523,0.0652891,,9,33,0.013531,-4.42426,log_count,growth_arriving,0,state,
+pooled,,276,0.062523,0.0628645,,13,33,0.296206,-0.546218,log_count,growth_vehicles,0,state,
+pooled,,276,0.062523,0.0652471,,9,33,0.013531,-4.35707,log_count,growth_arriving+growth_vehicles,0,state,
+pooled,,276,0.0640128,0.0667086,,6,33,0.000324063,-4.21134,log_value,growth_arriving,0,state,
+pooled,,276,0.0640128,0.0641466,,19,33,0.48685,-0.208999,log_value,growth_vehicles,0,state,
+pooled,,276,0.0640128,0.0666143,,7,33,0.00131873,-4.06397,log_value,growth_arriving+growth_vehicles,0,state,

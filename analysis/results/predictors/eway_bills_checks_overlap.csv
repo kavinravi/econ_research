@@ -1,0 +1,9 @@
+model,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,shift,k
+goods arriving alone,log_count,log_arriving,0.39917,0.255225,-0.120706,0.919045,0.127656,0.0846375,527,33,33,0.211242,0,4
+vehicle registrations alone,log_count,log_vehicles,0.24851,0.0532212,0.140102,0.356918,5.18149e-05,0.197898,527,33,33,0.0868174,0,4
+both together,log_count,log_arriving,0.199255,0.173985,-0.155141,0.553651,0.260603,0.0226361,527,33,33,0.343269,0,4
+both together,log_count,log_vehicles,0.218256,0.0381597,0.140527,0.295985,2.44841e-06,0.143568,527,33,33,0.0378076,0,4
+goods arriving alone,log_value,log_arriving,0.304672,0.112405,0.0757109,0.533633,0.0107092,0.115062,527,33,33,0.0188038,0,4
+vehicle registrations alone,log_value,log_vehicles,0.164593,0.0184442,0.127024,0.202163,3.40329e-10,0.202581,527,33,33,0.00140028,0,4
+both together,log_value,log_arriving,0.178773,0.0896229,-0.00378275,0.361329,0.054649,0.0427713,527,33,33,0.0892178,0,4
+both together,log_value,log_vehicles,0.137449,0.0229312,0.0907399,0.184159,1.10453e-06,0.13744,527,33,33,0.00020004,0,4

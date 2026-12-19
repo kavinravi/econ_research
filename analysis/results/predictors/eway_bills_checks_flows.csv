@@ -1,0 +1,13 @@
+flow,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,shift,k
+bills for goods arriving from other states,log_count,log_arriving,0.347219,0.134047,0.0750898,0.619348,0.0138857,0.0362093,1038,36,36,0.0158032,0,4
+bills for goods arriving from other states,log_value,log_arriving,0.288121,0.0968504,0.091504,0.484738,0.0052822,0.0497887,1038,36,36,0.00060012,0,4
+bills for goods leaving for other states,log_count,log_leaving,0.0301025,0.0389879,-0.0490472,0.109252,0.445238,0.00126568,1038,36,36,0.605521,0,4
+bills for goods leaving for other states,log_value,log_leaving,0.0311947,0.0218179,-0.0130979,0.0754874,0.161647,0.00271423,1038,36,36,0.340868,0,4
+bills for goods moving within the state,log_count,log_within,0.242064,0.130968,-0.0238156,0.507943,0.0730277,0.0424556,1016,36,36,0.0894179,0,4
+bills for goods moving within the state,log_value,log_within,0.193457,0.0968301,-0.00311859,0.390032,0.0535452,0.0535656,1016,36,36,0.0242048,0,4
+rupee value of goods arriving,log_count,log_arriving_value,0.155816,0.102065,-0.051387,0.363019,0.135839,0.00976957,1038,36,36,0.127425,0,4
+rupee value of goods arriving,log_value,log_arriving_value,0.110722,0.0820162,-0.0557803,0.277223,0.185684,0.00985106,1038,36,36,0.103221,0,4
+rupee value of goods leaving,log_count,log_leaving_value,-0.0161653,0.0147598,-0.0461292,0.0137986,0.280895,0.000855979,1038,36,36,0.304061,0,4
+rupee value of goods leaving,log_value,log_leaving_value,-0.00989935,0.0107905,-0.0318053,0.0120065,0.365205,0.000641025,1038,36,36,0.435287,0,4
+rupee value of goods moving within the state,log_count,log_within_value,0.0563705,0.07206,-0.0899192,0.20266,0.439316,0.00378679,1016,36,36,0.463093,0,4
+rupee value of goods moving within the state,log_value,log_within_value,0.0524861,0.0520668,-0.0532151,0.158187,0.320348,0.00648482,1016,36,36,0.326265,0,4
