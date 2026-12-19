@@ -125,7 +125,7 @@ python3 analysis/india_report.py            # figures and the PDF
 
 ## Outside predictors of payments
 
-**District payments rose and fell with foot traffic during 2020–2022.** Each outside source is joined to the restated Pulse panel and put through the same tests in [predictors.py](predictors.py). The main test relates the change in log transactions to the change in the outside series with place and quarter fixed effects, so each place is compared with its own average growth and with the all-India change that quarter. Standard errors are clustered by state, with a wild cluster bootstrap p-value alongside. A second test asks whether the series improves the history-and-calendar forecast from the feature-group notebook on held-out years. [One line per idea, including those that showed nothing](results/predictors/summary.csv).
+**District payments rose and fell with foot traffic during 2020–2022.** The [report](results/predictors/what_predicts_phonepe_payments.pdf) explains the five leads that showed a link, and why none yet improves a forecast, for readers who do not work with regressions. Each outside source is joined to the restated Pulse panel and put through the same tests in [predictors.py](predictors.py). The main test relates the change in log transactions to the change in the outside series with place and quarter fixed effects, so each place is compared with its own average growth and with the all-India change that quarter. Standard errors are clustered by state, with a wild cluster bootstrap p-value alongside. A second test asks whether the series improves the history-and-calendar forecast from the feature-group notebook on held-out years. [One line per idea, including those that showed nothing](results/predictors/summary.csv).
 
 | Idea | Units and period | Main estimate | 95% interval | Reading |
 | --- | --- | --- | --- | --- |
@@ -187,6 +187,7 @@ python3 analysis/prepare_ppac_fuel.py && python3 analysis/test_ppac_fuel.py
 python3 analysis/test_farm_wages.py   # about 20 minutes
 python3 analysis/fetch_ookla_speedtest.py     # India extracts of the Speedtest tiles into .cache_raw/ookla/ (about 250 MB)
 python3 analysis/prepare_ookla_speedtest.py && python3 analysis/test_ookla_speedtest.py
+python3 analysis/predictors_report.py         # figures and the PDF, from the tables above
 ```
 
 ## Reproduce
