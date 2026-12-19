@@ -1,0 +1,2 @@
+sample,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+year-on-year changes,dy4,dx4,0.0166853,0.00199162,0.0126285,0.0207421,1.42554e-09,0.0628747,3528,594,33,0

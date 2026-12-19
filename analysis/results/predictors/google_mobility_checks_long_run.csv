@@ -1,0 +1,3 @@
+outcome_name,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+log_count,dy,dx,0.00432955,0.00466746,-0.00517776,0.0138368,0.360558,0.00255445,583,33,33,0.376075
+log_value,dv,dx,0.00268191,0.00378818,-0.00503437,0.0103982,0.484091,0.00149162,583,33,33,0.496499

@@ -1,0 +1,11 @@
+outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,model
+d_log_count,d_retail_and_recreation,0.0346878,0.0027878,0.0290093,0.0403664,8.38985e-14,0.159584,5321,598,33,0,one at a time
+d_log_count,d_grocery_and_pharmacy,0.0169252,0.00200134,0.0128435,0.021007,1.4927e-09,0.113332,4941,558,32,0,one at a time
+d_log_count,d_transit_stations,0.0210052,0.00330236,0.0142785,0.0277318,3.83643e-07,0.0930107,5382,600,33,0,one at a time
+d_log_count,d_workplaces,0.027055,0.00267099,0.0216208,0.0324891,1.1728e-11,0.0556044,5673,632,34,0,one at a time
+d_log_count,d_residential,-0.106233,0.0180931,-0.143088,-0.069379,1.57506e-06,0.0748948,5360,602,33,0,one at a time
+d_log_count,d_retail_and_recreation,0.0211335,0.00293586,0.0151458,0.0271213,4.28799e-08,0.0409339,4916,556,32,0,all five together
+d_log_count,d_grocery_and_pharmacy,0.00759325,0.00151129,0.00451096,0.0106755,2.00294e-05,0.0212439,4916,556,32,0,all five together
+d_log_count,d_transit_stations,0.0114511,0.00229493,0.00677053,0.0161316,2.21196e-05,0.0244716,4916,556,32,0,all five together
+d_log_count,d_workplaces,0.00271436,0.00453827,-0.0065415,0.0119702,0.554116,0.000443322,4916,556,32,0.566713,all five together
+d_log_count,d_residential,-0.083257,0.0132638,-0.110309,-0.0562054,5.59226e-07,0.0548599,4916,556,32,0,all five together

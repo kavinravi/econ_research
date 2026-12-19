@@ -1,0 +1,5 @@
+year,n_train,n_test,rmse_baseline,rmse_with_x,coef_change_in_visits,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography
+2022,3545,1776,0.142151,0.171883,0.0862754,,,,-20.9159,log_count,change_in_visits,0,district
+pooled,,1776,0.142151,0.171883,,5,33,6.61877e-05,-20.9159,log_count,change_in_visits,0,district
+2022,3545,1776,0.180385,0.17207,0.0687931,,,,4.60973,log_value,change_in_visits,0,district
+pooled,,1776,0.180385,0.17207,,16,33,1,4.60973,log_value,change_in_visits,0,district

@@ -1,0 +1,4 @@
+sample,median_urban_pct,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+least urban third,9.84942,d_log_count,dx,0.0227306,0.00371295,0.0150091,0.0304521,4.48796e-06,0.136756,1759,199,22,0.00040008
+middle third,21.0788,d_log_count,dx,0.0329013,0.00357999,0.0254956,0.0403071,3.66826e-09,0.154919,1715,192,24,0
+most urban third,43.4354,d_log_count,dx,0.0505887,0.00551333,0.0393442,0.0618332,2.39929e-10,0.147182,1847,207,32,0
