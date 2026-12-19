@@ -404,6 +404,15 @@ def event_study(df, start, outcome, leads=4, lags=6, wild=False, **kwargs):
     return pd.DataFrame(rows).drop(columns="term")
 
 
+def binned(df, y, x, absorb=("unit", "t"), bins=20, **labels):
+    """Binned scatter for a chart: `y` and `x` net of the fixed effects, averaged within equal-sized bins of `x`."""
+    d = df.dropna(subset=[y, x, *absorb])
+    Z = _absorb(d[[y, x]].to_numpy(float), [pd.factorize(d[a])[0] for a in absorb])
+    r = pd.DataFrame({"y": Z[:, 0], "x": Z[:, 1]})
+    r["bin"] = pd.qcut(r.x, bins, labels=False, duplicates="drop")
+    return r.groupby("bin").agg(x=("x", "mean"), y=("y", "mean"), n=("y", "size")).reset_index().assign(**labels)
+
+
 def leave_one_state_out(df, y, x, **kwargs):
     """Range of the first coefficient when each state is dropped in turn."""
     x = [x] if isinstance(x, str) else list(x)

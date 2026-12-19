@@ -1,0 +1,914 @@
+{
+"batchcomplete": true,
+"query": {
+"redirects": [
+{
+"from": "Badaun",
+"to": "Budaun"
+},
+{
+"from": "Ballabgarh",
+"to": "Ballabhgarh"
+},
+{
+"from": "Bandipora",
+"to": "Bandipore"
+},
+{
+"from": "Athani, Belgavi",
+"to": "Athani, Belagavi"
+},
+{
+"from": "Attur",
+"to": "Attur, Salem"
+},
+{
+"from": "Baghmara, India",
+"to": "Baghmara, Meghalaya"
+},
+{
+"from": "Baikunthpur, Koriya",
+"to": "Baikunthpur, Chhattisgarh"
+}
+],
+"pages": [
+{
+"ns": 0,
+"title": "Bahour, Puducherry",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Badvel, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Badkhal, Haryana",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Badkhal",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Auto Unit Hq, Delhi",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Auto Unit Hq",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Atmakur, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Atmakur Kurnool, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Atmakur Kurnool",
+"missing": true
+},
+{
+"pageid": 793020,
+"ns": 0,
+"title": "Banda, Uttar Pradesh",
+"revisions": [
+{
+"revid": 1389657312,
+"parentid": 1387799652,
+"timestamp": "2026-12-04T23:40:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in India}}\n{{About|the municipality in Uttar Pradesh, India|its namesake district|Banda district (India)|other uses|Banda (disambiguation)#Places}}\n{{Multiple issues|\n{{more citations needed|date=March 2019}}\n{{original research|date=March 2019}}\n}}\n{{Use Indian English|date=November 2026}}\n{{Use dmy dates|date=November 2026}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Banda\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| type                   = City\n| image                  = {{Photomontage\n| photo1a      = Banda MC, UP.png\n| photo2a      = Front view 'Kali Charan Nigam Institute of Technology, Banda (U.P.)'.jpg\n| photo2b      = St.George2.jpg\n| photo3a      = Maheshwari_Devi_temple.jpg\n| photo3b      = Banda Railway Station.jpg\n| spacing      = 6\n| position     = \n| color_border = Black\n| color        = white\n| size         = 270\n| foot_montage = from top: Banda Medical College, 'Kali Charan Nigam Institute of Technology, Banda, St.George's CNI Church, Maheshwari Devi Temple, Banda Railway Station\n}}\n| caption                = \n| image_map              = \n| map_caption            = \n| pushpin_map            = India Uttar Pradesh#India\n| pushpin_label_position = right\n| coordinates            = {{coord|25|29|N|80|20|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Uttar Pradesh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Banda district (India)|Banda]]\n| established_title      = <!-- Established -->\n| established_date       = \n| governing_body         = Banda Municipality Council<ref>{{cite web |title=DISTRICT BANDA |url=https://banda.nic.in/nagar-palika-parishad-nagar-panchayat/ |website=banda.nic.in |access-date=1 September 2020}}</ref>\n| leader_party           = [[Bhartiya Janta Party|BJP]]\n| leader_title           = [[Chairman]]<ref>{{cite news |last1=राय |first1=ऐश्वर्य कुमार |title=UP Nikay Chunav: क्या बांदा में तीसरी बार महिला चेयरमैन बनाने में कामयाब होगी BJP? मत विभाजन हुआ तो चौंकाने वाले नतीजे |url=https://navbharattimes.indiatimes.com/state/uttar-pradesh/banda/up-nagar-nikay-chunav-banda-nagar-palika-chairman-malti-gupta-basu-gita-mohan-sahu-news/articleshow/99951157.cms |access-date=12 June 2023 |work=Navbharat Times |date=3 May 2023 |language=hi}}</ref>\n| leader_name            = Malati Basu\n| unit_pref              = Metric\n| area_total_km2         = 443.1\n| elevation_footnotes    = \n| elevation_m            = 123\n| population_footnotes   = <ref name=\"Census2011\"/>\n| population_total       = 154,428\n| population_as_of       = 2011\n| population_density_km2 = auto\n| demographics_type1     = [[Language]]\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]<ref name=\"langoff\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=21 December 2018|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[Urdu]]<ref name=\"langoff\"/>\n| demographics1_title3   = Other\n| demographics1_info3    = [[English language|English]], [[Bundelkhandi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 210001\n| area_code_type         = Telephone code\n| area_code              = 91-5192\n| registration_plate     = UP-90\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 881<ref name=\"Census2011\"/> [[male|♂]]/[[female|♀]]\n| custom_label1_sec2     = [[Literacy in India|Literacy]]\n| custom_data1_sec2      = 82.05%\n| website                = {{URL|banda.nic.in/}}\n| official_name          = \n}}\n'''Banda''' is a city and a [[municipal board]] in [[Banda district (India)|Banda district]] in the state of [[Uttar Pradesh]], [[India]]. Banda is divided among north, east, west and south Banda. Banda lies south of the [[Yamuna]] river in the [[Bundelkhand]] region. It is the administrative headquarters of [[Banda district (India)|Banda District]]. The town is well connected to major cities with railways and state highways. The town is near the right bank of the river [[Ken River|Ken]],<ref name=EB1911/> 189&nbsp;km south-west of [[Allahabad]].{{citation needed|date=July 2016}}\n\nBanda was a town and district of [[British India]], in the Allahabad division of the United Provinces. The population in 1901 was 22,565. It was formerly a military [[cantonment]].<ref name=EB1911/>"
+}
+}
+}
+]
+},
+{
+"pageid": 837673,
+"ns": 0,
+"title": "Attingal",
+"revisions": [
+{
+"revid": 1391129297,
+"parentid": 1387124640,
+"timestamp": "2026-12-12T15:03:25Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=August 2017}}\n\n{{Use dmy dates|date=June 2017}}\n{{Use Indian English|date=June 2017}} \n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Attingal\n| other_name = \n| nickname = \n| type = Municipality-Thiruvananthapuram Metropolitan Area\n| translit_lang1_info = \n| image = Attingal2020.jpg\n| alt = \n| caption = Attingal Municipal Town\n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|8|41|53.546|N|76|48|49.173|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Thiruvananthapuram district|Thiruvananthapuram]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Government of Kerala]]\n| governing_body = Attingal [[Municipality]]\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = 4th\n| area_total_km2 = 16.87\n| elevation_footnotes = \n| elevation_m = 23\n| population_total = 37,648\n| population_as_of = 2011\n| population_rank = 4th\n| population_density_km2 = auto\n| population_demonym = Attingalkaran\n| population_footnotes = <ref>{{cite web|title=ആമുഖം|url=http://www.attingalmunicipality.in/about|access-date=15 July 2018|archive-date=8 November 2015|archive-url=https://web.archive.org/web/20151108020304/http://www.attingalmunicipality.in/about|url-status=dead}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 695101-695104\n| area_code_type = Telephone code\n| area_code = 0470\n| registration_plate = KL-16\n| website = \n| footnotes = \n| official_name = \n| leader_title = MP\n| leader_name = [[Adoor Prakash]]\n}}\n\n[[File:Bus stand. jpg.jpg|thumb|Attingal KSRTC bus stand]]\n\n[[File:Avanavancherry Temple.jpg|thumb|[[Avanavanchery Sri Indilayappan Temple]]]]\n\n'''Attingal''' is a municipality and a northern suburb of the [[Thiruvananthapuram metropolitan area|Thiruvananthapuram Metropolitan Area]], [[Kerala]], [[India]].<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/attingal--mun-/id/1219 |title=Attingal Mun., Thiruvananthapuram District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-06}}</ref><ref>{{Cite web |url=https://trivandrum.nic.in/en/public-utility/attingal-municipality/ |title=Attingal Municipality {{!}} District Thiruvananthapuram, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-06}}</ref> It is the maternal home and ancestral residence of the Travancore Royal Family (Venad), and was ruled by the female royals ([[Umayamma Rani|Attingal Ranis]]) as Attingal Thirumoopil Swaroopam under [[Travancore]].\n\nIt is the headquarters of [[Chirayinkeezhu]] [[Tehsil|Taluk]], and the important government institutions of the taluk such as the [[Taluka office|Taluk office]], Court Complex, Office of the Deputy Superintendent of Police, Civil Station, and treasuries are situated in Attingal. It is one of the oldest municipalities in Kerala, having been constituted prior to Indian independence in 1924. In 1914, the Attingal Town Improvement Authority (TIA) was formed, operating under that name until the Travancore Municipality Regulation Act of 1922 formally established the Attingal Municipality. Attingal town is located 30 kilometres (19 mi) north of Thampanoor, the city centre, and is the third most densely populated municipality in the district."
+}
+}
+}
+]
+},
+{
+"pageid": 1061724,
+"ns": 0,
+"title": "Attur, Salem",
+"revisions": [
+{
+"revid": 1377925704,
+"parentid": 1376752174,
+"timestamp": "2026-10-02T00:15:51Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Attur (disambiguation)}}\n{{more citations needed|date=May 2019}}\n{{Use dmy dates|date=November 2020}}\n{{Use Indian English|date=September 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Attur\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy -->\n| native_name_lang       = \n| other_name             = Aathur\n| nickname               = Sago City of India\n| type                   = Town\n| image                  = \"A long Shot of Fort of Attur\".jpg\n| alt                    = \n| caption                = Attur Fort\n| coordinates            = {{coord|11.598300|N|78.597400|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = \n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Salem district|Salem]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Selection Grade Municipality\n| governing_body         = Attur Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 244\n| population_total       = 61,793\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = Atturkaran\n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 636 102\n| area_code_type         = [[Telephone code]]\n| area_code              = 04282\n| registration_plate     = TN-77, TN-54 X, Y, Z\n| website                = {{URL|www.salem.tn.nic.in/aprofile.htm}}\n| footnotes              = \n| official_name          = \n}}\n\n'''Attur''' or '''Aathur''' is a [[Subdivisions of India#Municipalities|municipality]] and headquarters of [[Attur Taluk, Salem|Attur taluk]] in the [[Salem district]] in the state of [[Tamil Nadu]], [[India]]. As of the 2011 census, the town had a population of 61,793. Attur is growing economically."
+}
+}
+}
+]
+},
+{
+"pageid": 1208891,
+"ns": 0,
+"title": "Ballari",
+"revisions": [
+{
+"revid": 1387981140,
+"parentid": 1379219596,
+"timestamp": "2026-11-26T06:27:46Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|City in Karnataka, India}}\n{{About|the city in Karnataka, India|the district|Ballari District}}\n{{protection padlock|small=yes}}\n{{more citations needed|date=March 2022}}\n{{Use Indian English|date=June 2016}}\n{{Use dmy dates|date=May 2023}}\n{{Infobox settlement\n| name               = Ballari\n| other_name         = \n| type    = [[City]]\n| image      = BELLARY FORT 2.jpg\n| alt          = \n| caption      = Ballari city\n| nickname           = \n| mapframe = yes\n| mapframe-zoom = 6\n| map_alt            = \n| map_caption        = Ballari in Karnataka\n| pushpin_map        = \n| pushpin_label_position = \n| pushpin_alt    = \n| pushpin_caption = \n| coordinates        = {{coord|15|08|22.8|N|76|55|07.2|E|display=inline,title}}\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +05:30\n| subdivision_type   = Country\n| subdivision_name   = {{Flag|India}}\n| subdivision_type1  = State\n| subdivision_name1  = {{seal|Karnataka}}\n| subdivision_type2  = [[List of districts of India|District]]\n| subdivision_name2  = [[Ballari district|Ballari]]\n| established_title  = <!-- Established --> \n| established_date   = \n| named_for          = \n| government_type    = [[Municipal Corporation]]\n| governing_body     = Ballari City Corporation\n| leader_title       = Mayor\n| leader_name        = P. Gadeppa\n| unit_pref          = Metric\n| area_footnotes     = \n| area_total_km2     = 167.38\n| area_rural_km2     = 1609.68\n| area_rank          = \n| elevation_footnotes = \n| elevation_m        = 485\n| population_total   = 410445 <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/591/download/2012/DH_2011_2911_PART_B_DCHB_BELLARY.pdf|access-date=24 January 2024|title=Census Data Handbook 2011}}</ref>\n| population_rural   = 360484\n| population_as_of   = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank    = 95th (India)<br />\n 5th (Karnataka)\n| population_demonym = Ballarians\n| custom_label_sec1         = {{nowrap|[[Official language]]}}\n| custom_data_sec1         = [[Kannada]]<ref>{{cite web |url=http://nclm.nic.in/shared/linkimages/NCLM50thReport.pdf |title=50th Report of the Commissioner for Linguistic Minorities in India (July 2012 to June 2013) |access-date=14 January 2015 |url-status=dead |archive-url=https://web.archive.org/web/20160708012438/http://nclm.nic.in/shared/linkimages/NCLM50thReport.pdf |archive-date=8 July 2016}}</ref>\n| postal_code_type   = [[Postal Index Number]]\n| postal_code        = 583101, 583102, 583103, 583104, 583105, 583152<ref name=\"indiapost_pin_search\">{{cite web |title=Indiapost PIN Search for 'bellary' |url=http://www.indiapost.gov.in/pinsearch1.asp |access-date=8 May 2007 |archive-url=https://web.archive.org/web/20070504052343/http://www.indiapost.gov.in/pinsearch1.asp |archive-date=4 May 2007 |url-status=live}}</ref>\n| area_code          = (+91)8392\n| area_code_type     = Telephone code\n| iso_code           = [[ISO 3166-2:IN|IN-KA]]\n| registration_plate = KA-34\n| custom_label1_sec1   = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1   = 1.04<ref name=\"census\">{{cite web|title=District Census Handbook – Guntur|url=http://www.censusindia.gov.in/2011census/dchb/2911_PART_B_DCHB_BELLARY.pdf|website=Census of India|publisher=The Registrar General & Census Commissioner|access-date=6 November 2016|page=22}}</ref> [[male|♂]]/[[female|♀]]\n| website            = {{URL|ballaricity.mrc.gov.in}}\n| footnotes          = \n| leader_title2      = [[Deputy Mayor]]\n| leader_name2       = \n| leader_title3      = [[Commissioner]]\n| leader_name3       = G Khaleel Sab<ref name=\"bellary_city_staff\">{{cite web\n  | title = Bellary City Staff\n  | url = http://www.bellarycity.gov.in/city-staff.html\n  | archive-url = https://web.archive.org/web/20060520035858/http://www.bellarycity.gov.in/city-staff.html\n  | url-status = dead\n  | archive-date = 20 May 2006\n| access-date = 5 February 2015\n}}</ref>\n| custom_label2_sec1   = Literacy\n| custom_data2_sec1   = 79%<ref name=\"census\"/>\n}}\n'''Ballari''' ({{ipa|kn|bɐɭːaːri|lang}}, formerly '''Bellary'''<ref name=\"official_name\">{{cite news |title=Bangalore becomes 'Bengaluru'; 11 other cities renamed |url=https://economictimes.indiatimes.com/news/politics-and-nation/bangalore-becomes-bengaluru-11-other-cities-renamed/articleshow/45002333.cms |work=The Economic Times |agency=PTI |date=1 November 2014 |location=Bangalore |access-date=19 April 2024}}</ref>) is a city in the Ballari district in state of [[Karnataka]], India.\n\nBallari houses many steel plants such as [[JSW Steel|JSW Vijayanagar]], one of the largest in Asia. Ballari district is also known as the 'Steel city of South India'. Ballari is also the headquarters for Karnataka Gramina Bank which almost has more than 1100 + branches in Karnataka.<ref>{{cite web |title=Ballari District Profile |url=https://e-krishiuasb.karnataka.gov.in/ItemDetails.aspx?DepID=14&cropID=0&SubDepID=12 |website=e-krishiuasb.karnataka.gov.in |access-date=18 December 2024 |language=en }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1452175,
+"ns": 0,
+"title": "Barasat",
+"revisions": [
+{
+"revid": 1388526151,
+"parentid": 1385010089,
+"timestamp": "2026-11-28T16:22:34Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in West Bengal, India}}\n{{Other uses}}\n{{Use dmy dates|date=August 2020}}\n{{Use Indian English|date=October 2016}}\n{{Infobox settlement\n| name                   = Barasat\n| other_name             = \n| type                   = City\n| image                  = Barasat Cancer Research & Welfare Centre - Barasat 2011-05-01 1050798.JPG\n| alt                    = \n| caption                = Streets of Barasat\n| nickname               = \n| pushpin_map            = India West Bengal#India\n| pushpin_label_position = \n| pushpin_relief         = yes\n| pushpin_caption        = Location in West Bengal, India\n| coordinates            = {{coord|22.72|N|88.48|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[Administrative divisions of West Bengal|Division]]\n| subdivision_type3      = [[District]]\n| subdivision_name1      = {{flagicon image|Seal of West Bengal.svg}}[[West Bengal]]\n| subdivision_name2      = [[Presidency division|Presidency]]\n| subdivision_name3      = [[North 24 parganas]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipal Corporations in India|Municipality]]\n| governing_body         = Barasat Municipality<ref name=\"Barasat Municipality\">{{cite web|title=Barasat Municipality|url=http://www.barasatmunicipality.org/AboutBarasat.html|access-date=14 August 2019|archive-date=12 May 2020|archive-url=https://web.archive.org/web/20200512161110/http://www.barasatmunicipality.org/AboutBarasat.html|url-status=dead}}</ref>\n| leader_title1          = Chairman\n| leader_name1           = Asani Mukhopadhyay\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 34.06\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 11\n| population_total       = 278,435\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 700124, 700125, 700126, 700127\n| area_code              = +91 (0) 33\n| area_code_type         = Telephone code\n| registration_plate     = WB-25, WB-26\n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Barasat (Lok Sabha constituency)|Barasat]]\n| website                = {{URL|north24parganas.nic.in/}}\n{{URL|barasatmunicipality.org/}}\n| footnotes              = \n| leader_title2          = MP\n| leader_name2           = [[Kakali Ghosh Dastidar]]\n| leader_title3          = MLA\n| leader_name3           = [[Shankar Chatterjee]]\n| demographics1_info1    = [[Bengali language|Bengali]], [[English language|English]]\n| custom_label2_sec1     = [[Vidhan Sabha]] constituency\n| custom_data2_sec1      = [[Barasat (Vidhan Sabha constituency)|Barasat]]\n| official_name          = \n}}\n'''Barasat''' is a city and a municipality of [[North 24 Parganas]] district in the [[India]]n [[States and territories of India|state]] of [[West Bengal]]. It is the headquarters of [[Barasat Sadar subdivision]]. It is a part of the area covered by [[Kolkata Metropolitan Development Authority]] (KMDA).<ref>{{cite web |title=Barasat Municipality |url=https://kmda.wb.gov.in/ |archive-url=https://web.archive.org/web/20250427060608/https://kmda.wb.gov.in/ |archive-date=27 April 2025 |access-date= |publisher=Kolkata Metropolitan Development Authority |url-status=dead }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1500242,
+"ns": 0,
+"title": "Bardhaman",
+"revisions": [
+{
+"revid": 1392066868,
+"parentid": 1392064461,
+"timestamp": "2026-12-17T14:07:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in West Bengal, India}}\n{{About|the municipality in West Bengal, India}}\n{{Use Indian English|date=January 2026}}\n{{Use dmy dates|date=January 2026}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Bardhaman <!-- Please do not add any Indic script in this infobox, per [[Wikipedia:NOINDICSCRIPT]] policy -->\n| other_name             = Burdwan\n| type                   = City\n| image                  = {{multiple image\n| border      = infobox\n| total_width = 275\n| perrow      = 2/2/2/2\n| image1      = 108 Shiva Temple at Nababhat area of Bardhaman Town at Purba Bardhaman district in West Bengal 04.jpg\n| caption1 = 108 Shiva Temple\n| image2      = Nabaratna Sarbamangala temple at Bardhaman Town in Purba Bardhaman district of West Bengal 04.jpg\n| caption2 = Sarbamangala Temple\n| image3      = Nawab Bari 6.jpg\n| caption3 = Nawab Bari\n| image4      = Curzon Gate, Bardhaman 1.jpg\n| caption4 = [[Curzon Gate, Bardhaman|Curzon Gate]]\n| image5      = Meghnad Saha Planetarium, Bardhaman.jpg\n| caption5 = [[University of Burdwan#Meghnad Saha Planetarium|Meghnad Saha Planetarium]]\n| image6      = Burdwan University campus.jpg\n| caption6 = [[University of Burdwan]]\n}}\n| nickname               = Royal Heritage City of West Bengal\n| pushpin_map            = India West Bengal#India3#Asia\n| coordinates            = {{coord|23|14|N|87|52|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[West Bengal]]\n| subdivision_type2      = [[Administrative divisions of West Bengal|Division]]\n| subdivision_name2      = [[Burdwan division]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Purba Bardhaman district|Purba Bardhaman]]\n| subdivision_type4      = Subdivision\n| subdivision_name4      = [[Bardhaman Sadar South subdivision|Bardhaman South]]<br/>[[Bardhaman Sadar North subdivision|Bardhaman North]]\n| established_date       = 1865\n| government_type        = [[Municipal council (India)|Municipality]]\n| governing_body         = Bardhaman Municipality\n| leader_title           = [[Mayor (India)|Chairman]]\n| leader_name            = Paresh Chandra Sarkar ([[Trinamool Congress|TMC]])<ref>{{cite web |title=Burdwan Municipality |url=http://www.burdwanmunicipality.gov.in/chairman-in-council.php |website=www.burdwanmunicipality.gov.in |access-date=30 December 2020}}</ref>\n| unit_pref              = Metric\n| area_footnotes         = <ref>{{cite web|title=Burdwan Municipality - Area of Populations|url=http://burdwanmunicipality.gov.in/about.php?subject=Area%20of%20Populations|website=burdwanmunicipality.gov.in|access-date=24 November 2020|archive-date=30 November 2020|archive-url=https://web.archive.org/web/20201130223624/http://burdwanmunicipality.gov.in/about.php?subject=Area%20of%20Populations|url-status=live}}</ref>\n| area_total_km2         = 26.30<ref>{{cite web|title=Area of Populations|url=https://burdwanmunicipality.gov.in/about.php?subject=Area%20of%20Populations|website=Burdwan Municipality|publisher=Government of West Bengal|access-date=13 November 2025|quote=As per 2001 census, the population and the area of Burdwan Municipality are 2,85,602 and 26.30 sq. km.|archive-date=9 January 2026|archive-url=https://web.archive.org/web/20260109093204/https://burdwanmunicipality.gov.in/about.php?subject=Area%20of%20Populations|url-status=live}}</ref>\n| area_metro_km2         = 157.62\n| area_metro_footnotes   = <ref name='BDA'>{{cite web |title=Burdwan Development Authority |url=https://www.bdaburdwan.org/bda-glance.html |website=www.bdaburdwan.org |access-date=1 February 2021 |archive-date=19 December 2021 |archive-url=https://web.archive.org/web/20211219174528/http://bdaburdwan.org/bda-glance.html |url-status=live }}</ref>\n| elevation_footnotes    = \n| elevation_m            = 30\n| population_total       = 347,016\n| population_as_of       = 2011\n| population_footnotes   = <ref name=CensusCities/>\n| population_density_km2 = auto\n| population_metro       = 407,000\n| population_metro_footnotes = <ref name='BDA'/>\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Bengali language|Bengali]]<ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India |url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=Nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=28 August 2019|page=85|url-status = dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref><ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=Wb.gov.in|access-date=28 August 2019|archive-date=14 June 2020|archive-url=https://web.archive.org/web/20200614062657/https://wb.gov.in/404-page.aspx?aspxerrorpath=%2Fportal%2Fweb%2Fguest%2F404-page.aspx|url-status=live}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = English<ref name=\"wblangoff\"/>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 713101, 713102, 713103, 713104 713141,713149.\n| area_code              = +91-342\n| area_code_type         = Telephone code\n| registration_plate     = WB-41, WB-42\n| website                = {{URL|burdwanmunicipality.gov.in/}}\n| footnotes              = \n| official_name          = \n}}'''Bardhaman''' ({{IPAc-en|ˈ|b|ɔr|d|ə|ˌ|m|ɑː|n|}}, {{IPA|bn|ˈbɔrˌd̪ʱo.man|lang|}}), officially '''Bardhaman Sadar''', is a city and  municipality located on the northern bank of the [[Damodar River|Damodar]] river in the state of [[West Bengal]], India. It is the headquarters of [[Purba Bardhaman district]], having become a district capital during the [[British India|period of British rule]]. '''Burdwan''', an alternative name for the city, has remained in use since then."
+}
+}
+}
+]
+},
+{
+"pageid": 1546129,
+"ns": 0,
+"title": "Barrackpore",
+"revisions": [
+{
+"revid": 1392004732,
+"parentid": 1392004652,
+"timestamp": "2026-12-17T05:44:17Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in West Bengal, India}}\n{{distinguish|Barrackpore, Trinidad and Tobago}}\n{{other uses}}\n{{Use dmy dates|date=August 2020}}\n{{Use Indian English|date=November 2020}}\n{{Infobox settlement\n| name = Barrackpore\n| other_name = Barrackpur\n| nickname = \n| type = [[City]]\n| image = {{multiple image\n| border            = infobox\n| total_width       = 300\n| image_style       = \n| perrow            = 1/2/3/2/1\n| image3            = Barrackpore Government High School, Barackpore, Kolkata, West Bengal, India (2012).jpg\n| caption3          = [[Barrackpore Government High School]]\n| image2            = Barrackpore Trunk Road - Barrackpore - North 24 Parganas 2012-04-11 9513.JPG\n| caption2          = [[BT Road]]\n| image1            = Barrackpur railway station in Barrackpure 02.jpg\n| caption1          = [[Barrackpore railway station]]\n| image4            = Barrackpore Cantonment.jpg\n| caption4          = Entry gate towards [[Barrackpur Cantonment|Barrackpore Cantonment]]\n| image5            = Barrackpore Government House 6.jpg\n| caption5          = Government House in Barrackpore\n| image6            = Barrackpore Racecourse Railway Station Platform - Barrackpore Cantonment - North 24 Parganas 2012-10-21 1055.JPG\n| caption6          = [[Barrackpore Racecourse railway station|Racecourse track]]\n| image8            = Kendriya Vidyalaya Barrackpore Army.JPG\n| caption8          =  [[Kendriya Vidyalaya]] Army School in Barrackpore \n| image10            = Gandhi_Ghat_in_Barrackpore_08.jpg\n| caption10          = [[Gandhi Ghat, Barrackpore]]\n| image9           = Annapurna_Temple_of_Titagarh-Barrackpore_in_North_24_Parganas_19.jpg\n| caption9         = [[Annapurna Temple, Titagarh|Annapurna Temple]] \n}}\n| alt = \n| caption = \n| pushpin_map = India West Bengal#India#Asia\n| pushpin_alt = \n| pushpin_caption = Location in West Bengal, India\n| coordinates = {{coord|22.76|N|88.37|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_type2 = [[Administrative divisions of West Bengal|Division]]\n| subdivision_type3 = [[District]]\n| subdivision_name1 = {{flagicon image|Seal of West Bengal.svg}}[[West Bengal]]\n| subdivision_name2 = [[Presidency division|Presidency]]\n| subdivision_name3 = [[North 24 Parganas]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipal Corporations in India|Municipality]]\n| governing_body = Barrackpore Municipality\n| leader_title = [[Chairman]]\n| leader_name = Vacant<ref>{{cite web|url=https://timesofindia.indiatimes.com/city/kolkata/barrackpore-civic-chief-councillors-step-down/articleshow/131750203.cms|title=Barrackpore civic chief, councillors step down|work=Times of India|accessdate=15 June 2026|archive-date=15 June 2026|archive-url=https://web.archive.org/web/20260615200536/https://timesofindia.indiatimes.com/city/kolkata/barrackpore-civic-chief-councillors-step-down/articleshow/131750203.cms|url-status=live}}</ref>\n| leader_title2 = [[Member of Parliament, Lok Sabha|MP]]\n| leader_name2 = [[Partha Bhowmick]] ([[Nationalist Citizens Party of India|NCPI]])<ref>{{cite web|url=https://www.indiatoday.in/india/story/saayoni-ghosh-yusuf-pathan-kakoli-ghosh-dastidar-among-19-tmc-rebel-mps-india-today-access-letter-2925464-2026-06-12|title=Saayoni Ghosh, Yusuf Pathan among 19 TMC rebel MPs. India Today accesses letter|work=India Today|accessdate=16 June 2026|archive-date=16 June 2026|archive-url=https://web.archive.org/web/20260616122746/https://www.indiatoday.in/india/story/saayoni-ghosh-yusuf-pathan-kakoli-ghosh-dastidar-among-19-tmc-rebel-mps-india-today-access-letter-2925464-2026-06-12|url-status=live}}</ref>\n| leader_title1 = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name1 = [[Kaustuv Bagchi|Koustav Bagchi]] ([[Bharatiya Janata Party|BJP]])\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 10.61\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 15\n| population_total = 152,784\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Bengali language|Bengali]]<ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=Nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=29 August 2019|page=85|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref><ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=Wb.gov.in|access-date=29 August 2019|archive-date=14 June 2020|archive-url=https://web.archive.org/web/20200614062657/https://wb.gov.in/404-page.aspx?aspxerrorpath=%2Fportal%2Fweb%2Fguest%2F404-page.aspx|url-status=live}}</ref>\n| demographics1_title2 = Additional&nbsp;official\n| demographics1_info2 = [[Hindi]], [[English language|English]]<ref name=\"wblangoff\"/>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 700120, 700121, 700122, 700123\n| area_code = +91 33\n| area_code_type = Telephone code\n| registration_plate = WB-23/WB-24\n| population_demonym = Barrakpurians\n| custom_label1_sec1 = [[Police forces of the states and union territories of India|Police]]\n| custom_data1_sec1= [[Barrackpore Police]]\n| custom_label2_sec1 = [[Lok Sabha]] constituency\n| custom_data2_sec1 = [[Barrackpore (Lok Sabha constituency)|Barrackpore]]\n| website = {{URL|https://bkpmuty.in/}}\n| custom_label2_sec2 = [[Vidhan Sabha]] constituency\n| custom_data2_sec2 = [[Barrackpore (Vidhan Sabha constituency)|Barrackpore]]\n}}\n\n'''Barrackpore''', also spelled as '''Barrackpur''',<ref>{{Cite web |date=2025-04-08 |title=Barrackpore {{!}} Kolkata, Map, & Facts {{!}} Britannica |url=https://www.britannica.com/place/Barrackpore |access-date=2025-05-09 |website=www.britannica.com |language=en}}</ref> is a city and a municipality in  [[North 24 Parganas district|North 24 Parganas]] district in the [[India|Indian]] state of [[West Bengal]]. It is the headquarters of the [[Barrackpore subdivision]].<ref>{{cite web|url=https://www.barrackpore.gov.in/|title=Barrackpore Sub-Division|publisher=|access-date=19 Jan 2026|archive-date=13 July 2024|archive-url=https://web.archive.org/web/20240713192937/https://www.barrackpore.gov.in/|url-status=dead}}</ref> The city is a part of the area covered by [[Kolkata Metropolitan Development Authority]] (KMDA).<ref>{{cite web|url=https://kmda.wb.gov.in/page/cms/introducing_kmda_011393|title=Kolkata Metropolitan Development Authority|publisher=KMDA|access-date=19 Jan 2026|archive-date=28 January 2025|archive-url=https://web.archive.org/web/20250128095658/https://kmda.wb.gov.in/page/cms/introducing_kmda_011393|url-status=dead}}</ref><ref>{{cite web|url=https://kmda.wb.gov.in/page/cms/map_of_kma_c1fed8|title=Kolkata Metropolitan Area Map|publisher=KMDA|access-date=19 Jan 2026|archive-date=28 May 2026|archive-url=https://web.archive.org/web/20260528154243/https://kmda.wb.gov.in/page/cms/map_of_kma_c1fed8|url-status=dead}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1698759,
+"ns": 0,
+"title": "Baghmara, Meghalaya",
+"revisions": [
+{
+"revid": 1391462949,
+"parentid": 1377560061,
+"timestamp": "2026-12-14T11:34:59Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other places|Baghmara (disambiguation)}}\n{{Use dmy dates|date=November 2018}}\n{{Use Indian English|date=November 2018}}\n{{more references|date=August 2025}}\n{{Infobox settlement\n| name                   = Baghmara\n| native_name            = Wa'gesik\n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = City\n| image                  = Baghmara, South Garo Hills.jpg\n| alt                    = \n| caption                = Baghmara Town\n| pushpin_map            = India Meghalaya#India\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location in Meghalaya, India\n| coordinates            = {{coord|25|11|37.274|N|90|38|46.165|E|format=dms|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Meghalaya]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[South Garo Hills district|South Garo Hills]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = Balman A Sangma (Bong)\n| named_for              = The fight between Bong Lasker and a Bengal Tiger\n| government_type        = \n| governing_body         = \n| leader_title           = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name            = \n| leader_title1          = [[Member of Parliament|MP]]\n| leader_name1           = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 13131\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = \n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Regional\n| demographics1_info1    = [[Garo language|Garo]] & [[Atong language (Sino-Tibetan)| Atong ]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 794 102\n| area_code_type         = Telephone code\n| area_code              = 91 03639\n| registration_plate     = ML-09\n| custom_label_sec1      = \n| custom_data_sec1       = \n| website                = \n| footnotes              = \n}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n'''Baghmara''' (IPA: ˌbægˈmɑ:rə) also known as বাঘমারা in Bangla is the headquarters of the [[South Garo Hills]] district in the state of [[Meghalaya]] in [[India]]. The place is bordered by Durgapur Upazilla of Netrokona District of the [[Mymensingh Division]] of [[Bangladesh]] and is about 113&nbsp;km from [[Tura, India|Tura]], 248&nbsp;km from [[Guwahati]], and 287&nbsp;km from state capital [[Shillong]]. The [[Someshwari River]], also known as the [[Simsang River|Simsang]] in the [[Garo language|Garo]] language, flows through its expanse and is also covered in hills and tracts along the way. This southern part of the Garo Hills region has several tourist spots and is a tourist destination for both domestic and international tourists.{{fact|date=August 2025}} \n\nThe [[Siju Cave]] is about 45&nbsp;km away and to get to Siju, one needs to go through Baghmara. The [[Balphakram National Park]] is 66&nbsp;km away and one needs to pass through this town to get there. The modes of transport is limited to buses and jeeps. This place is known for its fish dishes and has a historical sea trading connection with Bangladesh.{{fact|date=August 2025}} It is also the native place of the first Chief Minister of Meghalaya [[Williamson A. Sangma|Captain Williamson Sangma]] and he always represented [[Baghmara, Meghalaya Assembly constituency|Baghmara constituency]].{{fact|date=August 2025}}\n\nThis place is home to the carnivorous [[pitcher plant]] and has the [[Baghmara Pitcher Plant Wildlife Sanctuary|Pitcher plant sanctuary]] located at Dilsa Hill colony of Baghmara."
+}
+}
+}
+]
+},
+{
+"pageid": 1792720,
+"ns": 0,
+"title": "Bagha Purana",
+"revisions": [
+{
+"revid": 1382356369,
+"parentid": 1374968622,
+"timestamp": "2026-10-28T07:36:49Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Bagha Purana\n| type                   = small town\n| image                  = \n| alt                    = \n| caption                = \n| nickname               = \n| pushpin_map            = India Punjab#India\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|30.6833|N|75.1|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_name2      = [[Moga district|Moga]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 25206\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 142038\n| area_code              = 01636\n| area_code_type         = Telephone code\n| registration_plate     = PB-69\n| website                = {{URL|http://www.baghapurana.com}}\n| footnotes              = \n| demographics1_info1    = [[Punjabi language|Punjabi]]\n}}\n'''Bagha Purana''' is a town and a [[municipal council]] in the  [[Moga district]] which is about 21 km away from Moga city in the state of [[Punjab (India)|Punjab]]. It is a town in the heart of Punjab’s Malwa region. The town acts as a major centre point connecting major cities of Malwa region."
+}
+}
+}
+]
+},
+{
+"pageid": 2154479,
+"ns": 0,
+"title": "Baramati",
+"revisions": [
+{
+"revid": 1385577849,
+"parentid": 1368809684,
+"timestamp": "2026-11-14T01:03:31Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Industrial City in Maharashtra, India}}\n{{more citations needed|date=February 2013}}\n{{Use dmy dates|date=June 2018}}\n{{Use Indian English|date=June 2018}}\n{{Infobox settlement\n| name                     = Baramati\n| native_name              = \n| native_name_lang         = \n| other_name               = Bhimthadi\n| type          = City/Taluka\n| alt                = \n| caption            = Baramati\n| nickname                 = \n| pushpin_map              = India Maharashtra\n| pushpin_label_position   = right\n| pushpin_alt          = \n| pushpin_caption      = Location in Maharashtra, India\n| coordinates              = {{coord|18.15|N|74.58|E|display=inline,title}}\n| subdivision_type         = Country\n| subdivision_name         = India\n| subdivision_type1        = [[States and territories of India|State]]\n| subdivision_type2        = [[List of districts of India|District]]\n| subdivision_name1        = [[Maharashtra]]\n| subdivision_name2        = [[Pune district|Pune]]\n| established_title        = <!-- Established -->\n| established_date         = \n| founder                  = \n| named_for                = \n| government_type          = [[Municipal Council]] for City and [[Panchayat Samiti]] for rural area\n| governing_body           = Baramati Municipal Council for City & Baramati Panchayat Samiti for Rural Area\n| unit_pref                = Metric\n| area_footnotes           = \n| area_total_km2           = \n| area_rank                = \n| elevation_footnotes      = \n| elevation_m              = 538\n| population_total         = 54,415\n| population_as_of         = 2011\n| population_footnotes     = \n| population_density_km2   = auto\n| population_rank          = \n| population_demonym       = Baramatikar\n| demographics_type1       = Languages\n| demographics1_title1     = Official\n| time_zone1                = [[Indian Standard Time|IST]]\n| utc_offset1              = +5:30\n| postal_code_type         = [[Postal Index Number|PIN]]\n| postal_code              = 413102\n| area_code                = 02112\n| area_code_type           = Telephone code\n| registration_plate       = MH-42\n| website                  = {{URL|baramatimunicipalcouncil.in}}\n| demographics1_info1      = [[Marathi language|Marathi]]\n| official_name            = \n}}\n'''Baramati''' ({{lang|mr|बारामती}}) is a city, tehsil, and municipal council in Pune district of the Indian state of Maharashtra. It is located approximately 100&nbsp;km southeast of Pune and about 250&nbsp;km from Mumbai."
+}
+}
+}
+]
+},
+{
+"pageid": 2271930,
+"ns": 0,
+"title": "Bantwal",
+"revisions": [
+{
+"revid": 1390432731,
+"parentid": 1380704791,
+"timestamp": "2026-12-09T08:59:21Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{refimprove|date=August 2012}}\n\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Bantwal\n| native_name            = \n| native_name_lang       = Kannada\n| other_name             = \n| type                   = Suburb\n| image                  = File:Bantwal. Kashi mutt.jpg\n| alt                    = \n| caption                = \n| nickname               = \n| pushpin_map            = \n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|12.8936|N|74.9947|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_type3      = Nearest City\n| subdivision_name1      = [[Karnataka]]\n| subdivision_name2      = [[Dakshina Kannada district|Dakshina Kannada]]\n| subdivision_name3      = [[Mangalore]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 25\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 36\n| population_total       = 40,155\n| population_as_of       = 2011<ref>{{cite web|url=http://www.bantwaltown.gov.in/ |title=Home &#124; ಬಂಟ್ವಾಳ ಪುರಸಭೆ |access-date=2013-10-21 |url-status=dead |archive-url=https://web.archive.org/web/20131021123414/http://www.bantwaltown.gov.in/ |archive-date=2013-10-21 }}</ref>\n| population_footnotes   = \n| population_density_km2 = 1473.2\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 574 211\n| area_code              = 08255\n| area_code_type         = Telephone code\n| registration_plate     = KA-70\n| website                = {{URL|www.bantwaltown.mrc.gov.in/}}\n| footnotes              = \n| demographics1_info1    = [[Kannada language|Kannada]],[[Tulu language|Tulu]]\n| official_name          = \n}}\n'''Bantwal''' ({{audio|LL-Q33673 (kan)-Yakshitha-ಬಂಟ್ವಾಳ.wav|listen}}) is a city and taluk centre in [[Dakshina Kannada]] [[Districts of Karnataka|district]], [[Karnataka]], [[India]], and the headquarters of [[Bantwal taluk]]. It is located {{convert|25|km|mi|0|abbr=on}} East of [[Mangalore|Mangalore city center]]. BC Road-Kaikamba of [[Bantwal]] is one of the fastest developing areas in [[Dakshina Kannada]] district of [[Karnataka]]. \n\nAlong with BC Road-Kaikamba, [[Panemangalore]] & Melkar regions are also urbanized. They are also developing as the eastern suburbs of [[Mangalore]]. Towards east of [[Mangalore]], the stretch to BC Road-Kaikamba region forms a continuous [[Mangalore]] Urban Agglomeration area which is currently the second biggest in [[Karnataka]] after [[Bangalore]]. Bantwal is the fourth largest urban area in [[Dakshina Kannada]] district after [[Mangalore]], [[Ullal]] (both comes under [[Mangalore]] Urban Agglomeration area) & [[Puttur, Karnataka|Puttur]] in terms of population.\n\n[[File:Srirama Sitadevi temple, bantwal.jpg|thumb|Srirama Sitadevi Temple]]\n[[File:Melkar temple. BC road.jpg|thumb|Panemangaluru Bypass Junction]]"
+}
+}
+}
+]
+},
+{
+"pageid": 2523097,
+"ns": 0,
+"title": "Budaun",
+"revisions": [
+{
+"revid": 1389215092,
+"parentid": 1387671945,
+"timestamp": "2026-12-02T11:46:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=July 2023}}\n{{Use Indian English|date=March 2015}}\n{{Infobox settlement\n| name               = Budaun\n<!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->| type    = City\n| image      = Bhamashah Chowk Budaun 01.jpg\n| alt          = \n| caption      = Bhamashah Chowk, Budaun\n| pushpin_map        = India Uttar Pradesh\n| pushpin_label_position = Right\n| pushpin_alt    = \n| pushpin_caption = Location in Uttar Pradesh, India\n| coordinates        = {{coord|28.05|N|79.12|E|display=inline,title}}\n| subdivision_type   = Country\n| subdivision_name   = {{flag|India}}\n| subdivision_type1  = [[States and territories of India|State]]\n| subdivision_type2  = [[List of regions of India|Region]]\n| subdivision_type3  = Division\n| subdivision_type4  = [[List of districts of India|District]]\n| subdivision_name1  = [[Uttar Pradesh]]\n| subdivision_name2  = [[Rohilkhand]]\n| subdivision_name3  = [[Bareilly division|Bareilly]]\n| subdivision_name4  = [[Budaun district|Budaun]]\n| established_title  = Settled\n| established_date   = 905AD (Modern City), 220BC (Ancient City)\n| founder            = \n| named_for          = Prince Budh\n| government_type    = \n| governing_body     = Budaun Municipal Council\n| leader_title1      = Chairman\n| leader_name1       = Fatma Raza\n| unit_pref          = Metric\n| area_footnotes     = \n| area_total_km2     = 81\n| area_rank          = \n| elevation_footnotes = \n| elevation_m        = 164\n| population_total   = 159,221\n| population_as_of   = 2011\n| population_footnotes = <ref name=2011census />\n| population_density_km2 = 5489\n| population_metro   = \n| population_metro_footnotes = \n| population_rank    = 17\n| population_demonym = Badayuni\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +5:30\n| postal_code_type   = [[Postal Index Number|PIN]]\n| postal_code        = 243601\n| area_code          = 05832\n| area_code_type     = Telephone code\n| iso_code           = [[ISO 3166-2:IN|IN-UP-BD]]\n| registration_plate = UP-24\n| unemployment_rate  = \n| custom_label1_sec1   = Coastline\n| custom_data1_sec1   = {{Convert|0|km|mi}}\n| custom_label1_sec2   = [[Climate of India|Climate]]\n| custom_data1_sec2   = [[Climatic regions of India|HS-TH]] <small>([[Köppen climate classification|Köppen]])</small>\n| website            = {{URL|http://www.badaun.nic.in/}}\n| footnotes          = Also known as 'City of Saints' or 'Madinat ul Awliya', famous for its Pedas, 'Mentha City' of India.\n| leader_title2      = [[Member of Parliament (India)|MP]]\n| leader_name2       = [[Aditya Yadav]]\n| leader_title3      = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name3       = [[Mahesh Chandra Gupta]]\n| demographics1_info1 = [[Hindi language|Hindi]], [[Urdu language|Urdu]], English\n| custom_label2_sec1   = [[Human sex ratio|Sex ratio]]\n| custom_data2_sec1   = 907 female/1000 male\n| custom_label3_sec1   = Literacy\n| custom_data3_sec1   = 73.00%\n| custom_label4_sec1   = Civic agency\n| custom_data4_sec1   = Budaun Development Authority\n| custom_label5_sec1   = Governing body\n| custom_data5_sec1   = [[Government of UP]]<br />[[Government of India]]\n| custom_label2_sec2   = [[Precipitation (meteorology)|Precipitation]]\n| custom_data2_sec2   = {{convert|843|mm|in}}\n| custom_label3_sec2   = Avg. annual temperature\n| custom_data3_sec2   = {{convert|27.5|°C|°F}}\n| custom_label4_sec2   = Avg. summer temperature\n| custom_data4_sec2   = {{convert|39.8|°C|°F}}\n| custom_label5_sec2   = Avg. winter temperature\n| custom_data5_sec2   = {{convert|11.5|°C|°F}}\n| official_name      = \n| leader_title4      = \n| leader_name4       = \n}}\n'''Budaun''' ([[Hindi–Urdu transliteration|romanised]]: Badāʾūn or Badāyūn, {{IPA|hi|bəd̪aːjũː}}) is a medieval city and headquarters of [[Budaun district]],<ref name=\"District census\">{{cite web | url=http://www.census2011.co.in/census/district/520-budaun.html | title=Budaun District : Census 2011 data | publisher=Indian Census 2011 | access-date=17 January 2014}}</ref> in the [[India]]n state of [[Uttar Pradesh]]. It is located about a mile east of the [[Sot River|Sot river]], and 27&nbsp;km north of the [[Ganges river|Ganges]],<ref name=\"badaun.nic.in\">{{Cite web |url=http://badaun.nic.in/ |title=Nic Budaun Welcomes You |access-date=21 October 2011 |archive-url=https://web.archive.org/web/20110721163216/http://badaun.nic.in/ |archive-date=21 July 2011 |url-status=dead  }}</ref> in the [[Rohilkhand]] [[:File:UP region map.gif|region of Uttar Pradesh]]. According to the [[List of cities in India by population|2011 census]], Budaun has a population of 159,221, which is projected to be 161,555 at present.<ref>{{Cite web |last=World Population Review |title=Population of Cities in India 2023 |url=https://worldpopulationreview.com/countries/cities/india}}</ref> Budaun rose to historical importance as the capital of the [[Delhi Sultanate]] for four years from 1210 CE to 1214 CE during the reign of [[Sultan]] [[Iltutmish]]. It was the most important post of Northern Frontier during [[Mughal Empire|Mughal]] reign. Budaun is a big market, historically famous and religiously important city. Budaun is 230&nbsp;km south-east of [[New Delhi]] and 245&nbsp;km north-west of Lucknow, both taking about 6 hours by road.<ref>{{Cite web|url=http://www.mapsofindia.com/distance/new-delhi-to-badaun.html|title=Distance between New Delhi and Badaun, New Delhi to Badaun Distance}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2534380,
+"ns": 0,
+"title": "Balurghat",
+"revisions": [
+{
+"revid": 1384031334,
+"parentid": 1382804892,
+"timestamp": "2026-11-06T06:29:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=March 2026}}\n{{Use dmy dates|date=March 2026}}\n{{Infobox settlement\n| name              = Balurghat\n| native_name       = \n| native_name_lang  = \n| other_name        = \n| nickname          = \n| type              = City\n| image             = {{multiple image\n| border      = infobox\n| total_width = 300\n| image_style = \n| perrow      = 1/1/2/2\n| image1      = 1971 Pakistani Tank which surrendered to Indian Army in Balurghat.jpg\n| caption1    = [[Indo-Pakistani war of 1971|1971 War]] Tank More Balurghat\n| image2      = Kachikala club Durga Puja.jpg\n| caption2    = [[Durga Puja]] in Balurghat\n| image3      = Balurghat.jpg\n| caption3    = [[Balurghat Railway Station]]\n| image4      = Balurghat-college-museum.png\n| caption4    = Balurghat Museum\n| image5      = Balurghat Airport.jpg\n| caption5    = [[Balurghat Airport]]\n| image6      = City Centre Balurghat Night Picture.jpg\n| caption6    = City Centre Balurghat\n}}\n| pushpin_map       = India West Bengal#India3\n| pushpin_caption   = Location in West Bengal, India\n| coordinates       = {{coord|25.22|N|88.76|E|display=inline,title}}\n| subdivision_type  = Country\n| subdivision_name  = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[Administrative divisions of West Bengal|Division]]\n| subdivision_type3 = [[List of districts of West Bengal|District]]\n| subdivision_type4 = Subdivision\n| subdivision_name1 = [[West Bengal]]\n| subdivision_name2 = [[Malda division]]\n| subdivision_name3 = [[Dakshin Dinajpur]]\n| subdivision_name4 = [[Balurghat subdivision]]\n| established_title = <!-- Established -->\n| established_date  = \n| government_type   = [[Municipal council (India)|Municipality]]\n| governing_body    = Balurghat Municipality\n| leader_title      = [[Mayor (India)|Chairman]]\n| leader_name       = Surajit Saha ([[Trinamool Congress|TMC]])<ref>{{cite news |last=Sen |first=Kousik |title=South Dinajpur: Balurghat gets new civic chief |url=https://www.telegraphindia.com/west-bengal/south-dinajpur-balurghat-gets-new-civic-chief-prnt/cid/2143218 |work=The Telegraph India |date=18 January 2026 |access-date=19 February 2026 |archive-date=18 February 2026 |archive-url=https://web.archive.org/web/20260218164321/https://www.telegraphindia.com/west-bengal/south-dinajpur-balurghat-gets-new-civic-chief-prnt/cid/2143218 |url-status=live }}</ref>\n\n| unit_pref               = Metric\n| area_footnotes          = <ref name='Balurghat City'>{{cite web|title=Balurghat Municipality|url=https://www.sudawb.org/wbdma_oldversion/HTM/DIS/MUNI_ULB_Balurghat.htm|website=sudawb.org|access-date=25 November 2020}}</ref>\n| area_total_km2          = 10.76\n| elevation_footnotes     = \n| elevation_m             = 24\n| population_total        = 151,416\n| population_as_of        = 2011\n| population_footnotes    = <ref name=\"Census2011Gov\"/>\n| population_density_km2  = auto\n| population_blank1_title = City Rank\n| population_blank1       = [[List of cities in West Bengal by population|20th in West Bengal]]\n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Bengali language|Bengali]]<ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=Wb.gov.in|access-date=14 July 2019|archive-date=14 June 2020|archive-url=https://web.archive.org/web/20200614062657/https://wb.gov.in/404-page.aspx?aspxerrorpath=%2Fportal%2Fweb%2Fguest%2F404-page.aspx|url-status=live}}</ref><ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=Nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=14 July 2019|page=85|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2    = Additional&nbsp;official\n| demographics1_info2     = [[English language|English]]<ref name=\"wblangoff\"/>\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 733101, 733102, 733103\n| area_code               = 03522\n| area_code_type          = Telephone code\n| registration_plate      = [[List of Regional Transport Office districts in India#WB—West Bengal|WB-61]] to [[List of Regional Transport Office districts in India#WB—West Bengal|WB-62]]\n| custom_label1_sec1      = [[Lok Sabha]] constituency\n| custom_data1_sec1       = [[Balurghat (Lok Sabha constituency)|Balurghat]]\n| demographics2_title2    = Recognised Regional\n| demographics2_info2     = \n| custom_label2_sec1      = [[Vidhan Sabha]] constituency\n| custom_data2_sec1       = [[Balurghat (Vidhan Sabha constituency)|Balurghat]]\n| custom_label3_sec1      = [[Airport]]\n| custom_data3_sec1       = [[Balurghat Airport]]\n| custom_label4_sec1      = [[Transit system|Transit]]\n| custom_data4_sec1       = '''[[National highways of India|Highway]]''': [[National Highway 512 (India)|NH-512]]<br />'''[[Indian Railways|Railway]]''': [[Balurghat railway station|BLGT]]\n| custom_label5_sec1      = City Development Authority\n| custom_data5_sec1       = [[Department of North Bengal Development|NBDD]]\n| official_name           = \n| website                 = {{URL|https://wb.gov.in/|Government of West Bengal}}<br/>{{URL|https://ddinajpur.nic.in/|Dakshin Dinajpur}}<br/>{{URL|http://www.balurghatmunicipality.org/|Balurghat Municipality}}<br/>{{URL|https://www.dakshindinajpurzp.org/|Dakshin Dinajpur Zilla Parishad}}\n}}\n\n'''Balurghat''' is a city and municipality in the [[Dakshin Dinajpur]] district of [[West Bengal]], [[India]], and serves as the district headquarters. Located along [[National Highway 512]] and the [[Atrai River]], it is an important center for trade, education, and administration. The local economy is mainly based on agriculture, especially rice cultivation, along with small-scale industries. Its proximity to the [[Bangladesh]] border also gives it strategic importance.<ref>{{cite web | url = http://www.censusindia.gov.in/2011census/dchb/DCHB_A/19/1905_PART_A_DCHB_DAKSHIN%20DINAJPUR.pdf | title = District Census Handbook Dakshin Dinajpur, Series 20, Part XII A | work = Census of India 2011, Page 13: Physiography | publisher = Directorate of Census Operations, West Bengal | access-date = 24 November 2018 | archive-date = 19 June 2018 | archive-url = https://web.archive.org/web/20180619020711/http://censusindia.gov.in/2011census/dchb/DCHB_A/19/1905_PART_A_DCHB_DAKSHIN%20DINAJPUR.pdf | url-status = live }}</ref><ref>{{cite web | url = http://www.dcmsme.gov.in/dips/DAKSHIN_DINAJPUR.pdf | title = Brief Industrial Profile of Dakshin Dinajpur district | work = Pages 3-4: Topography | publisher = MSME Development Institute Kolkata | access-date = 24 November 2018 | archive-date = 6 February 2020 | archive-url = https://web.archive.org/web/20200206030751/http://dcmsme.gov.in/dips/DAKSHIN_DINAJPUR.pdf | url-status = live }}</ref><ref>{{cite web | url = http://www.ddinajpur.nic.in/River/river.html | title = Dakshin Dinajpur district | work = Rivers | publisher = District Administration | access-date = 24 November 2018 | archive-date = 6 December 2018 | archive-url = https://web.archive.org/web/20181206005142/http://www.ddinajpur.nic.in/River/river.html | url-status = dead }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2665123,
+"ns": 0,
+"title": "Bangaon",
+"revisions": [
+{
+"revid": 1378738654,
+"parentid": 1362836876,
+"timestamp": "2026-10-05T23:57:14Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in West Bengal, India}}\n{{Other uses}}\n{{EngvarB|date=April 2018}}\n{{Use dmy dates|date=April 2018}}\n{{Infobox settlement\n| name                   = Bangaon\n| other_name             = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| nickname               = \n| type                   = City\n| image                  = {{multiple image\n |border=infobox\n |image_style=border:1;\n |total_width=280\n |perrow=1/2\n |image1 = BONGAON BRIDGE NEW - panoramio.jpg\n |image2 = বনগাঁ সুপার স্পেশ্যালিটি হাসপাতাল Bangaon Super Speciality Hospital ২০২০-১১-১৮ গ.jpg\n |image3 = Bongaon Maha Shasan.jpg\n |image4 = BONGAON COURT - panoramio.jpg\n |image5 = Bangaon Municipality WP 20180119 13 51 53 Pro.jpg\n |image6 = ইছামতি নদী- বনগাঁয় সাতভাই কালীতলা মন্দিরের কাছে ইছামতি নদী - Ichamati River, Bongaon, West Bengal - ২০২১০১১২ খ.jpg\n}}\n| alt                    = \n| caption                = '''Clockwise from top''': Roy Bridge, Bangaon Mahashamshan, Municipality Office Building, [[Ichhamati River]] near Satbhai Kalitala Temple, Bangaon Subdivisional Court, Bangaon Super Specialty Hospital\n| pushpin_map            = India West Bengal#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in West Bengal, India\n| coordinates            = {{coord|23.07|N|88.82|E|type:city(111000)_region:IN-WB|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = State\n| subdivision_name1      = [[West Bengal]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[North 24 Parganas district|North 24 Parganas]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipal Corporations in India|Municipality]]\n| governing_body         = Bangaon Municipality\n| leader_title1          = Municipality chairman\n| leader_name1           = Gopal Seth<ref>[https://bongaonmunicipality.org/ Bongaon Municipality]. Retrieved 24 July 2012</ref>\n| leader_title2          = MLA\n| leader_name2           = [[Ashok Kirtania]]<ref>{{cite web|title=Bangaon City|url=https://results.eci.gov.in/Result2021/ConstituencywiseS2595.htm?ac=95}}</ref>\n| leader_title3          = MP\n| leader_name3           = [[Shantanu Thakur]]\n| unit_pref              = Metric\n| area_footnotes         = <ref>{{cite web|title=Bangaon City|url=https://www.bongaonmunicipality.org/about/}}</ref>\n| area_rank              = \n| area_total_km2         = 14.27\n| elevation_footnotes    = \n| elevation_m            = 7\n| population_total       = 110,668\n| population_as_of       = 2011\n| population_rank        = UA: 30th in [[West Bengal]]\n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Bengali language|Bengali]], English\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = \n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Bangaon (Lok Sabha constituency)|Bangaon]]\n| custom_label2_sec1     = [[Vidhan Sabha]] constituency\n| custom_data2_sec1      = [[Bangaon Uttar (Vidhan Sabha constituency)|Bangaon Uttar]]\n| website                = [http://north24parganas.nic.in/n24p/index.php north24parganas.nic.in]\n| iso_code               = [[ISO 3166-2:IN|IN-WB]]\n| footnotes              = \n}}\n\n'''Bangaon''' is a city and a [[municipality]] of [[North 24 Parganas district]] in the [[India]]n [[States and territories of India|state]] of [[West Bengal]]. It is the headquarters of the [[Bangaon subdivision]]."
+}
+}
+}
+]
+},
+{
+"pageid": 2854757,
+"ns": 0,
+"title": "Barara",
+"revisions": [
+{
+"revid": 1374983081,
+"parentid": 1344648272,
+"timestamp": "2026-09-15T04:40:08Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Distinguish|text=Addis Ababa, Ethiopia, which was known as Barara in the 15th century}}\n{{Use dmy dates|date=May 2025}}\n{{Use Indian English|date=October 2017}}\n{{multiple issues|{{original research|date=June 2015}}\n{{unreliable sources|date=June 2015}}\n{{more citations needed|date=June 2015}}\n{{self-published|date=June 2015}}}}\n{{Infobox settlement\n| name              = Barara\n| native_name       = \n| native_name_lang  = <!-- ISO 639-2 code e.g. \"fr\" for French. If more than one, use {{lang}} instead -->\n| type              = City\n| image             = \n| caption           = \n| pushpin_map       = India Haryana#India\n| coordinates       = ko{{coord|30.21349|77.03877|display=inline,title}}\n| subdivision_type  = Country\n| subdivision_name  = India\n| subdivision_type1 = State\n| subdivision_name1 = Haryana\n| subdivision_type2 = District\n| subdivision_name2 = Ambala\n| utc_offset        = +5:30\n| area_code_type    = [[Subscriber trunk dialling|STD]]\n| area_code         = 01731\n| website           = <!-- {{Barara|http://mcbarara.org }} -->\n}}\n'''Barara''' is a city [[municipality]] and sub-district [[Divisions of Haryana#Revenue divisions|tehsil]] and [[Community development block in India|development block]] in the Ambala district of the Indian state of [[Haryana]]."
+}
+}
+}
+]
+},
+{
+"pageid": 2984796,
+"ns": 0,
+"title": "Bailhongal",
+"revisions": [
+{
+"revid": 1376419325,
+"parentid": 1374970667,
+"timestamp": "2026-09-24T01:47:55Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date = April 2015}}\n{{Use dmy dates|date=April 2023}}\n{{Infobox settlement\n| name                   = Bailhongal\n| other_name             = Bailahongala\n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Karnataka\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|15.817|N|74.867|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_type2      = [[List of districts in India|District]]\n| subdivision_name2      = [[Belagavi district|Belagavi]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = City Municipal Council\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 15.30\n| area_rural_km2         = 1109.63\n| elevation_footnotes    = \n| elevation_m            = 664\n| population_total       = 125670\n| population_rural       = 332007\n| population_as_of       = 2024\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/589/download/2004/DH_2011_2901_PART_B_DCHB_BELGAUM.pdf|access-date=25 May 2024|title=Census Data Handbook 2011}}</ref>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Kannada]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 591 102\n| area_code_type         = Telephone code\n| area_code              = 08288\n| registration_plate     = KA-24\n| website                = https://bailhongalatown.mrc.gov.in/en\n| footnotes              = \n}}\n\n'''Bailhongal''' is a town, [[Taluk]] and one of the three Subdivisional headquarters<ref>{{cite web|url=https://ceg.karnataka.gov.in/aadhaar/public/page/Contact+Us/Contact+details+of+Assistant+Commissioners/en|access-date= 29 May 2024|title=District Subdivisions in Karnataka}}</ref> in [[Belagavi district]] of [[Karnataka]] state in southern [[India]]. The taluk headquarters is about 44&nbsp;km from the district headquarters.\n\nThere are important pilgrim places in the taluk. These include Bhartinand Swamiji Math Inchal, Sogal Someshwar Temple, Moorusavira matha, Kittur Channamma samadhi, Aifil Clock in Bazar Road,  Hafiz Bari Dargah, Markaz Masjid, and Jamia Masjid.  There are also historical places like [[Kittur]], where freedom fighters like Rani Chennamma and Sangolli Rayanna lived. Most of the agricultural land is controlled by the Malaprabha irrigation project. There are many educational institutes including [[taluka]]s such as Saundatti, Gokak, Belagavi.\n\nThere is a proposal to make Bailhongal as a separate district, to easy administration of the large [[Belagavi]] district, including Kittur, [[Savadatti]], Bailhongal and [[Ramdurg]] taluks with headquarter at Bailhongal. But the decision is yet to be pending because of district headquarter between Bailhongal and Gokak city crash \n\nBut Bailhongal is already a subdivision of Bailhongal, Kittur, Savadatti, Ramdurg, Gokak and Mudalgi talukas"
+}
+}
+}
+]
+},
+{
+"pageid": 3371892,
+"ns": 0,
+"title": "Bagalkote",
+"revisions": [
+{
+"revid": 1374968134,
+"parentid": 1359522647,
+"timestamp": "2026-09-15T02:37:15Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=August 2011}}\n{{Use dmy dates|date=February 2022}}\n{{Infobox settlement\n| name                   = Bagalkot\n| type                   = City\n| image                  = Relocated Shirur Agasi, Bagalkot.jpg\n| alt                    = \n| caption                = Reconstructed Shirur Agasi\n| nickname               = \n| mapframe               = yes\n| mapframe-zoom          = 6\n| map_alt                = \n| map_caption            = Bagalkote in Karnataka\n| pushpin_map            = \n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = \n| coordinates            = {{coord|16.1817|N|75.6958|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_name2      = [[Bagalkot district]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = City Municipal Council (CMC)\n| governing_body         = Bagalkot CMC & BTDA\n| leader_title           = District Collector\n| leader_name            = \n| unit_pref              = Metric\n| area_footnotes         = <ref name=\"census\">{{cite web|title=District Census Handbook – Guntur|url=http://www.censusindia.gov.in/2011census/dchb/2902_PART_B_DCHB_BAGALKOT.pdf|website=Census of India|publisher=The Registrar General & Census Commissioner|access-date=6 November 2012|pages=22}}</ref>\n| area_total_km2         = 49.06\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 537.06\n| population_total       = 112090\n| population_as_of       = 2011\n| population_footnotes   = <ref name=\"census\" />\n| population_density_km2 = 2183\n| population_rank        = \n| population_demonym     = Bagalkotians\n| custom_label_sec1      = {{nowrap|[[Official language]]}}\n| custom_data_sec1       = [[Kannada]]<ref>{{cite web |url=http://nclm.nic.in/shared/linkimages/NCLM50thReport.pdf |title=50th Report of the Commissioner for Linguistic Minorities in India (July 2012 to June 2013) |access-date=14 January 2015 |url-status=dead |archive-url=https://web.archive.org/web/20160708012438/http://nclm.nic.in/shared/linkimages/NCLM50thReport.pdf |archive-date=8 July 2016}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 587101-103\n| area_code              = 08354\n| area_code_type         = Telephone code\n| registration_plate     = KA-29, KA-48\n| website                = {{URL|bagalkotecity.mrc.gov.in}}\n| footnotes              = \n}}\n'''Bagalkot''', is a city in the state of Karnataka, India, which is also the headquarters of [[Bagalkot district]]. It is situated on branch of [[Ghataprabha River]], The population of the urban agglomeration was 111,933<ref name=\"ReferenceA\">\"District Census Handbook – Guntur\"</ref> according to the provisional results of 2011 national census of India, the city is spread over an area of {{convert|49.06|km2}}<ref name=\"ReferenceA\" /> with an average elevation of {{cvt|532|m}} above MSL.\n\nBagalkot became a separate district in when it was separated from the  undivided district of Bijapur (Vijayapur)"
+}
+}
+}
+]
+},
+{
+"pageid": 3376139,
+"ns": 0,
+"title": "Baghpat",
+"revisions": [
+{
+"revid": 1381466640,
+"parentid": 1374968969,
+"timestamp": "2026-10-22T18:24:25Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=March 2024}}\n{{Use Indian English|date=March 2024}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Baghpat\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang       = \n| other_name             = Vyaghraprastha\n| nickname               = \n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Uttar Pradesh#India3\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Uttar Pradesh, India\n| coordinates            = {{coord|28.95|N|77.22|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = State\n| subdivision_name1      = [[Uttar Pradesh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Baghpat district|Baghpat]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Nagar Palika|Municipal Board]]\n| governing_body         = Nagar Palika Parishad Baghpat\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 253\n| population_total       = 50,310\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = 986\n| population_demonym     = \n| population_footnotes   = <ref name=\"Census2011Gov\"/>\n| demographics_type1     = [[Language]]\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]<ref name=\"langoff\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=20 December 2018|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[Urdu]]<ref name=\"langoff\"/>\n| demographics1_title3   = Spoken\n| demographics1_info3    = [[Khadiboli]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 250609\n| registration_plate     = UP-17\n| website                = {{URL|bagpat.nic.in/}}\n| footnotes              = \n}}\n'''Baghpat''', historically known as '''Vyaghraprastha''', is a city in the [[Indian state]] of [[Uttar Pradesh]]. It is the [[administrative headquarters]] of [[Bagpat district]], which was established in 1997. It is part of the [[National Capital Region (India)|National Capital Region]], surrounding [[New Delhi]].<ref name=\":0\">{{cite web |title=About District |url=http://bagpat.nic.in/ |website=bagpat.nic.in |access-date=7 March 2020}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3415696,
+"ns": 0,
+"title": "Balrampur",
+"revisions": [
+{
+"revid": 1388116723,
+"parentid": 1374978776,
+"timestamp": "2026-11-26T17:50:41Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|other places|Balarampur (disambiguation)}}\n{{Use dmy dates|date=June 2024}}\n{{Use Indian English|date=June 2024}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Balrampur\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| type                   = Town\n| image                  = Statue Hall MLK PG College Balrampur.jpg\n| alt                    = \n| caption                = Maharani Lal Kunwari Post Graduate College\n| nickname               = \n| pushpin_map            = India Uttar Pradesh#India#Asia\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Uttar Pradesh, India\n| coordinates            = {{coord|27.43|N|82.18|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Uttar Pradesh]]\n| subdivision_name2      = [[Balrampur district, Uttar Pradesh|Balrampur]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 106\n| population_total       = 81,054\n| population_as_of       = 2011\n| population_footnotes   = <ref name=\"Census2011Gov\"/>\n| population_density_km2 = 692\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = [[Language]]\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]<ref name=\"langoff\">{{cite web|title=52nd REPORT OF THE COMMISSIONER FOR LINGUISTIC MINORITIES IN INDIA|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=21 December 2018|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[Urdu]]<ref name=\"langoff\"/>\n| demographics1_title3   = Regional language\n| demographics1_info3    = [[Awadhi language|Awadhi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 271201\n| registration_plate     = UP-47\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 912/1000[[male|♂]]/[[female|♀]]\n| website                = {{URL|www.balrampur.nic.in}}\n| footnotes              = \n}}\n'''Balrampur''' is a town and a [[municipal board]] in [[Balrampur district, Uttar Pradesh|Balrampur district]] in the [[States and territories of India|state]] of [[Uttar Pradesh]], [[India]]. It is situated on the bank of river [[West Rapti River|Rapti]] and is the district headquarters of [[Balrampur district, Uttar Pradesh|Balrampur district]].<ref>{{Cite web|date=3 August 2020|title=Rapti river is wreaking havoc in Balrampur district » Ampinity News|url=https://www.ampinitynews.com/rapti-river-is-wreaking-havoc-in-balrampur/47115/|access-date=2 October 2020|website=Ampinity News|language=en-US}}{{Dead link|date=May 2021 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3626388,
+"ns": 0,
+"title": "Bardoli",
+"revisions": [
+{
+"revid": 1374983814,
+"parentid": 1361360832,
+"timestamp": "2026-09-15T04:45:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|Satyagraha|Bardoli Satyagraha}}\n{{Multiple issues|\n{{Expert needed|1=India|reason=Provide more information about the community, expand the article|date=July 2019}}\n{{Update|date=July 2019}}\n}}\n{{Use dmy dates|date=June 2018}}\n{{Use Indian English|date=June 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Bardoli\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = City\n| image                  = Bardoli guj1.JPG\n| caption                = \n| pushpin_map            = India Gujarat#India3\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Gujarat, India\n| coordinates            = {{coord|21.12|N|73.12|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Gujarat]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Surat district|Surat]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 46\n| elevation_footnotes    = \n| elevation_m            = 22\n| population_total       = 475,963\n| population_as_of       = 2012\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 394601/02\n| area_code_type         = Telephone code\n| area_code              = 02622\n| registration_plate     = GJ-19\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 1000:1000 [[male|♂]]/[[female|♀]]\n| website                = {{URL|www.bardolinagarpalika.org}}\n| footnotes              = \n}}\n'''Bardoli''' (Gujarati: '''બારડોલી'''; Hindi: '''बारडोली''') is a town and a [[municipality]] in the [[Surat Metropolitan Region]]. Situated in [[South Gujarat|Southern Gujarat]] on the banks of the [[Mindhola River]] in [[Western India]], it is located approximately 35&nbsp;km east of [[Surat]] proper."
+}
+}
+}
+]
+},
+{
+"pageid": 3694736,
+"ns": 0,
+"title": "Baddi",
+"revisions": [
+{
+"revid": 1380440211,
+"parentid": 1379958369,
+"timestamp": "2026-10-15T18:48:54Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Baddi\n| other_name = \n| type = [[Industrial city]]\n| image = {{Photomontage |photo1a=Uphill view of Baddi city.jpg|photo2b=Ichhadhari Mandir, Baddi.jpg|Ichhadhari Mandir in Baddi city of Himachal Pradesh|size=300\n|position=center\n|spacing=2\n|color=#FFFFFF\n|border=1\n|color_border = white\n}}\n| alt = \n| caption = <div style=\"background:#CEE0F2;\"> '''From top to bottom:<br />''' Uphill view of Baddi city, Ichhadhari Temple located in city</div>\n| nickname = \n| map_alt = \n| map_caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh\n| coordinates = {{coord|30.928|N|76.796|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Solan district|Solan]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| leader_title2 = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name2 = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 426\n| population_total = 29,911\n| population_as_of = 2024\n| population_rank = [[List of cities in Himachal Pradesh by population|5 in HP]]\n| population_density_km2 = \n| population_demonym = \n| population_footnotes = <ref name=\"BAD\">{{cite web|url=http://www.census2011.co.in/data/town/800124-baddi-himachal-pradesh.html|title=Baddi Population Census 2011|publisher=Census 2011 India|accessdate=28 April 2018}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Puadhi dialect|Puadhi]], {{hlist|[[Mahasui]] ([[Baghati dialect|Baghati]])|([[Hinduri dialect|Hinduri]])<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>}}\n| demographics2_title1 = Native\n| demographics2_info1 = \n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 173205\n| area_code_type = Telephone code\n| area_code = 01795 (Nalagarh)<ref name=\"RefPhoneCode\">Bharat Sanchar Nigam Ltd. [http://www.bsnl.co.in/searchcode.php?state=Himachal%20Pradesh&pgno=0 STD Codes for cities in Himachal Pradesh] {{Webarchive|url=https://web.archive.org/web/20110526153150/http://www.bsnl.co.in/searchcode.php?state=Himachal%20Pradesh&pgno=0 |date=26 May 2011 }}</ref>\n| registration_plate = HP 12 (Nalagarh)\n| website = https://himachal.nic.in/en-IN/\n}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->'''Baddi''' is an [[industrial city]] and [[Nagar parishad|Municipal Council]], near [[Solan|Solan city]] and [[Chandigarh]] in the southwestern [[Solan district]] of [[Himachal Pradesh]], India.<ref>{{Cite web|title=Baddi Location Map, Where is Baddi|url=https://www.mapsofindia.com/india/where-is-baddi.html|access-date=2020-08-09|website=Maps of India}}</ref> It is part of the BBN ([[Baddi]]-[[Barotiwala]]-[[Nalagarh]]) industrial area. The town lies on the border of [[Himachal Pradesh]], [[Punjab, India|Punjab]] and [[Haryana]] states in the [[Shivalik Hills]], around {{Convert|65|km|mi}} west of [[Solan|Solan city]]. Baddi has biggest truck union and largest pharmaceutical hub in whole of the [[Asia]].<ref>{{Cite web |title=baddi |url=https://mcbaddi.in/ |access-date=2025-12-31 |website=mcbaddi.in}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5707431,
+"ns": 0,
+"title": "Bahadurgarh",
+"revisions": [
+{
+"revid": 1380673069,
+"parentid": 1378183918,
+"timestamp": "2026-10-17T05:07:01Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=August 2024}}\n{{Infobox settlement\n| name                   = Bahadurgarh\n| type                   = [[City]]\n| nickname               = \n| image                  = Bahadurgarh City metro station (as of Jul '22).jpg\n| pushpin_map            = India Haryana#India3\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| pushpin_label_position = \n| coordinates            = {{coord|28.68|N|76.92|E|display=inline,title}}\n| subdivision_type       = [[Country]]\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_name2      = [[Jhajjar district|Jhajjar]]\n| founder                =\n[[Rath tribe|Rathi Jats]]\n| named_for              = Baloch ruler Bahadur Khan\n| governing_body         = Municipal Council of Bahadurgarh\n| leader_title           = Chairperson\n| leader_name            = Mrs. Saroj Rathi\n| area_total_km2         = 50\n| population_total       = 170767 <ref>{{cite web|url=http://citypopulation.de/India-Haryana.html|title=Haryana (India): State, Major Agglomerations & Cities – Population Statistics, Maps, Charts, Weather and Web Information|website=citypopulation.de|access-date=1 January 2021}}</ref>\n| population_as_of       = 2011\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 124507\n| area_code              = 01276\n| area_code_type         = Tel Code\n| registration_plate     = HR-13 (Private), HR-63 (Commercial)\n| custom_label1_sec1     = [[Human gender ratio|gender ratio]]\n| custom_data1_sec1      = 1.13<!-- <ref name=2011Cities /> missing reference --> [[male|♂]]/[[female|♀]]\n\n|||\n| unemployment_rate    = \n| vehicle_registration = \n| demographics1_info1  = [[Hindi]], [[Haryanvi language|Haryanvi]]\n| custom_label2_sec1   = [[Vidhan Sabha]] constituency\n| custom_data2_sec1    = [[Bahadurgarh Assembly constituency|Bahadurgarh]]\n| custom_label3_sec1   = [[Urban planning|Planning]] agency\n| custom_data3_sec1    = [[Haryana Shahari Vikas Pradhikaran]]\n| custom_label4_sec1   = Civic agency\n| custom_data4_sec1    = [[Municipal council]] of Bahadurgarh\n| caption              = View of [[Bahadurgarh City metro station]] in Bahadurgarh, [[Jhajjar district]], [[Haryana]], [[India]]\n}}\n\n'''Bahadurgarh''' is a [[city]] and [[municipal council]] within  [[Jhajjar district]] in the [[India]]n state of [[Haryana]] and Part of National Capital Region or NCR of Delhi. The city comprises 31 wards and is approximately 21&nbsp;km from National Capital Territory (NCT) of [[Delhi]] and 31&nbsp;km from [[Jhajjar]], the district headquarter.\n\nBahadurgarh is also known as the \"Gateway of [[Haryana]]\"."
+}
+}
+}
+]
+},
+{
+"pageid": 5707479,
+"ns": 0,
+"title": "Baikunthpur, Chhattisgarh",
+"revisions": [
+{
+"revid": 1384930020,
+"parentid": 1374970633,
+"timestamp": "2026-11-10T21:36:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n| name                   = Baikunthpur\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Chhattisgarh#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Chhattisgarh, India\n| coordinates            = {{coord|23.25|N|82.55|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Chhattisgarh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Korea District|Koriya]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 556\n| population_total       = 28,431\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]], [[Chhattisgarhi language|Chhattisgarhi]]<ref>{{Cite web |url=https://www.indiacode.nic.in/bitstream/123456789/12800/1/the_chhattisgarh_official_language_act%2c_1957_no._5_of_1958%2c_date_24.01.1958.pdf |title=The Chhattisgarh Official Language (Amendment) Act, 2007 |publisher=indiacode.nic.in |year=2008 |access-date=25 December 2022 |archive-date=25 December 2022 |archive-url=https://web.archive.org/web/20221225172224/https://www.indiacode.nic.in/bitstream/123456789/12800/1/the_chhattisgarh_official_language_act,_1957_no._5_of_1958,_date_24.01.1958.pdf |url-status=live }}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 497335\n| area_code              = 7836\n| registration_plate     = CG-16\n| website                = \n| footnotes              = \n}}\n'''Baikunthpur''' is a town, a [[Nagar Palika]] and a notified area committee in [[Koriya District]] in the state of [[Chhattisgarh]], [[India]]. It is the administrative headquarters of [[Koriya district]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5707562,
+"ns": 0,
+"title": "Balachaur",
+"revisions": [
+{
+"revid": 1378537315,
+"parentid": 1374977225,
+"timestamp": "2026-10-04T22:56:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{more citations needed|date=February 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Balachaur\n| other_name             = \n| nickname               = \n| type                   = city\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Punjab\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|31.0667|N|76.3167|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Nawanshahr district|Nawanshahr]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 21631\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = PB 20\n| website                = \n| footnotes              = \n}}\n'''Balachaur'''<ref>{{Cite web |title=Villages & Towns in Balachaur Tehsil of Shahid Bhagat Singh Nagar, Punjab |url=https://www.census2011.co.in/data/subdistrict/219-balachaur-shahid-bhagat-singh-nagar-punjab.html |access-date=2024-12-16 |website=www.census2011.co.in}}</ref> is the chief town of Balachaur [[tehsil]] in the [[Nawanshahr district|Shaheed Bhagat Singh Nagar District]] of [[Punjab, India|Punjab]], [[India]].<ref>[https://web.archive.org/web/20200215063003/https://cgwb.gov.in/District_Profile/Punjab/Nawanshahr.pdf NAWANSHAHR DISTRICT PUNJAB]</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5707743,
+"ns": 0,
+"title": "Baloda Bazar",
+"revisions": [
+{
+"revid": 1386045808,
+"parentid": 1374978712,
+"timestamp": "2026-11-16T16:12:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Refimprove|date=January 2021}}{{Use dmy dates|date=August 2018}}{{Use Indian English|date=August 2018}}\n{{Infobox settlement\n| name = Baloda Bazar\n| native_name = \n| native_name_lang = Hindi and Chhattisgharhi\n| other_name = \n| type = Municipal council\n| image = Baloda bazar Administrative Building CG.png\n| alt = \n| caption = Collector Office Baloda\n| nickname = Baloda\n| pushpin_map = India Chhattisgarh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Chhattisgarh, India\n| coordinates = {{coord|21|39|25.16|N|82|9|39.824|E|display=inline,title}}\n| subdivision_type = [[India]]\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Chhattisgarh]]\n| subdivision_name2 = [[Baloda Bazar district|Baloda Bazar-Bhatapara]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 254\n| population_total = 30000\n| population_as_of = 2001\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| registration_plate = CG-22\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 493332 (Baloda Bazar)<ref>[https://indiapincodes.net/Chhattisgarh/Baloda-bazar/ Baloda Bazar]</ref>\n| website = {{URL|https://balodabazar.gov.in/}}\n| footnotes = \n| demographics1_info1 = [[Hindi language|Hindi]], [[Chhattisgarhi language|Chhattisgarhi]]\n| official_name = \n}}\n'''Baloda Bazar''' is a [[nagar palika parishad]] in [[Baloda Bazar district]] in the [[India]]n state of [[Chhattisgarh]]. On 15 August 2011, it was declared a [[district]]. Baloda Bazar is a large producer of [[cement]], as there are many [[Cement plant|cement plants]] including [[Ambuja Cements]], Rawan Cement Works, Nuvoco Cement Sonadih, Nu Vista Cement Risda, [[Shree Cement]] Khapradih, [[UltraTech Cement]] Hirmi, UltraTech Cement Rawan, and Ultratech Cement Kukurdih.  The geographical location of Baloda Bazar town is situated between 21.300 54′ to 31.450 14′ north latitude and 42.020 17′ to 82.290 07′ east longitude at an altitude of 270 m above sea level. The boundary of Baloda Bazar district situated in Raipur division touches Bemetara, Mungeli, Bilaspur, Janjgir, Sarangarh – Bilaigarh, Mahasamund and Raipur districts. According to the popular legend regarding the naming of Baloda Bazar, earlier traders from states like Gujarat, Haryana, Maharashtra, Orissa, Berar etc. used to gather in the Bhainsa Pasara of the town to buy and sell bulls and buffaloes (Boda). As a result of which its name became popular as Balboda Bazar, and later on it became Baloda Bazar.<ref>{{Cite web |title=जिला : बलौदाबाजार - भाटापारा {{!}} धार्मिक, आध्यात्मिक एवं औद्योगिक समृद्धि से परिपूर्ण {{!}} India |url=https://balodabazar.gov.in/ |access-date=2025-05-15 |language=hi-IN}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5707878,
+"ns": 0,
+"title": "Bandipore",
+"revisions": [
+{
+"revid": 1390005470,
+"parentid": 1381202881,
+"timestamp": "2026-12-07T00:31:24Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Jammu and Kashmir, India}}\n{{About|the municipality in India|its namesake district|Bandipore district}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name                    = Bandipore\n| official_name           = \n| native_name             = Bandüpūr\n| other_name              = Bandipora\n| nickname                = \n| type                    = Town\n| image                   = \n| alt                     = \n| caption                 = \n| pushpin_map             = Jammu and Kashmir#India\n| pushpin_label_position  = \n| pushpin_alt             = \n| pushpin_caption         = Location in Jammu and Kashmir\n| coordinates             = {{coord|34|25|23|N|74|38|10|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = India\n| subdivision_type1       = {{nowrap|[[States and union territories of India|Union Territory]]}}\n| subdivision_name1       = [[Jammu and Kashmir (union territory)|Jammu and Kashmir]]\n| subdivision_type2       = [[List of districts of Jammu and Kashmir|District]]\n| subdivision_name2       = [[Bandipore district|Bandipora]]\n| established_title       = <!-- Established -->\n| established_date        = \n| founder                 = \n| named_for               = \n| government_type         = \n| governing_body          = \n| unit_pref               = Metric\n| area_footnotes          = <ref name=PART_B_DCHB_BANDIPORE/>\n| area_rank               = \n| area_total_km2          = 13.40\n| elevation_footnotes     = \n| elevation_m             = \n| population_total        = 37,081\n| population_as_of        = 2011\n| population_rank         = \n| population_density_km2  = auto\n| population_demonym      = Bandüpūryuk, Bandipori, Bandiporiya, Bandipuri, Bandipuria\n| population_footnotes    = <ref name=PART_B_DCHB_BANDIPORE>{{cite report |url=https://censusindia.gov.in/2011census/dchb/0109_PART_B_DCHB_BANDIPORE.pdf |pages=20–21 |work=Census of India 2011 |title=District Census Handbook Bandipora, Part B |date=16 June 2014 |access-date=10 March 2021}}</ref>\n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Kashmiri language|Kashmiri]], [[Urdu]], [[Hindi]],  [[Dogri language|Dogri]], English<ref name=\"OfficialLang\">{{cite web |url=http://egazette.nic.in/WriteReadData/2020/222037.pdf |title=The Jammu and Kashmir Official Languages Act, 2020 |publisher=The Gazette of India|date=27 September 2020 |access-date=27 September 2020}}</ref><ref>{{cite news | title=Parliament passes JK Official Languages Bill, 2020 | work=Rising Kashmir | date=23 September 2020 | url=http://risingkashmir.com/news/parliament-passes-jk-official-languages-bill-2020 | access-date=23 September 2020 | archive-date=24 September 2020 | archive-url=https://web.archive.org/web/20200924141909/http://risingkashmir.com/news/parliament-passes-jk-official-languages-bill-2020 | url-status=dead }}</ref>\n| demographics_type2      = Demographics\n| demographics2_title1    = [[Literacy in India|Literacy]]\n| demographics2_info1     = 75.13% <!-- Measured as % literacy of people over 6. Population 37,081, of which 4,245 was 6 and under. Therefore 32,836 over 6. 24,670 literate people. -->\n| demographics2_title2    = Sex ratio\n| demographics2_info2     = 838 <!--males per 1,000 females.  20,176 males, 16,905 females -->\n| demographics2_footnotes = <ref name=PART_B_DCHB_BANDIPORE/>\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 193502\n| website                 = {{URL|bandipore.nic.in}}\n| footnotes               = \n| registration_plate_type = \n| registration_plate      = JK15\n}}\n\n'''Bandipore''' ({{IPAc-en|lang|ˌ|b|æ|n|d|ɪ|ˈ|p|ɔː}}) or '''Bandipora''' ({{IPA|ur|bɑːnɖiːpoːɾɑː}}; {{IPA|ks|banɖɨpuːr}}) is the headquarters of [[Bandipore district|district of Bandipore]] in the Jammu and Kashmir in the [[Kashmir conflict|disputed Kashmir region]]. It is located on the northern banks of [[Wullar Lake]]—the second-largest freshwater lake in Asia. From baramulla the gateway of bandipora is Kehnusa where bando Bandipora the distanceis 15"
+}
+}
+}
+]
+},
+{
+"pageid": 5708380,
+"ns": 0,
+"title": "Baruipur",
+"revisions": [
+{
+"revid": 1386073692,
+"parentid": 1379221906,
+"timestamp": "2026-11-16T19:40:58Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in West Bengal, India}}\n{{Distinguish|Baruipur (P)}}\n{{Use Indian English|date=June 2017}}\n{{Use dmy dates|date=March 2022}}\n{{Infobox settlement\n| name                   = Baruipur\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| type                   = [[Cities and towns in West Bengal|City]]\n| image                  = {{Photomontage\n| photo1a      = Baruipur Rajbari.jpg\n| photo2a      = Sadabrata Ghat-1.jpg\n| photo2b      = Baruipur Mahaprabhutala-1.jpg\n| photo3a      = Baruipur Rabindra Bhavan.jpg\n| photo3b      = Shibanipeeth.jpg\n| photo4a      = Baruipur High School-1.jpg\n| spacing      = 0.8\n| color_border = white\n| color        = white\n| size         = 300\n| foot_montage = clockwise from top: Baruipur Rajbari, Baruipur Mahaprabhutala, Shibanipeeth Maa Shibani Temple, Baruipur High School, Baruipur Rabindra Bhavan, Sadabrata Ghat}}\n| mapframe               = yes\n| mapframe-point         = none\n| pushpin_map            = India West Bengal#India#Asia#Earth\n| pushpin_map_size       = 300\n| pushpin_caption        = Location in West Bengal##Location in India##Location in Asia##Location in Earth\n| coordinates            = {{coord|22.3606792|N|88.4322502|E|region:IN-WB|format=dms|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = {{flagicon image|Seal of West Bengal.svg}} [[West Bengal]]\n| subdivision_type2      = [[Administrative divisions of West Bengal|Division]]\n| subdivision_name2      = [[Presidency division|Presidency]]\n| subdivision_type3      = [[List of districts of West Bengal|District]]\n| subdivision_name3      = [[South 24 Parganas]]\n| established_title      = <!-- Established -->\n| established_date       = \n| government_type        = [[Municipal Corporations in India|Municipality]]\n| governing_body         = Baruipur Municipality\n| leader_title           = \n| leader_name            = \n| unit_pref              = Metric\n| area_total_km2         = 9.50\n| area_footnotes         = \n| area_metro_km2         = \n| area_metro_footnotes   = \n| elevation_m            = 11\n| elevation_footnotes    = \n| population_as_of       = 2011\n| population_total       = 53,128\n| population_density_km2 = auto\n| population_footnotes   = \n| population_metro       = \n| population_density_metro_km2 = auto\n| population_metro_footnotes = \n| population_demonym     = \n| demographics_type1     = Demographics\n| demographics1_title1   = [[Literacy in India|Literacy]]\n| demographics1_info1    = 92.04 per cent\n| demographics1_title2   = [[Human sex ratio|Sex ratio]]\n| demographics1_info2    = 988 [[male|♂]]/[[female|♀]]\n| demographics_type2     = Languages\n| demographics2_title1   = Official\n| demographics2_info1    = [[Bengali language|Bengali]]<ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=Wb.gov.in|access-date=5 July 2019|archive-date=14 June 2020|archive-url=https://web.archive.org/web/20200614062657/https://wb.gov.in/404-page.aspx?aspxerrorpath=%2Fportal%2Fweb%2Fguest%2F404-page.aspx|url-status=live}}</ref><ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=Nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=5 July 2019|page=85|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics2_title2   = Additional&nbsp;official\n| demographics2_info2    = [[English language|English]]<ref name=\"wblangoff\"/>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 700144, 700145\n| area_code_type         = [[Telephone numbers in India|Telephone code]]\n| area_code              = +91 33\n| registration_plate     = [[List of Regional Transport Office districts in India#WB—West Bengal|WB-19]], [[List of Regional Transport Office districts in India#WB—West Bengal|WB-20]], [[List of Regional Transport Office districts in India#WB—West Bengal|WB-95]], [[List of Regional Transport Office districts in India#WB—West Bengal|WB-96]], [[List of Regional Transport Office districts in India#WB—West Bengal|WB-97]], [[List of Regional Transport Office districts in India#WB—West Bengal|WB-98]]\n| custom_label1_sec1     = [[List of constituencies of the Lok Sabha|Lok Sabha constituency]]\n| custom_data1_sec1      = [[Jadavpur Lok Sabha constituency|Jadavpur]]\n| custom_label2_sec1     = [[List of constituencies of the West Bengal Legislative Assembly|Vidhan Sabha constituency]]\n| custom_data2_sec1      = [[Baruipur Purba Assembly constituency|Baruipur Purba]], [[Baruipur Paschim Assembly constituency|Baruipur Paschim]]\n| website                = {{URL|http://www.baruipurmunicipality.org.in/}}\n| footnotes              = \n}}\n\n'''Baruipur''' ({{IPA|bn|bɑːɾuɪpuɾ|lang|LL-Q9610 (ben)-Titodutta-বারুইপুর.wav}}) is a city and a municipality of [[South 24 Parganas|South 24 Parganas district]] in the [[India]]n [[States and union territories of India|state]] of [[West Bengal]]. It is the headquarters of [[Baruipur subdivision]] and is a part of the area covered by [[Kolkata Metropolitan Development Authority]] (KMDA).<ref>{{cite web|url=http://www.cmdaonline.com/kma.html|title=Base Map of Kolkata Metropolitan Area|access-date=3 September 2007|publisher=Kolkata Metropolitan Development Authority|url-status=dead|archive-url=https://web.archive.org/web/20070928000049/http://www.cmdaonline.com/kma.html|archive-date=28 September 2007}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5798451,
+"ns": 0,
+"title": "Ballabhgarh",
+"revisions": [
+{
+"revid": 1387981130,
+"parentid": 1386870699,
+"timestamp": "2026-11-26T06:27:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Multiple issues|\n{{More citations needed|date=January 2024}}\n{{Unreliable sources|date=January 2024}}\n}}\n{{Use dmy dates|date=April 2020}}\n{{Use Indian English|date=May 2015}}\n{{Infobox settlement\n| name               = Ballabhgarh\n| official_name      = Balramgarh\n| native_name        = \n| native_name_lang   = \n| other_name         = Ballamgarh\n| type    = Town\n| image      = Ballabgarh railway station.jpg\n| alt          = \n| caption      = \n| nickname           = \n| pushpin_map        = India Haryana#India3\n| pushpin_label_position = left\n| pushpin_alt    = \n| pushpin_caption = Location in Haryana, India\n| coordinates        = {{coord|28|20|32|N|77|19|32|E|display=inline,title}}\n| subdivision_type   = [[Country]]\n| subdivision_name   = {{flag|India}}\n| subdivision_type1  = [[States of India|State]]\n| subdivision_type2  = [[List of districts of India|District]]\n| subdivision_name1  = [[Haryana]]\n| subdivision_name2  = [[Faridabad district|Faridabad]]\n| established_title  = <!-- Established -->\n| established_date   = \n| founder            = Raja Balram Singh Tewatia\n| named_for          = \n| government_type    = \n| governing_body     = \n| unit_pref          = Metric\n| area_footnotes     = \n| area_total_km2     = \n| area_rank          = \n| elevation_footnotes = \n| elevation_m        = 197\n| population_total   = 214894\n| population_as_of   = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank    = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +5:30\n| postal_code_type   = [[Postal Index Number|PIN]]\n| postal_code        = 121004\n| area_code          = 0129\n| area_code_type     = Telephone code\n| registration_plate = HR-29 (Faridabad)\n| custom_label1_sec1   = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1   = 882 [[male|♂]]/[[female|♀]]\n| website            = {{URL|haryana.gov.in}}\n| iso_code           = [[ISO 3166-2:IN|IN-HR]]\n| demographics1_info1 = [[Hindi language|Hindi]], Regional [[Haryanvi language|Haryanvi]] and [[Braj]]\n| custom_label2_sec1   = Literacy\n| custom_data2_sec1   = 75.05%\n| custom_label3_sec1   = [[Lok Sabha]] constituency\n| custom_data3_sec1   = [[Faridabad (Lok Sabha constituency)|Faridabad]]\n| custom_label4_sec1   = [[Vidhan Sabha]] constituency\n| custom_data4_sec1   = Ballabhgarh\n}}\n\n'''Ballabgarh''', officially '''Balramgarh''',<ref>{{Cite news |last=Kumar |first=Ashok |date=2017-04-24 |title=Haryana's Ballabgarh is now Balramgarh |language=en-IN |work=The Hindu |url=https://www.thehindu.com/news/cities/Delhi/haryanas-ballabgarh-is-now-balramgarh/article18202415.ece |archive-url=https://web.archive.org/web/20201112012924/https://www.thehindu.com/news/cities/Delhi/haryanas-ballabgarh-is-now-balramgarh/article18202415.ece |url-status=live |archive-date=12 November 2020 |access-date=2023-04-27 |url-access=limited |issn=0971-751X}}</ref> is a large town, nearby [[Faridabad|Faridabad city]] and a [[tehsil]] (subdistrict) in [[Faridabad district]] of [[Haryana]], India, and is part of the [[National Capital Region (India)|Delhi National Capital Region]]<ref name=king2>[http://ncrup.up.nic.in/ncr/coverage.htm Coverage] {{webarchive|url=https://web.archive.org/web/20110921041804/http://ncrup.up.nic.in/ncr/coverage.htm |date=21 September 2011 }} ncrup.up.nic.in.</ref> or Delhi NCR.\n\nThe town was founded by [[Raja Balram Singh]], in 1739, who also built the [[Nahar Singh Mahal]] palace in the same year.<ref name=\"king1\" /> [[Raja Nahar Singh]] (1823–1858) was the last king of the [[princely state]]. He was executed for taking part in the [[Indian Rebellion of 1857|1857 war of independence]] in 1858.<ref name=\"king1\">{{cite news |title=Expanding woes |url=http://www.hindu.com/fline/fl1922/stories/20021108003004000.htm |archive-url=https://web.archive.org/web/20121107131933/http://www.hindu.com/fline/fl1922/stories/20021108003004000.htm |url-status=dead |archive-date=7 November 2012 |publisher=[[Frontline (magazine)|Frontline]] |volume=19 |issue=22 |date=26 October – 8 November 2002}}</ref> The town of Ballabhgarh is only {{convert|17|mi|km}} from [[Delhi]], and today lies on the [[National Highway 19 (India)|National Highway 19]], a major portion of historical [[Grand Trunk Road]].<ref name=\"king1\" /> It is connected to [[Faridabad]] and south-east [[Delhi]] by the [[Delhi Metro]].<ref name=\"delhi300a\">{{cite web\n|url=https://www.tribuneindia.com/news/archive/pm-inaugurates-kmp-expressway-ballabhgarh-mujesar-metro-rail-link-685668/\n|title=PM inaugurates KMP expressway, Ballabhgarh-Mujesar Metro rail link\n|access-date=20 November 2018\n|archive-date=26 April 2019\n|archive-url=https://web.archive.org/web/20190426200529/https://www.tribuneindia.com/news/haryana/pm-inaugurates-kmp-expressway-ballabhgarh-mujesar-metro-rail-link/685668.html\n|url-status=live\n}}</ref> Ballabhgarh is the fourth city in Haryana to get metro connectivity after Gurgaon, Faridabad and Bahadurgarh.<ref>{{cite web|url=https://timesofindia.indiatimes.com/city/delhi/delhi-metro-makes-another-foray-into-ncr-total-span-reaches-317km/articleshow/66695823.cms|title=Delhi Metro makes another foray into NCR, total span reaches 317km|website=[[The Times of India]] }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5890748,
+"ns": 0,
+"title": "Banjar, India",
+"revisions": [
+{
+"revid": 1389704605,
+"parentid": 1389702049,
+"timestamp": "2026-12-05T05:15:31Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=November 2026}}\n{{Use Indian English|date=November 2026}}\n{{Infobox settlement\n| image = {{multiple image\n| border = infobox\n| total_width = 275\n| perrow = 1/1/1\n| image1 = View from Main Banjar Town.jpg\n| width1 = 150\n| caption1 = Banjar Town\n| image2 = High altitude peaks of Banjar Region of Kullu.jpg\n| caption2 = 360° viewpoint\n| image3 = Tirthan Hill.jpg\n| caption3 = Tirthan Hills\n}}\n\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31|38|15|N|77|20|40|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_type3 = \n| subdivision_name2 = [[Kullu district|Kullu]]\n| subdivision_name3 = \n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| leader_title1 = MLA\n| leader_name1 = [[Surender Shourie]]\n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 1435\n| population_total = 1414\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Kullui]] (Inner Saraji)<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 175123\n| area_code_type = \n| area_code = 01903\n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal Pradesh|HP]]-49\n| website = \n| footnotes = \n}}\n\n'''Banjar''' (pronounced: ''banjāra'') is a town in [[Kullu district]] in the state of [[Himachal Pradesh]], [[India]]. Banjar is one of the five sub-divisions of Kullu district. Banjar town serves as the headquarters of Banjar sub-division and tehsil. Culturally, it is a part of the Seraj region that extends from Jalori pass to Shikari Devi in Janjehli. A dialect of [[Kullui|Kulluvi]] called Seraji is spoken in the region and the natives are also called Serajis. The tourist attractions of Tirthan valley and Jibhi are a part of the Banjar region with Banjar town being the main marketplace in Tirthan Valley.\n\nThe 45 village clusters in the tehsil rely on the town of Banjar for their major needs. The town has a Government Senior Secondary School, Government Degree College, Civil Hospital, Bus Station, Police Station and a Sub Divisional Magistrate's office.\n\nFarming and horticulture are a major source of the local economy along with government jobs and recently booming tourism industry. Major horticulture produce in the lower reaches is centred around pomegranates, plums, pears, apricots, persimmons, walnuts while apples has been the major crop in the upper reaches. Trout fish farming has also become a part of the local economy in the region."
+}
+}
+}
+]
+},
+{
+"pageid": 6326799,
+"ns": 0,
+"title": "Bangalore University",
+"revisions": [
+{
+"revid": 1375898088,
+"parentid": 1367019736,
+"timestamp": "2026-09-20T19:15:45Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|State university in Bangalore, Karnataka, India}}\n{{Use dmy dates|date=August 2020}}\n{{Use Indian English|date=February 2017}}{{Infobox university\n | name            = Bangalore University\n | image           = Bangalore University logo.png\n | image_size      = 200px\n | motto           = ''Gyanam, Vignana Sahitam''\n | motto_eng       = ''Knowledge along with Wisdom''\n | established     = {{start date and age|1964}}\n | chancellor      = [[Governor of Karnataka]]\n | vice_chancellor = C. Shivaraju\n | city            = [[Bengaluru]]\n | state           = [[Karnataka]]\n | country         = [[India]]\n | academic_staff  = 755<ref name=\"BU\" />\n | students        = 8,535<ref name=\"BU\">{{Cite web |title=University Student Enrollment Details |url=https://www.ugc.ac.in/stateuniversitylist.aspx?id=12&Unitype=2 |website=www.ugc.ac.in |access-date=10 February 2020}}</ref>\n | undergrad       = 2,843<ref name=\"BU\" />\n | postgrad        = 4,133<ref name=\"BU\" />\n | doctoral        = 1,128<ref name=\"BU\" />\n | coordinates     = {{coord|12|56|19.59|N|77|30|11.45|E|region:IN|display=inline, title}}\n | type            = [[Public university|Public]]\n | campus          = [[Urban areas|Urban]]\n | sports_nickname = \n | affiliations    = [[University Grants Commission (India)|UGC]], [[National Assessment and Accreditation Council|NAAC]], [[Association of Indian Universities|AIU]], [[Association of Commonwealth Universities|ACU]], [[Distance Education Council|DEC]]\n | website         = {{URL|bangaloreuniversity.ac.in}}\n}}\n\n'''Bangalore University''' ('''BU''') is a collegiate [[public university|public]] [[State university (India)|state university]] in [[Bengaluru]], Karnataka, India. The university is a part of the [[Association of Indian Universities]] (AIU), [[Association of Commonwealth Universities]] (ACU) and affiliated by [[University Grants Commission (India)|University Grants Commission]] (UGC). Bangalore University is accredited by the [[National Assessment and Accreditation Council|NAAC]] with grade A++ in 2023.<ref>{{Cite web |url=http://www.naac.gov.in/docs/Universities%20-%20Accreditation%20_2472014.doc |title=Archived copy |website=www.naac.gov.in |access-date=11 January 2022 |archive-url=https://web.archive.org/web/20170810050926/http://www.naac.gov.in/docs/Universities%20-%20Accreditation%20_2472014.doc |archive-date=10 August 2017 |url-status=dead}}</ref> Bangalore University was trifurcated into [[Bengaluru City University|Dr. Manmohan Singh Bengaluru City University]] and [[Bengaluru North University]].<ref>{{Cite web | url=https://www.deccanherald.com/content/620207/govt-issues-order-trifurcation-bangalore.html | title=Govt issues order on trifurcation of Bangalore University | publisher=[[Deccan Herald]] | date=1 July 2017 | access-date=8 December 2020}}</ref> It has its jurisdiction over Bengaluru Urban and Bengaluru Rural districts.<ref>[https://www.bcu.ac.in/documents/statues/1.%20Statutes%20of%20Bangalore%20University%20adopted%20by%20BCU-min.pdf]</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 7317443,
+"ns": 0,
+"title": "Badvel",
+"revisions": [
+{
+"revid": 1377559268,
+"parentid": 1355853058,
+"timestamp": "2026-09-30T00:35:19Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n| name                   = Badvel\n| native_name            = \n| native_name_lang       = te\n| other_name             = \n| type                   = [[Town]]\n| image                  = \n| alt                    = \n| caption                = \n| nickname               = \n| pushpin_map            = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|14.75|N|79.05|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_name2      = [[Kadapa district|YSR Kadapa]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| parts_type             = [[Taluka]]s\n| parts                  = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|accessdate=29 January 2016|archiveurl=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archivedate=28 January 2016|format=PDF}}</ref>\n| area_total_km2         = 60.93\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 126\n| population_total       = 70,626\n| population_as_of       = 2020\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 516227\n| registration_plate     = AP-04\n| website                = \n| footnotes              = \n| demographics1_info1    = [[Telugu language|Telugu]]\n}}\n\n'''Badvel''' is a municipality in [[Kadapa district]] of the [[India]]n state of [[Andhra Pradesh]]. Badvel Town is located in two mandals. It is the headquarters of [[Badvel revenue division]].<ref name=\":0\">{{Cite web |date=30 September 2021 |title=Andhra Pradeesh clears notification for Badvel revenue division |url=https://timesofindia.indiatimes.com/city/amaravati/ap-clears-notification-for-badvel-revenue-div/articleshow/86626537.cms |access-date=24 April 2022 |website=[[The Times of India]] |language=en}}</ref> A major portion of the town falls under Badvel mandal and remaining portion of the town falls under Gopavaram Mandal. It falls under Badvel revenue division.<ref>{{cite web|title=Revenue Divisions and Mandals|url=http://kadapa.nic.in/govtlands.htm|website=Official website of YSR Kadapa District|publisher=National Informatics Centre- Kadapa, Andhra Pradesh|accessdate=23 May 2015|archive-url=https://web.archive.org/web/20150706135607/http://kadapa.nic.in/govtlands.htm|archive-date=6 July 2015|url-status=dead}}</ref>\n\nBadvel is just {{convert|57|km}} away from [[Proddatur]] and {{convert|59|km}} away from Kadapa, which are major cities of Kadapa District. Badvel is the 3rd biggest town of Kadapa District followed by Kadapa and Proddutur. NH-67 passes through Badvel Town. Geographically, the town is located at the foot hills of the Eastern Ghats."
+}
+}
+}
+]
+},
+{
+"pageid": 7628990,
+"ns": 0,
+"title": "Avinashi",
+"revisions": [
+{
+"revid": 1377557140,
+"parentid": 1339063374,
+"timestamp": "2026-09-30T00:25:22Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Suburb of Tirupur, Tamil Nadu, India}}\n{{More citations needed|date=July 2019}}\n{{Use dmy dates|date=September 2017}}\n{{Use Indian English|date=September 2017}}\n{{Infobox settlement\n| name                   = Avinashi\n| native_name            = \n| native_name_lang       = \n| other_name             = Thirupukkoliyur\n| nickname               = \n| type                   = suburb\n| image                  = Avinashi Temple.jpg\n| alt                    = Avinashi Temple\n| caption                = The [[Tiruppukkozhiyur|Avinasiappar Temple]] in Avinashi\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Avinashi (Tamil Nadu)\n| coordinates            = {{coord|11|10|22.8|N|77|16|07.0|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = [[Kongu Nadu]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Tiruppur district]]\n| subdivision_type4      = [[Taluk]]\n| subdivision_name4      = Avinashi\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 356\n| population_total       = \n| population_as_of       = \n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 641654\n| area_code_type         = Telephone code\n| area_code              = +91-4296\n| registration_plate     = TN-39-Z\n| website                = \n| footnotes              = \n}}\n\n'''Avinashi''' ({{audio|Ta-அவினாசி.ogg|pronunciation}}) (previously known as ''Thirupukkoliyur'') is a municipality <ref>{{Cite news |title=Avinashi Town Panchayat upgraded  to Municipality |url=https://www.newindianexpress.com/states/tamil-nadu/2025/Mar/31/state-notifies-upgradation-of-seven-panchayats-to-municipalities#:~:text=This%20includes%20Polur%20and%20Chengam%20town%20panchayats,Tiruppur%20and%20Perundurai%20town%20panchayat%20in%20Erode.&text=Apart%20from%20the%20seven%20stated%20in%20the,Mohanur%2C%20Kavundapadi%2C%20Naravarikuppam%20and%20Veppampattu%20to%20municipalities.}}</ref> in the [[Tirupur district|Tiruppur district]] in the Indian [[States and territories of India|state]] of [[Tamil Nadu]]. [[Avinashi taluk|Avinashi]] is one among the nine [[taluks]] of the district. It is one of the most popular pilgrim destinations in the Western Tamil Nadu region. It is located off of National Highway [[National Highway 544 (India)|NH544]], which bypasses the town. The history of the town is centered around the [[Tiruppukkozhiyur|Avinasilingeswarar temple]]. The town was previously a part of the Coimbatore(Kovai) district until Tirupur was carved out as a separate district from the erstwhile districts of Coimbatore and [[Erode district|Erode]]. It is a stopping place for vehicles travelling from the western part of Tamil Nadu to Chennai and Cochin. Avinashi Taluk has one municipality and Block Panchayat by administration. Avinashi Block Panchayat  has  19 wards along with  31 Village Panchayats."
+}
+}
+}
+]
+},
+{
+"pageid": 8909437,
+"ns": 0,
+"title": "Banga, India",
+"revisions": [
+{
+"revid": 1374981031,
+"parentid": 1357529558,
+"timestamp": "2026-09-15T04:24:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Town in Punjab, India}}\n{{About|the town in India|Village in Pakistan|Banga, Pakistan}}\n{{more citations needed|date=March 2019}}\n{{Use Indian English|date=October 2019}}\n{{Use dmy dates|date=September 2019}}\n{{Infobox settlement\n| name = Banga\n| native_name = \n| native_name_lang = \n| other_name = \n| type = Town\n| image = \n| alt = \n| caption = \n| pushpin_map = India Punjab#India#Asia\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|31.19|N|75.99|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Shahid Bhagat Singh Nagar district|Shahid Bhagat Singh Nagar]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = Baba Gola Maan\n| government_type = Democratic\n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 237\n| population_total = 20906\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=\"Census2011Gov\"/>\n| demographics_type1 = [[Language]]\n| demographics1_title1 = Official\n| demographics1_info1 = [[Punjabi language|Punjabi]]<ref name=\"langoff\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=29 March 2019|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 144 505\n| area_code_type = Telephone code\n| area_code = 01823\n| registration_plate = PB 78\n| custom_label1_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1 = 52:48 [[male|♂]]/[[female|♀]]\n| website = \n| footnotes =\n}}\n<!---Start of article--->\n'''Banga''' is a town and [[Municipal council]] in the [[Shaheed Bhagat Singh Nagar district]] of [[Punjab, India|Punjab]], [[India]]. Banga is also one of the sub-division (tehsil) headquarters of the district. Banga is located on [[Phagwara]]-[[Rupnagar]] section of National Highway 344A (Earlier State Highway 18 of [[Punjab]]). It is currently estimated to have a population of about 23,000 and is classified as a class 2 [[Municipality]]. The town also incorporates the former village of Jindowal apart from Banga town."
+}
+}
+}
+]
+},
+{
+"pageid": 10364388,
+"ns": 0,
+"title": "Athani, Belagavi",
+"revisions": [
+{
+"revid": 1390004935,
+"parentid": 1374755796,
+"timestamp": "2026-12-07T00:27:47Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2022}}\n{{Use Indian English|date=November 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Athani\n| official_name          = \n| other_name             = \n| type                   = City\n| image                  = Athani Shivayogi statue & Dannammadevi temple, Athani, karnataka.jpg\n| alt                    = \n| caption                = \n| nickname               = \n| pushpin_map            = India Karnataka\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|16.73|N|75.07|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Belagavi district|Belagavi]]\n| subdivision_type3      = Regions of Karnataka\n| subdivision_name3      = Bayaluseeme\n| leader_title           = Member of legislative council\n| leader_name            = \n| leader_title1          = Member of legislative assembly\n| leader_name1           = Shri Laxman Savadi\n| established_title      = City municipal council\n| established_date       = 1853\n| founder                = \n| named_for              = \n| governing_body         = City municipal council\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 9.1\n| area_rural_km2         = 1986\n| elevation_footnotes    = \n| elevation_m            = 590\n| population_total       = 47842 <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/589/download/2004/DH_2011_2901_PART_B_DCHB_BELGAUM.pdf|access-date=20 January 2026|title=Census Data Handbook 2011}}</ref>\n| population_rural       = 479974\n| population_as_of       = 2011\n| population_metro       = \n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = Kannada\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 591304\n| area_code_type         = Telephone code\n| area_code              = 08289\n| registration_plate     = KA 23 Chikkodi <br> KA 71 Athani\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 958<ref name=\"Taluka wide stats of Belgaum district\">{{cite web |url=http://www.belgaum.nic.in/stat.html |title=Belgaum District Stats |publisher=City Municipal Commissioner of Belgaum, Govt. of Karnataka |date=10 July 2012 |access-date=25 May 2013 |archive-url=https://web.archive.org/web/20130512192955/http://www.belgaum.nic.in/stat.html |archive-date=12 May 2013 |url-status=dead }}</ref><ref name=\"census2011_provisional\">{{cite web|title=Population Census of Karnataka, 2011|url=http://censuskarnataka.gov.in/PROVISIONAL%20POPULATION%20TOTALS_2011_KARNATAKA.pdf|publisher=Government of India}}</ref> [[male|♂]]/[[female|♀]]\n| website                = {{URL|http://www.athanitown.mrc.gov.in/}}\n| footnotes              = \n}}\n\n'''Athani''' is a town in the [[Belagavi district]] of [[Karnataka]], [[India]]. It is 140 kilometers from the city of [[Belagavi]], 70 kilometers from [[Vijayapura]], 55 kilometers from [[Miraj]], 100 kilometers from [[Kolhapur]], and 624 kilometers from [[Bangalore|Bengaluru]].\n\nThe main profession here is [[Business]] & [[agriculture]], particularly cultivation of [[sugarcane]], jowar, and [[grapes]], The town has Cottage & Medium Scale Industries. The [[river Krishna]] flows 110&nbsp;km around the southern part of [[Athani Taluk]]. The city is 18&nbsp;km from [[river Krishna]]. It is famous for leather chappals.{{citation needed|date=March 2021}} Athani is the oldest [[municipal]] town of Karnataka; it was established in 1853, according to the Municipal Act of 1850.{{citation needed|date=March 2021}} The municipal council completed 160 years. In December 2025, it was upgraded to the City municipal council.<ref>{{cite web|url=https://www.kannadaprabha.in/amp/karnataka-news/athani-municipality-upgraded-to-municipal-council/articleshow-1yfqyxx|access-date=20 January 2026|title=Athani Town upgraded to City status}}</ref> Athani serves as an important gateway to Karnataka from the state of Maharashtra.\n\n[[File:Athani bus terminal.jpg|thumb|Athani bus terminal]]"
+}
+}
+}
+]
+},
+{
+"pageid": 10963367,
+"ns": 0,
+"title": "Badli",
+"revisions": [
+{
+"revid": 1352382101,
+"parentid": 1351715291,
+"timestamp": "2026-05-03T21:54:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Village in Delhi, India}}\n{{about|the village in Delhi|the village in Haryana|Badli, Jhajjar|the village in Punjab|Badli, Shahkot}}\n{{Use dmy dates|date=May 2025}}\n{{Use Indian English|date=July 2018}}\n\n'''Badli''' is a Village located in [[Rohini, Delhi|Rohini]], [[North West Delhi|North West District]] of Union Territory of Delhi, India. Three Metro Station are Nearly is [[Rohini Sector 18, 19 metro station|Rohini Sector 18, 19 Metro Station]], [[Haiderpur Badli Mor metro station|Haiderpur Badli Mor Metro Station]] and [[Samaypur Badli metro station|Samaypur Badli Metro Station]]."
+}
+}
+}
+]
+},
+{
+"pageid": 17727750,
+"ns": 0,
+"title": "Baijnath, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1374970593,
+"parentid": 1340207259,
+"timestamp": "2026-09-15T02:53:19Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n\n{{more citations needed|date=August 2008}}{{for|the village of the same name in Uttarakhand|Baijnath, Uttarakhand}}\n{{Infobox settlement\n| name = Baijnath\n| native_name = \n| native_name_lang = \n| other_name = \n| type = Village\n| image = Panoramic view of Shiva Temple of Baijnath ,Himachal Pradesh ,India 07.jpg\n| image_size = 500px\n| alt = \n| caption = Panoramic view of Shiva Temple of Baijnath\n| nickname = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in [[Himachal Pradesh]], India\n| coordinates = {{coord|32.05|N|76.65|E|display=inline,title}}<ref>[http://www.fallingrain.com/world/IN/11/Baijnath.html Falling Rain Genomics, Inc - Baijnath]</ref>\n| subdivision_type = [[Country]]\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_name2 = [[Kangra district|Kangra]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 998\n| population_total = \n| population_as_of = \n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 176125\n| registration_plate = \n| website = www.bababaijnath.in\n| footnotes = \n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Kangri language|Pahari (Palampuri Kangri)]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n}}\n\n'''Baijnath''' is a town in the [[Kangra district]] of [[Himachal Pradesh]], India. It is about 50 kilometers from district headquarters, [[Dharamshala, Himachal Pradesh|Dharamshala]]. A [[Hindu temple]] of [[Lord Shiva]] (Baijnath) is situated there giving the town its name."
+}
+}
+}
+]
+},
+{
+"pageid": 27200039,
+"ns": 0,
+"title": "Badshahpur",
+"revisions": [
+{
+"revid": 1374965537,
+"parentid": 1362285360,
+"timestamp": "2026-09-15T02:16:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2020}}\n{{Use Indian English|date=December 2017}}\n{{Infobox settlement\n| name                   = Badshapur\n| other_name             = Badshahpur\n| nickname               = \n| type                   = city\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Haryana#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{Coord|28.393|77.048|display=title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = \n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 240\n| population_total       = 16064\n| population_as_of       = 2001\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = [http://www.citypincode.in/PinCodeOf.jsp?area=Badshahpur%20&district=Gurgaon 122101]\n| registration_plate     = HR\n| website                = {{URL|haryana.gov.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n}}\n'''Badshapur''' is one of the 4 sub-division of [[Gurugram district]] of [[Haryana]] state, situated on the Gurugram-Sohna road ([[National Highway 248 (India)|NH-248A]]). It is named after the Badshahpur Fort, which in turn was the abode of the wife of [[Mughal emperors|Mughal Emperor]] [[Bahadur Shah Zafar]].<ref name=\"hit1\" />"
+}
+}
+}
+]
+},
+{
+"pageid": 29017842,
+"ns": 0,
+"title": "Atmakur",
+"revisions": [
+{
+"revid": 1385576734,
+"parentid": 1379156916,
+"timestamp": "2026-11-14T00:56:20Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "'''Atmakur''' or '''Athmakur''' may refer to the following places in India:\n\n{{TOC right}}"
+}
+}
+}
+]
+},
+{
+"pageid": 34316892,
+"ns": 0,
+"title": "Baba Bakala",
+"revisions": [
+{
+"revid": 1373656043,
+"parentid": 1354198695,
+"timestamp": "2026-09-07T03:51:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=March 2020}}\n{{Use Indian English|date=August 2013}}\n{{Infobox settlement\n\n| name                    = Baba Bakala\n| other_name              = \n| nickname                = \n| type         = town\n| image           = \n| alt               = \n| caption           = \n| pushpin_map             = India Punjab#India\n| pushpin_label_position  = \n| pushpin_alt         = \n| pushpin_caption     = Location in Punjab, India\n| coordinates             = {{coord|31|33|18|N|75|15|56|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = {{flag|India}}\n| subdivision_type1       = State\n| subdivision_name1       = [[Punjab, India|Punjab]]\n| subdivision_type2       = [[List of regions of India|Region]]\n| subdivision_name2       = [[Punjab region|Punjab]]\n| subdivision_type3       = [[List of districts of India|District]]\n| subdivision_name3       = [[Amritsar district|Amritsar]]\n| established_title       = <!-- Established -->\n| established_date        = \n| founder                 = \n| named_for               = \n| parts_type              = [[Tehsil]]\n| parts                   = Baba Bakala\n| government_type         = \n| governing_body          = \n| unit_pref               = Metric\n| area_footnotes          = \n| area_rank               = \n| area_total_km2          = \n| elevation_footnotes     = \n| elevation_m             = \n| population_total        =  8,946\n| population_as_of        = 2020\n| population_rank         = \n| population_density_km2  = auto\n| population_demonym      = \n| population_footnotes    = \n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Gurmukhi|Punjabi (Gurmukhi)]]\n| demographics1_title2    = Regional\n| demographics1_info2     = [[Punjabi language|Punjabi]]\n| time_zone1               = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 143201<ref>{{cite web|url=http://yellowpages.sulekha.com/amritsar_baba-bakala_area_pin-code.htm|title=Baba Bakala PIN code|date=n.d.|publisher=sulekha.com|access-date=8 January 2012}}{{Dead link|date=July 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>\n| registration_plate      = PB-17\n| custom_label1_sec1        = Amritsar city\n| custom_data1_sec1        = [[Amritsar]]\n| custom_label2_sec1        = [[Vidhan Sabha]] constituency\n| custom_data2_sec1        = 25\n| website                 = \n| footnotes               = \n}}\n\n'''Baba Bakala''' is a historical town and [[tehsil]] in the [[Amritsar district]] in [[Punjab, India]].<ref>{{cite web|url=http://www.maplandia.com/india/punjab/amritsar/baba-bakala/|title=Baba Bakala, Amritsar, Punjab|date=n.d.|publisher=maplandia.com|access-date=8 January 2012}}</ref> It is known as the location of [[Gurdwara Baba Bakala Sahib]]."
+}
+}
+}
+]
+},
+{
+"pageid": 38643021,
+"ns": 0,
+"title": "Bahour",
+"revisions": [
+{
+"revid": 1387667148,
+"parentid": 1377560393,
+"timestamp": "2026-11-25T01:25:54Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=November 2018}}\n{{Use Indian English|date=November 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Bahour\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Puducherry#India\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Puducherry, India\n| coordinates            = {{coord|11.8057275|N|79.7426721|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Puducherry (union territory)|Puducherry]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Puducherry District|Puducherry]]\n| subdivision_type3      = [[Tehsil|Taluk]]\n| subdivision_name3      = [[Bahour taluk|Bahour]]\n| subdivision_type4      = [[Commune (administrative division)|Commune]]\n| subdivision_name4      = [[Bahour Commune|Bahour]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 36983\n| population_as_of       = 2001\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| demographics1_title2   = Additional\n| demographics1_info2    = [[English language|English]], [[French language|French]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 607 402\n| area_code_type         = Telephone code\n| area_code              = 0413\n| registration_plate     = PY-01\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 50% [[male|♂]]/[[female|♀]]\n| website                = \n| footnotes              = \n}}\n'''Bahour''' is a town, [[Bahour Commune|Commune]], [[Bahour taluk|Taluk]] and [[Bahour (Union Territory Assembly constituency)|Assembly Constituency]] in the [[Union Territory]] of [[Puducherry (union territory)|Puducherry]], [[India]]. It consists of four non-contiguous areas, including three of the nine true [[enclave]]s of Puducherry. It is home to the second largest and perhaps the oldest irrigation lake in the region- the Bahour Eri. The lake has been in existence since the [[Chola dynasty|Chola period]].<ref name=\"francis\">Francis, Cyril Antony. Gazetteer of India- Union Territory of Pondicherry Volume 1. Administration of the Union Territory of Pondicherry, 1982.</ref> Bahour also has reports of [[lignite]] deposits but it is not exploited due to its close proximity to the sea and the likelihood of seeping seawater, adulterating the ground water.<ref>{{cite web| url = https://frontline.thehindu.com/static/html/fl2905/stories/20120323290512400.htm| title = We sell power, not lignite' - Frontline}}{{dead link|date=September 2026|bot=medic}}{{cbignore|bot=medic}}</ref> It is a major access point for villages south of Puducherry and forms the southern border to the Union territory. The city is also known as the ‘rice bowl of Puducherry’ since the area is suitable for Paddy (rice) cultivation.<ref>{{cite web| url = https://www.thehindu.com/news/cities/puducherry/bahour-the-rice-bowl-turning-shaky-and-stale/article7026677.ece| archive-url = https://web.archive.org/web/20250813085829/https://www.thehindu.com/news/cities/puducherry/bahour-the-rice-bowl-turning-shaky-and-stale/article7026677.ece| url-status = live| archive-date = 13 August 2025| url-access = limited| title = Bahour, the rice bowl, turning shaky and stale - The Hindu}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 47259680,
+"ns": 0,
+"title": "Badhra",
+"revisions": [
+{
+"revid": 1392312101,
+"parentid": 1374960729,
+"timestamp": "2026-12-19T01:17:25Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{distinguish|Bhadra}}\n{{use dmy dates|date=May 2026}}\n{{Infobox settlement\n| name                   = Badhra\n| other_name             = \n| nickname               = \n| type                   = township\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = none\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|28.509|N|75.937|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Charkhi Dadri district|Charki Dadri]]\n| subdivision_type3      = [[Tehsil]]\n| subdivision_name3      = Badhra\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = Village [[Panchayati raj in India|panchayat]]\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 6,333\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]], [[English language|English]]\n| demographics1_title2   = Regional\n| demographics1_info2    = [[Bagri language]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = \n| registration_plate     = \n| website                = \n| footnotes              = \n}}\n\n'''Badhra''' is a [[tehsil]], sub-division and assembly constituency in the [[Charkhi Dadri district]] of the Indian state of Haryana. It is located {{convert|37|km}} west of district headquarters [[Charkhi Dadri]], {{convert|44|km}} south west of city of [[Bhiwani]] and {{convert|145|km}} east of the national capital Delhi. {{As of|2011|alt=As of the [[2011 Census of India]]}}, the tehsil had 22,407 households with a total population of 118,084 of which 62,791 were male and 55,293 female.<ref name=\"2011 Census\">{{cite web |title=Badhra |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=69353 |website=2011 Census of India |publisher=[[Government of India]] |accessdate=20 September 2017 |archiveurl=https://archive.today/20170920210150/http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=69353 |archivedate=20 September 2017 |url-status=live |df=dmy-all }}</ref>"
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Athani%2C%20Belgavi|Atmakur|Atmakur%20Kurnool|Atmakur%20Kurnool%2C%20Andhra%20Pradesh|Atmakur%2C%20Andhra%20Pradesh|Attingal|Attur|Auto%20Unit%20Hq|Auto%20Unit%20Hq%2C%20Delhi|Avinashi|Baba%20Bakala|Badaun|Baddi|Badhra|Badkhal|Badkhal%2C%20Haryana|Badli|Badshahpur|Badvel|Badvel%2C%20Andhra%20Pradesh|Bagalkote|Bagha%20Purana|Baghmara%2C%20India|Baghpat|Bahadurgarh|Bahour|Bahour%2C%20Puducherry|Baijnath%2C%20Himachal%20Pradesh|Baikunthpur%2C%20Koriya|Bailhongal|Balachaur|Ballabgarh|Ballari|Baloda%20Bazar|Balrampur|Balurghat|Banda%2C%20Uttar%20Pradesh|Bandipora|Banga%2C%20India|Bangalore%20University|Bangaon|Banjar%2C%20India|Bantwal|Baramati|Barara|Barasat|Bardhaman|Bardoli|Barrackpore|Baruipur",
+"titles_asked": [
+"Athani, Belgavi",
+"Atmakur",
+"Atmakur Kurnool",
+"Atmakur Kurnool, Andhra Pradesh",
+"Atmakur, Andhra Pradesh",
+"Attingal",
+"Attur",
+"Auto Unit Hq",
+"Auto Unit Hq, Delhi",
+"Avinashi",
+"Baba Bakala",
+"Badaun",
+"Baddi",
+"Badhra",
+"Badkhal",
+"Badkhal, Haryana",
+"Badli",
+"Badshahpur",
+"Badvel",
+"Badvel, Andhra Pradesh",
+"Bagalkote",
+"Bagha Purana",
+"Baghmara, India",
+"Baghpat",
+"Bahadurgarh",
+"Bahour",
+"Bahour, Puducherry",
+"Baijnath, Himachal Pradesh",
+"Baikunthpur, Koriya",
+"Bailhongal",
+"Balachaur",
+"Ballabgarh",
+"Ballari",
+"Baloda Bazar",
+"Balrampur",
+"Balurghat",
+"Banda, Uttar Pradesh",
+"Bandipora",
+"Banga, India",
+"Bangalore University",
+"Bangaon",
+"Banjar, India",
+"Bantwal",
+"Baramati",
+"Barara",
+"Barasat",
+"Bardhaman",
+"Bardoli",
+"Barrackpore",
+"Baruipur"
+]
+}

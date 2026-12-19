@@ -1,0 +1,927 @@
+{
+"batchcomplete": true,
+"query": {
+"redirects": [
+{
+"from": "Pudukottai",
+"to": "Pudukkottai"
+},
+{
+"from": "Pattukottai",
+"to": "Pattukkottai"
+},
+{
+"from": "Payyannur",
+"to": "Payyanur"
+},
+{
+"from": "Piler",
+"to": "Pileru"
+},
+{
+"from": "Paramathi Velur (Namakkal district)",
+"to": "Paramathi Velur"
+},
+{
+"from": "Piparcity",
+"to": "Pipar City"
+},
+{
+"from": "Port Blair, Andaman and Nicobar Islands",
+"to": "Port Blair"
+},
+{
+"from": "Poo, India",
+"to": "Pooh, India"
+}
+],
+"pages": [
+{
+"ns": 0,
+"title": "Punganur, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Pulivendula, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Proddutur, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Proddutur",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Piler, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Piduguralla, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Peddapuram, Andhra Pradesh",
+"missing": true
+},
+{
+"pageid": 641170,
+"ns": 0,
+"title": "Pokhran",
+"revisions": [
+{
+"revid": 1369858859,
+"parentid": 1369536452,
+"timestamp": "2026-08-17T16:49:52Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{about|the town|the 1974 nuclear tests|Pokhran-I|the 1998 nuclear tests|Pokhran-II}}\n{{Use dmy dates|date=September 2021}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement <!--See [[Wikipedia:WikiProject Indian cities]]-->\n| name = Pokhran\n| type = Town\n| image = Pokhran Fort.JPG\n| alt = \n| caption = Pokhran Fort in [[Rajasthan]], India\n| nickname = \n| mapframe = yes\n| mapframe-wikidata = yes\n| coordinates = {{coord|26.92|N|71.92|E|display=inline,title}}\n| subdivision_type = State\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Rajasthan]]\n| subdivision_name2 = [[Jaisalmer district|Jaisalmer]]\n| established_title = <!--default=\"Established\"-->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 233\n| population_total = 28457\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!--[[Postal Index Number|PIN]]-->\n| postal_code = 345021\n| registration_plate = \n| website = \n| footnotes = \n| demographics1_info1 = [[Hindi language|Hindi]], [[Rajasthani language|Rajasthani]]\n| leader_title = [[Member of Legislative Assembly]]\n| leader_name1 = [[Saleh Mohhamad]]\n}}\n\n'''Pokhran''' (official spelling '''Pokaran''') is a town and a [[municipality]]<ref>{{cite web | url=https://urban.rajasthan.gov.in/content/raj/udh/nagar-palika-pokaran/en/home.html.html | title=Sectoral Portal |website=urban.rajasthan.gov.in }}</ref> located 112&nbsp;km east of [[Jaisalmer]] city in the [[Jaisalmer district]] of the [[States and territories of India|Indian state]] of [[Rajasthan]]. It is situated in the [[Thar Desert]] region. Surrounded by rocks, sand and five [[salt]] ranges, the word \"Pokaran\" (पोकरण) means \"place surrounded by five salt-ranges\" in [[Rajasthani languages|Rajasthani]]. The site for India's first and second underground [[nuclear weapon]] test is near Pokhran."
+}
+}
+}
+]
+},
+{
+"pageid": 752493,
+"ns": 0,
+"title": "Ponda, Goa",
+"revisions": [
+{
+"revid": 1383224917,
+"parentid": 1383216708,
+"timestamp": "2026-11-01T17:07:25Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=January 2019}}\n{{Use Indian English|date=January 2019}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Ponda\n| other_name             = \n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| nickname               = \n| image_map              = {{maplink|frame=yes|frame-align=center|plain=y|type=shape-inverse|id=Q1171|frame-width=270|frame-height=340|frame-lat=15.34|frame-long=74.06|stroke-width=3|zoom=9|type2=point|coord2={{coord|15|24|10|N|74|00|28|E}}|marker-size2=medium}}\n| map_caption            = Location of Ponda in [[Goa]]\n| pushpin_map            = \n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = \n| coordinates            = {{coord|15|24|10|N|74|00|28|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Goa]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[South Goa district|South Goa]]\n| subdivision_type3      = [[Taluka]]\n| subdivision_name3      = [[Ponda taluka|Ponda]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| government_type        = \n| governing_body         = Ponda Municipal Council\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 5.2\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 22,664\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"dchbB34\">{{cite book |author=Directorate of Census Operations, Goa |title=District Census Handbook: North Goa – Village and Town Wise Primary Census Abstract |series=Census of India 2011, Series 31, Part XII-B |url=https://censusindia.gov.in/nada/index.php/catalog/369 |page=34 |access-date=1 November 2026}}</ref>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Konkani language|Konkani]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 403401\n| registration_plate     = GA 05\n| footnotes              = \n}}\n\n'''Ponda''' ([[Romi Konkani]]: ''Fôn-èh''; {{langx|pt|Pondá}}) is a city and a [[municipal council]] in the [[South Goa district|South Goa District]] of [[Goa]], India.\n\nIt is the administrative headquarters of [[Ponda taluka]]<ref name=\"gazetteer\">{{cite book |editor-last=Gune |editor-first=V. T. |title=Gazetteer of the Union Territory Goa, Daman and Diu: District Gazetteer |volume=Part I: Goa |publisher=Gazetteer Department, Government of the Union Territory of Goa, Daman and Diu |location=Panaji |year=1979 |url=https://archive.org/details/dli.csl.3386}}</ref>{{rp|828}} and is centrally located within the state of Goa. Ponda lies 28&nbsp;km (17 miles) southeast of [[Panaji]], the capital of Goa and 17&nbsp;km (10.6 miles) northeast of [[Margao]], the South Goa district headquarters.<ref>{{cite web |url=http://www.goatourism.gov.in/destinations/towns/169-ponda |title=Department of Tourism, Government of Goa, India - Ponda |website=www.goatourism.gov.in |url-status=dead |archive-url=https://web.archive.org/web/20120425000500/http://www.goatourism.gov.in/destinations/towns/169-ponda |archive-date=2012-04-25}}</ref> Ponda was in [[North Goa district]] until 2015, when the state cabinet approved moving Ponda taluka, which includes the town, to South Goa.<ref name=\"toi2015\">{{Cite news |date=17 January 2015 |title=Ponda taluka in S Goa soon |url=https://timesofindia.indiatimes.com/city/goa/ponda-taluka-in-s-goa-soon/articleshow/45916913.cms |work=[[The Times of India]] |location=Panaji |access-date=1 November 2026}}</ref><ref name=\"southgoa\">{{cite web |title=Subdivision & Blocks |url=https://southgoa.nic.in/subdivision-blocks/ |website=South Goa District |publisher=Government of Goa |access-date=1 November 2026}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1342550,
+"ns": 0,
+"title": "Port Blair",
+"revisions": [
+{
+"revid": 1390671305,
+"parentid": 1383022202,
+"timestamp": "2026-12-10T11:42:27Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Capital city of the Andaman and Nicobar Islands, India}}\n{{Use dmy dates|date=December 2025}}\n{{Use Indian English|date=December 2025}}\n{{Infobox settlement\n| name = Port Blair\n| official_name = Sri Vijaya Puram\n| type = Town\n| image = {{multiple image\n| perrow = 1/2/2/1\n| border = infobox\n| total_width = 300\n| image1 = View from South Point, (Port Blair, India).jpg\n| caption1 = View of [[Andaman Sea]]\n| image2 = Corbyns cove beach,Port Blaire,Andaman - panoramio.jpg\n| caption2 = Corbyn's cove beach\n| image3= PortBlair SeasideRoad.JPG\n| caption3 = A seaside road\n| image4 =  Science Centre Port Blair 4150297.JPG\n| caption4 = Science centre\n| image5= Jaljeevshala-Aquarium at Port Blair - panoramio.jpg\n| caption5 = Jaljeevshala aquarium\n| image6 = Front_View_of_Cellular_Jail,_Port_Blair.JPG\n| caption6 = [[Cellular Jail]]\n}}\n| image_blank_emblem =  Sri Vijaya Puram Municipal Council Emblem.png\n| image_size = \n| blank_emblem_type = Seal of the Port Blair Municipal Council\n| pushpin_map = India Andaman and Nicobar Islands#Bay of Bengal\n| pushpin_label_position = right\n| pushpin_caption = Location in the Andaman and Nicobar Islands\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[Union Territory]]\n| subdivision_name1 = [[Andaman and Nicobar Islands]]\n| subdivision_type2 = [[Districts of India|District]]\n| subdivision_name2 = [[South Andaman district|South Andaman]]\n| subdivision_type3 = \n| subdivision_name3 = \n| subdivision_type4 = \n| subdivision_name4 = \n| government_type = [[Municipal Council (India)|Municipal Council]]\n| governing_body = [[Port Blair Municipal Council]]\n| leader_party = [[Telugu Desam Party|TDP]]\n| leader_title = Chairman\n| leader_name = S. Shahul Hameed\n| established_title = \n| established_date = \n| area_footnotes = <ref name=\"pbmc\">{{cite web|title=Port Blair City|url=https://testpbmc.andaman.gov.in/about|access-date=23 November 2020|archive-date=17 June 2021|archive-url=https://web.archive.org/web/20210617030734/http://testpbmc.andaman.gov.in/about|url-status=dead}}</ref>\n| area_total_km2 = 41.22\n| population_as_of = 2011\n| population_footnotes = <ref name=\"pbmc\"/>\n| custom_data_sec2 = 1.15 ([[male|♂]]/[[female|♀]])\n| website = {{URL|https://pbmc.gov.in/}}\n| footnotes = As per the [[2011 Census of India|2011 census]], Port Blair had a population of 108,058.<ref name=\"Census\">{{cite web|title=Census of India|url=https://www.census2011.co.in/data/town/804041-port-blair-andaman-and-nicobar-islands.html|work=[[2011 Census of India]]|access-date=10 May 2015|archive-date=12 December 2015|archive-url=https://web.archive.org/web/20151212165047/http://www.census2011.co.in/data/town/804041-port-blair-andaman-and-nicobar-islands.html|url-status=live}}</ref> The municipal limits were expanded from {{cvt|17.74|km2}} to {{cvt|41.22|km2}} in 2015, and the corresponding population as per the revised limits was given as 140,572 (as per the 2011 census).<ref name=\"pbmc\"/>\n| population_total = 140572\n| population_density_km2 = \n| time_zone = [[Indian Standard Time|IST]]\n| utc_offset = +5.30\n| coordinates = {{coord|11|40|06|N|92|44|16|E|display=inline,title}}\n| elevation_footnotes = \n| elevation_m = 16\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 744101\n| registration_plate = AN-01\n| custom_label_sec1 = [[Köppen climate classification|Climate]]\n| custom_data_sec1 = [[Tropical monsoon climate|Am]]\n| custom_label_sec2 = [[Human sex ratio|Sex ratio]]\n}}\n'''Port Blair''' ({{Audio|Port_Blair.ogg|pronunciation}}), officially named '''Sri Vijaya Puram''' ({{IPA|hi|ʃɾiː ʋɪd͡ʒəjᵊ pʊɾəm}}), is the capital city of the Indian [[union territory]] of [[Andaman and Nicobar Islands]].<ref name=\"Dist\">{{cite web |url=http://www.and.nic.in/gov/districtsgov.php |title=Districts of Andaman and Nicobar |publisher=[[Government of India]] |access-date=1 December 2023 |archive-date=31 January 2024 |archive-url=https://web.archive.org/web/20240131123404/http://www.and.nic.in/gov/districtsgov.php |url-status=live }}</ref> It is located on the [[South Andaman Island]] situated between the [[Bay of Bengal]] to the west and the [[Andaman Sea]] to the east. It is located approximately {{cvt|1,190|km}} from [[Chennai]] and {{cvt|1,255|km}} from [[Kolkata]] in [[mainland India]].<ref>{{cite book|url=https://books.google.com/books?id=8YSulxyTq_YC|title=Annual Report, 2016|publisher=[[Ministry of Home Affairs (India)|Ministry of Home Affairs]]|year=2016|page=150}}</ref> It is the headquarters of the [[South Andaman district]], and the union territory's only notified town.<ref name=\"Dist\"/>\n\nThe town is home to the [[Veer Savarkar International Airport]], the only major airport in the islands, and [[Port Blair Port]], and serves as the major gateway for the islands. It is home to the air base [[INS Utkrosh]] and the naval base [[INS Jarawa]] of the [[Indian Navy]], and the [[Andaman and Nicobar Command]], the only integrated tri-command of the [[Indian Armed Forces]].\n\nThe indigenous inhabitants of the region were the [[Andamanese peoples|Andamanese]]. In the late 18th century, the [[British East India Company|British]] colonised the [[Andaman Islands]], and established a [[naval base]], and a [[penal colony]], which was abandoned two years later. On 22 February 1858, the British re-established a colony at Port Blair, and a new [[Ross Island Penal Colony|penal colony]] was established on the [[Ross Island, South Andaman district|Ross Island]] near Port Blair, mainly to house the prisoners of the [[Indian rebellion of 1857]]. In 1872, the [[Andaman and Nicobar Islands]] were united under a single command and administered by a chief commissioner based at Port Blair. The [[Cellular Jail]] was completed in 1906, and used to house [[political prisoner]]s and [[Indian Independence movement|independence activists]]. During [[Second World War]], the [[Empire of Japan|Japanese]] captured Port Blair on 23 March 1942, and it was retaken by the British on 7 October 1945. After [[Indian Independence Act, 1947|India became independent]] in 1947, the Andaman and Nicobar islands became part of the [[Dominion of India]], and later a [[union territory]] with the capital at Port Blair.\n\nThe city was named after [[Archibald Blair]], an officer of the [[Royal Indian Navy]], who colonised the region in the late 18th century. On 13 September 2024, the [[Government of India]] officially renamed the city to Sri Vijaya Puram."
+}
+}
+}
+]
+},
+{
+"pageid": 1521969,
+"ns": 0,
+"title": "Pimpri-Chinchwad",
+"revisions": [
+{
+"revid": 1390893926,
+"parentid": 1390531092,
+"timestamp": "2026-12-11T09:47:57Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in Maharashtra, India}}\n{{Use dmy dates|date=February 2019}}\n{{Use Indian English|date=June 2016}}\n{{Infobox settlement\n| name = Pimpri Chinchwad\n| other_name = PCMC\n| type = [[Satellite city]]\n| image = {{Photomontage\n| photo1a = Closeup of Pimpri-Chinchwad Municipal Corporation.jpg{{!}}Closeup of Pimpri-Chinchwad Municipal Corporation from the nearby road with the statue of Annasaheb Magar\n| photo2a = View from PCMC metro station.jpg{{!}}Old Pune Mumbai Highway as seen from a pedestrian over bridge in PimprI\n| photo2b = Infosys pune phase II - panoramio.jpg{{!}}Infosys building in Hinjawadi Rajiv Gandhi Infotech Park, 2007\n| photo3b ={{!}}Embassy TechZone, 2015\n| photo3a = JRD TATA Bridge Pune.jpg{{!}}TATA Bridge, 2016\n| photo4a = Mula River as seen from road bridge on Thakar Chowk Mann Road near Mahalunge.jpg{{!}}Mula River and its riparian zone as seen from road bridge on Thakar Chowk Mann Road near Mahalunge. A yellow hanging bridge can be seen the center with Blue Ridge Township on the left and VTP Bel Air on the right.\n| size = 280\n| spacing = 1.2\n| color = \n| color_border = white\n| foot_montage = Clockwise from top: [[Pimpri-Chinchwad Municipal Corporation|PCMC Building]], [[Infosys]], Embassy Tech Zone, [[Mula River (India)|Mula River]] in [[Hinjewadi]], JRD TATA Bridge, [[Old Pune–Mumbai Highway]]\n}}\n| image_map = {{maplink|frame=yes|frame-width=300|frame-height=300|plain=yes|type=shape|stroke-width=4|zoom=11|frame-lat=18.6298|frame-long=73.7997|stroke-color=#808080|id=Q60|title=Pune City}}\n| map_caption = \n| pushpin_map = #Maharashtra#India#Asia\n| pushpin_label_position = left\n| coordinates = {{coord|18|37|05|N|73|48|04|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = State\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_type3 = [[Divisions of Maharashtra|Division]]\n| subdivision_name1 = [[Maharashtra]]\n| subdivision_name2 = [[Pune district]]\n| subdivision_name3 = [[Pune division]]\n| established_title = Established\n| established_date = 11 October 1982<ref name=PCMCLocation>{{Cite web|url=https://www.pcmcindia.gov.in/location_info.php|title=PCMC {{!}} City Location|website=www.pcmcindia.gov.in|language=en|access-date=2018-05-01|archive-url=https://web.archive.org/web/20170806044146/http://www.pcmcindia.gov.in/location_info.php|archive-date=6 August 2017|url-status=live|df=dmy-all}}</ref>\n| government_type = [[Municipal Corporations in India|Municipal Corporation]]\n| governing_body = [[Pimpri-Chinchwad Municipal Corporation|PCMC]]\n| leader_title = [[District Collector]]\n| leader_name = Rajesh Deshmukh\n| leader_title1 = [[Municipal Commissioner (India)|Municipal Commissioner]] & Administrator\n| leader_name1 = Dr. Vijay Suryawanshi, [[Indian Administrative Service|IAS]]<ref>{{Cite web|url=https://www.pcmcindia.gov.in/commissioner.php?N=MQ==|title=PCMC {{!}} Commissioner|website=www.pcmcindia.gov.in|language=en|access-date=2018-04-29|archive-date=1 January 2022|archive-url=https://web.archive.org/web/20220101114851/https://www.pcmcindia.gov.in/commissioner.php?N=MQ==|url-status=dead}}</ref>\n| leader_title2 = [[Mayor]]\n| leader_name2 = Ravi Landge ([[Bharatiya Janata Party|BJP]])\n| unit_pref = Metric\n| total_type = \n| area_footnotes = <ref name=PCMCLocation />\n| area_rank = \n| area_total_km2 = 181\n| elevation_footnotes = \n| elevation_m = 530\n| population_as_of = 2011\n| population_rank = [[List of cities in India by population|18th]]\n| population_total = 1,727,692\n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=PCMCLocation /><ref name=\"PART_A_DCHB_PUNE 2011\"/>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Marathi language|Marathi]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 411017<ref>{{Cite web|url= https://www.findpincode.net/maharashtra/pune/taluka-pune-city-pincodes|title=Pune City PIN Code, Pincodes of Pune City taluka in Pune district of Maharashtra |website=www.findpincode.net|language=en-US|access-date=2018-05-05|archive-url= https://web.archive.org/web/20180505205305/https://www.findpincode.net/maharashtra/pune/taluka-pune-city-pincodes |archive-date=5 May 2018|url-status=live|df=dmy-all}}</ref>\n| area_code = [[Telephone numbers in India|+91-20]]\n| registration_plate = MH14, MH12\n| custom_label1_sec1 = [[List of constituencies of the Lok Sabha#Maharashtra (48)|Lok Sabha constituency]]\n| custom_data1_sec1 = [[Maval (Lok Sabha constituency)|Maval]], [[Shirur (Lok Sabha constituency)|Shirur]]\n| custom_label2_sec1 = [[List of constituencies of Maharashtra Legislative Assembly|Vidhan Sabha constituency]]\n| custom_data2_sec1 = [[Chinchwad]], [[Pimpri]], [[Bhosari]]\n| custom_label3_sec1 = Urban Planning Authority\n| custom_data3_sec1 = [[Pune Metropolitan Region Development Authority]]\n| website = http://www.pcmcindia.gov.in\n| footnotes = \n| official_name =\n}}\n\n'''Pimpri-Chinchwad''', also known as '''PCMC''', is a city in the Indian state of [[Maharashtra]]. The city is about {{cvt|15|km}} northwest of the historic city of [[Pune]], at an altitude of {{cvt|590|m||abbr=}} above sea level.<ref name=\":0\">{{Cite web|url=https://www.pcmcindia.gov.in/location_info.php|title=PCMC {{!}} City Location|website=www.pcmcindia.gov.in|language=en|access-date=2018-05-05|archive-url=https://web.archive.org/web/20170806044146/http://www.pcmcindia.gov.in/location_info.php|archive-date=6 August 2017|url-status=live|df=dmy-all}}</ref><ref name=\":2\">{{Cite web|url=https://www.pcmcindia.gov.in/pdf/DP_report_TP/New%20Villeges%20DP%20Report/DP.pdf|title=Development Plan - 2021 for the newly merged areas in PCMC|date=May 2000|website=Official Website of PCMC|archive-url=https://web.archive.org/web/20190331231708/https://www.pcmcindia.gov.in/pdf/DP_report_TP/New%20Villeges%20DP%20Report/DP.pdf|archive-date=31 March 2019|url-status=live|df=dmy-all}}</ref><ref>{{Cite news|url=http://www.timesnownews.com/mirror-now/in-focus/article/pimpri-chinchwad-transformation-of-pune-s-satellite-city/168402|title=Pimpri-Chinchwad: Transformation of Pune's satellite city|access-date=2018-06-05|language=en-GB|archive-url=https://web.archive.org/web/20180615214552/http://www.timesnownews.com/mirror-now/in-focus/article/pimpri-chinchwad-transformation-of-pune-s-satellite-city/168402|archive-date=15 June 2018|url-status=live|df=dmy-all}}</ref> It is the fifth largest city in Maharashtra and the [[List of most populous cities in India|eighteenth largest city]] in India and the sixteenth largest satellite city in the world by population. The city is located {{cvt|135|km}} southeast from the state's capital [[Mumbai]]. It is one of the most rapidly developing suburban areas in India and has emerged as the third fastest growing city in the country.<ref>{{Cite news|url=https://timesofindia.indiatimes.com/city/pune/pimpri-chinchwad-is-third-fastest-growing-city-in-the-country/articleshow/65687190.cms|title=Pimpri Chinchwad is the third fastest growing city in the country|date=2018-09-05|work=[[Times of India]]|access-date=2020-05-05|language=en-US}}</ref> It is well known for its [[Automotive industry|automotive]], [[Information technology|IT]] and [[manufacturing]] industry.<ref>{{Cite news|url= https://www.vogue.in/content/what-makes-pune-an-industrial-powerhouse/|title=What makes Pune an industrial powerhouse?|date=2016-03-01|work=VOGUE India|access-date=2018-05-05|language=en-US|archive-url=https://web.archive.org/web/20180506035900/https://www.vogue.in/content/what-makes-pune-an-industrial-powerhouse/|archive-date=6 May 2018|url-status=dead|df=dmy-all}}</ref><ref>{{Cite web|url= https://www.thehindubusinessline.com/bline/2002/03/30/stories/2002033000801300.htm|title=The Hindu Business Line : Pimpri-Chinchwad industrial belt: Placing Pune at the front|website=www.thehindubusinessline.com|access-date=2018-05-05 |archive-url= https://web.archive.org/web/20030502001028/http://www.thehindubusinessline.com/bline/2002/03/30/stories/2002033000801300.htm|archive-date=2 May 2003|url-status=live|df=dmy-all}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1891948,
+"ns": 0,
+"title": "Pudukkottai",
+"revisions": [
+{
+"revid": 1377110880,
+"parentid": 1376712734,
+"timestamp": "2026-09-27T23:16:28Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in Tamil Nadu, India}}\n{{About|the Pudukottai City in Tamil Nadu, India|its namesake district|Pudukkottai district|other meanings|Pudukkottai (disambiguation)}}\n{{Use dmy dates|date=May 2025}}\n{{Use Indian English|date=January 2019}}\n{{Infobox settlement\n| name                   = Pudukkottai\n| founder                = [[Raghunatha Raya Tondaiman]]\n| named_for              = New fort built by Raghunatha Raya Tondaiman\n| type                   = [[City]]\n| image                  = {{multiple image\n|border=infobox\n|image_style=border:1;\n|total_width=250\n|perrow= 2/2\n|image1 = Viralimalai Murugan Temple.jpg\n|caption1 = [[Viralimalai Murugan temple]]\n|image2 = Pudukottai palace.jpeg\n|caption2 = Pudukkottai palace\n|image3 = District Court , Pudukkottai.jpg\n|caption3 = [[District court]]\n|image4 = Sitannavàsal 03.jpg\n|caption4 = [[Sittanavasal Cave]]\n|image5 = Thirumayam Fort-WUS04078.jpg\n|caption5 = [[Thirumayam Fort]]\n|image6 = Mch-pdk.jpg\n|caption6 = [[Government Pudukkottai Medical College and Hospital]]\n}}\n| nicknames              = Thondaiman Pudukkottai , Princely State\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|10.383300|N|78.800100|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_type3      = [[District collector|Collector]]\n| subdivision_type4      = [[Superintendent of Police]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_name2      = [[Pudukkottai district|Pudukkottai]]\n| subdivision_name3      = M. Aruna, [[Indian Administrative Service|IAS]]\n| subdivision_name4      = Rabindra Kumar Gupta, [[Indian Police Service|IPS]]\n| established_title      = <!-- Established -->\n| established_date       = 1912\n| government_type        = [[Municipal corporation]]\n| governing_body         = [[Pudukkottai Municipal Corporation]]\n| leader_title1          = [[Mayor]]\n| leader_name1           = S. Thilagavathi Senthil (2022-Present)\n| leader_title2          = [[Deputy Mayor]]\n| leader_name2           = M. Liyakath Ali (2022–Present)\n| leader_title3          = [[Municipal Commissioner]]\n| leader_name3           = D. Narayanan (2024–Present)\n| unit_pref              = Metric\n| area_total_km2         = 121.26\n| elevation_m            = 116\n| population_total       = 2,25,500\n| population_demonym     = Pudukkottaikaran\n| population_as_of       = 2024\n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 622001–622006\n| area_code              = 04322\n| area_code_type         = Telephone code\n| registration_plate     = TN-55\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 995 per 1,000 males [[male|♂]]/[[female|♀]]\n| website                = {{URL|pudukkottai.nic.in}}\n| demographics1_info1    = [[Tamil language|Tamil]]\n}}\n\n'''Pudukkottai''' is a [[City]] and the administrative headquarters of [[Pudukkottai district]] in the [[Indian state]] of [[Tamil Nadu]]. It is one of the oldest heritage cities located on the banks of the [[Vellar River (Southern Tamil Nadu)|Vellar River]].<ref>{{cite book|title=Ancient History of Pandyas|orig-year=1981|year=1990|edition=1st|url=https://books.google.com/books?id=m_YADgAAQBAJ&pg=PT36|publisher=Publications Division|isbn=81-230-0658-6}}</ref> It has been ruled, at different times, by the [[Mutharaiyar dynasty]], [[Cholas]], [[Early Pandyan Kingdom|Early Pandyas]], and [[Thondaman dynasty|Thondaiman]]s. It is situated about {{convert|372|km|mi|0}} southwest of the state capital [[Chennai]], {{convert|50|km|mi|0}} southeast of [[Tiruchirappalli]], and {{convert|108|km|mi|0}} northeast of [[Madurai]].\n\nPudukkottai is sometimes called a cradle of [[archaeology]]. Being the district headquarters, Pudukkottai has district administrative offices, along with government educational institutes, colleges, and schools. Pudukkottai is a part of the [[Pudukkottai (State Assembly Constituency)|Pudukkottai constituency]] and elects its member to the legislative assembly every five years. It is a part of the [[Lok Sabha]] constituency comprising [[Ramanathapuram]], [[Sivaganga]], [[Tiruchirappalli]] and [[Karur]]. Pudukkottai is administered by a selection-grade municipality established in 1912 as per the Municipal Corporation Act. Pudukkottai covers an area of {{convert|21.25|km2|abbr=on}} and had a population of 117,745 in 2011. Roadways are the major mode of transport to the city, along with rail connectivity. The nearest airport is [[Tiruchirappalli International Airport]], located at a distance of {{convert|45|km|mi|0|abbr=in}} from the city.\n\nIt is one of the few towns and cities in the [[List of AMRUT Smart cities in Tamil Nadu]]<ref>{{cite web|url=http://tufidco.in/amrut.aspx|title=Tufidco}}</ref> selected by the central government. Its developmental activities are taken care of by [[government of Tamil Nadu]].<ref>{{cite web|url=https://tcp.tn.gov.in/amrutscheme|title=Directorate of City and Country Planning, Government of Tamil Nadu}}</ref> On 15 March 2024, the [[Government of Tamil Nadu]] announced that the city along with the surrounding merged [[Panchayati raj|panchayats]] will be upgraded from [[municipality]] to [[Municipal corporation (India)|corporation]] status ({{langx|ta|மாநகராட்சி}}).<ref>{{cite news|last1=Service|first1=Express News|title=CM Stalin announces creation of 4 new corporations in TN, total goes up to 25|url=https://www.newindianexpress.com/states/tamil-nadu/2024/Mar/16/cm-stalin-announces-creation-of-4-new-corporations-in-tn-total-goes-up-to-25|access-date=29 April 2024|work=The New Indian Express|date=16 March 2024|location=Chennai|language=en}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1916852,
+"ns": 0,
+"title": "Punalur",
+"revisions": [
+{
+"revid": 1391133465,
+"parentid": 1377112587,
+"timestamp": "2026-12-12T15:41:00Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=October 2021}}\n{{Use dmy dates|date=December 2018}}\n{{Use Indian English|date=December 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Punalur\n| nickname               = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT guideline. -->\n| type                   = Municipality\n| image                  = Punalur suspension bridge 1877.jpg\n| image_size             = 295px\n| alt                    = \n| caption                = [[Punalur Suspension Bridge]]\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|9.017|N|76.926|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Kollam district|Kollam]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 34.35\n| elevation_footnotes    = \n| elevation_m            = 56\n| population_total       = 46,702\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 691305 to 034\n| area_code_type         = Telephone code\n| area_code              = 0475\n| registration_plate     = KL 25\n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = [[Kollam]] (44&nbsp;km)\n| website                = {{URL|http://www.punalurmunicipality.in }} {{URL|http://www.voiceofpunalur.com}}\n| footnotes              = \n| leader_title           = Chairman/Chairperson\n| leader_name            = K. Pushpaletha\n}}\n\n'''Punalur''' is a [[Municipalities of Kerala|municipality]] in the [[Kollam district]] of [[Kerala]],<ref>{{Cite web |url=https://kollam.nic.in/en/public-utility/punalur-municipality/ |title=Punalur Municipality {{!}} District Kollam, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://www.tourmyindia.com/states/kerala/punalur-city-kollam.html |title=Punalur City Kollam – Popular Tourist Place in Kerala |website=www.tourmyindia.com |access-date=2026-08-09}}</ref> India.<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref> It is the headquarters of the Punalur Taluk and Punalur Revenue Division. It is in the eastern part of the Kollam district of Kerala, on the banks of the [[Kallada River]] and foothills of the [[Western Ghats]]. It is about {{convert|45|km}} northeast of [[Kollam]] and {{convert|68|km}} north of [[Thiruvananthapuram]]."
+}
+}
+}
+]
+},
+{
+"pageid": 1974019,
+"ns": 0,
+"title": "Perundurai",
+"revisions": [
+{
+"revid": 1381123625,
+"parentid": 1381123384,
+"timestamp": "2026-10-20T04:01:18Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=September 2009}}\n{{Use Indian English|date=February 2018}}\n{{Use dmy dates|date=July 2020}}\n{{Infobox settlement\n| name                   = Perundurai\n| other_name             = \n| nickname               = perunthora\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Perundurai, Tamil Nadu\n| coordinates            = {{coord|11.274600|N|77.582700|E|display=inline,title}}<ref>{{cite web|url=http://www.fallingrain.com/world/IN/25/Perundurai.html |title=Falling Rain Genomics, Inc – Perundurai |publisher=Fallingrain.com |access-date=2012-10-01}}</ref>\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = [[Kongu Nadu]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Erode district|Erode]]\n| subdivision_type4      = Metropolitan\n| subdivision_name4      = [[Coimbatore]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 303\n| population_total       = 16,973\n| population_as_of       = 2001\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 638052\n| area_code_type         = Telephone code\n| area_code              = 04294\n| registration_plate     = TN 56\n| website                = \n| footnotes              = \n}}\n'''Perundurai''' is a municipality in [[Erode district]] in the Indian [[States and territories of India|state]] of [[Tamil Nadu]]. Perundurai served as a western entry to Erode city and became the important sub urb of Erode city. Perundurai has developed as an industrial center with [[SIPCOT]] Industrial Estate and [[Special Economic Zone|SEZ]] Complex. It is the Asia's Second largest SIPCOT.\n\nPerundurai has been proposed to be developed as a Satellite Town for [[Erode]], as per Erode Master Plan-1996.<ref>{{Cite web| title=Erode Comprehensive Mobility Plan | url=https://www.tnurbantree.tn.gov.in/erode/wp-content/uploads/sites/143/2019/12/Erode-City-Mobility-Plan-Final1.pdf | archive-url=https://web.archive.org/web/20210629122102/https://www.tnurbantree.tn.gov.in/erode/wp-content/uploads/sites/143/2019/12/Erode-City-Mobility-Plan-Final1.pdf | archive-date=2021-06-29}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2205369,
+"ns": 0,
+"title": "Pataudi",
+"revisions": [
+{
+"revid": 1387148804,
+"parentid": 1378927605,
+"timestamp": "2026-11-22T20:02:18Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{other uses}}\n\n{{Use dmy dates|date=December 2017}}\n{{Use Indian English|date=December 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Pataudi\n| other_name             = \n| nickname               = \n| type                   = Tehsil\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|28.32|N|76.78|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Gurgaon district|Gurugram]]\n| established_title      = Settled\n| established_date       = \n| established_title1     = [[Municipal corporation|Incorporated]]\n| established_date1      = \n| established_title2     = \n| government_type        = \n| governing_body         = Municipal Committee of Pataudi\n| leader_party           = \n| leader_title           = Chairprerson\n\n| \n| leader_title1          = [[Lok Sabha]] constituency\n| leader_name1           = [[Gurgaon (Lok Sabha constituency)|Gurugram Lok Sabha Constituency]]\n| leader_title2          = [[Vidhan Sabha]] constituency\n| leader_name2           = [[Pataudi (Vidhan Sabha constituency)|Pataudi Constituency]]\n| founder                = \n| named_for              = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 234\n| population_total       = 16064\n| population_as_of       = 2001\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi]]\n| demographics1_title2   = Regional\n| demographics1_info2    = [[Ahirwati]] ([[Haryanvi]])\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = [http://www.citypincode.in/PinCodeOf.jsp?area=Pataudi%20&district=Gurgaon 122 503]\n| registration_plate     = [[List of RTO districts in India#HR.E2.80.94Haryana|HR]]-76\n| website                = {{URL|haryana.gov.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n| official_name          = \n}}\n'''Pataudi''' is a town, a [[tehsil]] and one of the 4 sub-divisions of [[Gurugram district]], in the [[India]]n [[States and territories of India|state]] of [[Haryana]], within the boundaries of the [[National Capital Region of India]]. It is located {{convert|28|km|sigfig=3|abbr=on}} southwest of [[Gurugram]] city. It was also the seat of ertwhile princely state, [[Pataudi State]], which was established in 1804 by  Faiz Talab Khan through a land grant from [[Lord Lake]], and later it [[Political integration of India|acceeded to the Union of India]] in 1948.\n\nGurgaon-Pataudi road, known as Pataudi Road, was a state highway, [[State Highway 26 (Haryana)|SH 26]], and is being converted to a national highway, [[National Highway 352W (India)|NH 352W]], in 2023 as an alternative parallel highway to [[National Highway 48 (India)|NH 48]], the Delhi-Jaipur highway to reduce the congestion on NH 48. The road has been included as the new growth corridors in Gurugram.<ref>{{cite news| url=http://articles.economictimes.indiatimes.com/2012-08-15/news/33216793_1_gurgaon-tops-ncr-market-projects-than-premium-projects | archive-url=https://web.archive.org/web/20130615122424/http://articles.economictimes.indiatimes.com/2012-08-15/news/33216793_1_gurgaon-tops-ncr-market-projects-than-premium-projects | url-status=dead | archive-date=15 June 2013 | work=The Times Of India | title=Gurgaon tops the demand charts in residential, office and retail space | date=2012-08-15}}</ref><ref>{{cite web|url=http://www.citypincode.in/PinCodeOf.jsp?area=Pataudi%20&district=Gurgaon |title=Pataudi Gurgaon PinCode|publisher=citypincode.in }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2262891,
+"ns": 0,
+"title": "Pauri",
+"revisions": [
+{
+"revid": 1377067936,
+"parentid": 1374037928,
+"timestamp": "2026-09-27T19:11:47Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the town}}\n{{more citations needed|date=February 2017}}\n{{Use dmy dates|date=August 2015}}\n{{Use Indian English|date=August 2015}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Pauri\n| native_name = \n| native_name_lang = hi\n| other_name = \n| type = Town\n| image =  {{multiple image\n|border        = infobox\n|perrow        = 1\n|total_width   = 300\n|caption_align = center\n|image1        = Pauri City.jpg}}\n| nickname = '''Garhwal'''\n| pushpin_map = India Uttarakhand#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Uttarakhand, India\n| coordinates = {{coord|30.15|N|78.78|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Uttarakhand]]\n| subdivision_name2 = [[Pauri Garhwal district|Pauri Garhwal]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = NPP\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 1765\n| population_total = 25440\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = Garhwali\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = PIN Code\n| postal_code = 246001\n| area_code_type = Telephone code\n| area_code = +91-1368\n| registration_plate = UK-12\n| website = {{URL|pauri.nic.in}}\n| footnotes = \n| demographics1_info1 = [[Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Garhwali language|Garhwali]]\n| leader_title = [[District magistrate|DM]]\n| leader_name = Smt.Swati S. Bhadauria, [[Indian Administrative Service|IAS]]<ref>{{Cite web|url=https://egov.eletsonline.com/2025/06/33-ias-24-pcs-transferred-in-uttarakhand-swati-s-bhadauria-made-dm-pauri-garhwal/|title=33 IAS & 24 PCS transferred in Uttarakhand, Swati S Bhadauria made DM Pauri Garhwal|first=Abhineet|last=kumar|date=20 June 2025}}</ref>\n}}\n'''Pauri''' is a town and a [[municipal board]] in [[Pauri Garhwal district]] in the [[India]]n [[States and territories of India|state]] of [[Uttarakhand]]. Pauri serves as the headquarters of the [[Garhwal Division]] and seat of the [[Divisional Commissioner (India)|Divisional Commissioner]]."
+}
+}
+}
+]
+},
+{
+"pageid": 2346152,
+"ns": 0,
+"title": "Perumbavoor",
+"revisions": [
+{
+"revid": 1391133376,
+"parentid": 1388048227,
+"timestamp": "2026-12-12T15:40:13Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Neighbourhood in Ernakulam, Kerala, India}}\n{{More citations needed|date=August 2022}}\n{{Use dmy dates|date=September 2026}}\n{{Use Indian English|date=July 2015}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details --> \n{{Infobox settlement\n| name = Perumbavoor\n| native_name = \n| other_name = \n| nickname = \n| type = [[Municipalities of Kerala|Municipality]] in [[Kochi]]<ref name=\"auto\">{{Cite web | title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-date=17 April 2018 | access-date=18 May 2024 | url-status=live }}</ref>\n| image = {{Photomontage\n | photo1a = Bethel suloko church perumbavoor.jpg\n | photo2a = Perumbavoor Taluk Office Kunnathunad.jpg\n | photo2b = Perumbavoor KSEB.jpg \n | photo3a = Perumbavoor Bhajana Madam.jpg\n | photo3b = Perumbavoor Masjid- പെരുമ്പാവൂർ മസ്ജിദ്-001.JPG\n | photo4a = Perumbavoor Ambalam (Temple).jpg\n| spacing = 2\n  | space = 2\n  | position = center\n  | color_border = white\n  | color = white\n  | size = 270\n| foot_montage = Clockwise from top: Bethel Suloko Church; [[KSEB|KSEB Office Perumbavoor]]; Juma Masjid; Perumbavoor Temple; Bhajana Madam; Taluk Office Kunnathunad\n}}\n| alt = \n| caption = \n| pushpin_map = India Kerala#India\n| pushpin_label_position = Left\n| pushpin_alt = \n| pushpin_caption = Location in Kerala, India\n| coordinates = {{coord|10.11422|N|76.47749|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Ernakulam district|Ernakulam]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Municipality\n| governing_body = \n| leader_title = Municipal Chairperson\n| leader_name = Sangeetha K N\n| leader_title2 = Municipal Vice Chairman\n| leader_name2 = Biju John Jacob\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 13.61\n| elevation_footnotes = \n| elevation_m = 33\n| population_total = 28,110\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 683542\n| area_code_type = Telephone code\n| area_code = 0484\n| registration_plate = KL-40\n| custom_label1_sec1 = Coastline\n| custom_data1_sec1 = {{Convert|0|km|mi}}\n| custom_label2_sec1 = Nearest city\n| custom_data2_sec1 = [[Kochi]]\n| custom_label1_sec2 = [[Climate of India|Climate]]\n| custom_data1_sec2 = [[Climatic regions of India|Tropical monsoon]] <small>([[Köppen climate classification|Köppen]])</small>\n| custom_label2_sec2 = Avg. summer temperature\n| custom_data2_sec2 = {{convert|35|°C|°F}}\n| custom_label3_sec2 = Avg. winter temperature\n| custom_data3_sec2 = {{convert|20|°C|°F}}\n| website = {{URL|https://perumbavoormunicipality.lsgkerala.gov.in/en}}\n| footnotes = \n}}\n\n'''Perumbavoor''' ({{IPA|ml|peɾumbaːʋuːr|}}) is a major town and municipality in the eastern part of the [[Kochi metropolitan area]] in the Indian state of [[Kerala]].<ref name=\"auto\"/><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991016/12 |title=Kudumbashree {{!}} About City in NULM - Perumbavoor |website=kudumbashree.org |access-date=2026-08-09}}</ref><ref>{{Cite web |author=Tripoto |url=https://www.tripoto.com/perumbavoor |title=Perumbavoor Travel Guide 2026: Best of Perumbavoor Tourism |website=Tripoto |language=en |access-date=2026-08-09}}</ref> As per the [[2011 census of India]], Perumbavoor has a population of 28,110 people and is situated on the banks of the Periyar River basin. It serves as an important residential, commercial, and industrial centre in central Kerala. Perumbavoor has long been recognized as a gateway between the urban regions of Kochi and the agrarian highlands of eastern Ernakulam district. Kerala's largest centres for the timber trade and wood-based industries are located in Perumbavoor, earning a reputation as the state's plywood capital.\n\nThe town is also an important commercial hub serving the surrounding agricultural and plantation regions.  Perumbavoor serves as the headquarters of Perumbavoor taluk and functions as a key administrative centre in eastern Ernakulam district. In recent decades, Perumbavoor has experienced substantial industrial and commercial growth and has become one of Kerala's principal destinations for migrant workers from other Indian states, primarily [[West Bengal]], [[Assam]], [[Bihar]], and [[Odisha]] contributing significantly to its economy and demographic character.<ref>{{Cite web| title=State of inclusion of migrant workers in Ernakulam District, Kerala | url=https://cmid.org.in/wp-content/uploads/2012/10/State-of-Inclusion-of-Migrant-Workers-in-Ernakulam-District-Kerala-CMID-2020.pdf | archive-url=https://web.archive.org/web/20210122181704/http://cmid.org.in/wp-content/uploads/2012/10/State-of-Inclusion-of-Migrant-Workers-in-Ernakulam-District-Kerala-CMID-2020.pdf | archive-date=2021-01-22}}</ref> Estimates for their numbers in Perumbavoor vary widely, ranging from the low thousands to over one lakh.<ref>{{cite web | url=https://www.newindianexpress.com/cities/kochi/2019/Dec/10/kandanthara-a-mini-bengal-powered-by-toil-of-migrant-workers-2073856.html | title=Kandanthara: A 'mini Bengal' powered by toil of migrant workers | date=10 December 2019 }}</ref><ref>{{cite news | url=https://timesofindia.indiatimes.com/city/kochi/perumbavoor-a-mini-north-india-in-kerala/articleshow/52055285.cms | title=Perumbavoor: A mini North India in Kerala | newspaper=The Times of India | date=3 May 2016 }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2535006,
+"ns": 0,
+"title": "Payyanur",
+"revisions": [
+{
+"revid": 1391133343,
+"parentid": 1390216874,
+"timestamp": "2026-12-12T15:39:53Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=August 2018}}\n{{Use Indian English|date=August 2018}}\n{{Infobox settlement\n| name = Payyanur\n| official_name = \n| native_name = \n| native_name_lang = ml\n| other_name = \n| nickname = \n| type = [[Municipalities of Kerala|Municipality]]\n| image = Payyanur.jpg\n| alt = \n| caption = [[Payyanur Railway Station]]\n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Kerala, India\n| coordinates = {{coord|12.1076100|N|75.1943590|E|display=inline,title}}\n| subdivision_type = \n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kannur district|Kannur]]\n| subdivision_type3 = [[List of talukas of Kerala|Taluk]]\n| subdivision_name3 = [[Payyanur Taluk|Payyanur]]\n| established_title = Municipality\n| established_date = 1990\n| founder = \n| named_for = \n| government_type = Grade 1 Municipality\n| governing_body = Payyanur Municipality\n| leader_title = Municipal chairman\n| leader_name = Adv. Sareen Sasi <ref>{{cite web |url=https://www.uniindia.com/news/south/kerala-mayoral-elections-kannur/3686559.html |title=Newly elected representatives of Municipalities in Kannur district 2025}}</ref>\n| leader_title1 = [[Member of Legislative Assembly|MLA]]\n| leader_name1 = [[V. Kunhikrishnan]]\n| leader_title2 = [[Deputy Superintendent of Police]]\n| leader_name2 = Vinod Kumar K <ref>{{cite web |url=https://kannurrural.keralapolice.gov.in/page/who-is-who-kannur-rural |title=Law and Order - Kannur Rural |website=keralapolice.gov.in}}</ref>\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 54.63\n| elevation_footnotes = \n| elevation_m = 14\n| population_total = 72,111\n| population_as_of = 2011\n| population_rank = 16th in Kerala\n| population_density_km2 = auto\n| population_footnotes = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], [[English language|English]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 670307\n| area_code_type = Telephone code\n| area_code = +91 4985\n| registration_plate = [[List of RTO districts in India#KL.E2.80.94Kerala|KL-86]]\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = [[Kannur]] (36&nbsp;km)\n| custom_label2_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data2_sec1 = 1159 [[male|♂]]/[[female|♀]]\n| custom_label3_sec1 = Literacy\n| custom_data3_sec1 = 94.08%\n| custom_label4_sec1 = [[Assembly constituency]]\n| custom_data4_sec1 = [[Payyanur (State Assembly constituency)|Payyanur]]\n| custom_label5_sec1 = [[Lok Sabha]] constituency\n| custom_data5_sec1 = [[Kasaragod (Lok Sabha constituency)|Kasaragod]]\n<!--\n| custom_label1_sec2 = [[Climate of India|Climate]]\n classification|Köppen]])-->\n| website = {{URL|https://payyanurmunicipality.lsgkerala.gov.in/en}}\n| iso_code = [[ISO 3166-2:IN|IN-KL]]\n| footnotes =\n}}\n\n[[File:Boat jetty of Kavvayi.jpg|thumbnail|Backwaters in Payyannur]]\n\n'''Payyanur''' ({{IPA|ml|pɐjːɐnːuːr|lang}}) is a municipal town and a [[List of talukas of Kerala|taluk]], a sub-district administrative unit, in the [[Kannur district]] of [[Kerala]],<ref>{{Cite web |url=https://www.tripoto.com/payyanur |title=Payyanur Travel Guide 2026: Best of Payyanur Tourism |last=Tripoto |website=Tripoto |language=en |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://maps.apple.com/place?auid=13761475812831157316 |title=Payyannur |website=maps.apple.com |language=en-US |access-date=2026-08-09}}</ref> India.<ref>{{cite web|url=http://www.censusindia.net/results/town.php?stad=A&state5=999|archive-url=https://web.archive.org/web/20040616075334/http://www.censusindia.net/results/town.php?stad=A&state5=999|archive-date=2004-06-16|title= Census of India 2011: Data from the 2011 Census, including cities, villages and towns (Provisional)|access-date=2008-11-01|publisher= Census Commission of India}}</ref> Payyanur is the first municipality in Kerala to establish libraries in all its wards.<ref>{{cite news|url=https://www.thehindu.com/news/national/kerala/payyanur-municipality-first-in-kerala-to-have-libraries-in-all-wards/article67217071.ece |archive-url=https://web.archive.org/web/20230822203218/https://www.thehindu.com/news/national/kerala/payyanur-municipality-first-in-kerala-to-have-libraries-in-all-wards/article67217071.ece |url-status=live |archive-date=22 August 2023 |title=Payyanur Municipality first in Kerala to have libraries in all wards |work=[[The Hindu]] |url-access=limited |date=21 August 2023}}</ref> On 10 March 2018, Kerala Chief Minister [[Pinarayi Vijayan]] inaugurated Payyanur as the fifth taluk in the district. [[Payyanur taluk]] comprises 22 villages including 16 de-linked from the [[Taliparamba taluk]] and six from the [[Kannur taluk]]. The town is situated on the banks of the [[Perumba River]].<ref>{{Cite web|url=https://timesofindia.indiatimes.com/city/kozhikode/payyannur-taluk-to-be-a-reality-this-week/articleshow/63206623.cms |title=Payyannur taluk to be a reality this week! |work=[[Times of India]]}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3087764,
+"ns": 0,
+"title": "Ponnani",
+"revisions": [
+{
+"revid": 1391133439,
+"parentid": 1390903767,
+"timestamp": "2026-12-12T15:40:46Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Municipality in Kerala, India}}\n{{Use dmy dates|date=January 2019}}\n{{Use Indian English|date=January 2019}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Ponnani\n| type = [[Municipality]]\n| nicknames = ''The City of [[Gold dinar|Gold coins]]'',<ref name=\"pkd\"/> ''The Little [[Mecca]] of [[Malabar Coast|Malabar]]''<ref>{{cite web |url=https://www.nativeplanet.com/travel-guide/the-mecca-of-malabar-ponnani-004132.html |website=nativeplanet.com |title=Ponnani, the Mecca of Malabar |date=24 October 2017 |access-date=19 April 2020}}</ref>\n| image = GKN Chamravattom Regulator Bridge DSC 0446.JPG\n| caption = [[Chamravattom Regulator-cum-Bridge]] connects Ponnani with [[Tirur]]. [[Bharathappuzha]] river (Ponnani River) and [[Tirur River]] join with each other and empties together into [[Arabian Sea]] at [[Purathur]] (Southernmost tip of [[Tirur Taluk]]), which lies opposite of Ponnani Port.\n| pushpin_map = India Kerala#India#Asia#Earth\n| pushpin_label_position = right\n| pushpin_caption = Location in Kerala, India\n| coordinates = {{coord|10|46|3.655|N|75|55|31.396|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Malappuram district|Malappuram]]\n| governing_body = Ponnani Municipality\n| leader_title = Municipal Chairperson\n| leader_name = C.V. Sudha\n| leader_title1 = Vice Chairperson\n| leader_name1 = C.P. Sakeer\n| unit_pref = Metric\n| area_footnotes = <ref name=\"Malappuram_municipalities\">{{cite web |url=https://censusindia.gov.in/2011census/dchb/3205_PART_B_MALAPPURAM.pdf |website=censusindia.gov.in |title=Malappuram census handbook}}</ref>\n| area_rank = \n| area_total_km2 = 24.82\n| elevation_footnotes = \n| elevation_m = \n| population_total = 90,491\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=672626|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number]]\n| postal_code = 679 586, 679 577\n| area_code_type = Telephone code\n| area_code = 0494\n| registration_plate = KL-54\n| website = {{URL|https://ponnanimunicipality.lsgkerala.gov.in/}}\n}}\n\n'''Ponnani''' ({{IPA|ml|ponːaːni|lang}}) is a [[Nagar Palika (Municipality)|municipality]] in [[Ponnani Taluk]], [[Malappuram District]], in the state of [[Kerala]],<ref>{{Cite web |url=https://malappuram.nic.in/en/ponnani-6/ |title=Ponnani {{!}} Welcome to Malappuram {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://ponnanimunicipality.lsgkerala.gov.in/en/node/130 |title={{!}} Ponnani Municipality |website=ponnanimunicipality.lsgkerala.gov.in |access-date=2026-08-09}}</ref> India.<ref>{{Cite web |url=https://www.keralatourism.org/campaigns/kerala365/ponnani-malappuram |title=Ponnani {{!}} #FeelTheSoulOfKerala {{!}} Kerala 365 {{!}} Kerala Tourism |website=Kerala Tourism Kerala 365 |language=en |access-date=2026-07-27}}</ref><ref>{{Cite web |url=https://maps.apple.com/place?auid=6227579566437997418 |title=Ponnani |website=maps.apple.com |language=en-US |access-date=2026-07-27}}</ref><ref>[https://www.keralatourism.org/malabar/ponnani/68 Ponnani]</ref> It serves as the administrative center of the Taluk and Block Panchayat of the same name. It is situated at the estuary of [[Bharathapuza|Bharatappuzha (River Ponnani)]], on its southern bank, and is bounded by the [[Arabian Sea]] on the west and a series of brackish lagoons in the south.\n\nIt is the [[List of cities and towns in Kerala|seventh-most populated municipality]] in the state, the second-most populated municipality in the district, and the most densely populated municipality in [[Malappuram district]], having about 3,646 residents per square kilometre as of the year 2011.<ref>{{cite web|url=https://censusindia.gov.in/2011census/dchb/3205_PART_B_MALAPPURAM.pdf |website=censusindia.gov.in |title= Census 2011, Malappuram}}</ref> As of the [[2011 Census of India|2011 Census]], the municipality forms a part of [[Malappuram metropolitan area]]. [[National Highway 66]], from to [[Panvel]] to [[Kanyakumari]], passes through Ponnani Municipality.\n<ref name=\"Kerala Tourism\"/> The [[Palakkad]]-Ponnani State Highway which connects [[National Highway 66]] with [[National Highway 544 (India)|National Highway 544]] is another important road.\nThe [[Tirur River|River Tirur‍‍‍‍‍‍‍‍]] joins [[Bharathappuzha|River Ponnani]] at its mouth at Patinjarekkara Beach from the north bank, opposite to Ponnani. The Colonial-era Cannoly Canal (\"the Ponnani Canal\") bisects Ponnani town.<ref name=\"Manorama Online Travel\">[http://travel.manoramaonline.com/travel/getting-about-kerala/malappuram/why-ponnanni-is-the-mecca-of-malabar.html Manorama Online Travel]</ref> Ponnani is located 68&nbsp;km south to [[Kozhikode]] city, 48&nbsp;km southwest to [[Malappuram]] city, 91&nbsp;km northwest to [[Palakkad]] city, and 50&nbsp;km northwest to [[Thrissur]] city. Ponnani is located right in the middle of the Kerala coast.\n\nIn the Middle Ages, under the ambitious [[Hinduism|Hindu]] chiefs of [[Kozhikode]] (the Samutiris/Zamorins), Ponnani developed as one of the most important centers of [[Muslim]] trade - both overseas and domestic - on the Arabian Sea. The port also served as the military headquarters of the Kozhikode rulers. With the arrival of the Portuguese explorers in the late - 15th century, the city witnessed several battles between the Admirals of Kozhikode and the Portuguese for the monopoly in the Spice Trade. Whenever a formal war was broke out between the Portuguese and the Kozhikode rulers, the Portuguese attacked and plundered, as the opportunity offered, the port of Ponnani. The relentless battles lead to the eventual decline of the settlement, with the exodus of Middle Eastern merchants, and the rulers who protected it. Presently, Ponnani is one of the major fishing centers in [[Kerala]].<ref name=\"arabnews.com\">Ali Akbar ''ISLAM IN PERSPECTIVE Makhdum II – a great Islamic scholar lost in history'' (30 November 2012) ''Arab News'' [https://www.arabnews.com/islam-perspective/makhdum-ii-%E2%80%93-great-islamic-scholar-lost-history]</ref><ref name=\"A. Sreedhara Menon 2011\">A. Sreedhara Menon. ''Kerala History and its Makers''. D C Books  (2011)</ref><ref name=\"frontline.in\">A G Noorani. Islam in Kerala.\n Books [http://www.frontline.in/static/html/fl2704/stories/20100226270407900.htm]</ref><ref name=\"ReferenceA\">Roland E. Miller.\n ''Mappila Muslim Culture'' SUNY Press, 2015</ref>\n\nThe original headquarters of the ''Perumbadappu Swaroopam'', who later became the [[Kingdom of Cochin]], was at Chithrakoodam in Vanneri, [[Perumpadappu, Malappuram|Perumpadappu]], which is located 10&nbsp;km south to [[Puthuponnani]], in [[Ponnani taluk]]. When Perumpadappu came under the kingdom of the [[Zamorin of Calicut]], the rulers of Perumpadappu fled to [[Kodungallur]], and later they moved to [[Kochi]], where they established the [[Kingdom of Cochin]].\n\nThe city of Ponnani also provided ideological support for the battles against the Estado da Índia. It was the home of the revered Makhdum family. Prominent members of this [[Yemen]]i family of Islamic theologians included [[Zainuddin Makhdoom I|Zain-ud-Din Makhdum I]] (1467 -  1521) and his grandson [[Zainuddin Makhdoom II|Zain-ud-Din Makhdum II]] (1530 - 1581). Makhdum II is known for his formidable historical chronicle ''[[Tuhafat Ul Mujahideen|Tuhfat al-Mujahidin]]'' (\"Glory to the Victory of Mujahidun\", ''c.'' 1583), first printed and published in [[Lisbon]]. A copy of this edition has been preserved in the library of [[Al-Azhar University]], [[Cairo]].<ref name=\"arabnews.com\"/><ref name=\"A. Sreedhara Menon 2011\"/><ref name=\"frontline.in\"/><ref name=\"ReferenceA\"/>\n\n[[Ponnani Juma Masjid|The Ponnani Jum'ah Masjid]], also known as ''Valiya Jum'ah Palli/Makhdum Mosque'', was built in the 16th century AD. Ponnani, once known as the \"Little Mecca of Malabar\" and the \"[[Al-Azhar University|Jami'at al-Azhar]] of Malabar\", was a prominent center of Islamic learning. It is known that students from as far as [[Sumatra]], [[Java]] and [[Sri Lanka]] traveled to Ponnani for their spiritual education.<ref name=\"arabnews.com\"/><ref name=\"Kerala Tourism\">[http://www.keralatourism.org/malabar/ponnani-malappuram.php Kerala Tourism]</ref><ref name=\"Manorama Online Travel\"/> The town was described in many sources as \"the Land of 23½ Mosques\". It currently has around 50 mosques, spread around the town.<ref>[http://www.mesponnanicollege.org/Links/history-of-mes.aspx M. E. S. College, Ponnani Official Website]</ref>\n\nDuring the months of February and March, large number of migratory birds flock at Ponnani (both Ponnani and Patinjarekkara Beaches). [[Arabi Malayalam script]], a script used to write [[Malayalam]], was originated at Ponnani. The script was also known as \"the Ponnani Script\".<ref name=\"Kerala Tourism\"/> [[Bharathappuzha]], also known as the Ponnani River, has contributed much to the [[Malayalam literature]]."
+}
+}
+}
+]
+},
+{
+"pageid": 3168640,
+"ns": 0,
+"title": "Paramakudi",
+"revisions": [
+{
+"revid": 1377354110,
+"parentid": 1359270474,
+"timestamp": "2026-09-29T01:51:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Multiple issues|\n{{Cleanup rewrite|date=August 2024}}\n{{original research|date=August 2024}}\n}}{{Use dmy dates|date=May 2024}}\n{{Use Indian English|date=May 2024}}\n{{Infobox settlement\n| name                   = Paramakudi\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang       = Ta\n| other_name             = Parambai\n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| nickname               = \n| pushpin_map            = India Tamil Nadu\n| pushpin_caption        = Location of Paramakudi in Tamil Nadu\n| coordinates            = {{coord|9.549400|N|78.589100|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Ramanathapuram district|Ramanathapuram]]\n| established_title      = <!-- Established -->\n| established_date       = Since 1918\n| founder                = \n| named_for              = Face of Vaigai River\n| government_type        = First Grade Municipality\n| governing_body         = Paramakudi Municipality\n| area_footnotes         = \n| area_total_km2         = 13.45\n| area_rank              = 2nd in Ramanathapuram District/\n| elevation_footnotes    = \n| elevation_m            = 68\n| population_footnotes   = <ref name=2011census/>\n| population_total       = 95,579\n| population_as_of       = 2011\n| population_rank        = 1st in Ramanathapuram District\n| population_density_km2 = 16448\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 623701-623707\n| area_code_type         = Telephone code\n| area_code              = 04564\n| registration_plate     = TN-65\n| website                = {{URL|https://www.tnurbantree.tn.gov.in/paramakudi/}}\n| footnotes              = \n}}\n\n'''Paramakudi''' or '''Paramakkudi'''<ref>{{Cite web |title=GeoNames.org |url=http://www.geonames.org/1260387/paramagudi.html |access-date=2022-10-05 |website=www.geonames.org}}</ref> is the largest town in the district of [[Ramanathapuram]] in [[Tamil Nadu]], [[India]], with a population of over 133,000 as of 2024. It has been the taluk headquarters since the formation of Ramanathapuram District in 1918.{{Citation needed|date=June 2025}}\n\nParamakudi consists of two separate settlements: Paramakudi and Emaneswaram. These settlements were classified as different towns in the census records from 1901 to 1961 before merging into the municipal present city in 1964.\n\nThe area of the town is 13.45 km<sup>2</sup>. There are 36 members on the council. The [[Vaigai River]] flows through Paramakudi to the [[Bay of Bengal]].<ref>[https://timesofindia.indiatimes.com/city/madurai/three-years-later-vaigai-water-to-flow-into-ramnad-big-tank/articleshow/62029503.cms Three years later, Vaigai water to flow into Ramnad Big tank], Times of India,  Dec 12, 2017</ref>\n\nParamakudi also serves as sub-district for Ramanathapuram and some of the governmental services divided between Ramananthapuram and Paramakudi to serve people better such as for the southern part of the district it serves as the Regional Transport Office (RTO) for vehicle registration and other activities.<ref>{{Cite web |title=Tamil Nadu |url=https://www.rtovehicleinformation.com/rto-offices/tamil-nadu/unit-office-paramakudi-TN65Z |access-date=2024-03-17 |website=RTO VEHICLE INFORMATION |language=en}}</ref>\n\nIt is also famous market place for all the villages around and many people residing in nearby villages come to the town to complete their major shopping and purchases."
+}
+}
+}
+]
+},
+{
+"pageid": 3696942,
+"ns": 0,
+"title": "Phaltan",
+"revisions": [
+{
+"revid": 1377366505,
+"parentid": 1364651397,
+"timestamp": "2026-09-29T02:44:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in India}}\n{{More citations needed|date = November 2009}}\n{{Use dmy dates|date=September 2020}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Phaltan\n| official_name          = \n| other_name             = \n| nickname               = \n| type                   = Town\n| translit_lang1         = \n| image                  = \n| alt                    = \n| caption                = \n| map_caption1           = India\n| pushpin_map            = India Maharashtra\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Maharashtra, India\n| coordinates            = {{coord|17.98|N|74.43|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Maharashtra]]\n| subdivision_type2      = [[Administrative division|Division]]\n| subdivision_name2      = [[Pune Division]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Satara district|Satara]]\n| established_title      = <!-- Established -->\n| established_date       = \n| established_title1     = Town\n| founder                = Nimbraj Parmar\n| named_for              = \n| government_type        = Municipal corporation\n| governing_body         = Municipal council\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 10.28\n| elevation_footnotes    = \n| elevation_m            = 568\n| population_total       = 52118\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = Phaltankar\n| population_footnotes   = \n| demographics_type1     = \n| demographics1_title1   = \n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 415523\n| area_code_type         = Telephone code\n| area_code              = 02166\n| registration_plate     = MH53\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = Male 1000 / Female 986 [[male|♂]]/[[female|♀]]\n| website                = https://www.satara.gov.in\n| footnotes              = \n}}\n\n'''Phaltan''' ({{audio|Phaltan.ogg|pronunciation}}) is a city, [[tehsil]] and [[municipal council]] in the [[Satara district]] in the [[States and union territories of India|Indian state]] of [[Maharashtra]]. The city is about {{convert|59|km|mi|0}} northeast of the city of [[Satara (city)|Satara]] and about 110&nbsp;km from [[Pune]]."
+}
+}
+}
+]
+},
+{
+"pageid": 3709204,
+"ns": 0,
+"title": "Phillaur",
+"revisions": [
+{
+"revid": 1381560548,
+"parentid": 1381560518,
+"timestamp": "2026-10-23T09:38:16Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=September 2016}}\n{{Use dmy dates|date=July 2026}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Phillaur\n| native_name = Phulnagar\n| native_name_lang = pan\n| other_name = \n| nickname = \n| type = Town\n| image = \n| alt = \n| caption = \n| pushpin_map = India Punjab#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|31.03|N|75.78|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Jalandhar district|Jalandhar]]\n| established_title = \n| established_date = 12th century\n| founder = Chaudhary Phul Rai Sanghera Jatt\n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 234\n| population_total = 178,198\n| population_as_of = 2021\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 144410\n| area_code_type = Telephone code\n| area_code = 1826\n| registration_plate = PB 37\n| website = \n| footnotes = \n}}\n'''Phillaur''' is a town and a [[municipal council]] as well as a [[tehsil]] in [[Jalandhar district]] in the Indian [[States and territories of India|state]] of [[Punjab, India|Punjab]]. The city is situated 20&nbsp;km from [[Ludhiana]], 45&nbsp;km from [[Jalandhar]] and 140&nbsp;km from [[Amritsar]]. It is situated on the border of the [[Doaba]] and [[Puadh]] regions."
+}
+}
+}
+]
+},
+{
+"pageid": 3738798,
+"ns": 0,
+"title": "Pattambi",
+"revisions": [
+{
+"revid": 1387736980,
+"parentid": 1373691087,
+"timestamp": "2026-11-25T07:07:30Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=August 2018}}\n{{Use Indian English|date=August 2018}}\n{{Infobox settlement\n| name = Pattambi\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name = \n| nickname = \n| type = Municipality\n| image = Pattambi Palam.jpg\n| caption = Pattambi Bridge (built 1966)\n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Kerala, India\n| coordinates = {{coord|10.8057|N|76.1957|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Palakkad District]]\n| established_title = <!-- Established -->\n| established_date = 2015 January 14\n| founder = \n| named_for = \n| government_type = [[Municipal Council]]\n| governing_body = Pattambi Municipality\n| leader_party = [[Indian National Congress|INC]]\n| leader_title = Municipal Chairperson\n| leader_name = T P Shaji\n| leader_title1 = Vice Chairperson\n| leader_name1 = Asna Haneefa ([[IUML]])\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 15.84\n| elevation_footnotes = \n| elevation_m = 63\n| population_total = 28,632\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 679 303\n| area_code_type = Telephone code\n| area_code = 91466\n| registration_plate = KL-52\n| custom_label1_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1 = 0.96 [[male|♂]]/[[female|♀]]\n| custom_label2_sec1 = Literacy\n| custom_data2_sec1 = 83%\n| custom_label3_sec1 = Parliament constituency\n| custom_data3_sec1 = [[Palakkad Lok Sabha constituency|Palakkad]]\n| custom_label4_sec1 = Assembly constituency\n| custom_data4_sec1 = [[Pattambi Assembly constituency|Pattambi]]\n| website = {{URL|https://pattambimunicipality.lsgkerala.gov.in/en}}\n| footnotes = \n}}\n\n'''Pattambi''' is a town, [[taluk|tehsil]], and [[municipality]] in the [[Palakkad district|Palakkad District]] of [[Kerala]], [[India]].<ref>{{cite web |title=Reports of National Panchayat Directory |publisher=Ministry of Panchayati Raj |url=http://panchayatdirectory.gov.in/adminreps/viewGPmapcvills.asp?gpcode=224749&rlbtype=V |access-date=1 January 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140102193544/http://panchayatdirectory.gov.in/adminreps/viewGPmapcvills.asp?gpcode=224749&rlbtype=V |archive-date=2 January 2014 }}</ref><ref>{{Cite web |url=https://palakkad.nic.in/en/whoswho/pattambi-municipality/ |title=Pattambi Municipality {{!}} Palakkad {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://maps.apple.com/place?auid=18000999556720438991 |title=Pattambi |website=maps.apple.com |language=en-US |access-date=2026-08-09}}</ref> It is also the administrative headquarters of the [[Pattambi Taluk]].[[File:Pattambi Town near bus stand.jpg|thumb|Pallipuram - Pattambi Rd]]\n[[File:Pattambi Town View.jpg|thumb|Mele Pattambi]]"
+}
+}
+}
+]
+},
+{
+"pageid": 4069878,
+"ns": 0,
+"title": "Phagwara",
+"revisions": [
+{
+"revid": 1381560363,
+"parentid": 1381560259,
+"timestamp": "2026-10-23T09:35:44Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=June 2016}}\n{{Use Indian English|date=June 2016}}\n{{Infobox settlement\n| name = Phagwara\n| native_name = \n| native_name_lang = Punjabi\n| other_name = \n| nickname = \n| type = [[City]]\n| image = \n| alt = \n| caption = \n| pushpin_map = India Punjab#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|31.22|N|75.77|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_name1 = {{flagicon image|Emblem of Punjab (India) on a white background (1).png}} [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kapurthala district|Kapurthala]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = Chaudhary Phaggu Mal Basra\n| named_for = Phagu Da Wara\n| government_type = [[Democracy]]\n| governing_body = [[Government of Punjab, India]]\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 20\n| elevation_footnotes = \n| elevation_m = 234\n| population_total = 117,954\n| population_as_of = 2011\n| population_rank = 288\n| population_density_km2 = 6117\n| population_demonym = \n| population_footnotes = \n| demographics1_title1 = Official\n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 144401<br>144402\n| custom_label1_sec2 = [[Post office]]\n| custom_data1_sec2 = Phagwara H.O<br>Satnampura S.O\n| area_code_type = Telephone code\n| area_code = 01824\n| registration_plate = PB-36\n| website = \n| footnotes = \n| official_name =\n}}\n'''Phagwara''' ({{IPA|pa|pʰɐgɐʋaːɽaː|lang}}; [[ISO 15919|ISO]]: ''Phagawāṛā'') is a [[city]] and a municipal corporation in the [[Kapurthala district]] of [[Punjab, India|Punjab]], [[India]]. It is located {{convert|40|km}} from the district headquarters of [[Kapurthala]], and {{convert|124|km}} from the state capital, [[Chandigarh]]. Phagwara is known for its production of [[sugar]], [[glucose]], [[starch]], fine [[fabric]] and [[auto parts]]. It is locally known for the [[Shri]] [[Hanuman]] [[Garhi]] [[Temple]]."
+}
+}
+}
+]
+},
+{
+"pageid": 4091713,
+"ns": 0,
+"title": "Pollachi",
+"revisions": [
+{
+"revid": 1388150890,
+"parentid": 1379141834,
+"timestamp": "2026-11-26T20:35:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the town in Tamil Nadu, India|}}\n{{Use Indian English|date=December 2014}}\n{{Use dmy dates|date=May 2026}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Pollachi\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = Pollachi Mahalingapuram Archway.jpg\n| alt                    = \n| caption                = Mahalingapuram arch\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in India\n| coordinates            = {{coord|10.659|N|77.008|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = Taluk\n| subdivision_name2      = [[Pollachi taluk|Pollachi]]\n| subdivision_type3      = [[List of districts of India|District]]\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Special Grade Municipality\n| governing_body         = Pollachi Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 90,180\n| population_as_of       = 2011\n| demographics_type1     = Languages\n| demographics1_title1   = Official/Spoken\n| demographics1_info1    = [[Tamil language|Tamil]]\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=2011census/>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| area_code_type         = Telephone code\n| area_code              = +91-4259\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 6420xx\n| registration_plate     = TN 41\n| website                = \n| footnotes              = \n}}\n\n'''Pollachi''' is a [[town]] and municipality in [[Coimbatore district]] of the [[India]]n [[States and union territories of India|state]] of [[Tamil Nadu]]. It is the administrative headquarters of [[Pollachi taluk]]. It is situated near the centre of the [[South India]]n [[Peninsula]], surrounded by [[Western Ghats]]. Agriculture and textile industries contribute heavily to the economy of the town and the town is a popular [[marketplace]] for [[jaggery]], [[vegetables]] and [[cattle]].\n\nThe town is a part of [[Pollachi (State Assembly Constituency)|Pollachi constituency]] that elects its member to the [[Tamil Nadu legislative assembly]] and the [[Pollachi (Lok Sabha constituency)|Pollachi constituency]] that elects its [[Member of Parliament (India)|member of parliament]]. The town is administered by Pollachi Municipality established in 1949 and has a population of 90,180 as per the [[2011 Census of India|2011 census]]. The town is popular for the [[film]] shooting that takes place here and many films in [[Tamil language|Tamil]] and other languages have been shot here."
+}
+}
+}
+]
+},
+{
+"pageid": 4114743,
+"ns": 0,
+"title": "Paonta Sahib",
+"revisions": [
+{
+"revid": 1377352890,
+"parentid": 1335645021,
+"timestamp": "2026-09-29T01:46:11Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{EngvarB|date=October 2013}}\n{{Use dmy dates|date=January 2024}}\n{{More citations needed|date=April 2019|section}}\n{{Infobox settlement\n| name = Paonta Sahib\n| other_name = \n| type = City\n| image = Paonta Sahib City.jpg\n| image_size = 400px\n| alt = \n| caption = View of Paonta Sahib from uphill with [[Yamuna]] seen flowing\n| nickname = \n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = top\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh\n| coordinates = {{coord|30.438|N|77.624|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_type3 = Municipality\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_name2 = [[Sirmaur district|Sirmaur]]\n| subdivision_name3 = Sirmaur\n| elevation_m = 389\n| population_total = 25183<ref>{{Cite web |url=http://www.censusindia.gov.in/PopulationFinder/Population_Finder.aspx |title=Census of India: Population Finder - 2001 |access-date=17 August 2016 |archive-url=https://web.archive.org/web/20161113151822/http://www.censusindia.gov.in/PopulationFinder/Population_Finder.aspx |archive-date=13 November 2016 |url-status=dead }}</ref>\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = [[List of cities in Himachal Pradesh by population|8 in HP]]\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Sirmauri language|Sirmauri]]<ref>{{cite web |title=Sirmauri language |url=https://www.omniglot.com/writing/sirmauri.htm}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 173025\n| registration_plate = HP17\n| website = \n| footnotes =\n}}\n\n'''Paonta Sahib''' is an [[industrial city]] of [[Himachal Pradesh]] in [[India]]. It is located in the south of [[Sirmaur District|Sirmaur district]], on [[National Highway 7 (India)|National Highway 72 (New NH 7)]] in [[Kyarda Doon]] valley. Paonta Sahib is an important place of worship for [[Sikh]]s, hosting a large [[Gurdwara]] named [[Gurudwara Paonta Sahib]], on the banks of the river [[Yamuna]]. The river is the boundary between the states of [[Himachal Pradesh]] and [[Uttarakhand]]."
+}
+}
+}
+]
+},
+{
+"pageid": 4138765,
+"ns": 0,
+"title": "Poonamallee",
+"revisions": [
+{
+"revid": 1384675675,
+"parentid": 1384674623,
+"timestamp": "2026-11-09T14:22:36Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Neighbourhood in Tiruvallur district, Tamil Nadu, India}}\n{{Use dmy dates|date=January 2019}}\n{{Use Indian English|date=January 2019}}\n{{More citations needed|date=August 2022}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Poonamallee\n| other_name             = Poovirundhavalli\n| type                   = suburb of Chennai\n| image                  = \n| alt                    = \n| caption                = \n| nickname               = Poovai\n| image_map              = \n| map_alt                = \n| map_caption            = \n| pushpin_map            = India Chennai#Tamil Nadu#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Poonamallee (Chennai)\n| coordinates            = {{coord|13.047300|N|80.094500|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = District\n| subdivision_name2      = [[Tiruvallur]]\n| subdivision_type3      = [[Metropolitan area|Metro]]\n| subdivision_name3      = [[Chennai]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Municipality\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 27.53\n| elevation_footnotes    = \n| elevation_m            = 47\n| population_total       = 60,607\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref>{{Citeweb|title= Poonamallee municipality|url= https://www.tnurbantree.tn.gov.in/poonamallee/#:~:text=Poonamallee%20Municipality%20is%20situated%20in,m%20radius.}}</ref><ref>{{cite web|url=https://citypopulation.de/en/india/tamilnadu/thiruvallur/3340117000__poonamallee/|title=Poonamallee municipality with outgrowth population}}</ref>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 600 056<ref>{{Cite web\n |url=https://pincode.hindiastar.com/TAMIL-NADU/THIRUVALLUR/poonamallee-so\n |title=Poonamallee S.O Pin Code Thiruvallur, Tamil Nadu, India\n |website=PinCode\n |access-date=2026-02-20\n |url-status=live\n}}</ref>\n| area_code_type         = Telephone code\n| area_code              = 044\n| registration_plate     = TN 12 (RTO, Poovirundhavalli)\n| website                = \n| footnotes              = \n}}\n\n'''Poonamallee''' is a [[town]] in the [[Tiruvallur District]] of [[Tamil Nadu]], [[India]] situated about {{convert|23|km|mi|abbr=off}} west of the capital city of [[Chennai Zero Point|Chennai]]. Historically, an important administrative and commercial centre and garrison town, Poonamallee serves as a [[Poonamallee taluk|taluk headquarters]] and is administered by a [[municipality]]. Poonamallee has been one of the important transit points on the [[National Highway 4 (India, old numbering)|Chennai-Bengaluru Highway]] and is connected with Chennai city by one of its longest and well-known arterial roads, the [[Poonamallee High Road]]. It also has a bus terminus with regular services to [[Broadway, Chennai|Broadway]] through Poonamallee High Road as well as [[Mount-Poonamallee Road]] to [[Kathipara Junction]] and [[Anna Salai]] thereafter. Rapid growth in recent years has resulted in Poonamallee's assimilation into the [[Chennai Metropolitan Area]] of which it forms a prominent part. As of 2011, the town had a population of 60,607.\n\nThe town of Poonamallee dates from the [[Chola period]] though it became a place of significance only during the twilight of the [[Vijayanagar Empire]] when it served as the residence of a provincial governor (''Nayak''). The ''Nayak'' of Poonamallee was a representative of the Vijayanagar kingdom in its negotiations with the [[British East India Company]] in 1639 which concluded in the grant of the village of Madraspatnam to the Company and the establishment of the English settlement of [[Fort St. George]]. As the British built their empire, they set up a cantonment alongside the ''zamindari'' town with a fort, church, barracks, schools and a dispensary.\n\nUntil 1997, Poonamallee was part of the [[Sriperumbudur taluk]] of [[Chingleput District (Madras Presidency)|Chingleput district]]. When the district was bifurcated in 1997, Poonamallee became part of [[Tiruvallur district]] and a separate [[Poonamallee taluk]] was carved out."
+}
+}
+}
+]
+},
+{
+"pageid": 4419770,
+"ns": 0,
+"title": "Peddapuram",
+"revisions": [
+{
+"revid": 1377358943,
+"parentid": 1374617328,
+"timestamp": "2026-09-29T02:12:05Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2018}}\n{{Use Indian English|date=September 2018}}\n{{Infobox settlement\n| name                    = Peddapuram\n| native_name             = \n| native_name_lang        = te\n| other_name              = \n| nickname                = \n| type                    = Town\n| image                   = Cave of Pandavas.jpg\n| alt                     = \n| caption                 = Caves on Pandavula metta\n| pushpin_map             = India Andhra Pradesh\n| pushpin_label_position  = right\n| pushpin_alt             = \n| pushpin_caption         = Location in Andhra Pradesh, India\n| coordinates             = {{coord|17.08|N|82.13|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = {{flag|India}}\n| subdivision_type1       = [[States and territories of India|State]]\n| subdivision_name1       = [[Andhra Pradesh]]\n| subdivision_type2       = [[List of districts of India|District]]\n| subdivision_name2       = [[Kakinada district|Kakinada]]\n| established_title       = <!-- Established -->\n| established_date        = \n| founder                 = \n| named_for               = \n| government_type         = \n| governing_body          = \n| unit_pref               = Metric\n| area_footnotes          = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|access-date=28 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016}}</ref>\n| area_rank               = \n| area_total_km2          = 41.13\n| elevation_footnotes     = \n| elevation_m             = \n| population_total        = 49477\n| population_as_of        = 2011\n| population_rank         = \n| population_density_km2  = auto\n| population_demonym      = \n| population_footnotes    = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/(S(p5ggr33inochzd45rmfwwm45))/pca/SearchDetails.aspx?Id=623463|publisher=The Registrar General & Census Commissioner, India|access-date=26 July 2014}}</ref>\n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Telugu language|Telugu]]\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = <!-- [[Postal Index Number|PIN]] -->\n| postal_code             = 533437\n| registration_plate_type = [[Vehicle registration plates of India|Vehicle Registration]]\n| registration_plate      = [[List of RTO districts in India|AP05 (Former)]]<br /> AP39 (from 30 January 2019)<ref>{{cite news |title=New 'AP 39' code to register vehicles in Andhra Pradesh launched |url=http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |archive-url=https://web.archive.org/web/20190203234146/http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |url-status=dead |archive-date=3 February 2019 |access-date=9 June 2019 |work=The New Indian Express |date=31 January 2019 |location=Vijayawada}}</ref>\n| website                 = \n| footnotes               = \n| leader_title            = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name             = Nimmakayala Chinarajappa\n}}\n'''Peddapuram''' is a town in the [[Kakinada district]] of [[Andhra Pradesh]] in South India.<ref>{{cite web|title=Mandal wise list of villages in Srikakulam district|url=http://apland.ap.nic.in/cclaweb/Districts_Alphabetical/eastgodavari.pdf|website=Chief Commissioner of Land Administration|publisher=National Informatics Centre|access-date=7 March 2016|archive-url=https://web.archive.org/web/20150121141044/http://apland.ap.nic.in/cclaweb/Districts_Alphabetical/EastGodavari.pdf|archive-date=21 January 2015}}</ref> The town also forms a part of [[Godavari Urban Development Authority]].<ref name=\"profile\">{{cite web|title=Constitution of Godavari Urban Development Authority with headquarters at Godavari|url=http://urban.ap.gov.in/MAUD/Gazettee%20No.818.pdf|website=Municipal Administration and Urban Development Department|publisher=Government of Andhra Pradesh|access-date=9 November 2016|url-status=dead|archive-url=https://web.archive.org/web/20170118222806/http://urban.ap.gov.in/MAUD/Gazettee%20No.818.pdf|archive-date=18 January 2017}}</ref>\n\nPeddapuram is known for its milk based sweet called PalaKova. The town is also popular in manufacturing the Silk Sarees and other Handloom varieties."
+}
+}
+}
+]
+},
+{
+"pageid": 5805830,
+"ns": 0,
+"title": "Parvathipuram, Andhra Pradesh",
+"revisions": [
+{
+"revid": 1391429544,
+"parentid": 1391429334,
+"timestamp": "2026-12-14T06:12:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Multiple issues|\n{{More citations needed|date=December 2026}}\n{{Cleanup MOS|date=December 2026}}\n{{Copy edit|date=December 2026}}\n}}\n{{Infobox settlement\n| name = Parvathipuram\n| native_name = \n| native_name_lang = te\n| other_name = \n| nickname = \n| type = [[List of districts of Andhra Pradesh|District Headquarter]]<br />[[List of urban local bodies in Andhra Pradesh|Municipal Town]]\n| image = Chanduphotography.jpg\n| alt = \n| caption = Main road in Parvathipuram\n| pushpin_map = India Andhra Pradesh#India\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates = {{coord|18.78|N|83.425|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{IND}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Parvathipuram Manyam district|Parvathpuram Manyam]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipality]]\n| governing_body = Parvathipuram Municipality, [[Bobbili Urban Development Authority|BUDA]]\n| leader_title = MLA\n| leader_name = Bonela Vijaya Chandra\n| unit_pref = Metric\n| area_footnotes = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|access-date=29 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016}}</ref>\n| area_rank = \n| area_total_km2 = 11.24\n| elevation_footnotes = \n| elevation_m = \n| population_total = 53844\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=620033|publisher=The Registrar General & Census Commissioner, India|access-date=19 August 2014}}</ref>\n| demographics_type1 = Language\n| demographics1_title1 = Official\n| demographics1_info1 = [[Telugu language|Telugu]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 535 501\n| area_code_type = Telephone code\n| area_code = 91–8963\n| registration_plate_type = [[Vehicle registration plates of India|Vehicle Registration]]\n| registration_plate = [[List of RTO districts in India|AP35 (Former)]]<br /> AP39 (from 30 January 2019)<ref>{{cite news |title=New 'AP 39' code to register vehicles in Andhra Pradesh launched |url=http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |archive-url=https://web.archive.org/web/20190203234146/http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |url-status=dead |archive-date=3 February 2019 |access-date=9 June 2019 |work=The New Indian Express |date=31 January 2019 |location=Vijayawada}}</ref>\n| website = {{URL|http://cdma.ap.gov.in/PARVATHIPURAM/|Parvathipuram Municipality}}\n| footnotes =\n}}\n[[File:Parvathipuram town railway station.jpg|thumb|middle| [[Parvathipuram Town railway station]]]]\n[[File:A view of Eastern Ghats from outskirts of Parvathipuram.jpg|thumb|A view of Eastern Ghats near Parvathipuram]]\n'''Parvathipuram''' is a [[municipality]] located at [[Parvathipuram Manyam district]] of [[Indian state]] of [[Andhra Pradesh]]. It is the administrative headquarters of Parvathipuram Manyam district and headquarters of [[Parvathipuram revenue division]] and Parvathipuram mandal. This revenue division shares a border with various districts in [[Odisha]].<ref>{{cite web|title=District Profile |url=http://vizianagaram.nic.in/District_Profile.htm |website=Vizianagaram District Official website |publisher=National Informatics Centre |access-date=3 November 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140812060253/http://vizianagaram.nic.in/District_Profile.htm |archive-date=12 August 2014 }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5805835,
+"ns": 0,
+"title": "Parwanoo",
+"revisions": [
+{
+"revid": 1387084431,
+"parentid": 1381845581,
+"timestamp": "2026-11-22T11:36:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Parwanoo\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = Shanu City\n| type = Town\n| image = {{Photomontage |photo1a=View from the Sivalik hills towards Parwanoo and Kalka 01.jpg     |photo2b=Timber Trail at Parwanoo, Himachal Pradesh.jpg||size=300 |position=center |spacing=2 |color=#FFFFFF\n|border=1\n|color_border = white\n}}\n| image_size = \n| alt = \n| caption = '''From top to bottom:<br />''' Bird eye view of Parwanoo, Timber Trail at Parwanoo\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|30.83806|N|76.9585|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Solan district|Solan]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = State Government\n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 8609\n| population_as_of = 2001\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Mahasui]] ([[Baghati dialect|Baghati]])<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 173220\n| registration_plate = \n| website = \n| footnotes = \n}}\n\n'''Parwanoo''' or '''Parwanu''' is a [[Municipal council]] in [[Solan district]] in the Indian [[States and territories of India|state]] of [[Himachal Pradesh]]. It is an [[Industrial city|industrial town]]. It has Himachal's biggest wholesale market. First in 3rd-category (less than 3 lakhs population) of [[Swachh Survekshan|Swachh Vayu Sarvekshan]] award 2023. Second in 3rd-category (less than 3 lakhs population) of [[Swachh Sarvekshan | Swachh Vayu Sarvekshan]] award 2025. It borders [[Panchkula]] district of [[Haryana]], and is after the towns of [[Pinjore]] and [[Kalka]] on the Chandigarh [[Shimla|Simla]] Highway. In fact it is separated by a river bed from the town of Kalka. Pinjore to Parwanoo is almost a continuous urban belt. From Pinjore there is also a road to [[Baddi]], another nearby [[industrial city]] of Himachal."
+}
+}
+}
+]
+},
+{
+"pageid": 5806071,
+"ns": 0,
+"title": "Pattran",
+"revisions": [
+{
+"revid": 1377067235,
+"parentid": 1283146477,
+"timestamp": "2026-09-27T19:09:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name                   = Patran\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Punjab#India\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|29.9577|N|76.0486|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = Patran[[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Patiala district|Patiala]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 38125\n| population_as_of       = 2001\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 147105\n| registration_plate     = PB 72\n| website                = \n| footnotes              = \n}}\n'''Patran''' is a town and Municipal Council in [[Patiala district]] in the [[India]]n [[States and territories of India|state]] of [[Punjab (India)|Punjab]]. It lies at a distance of around 60 Km from the city of [[Patiala]].\n\nPatran is big marketplace for rice. This town has more than 100 Rice Shellers. This town is known for car palaces. Patran is well connected with [[Dirba]], Ghagga, Samana, Tohana, Kaithal, Delhi, Ludhiana, Patiala and Sangrur by well maintained roads. So this town has good relations with these cities because of exporting of rice. This is developing town of Punjab with fertile land.\n\nPatran town is also famous for its newly built and beautiful Shri Khatu Shyam Ji temple (Patran Dham), which is the second temple constructed after the Khatu Mandir in Rajasthan. And its very close to Ghagga. This town well known for there Ghagga kothi and for Delhi Amritsar Katra Expressway Toll Plaza Ghagga."
+}
+}
+}
+]
+},
+{
+"pageid": 5806076,
+"ns": 0,
+"title": "Pattukkottai",
+"revisions": [
+{
+"revid": 1388047524,
+"parentid": 1376711029,
+"timestamp": "2026-11-26T12:04:28Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Distinguish|Pattukkottai Taluk}}\n{{Use dmy dates|date=August 2018}}\n{{Use Indian English|date=August 2018}}\n{{Infobox settlement\n| name                   = Pattukkottai\n| native_name            = பட்டுக்கோட்டை\n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = town\n| image                  = Manora renamed.jpg\n| alt                    = [[Manora Fort, Thanjavur|Manora Fort]]\n| caption                = Manora fort\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|10.43|N|79.32|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Thanjavur District|Thanjavur]]\n| subdivision_type3      = [[Region]]\n| subdivision_name3      = [[Chola Nadu]]\n| subdivision_type4      = [[Administrative divisions of India|Zone]]\n| subdivision_name4      = [[Cauvery Delta]]\n| established_title      = <!-- Established -->\n| established_date       = 1965\n| founder                = \n| named_for              = \n| seat_type              = Headquarters\n| seat                   = Thanjavur\n| government_type        = Selection Grade Municipality\n| governing_body         = Pattukkottai Municipality\n| leader_title           = Municipal Chairperson\n| leader_name            = -\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 24\n| elevation_footnotes    = \n| elevation_m            = 5\n| population_total       = 73,135\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=2011census/>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 614601, 614602\n| area_code_type         = Telephone code\n| area_code              = +91 4373\n| registration_plate     = TN 49\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 1003 [[male|♂]]/[[female|♀]]\n| website                = {{URL|http://123.63.242.116/Pattukkottai/}}\n| footnotes              = \n| official_name          = \n}}\n'''Pattukkottai '''  is a major town in [[Thanjavur district]] in the [[States and territories of India|Indian state]] of [[Tamil Nadu]] and also important town in Delta districts and Commercial town of [[Thanjavur]], [[Thiruvarur]] and [[Pudukkottai district]] Coastal areas. The town came to prominence throughout Southern India after the construction of the fort by Vanaji Pandithar, a feudatory of the Thanjavur Maratha ruler Shahuji I in 1686–87. The [[recorded history]] of Pattukkottai is known from the 17th century and has been ruled, at different times, by the [[Thanjavur Marathas]] and the [[British Raj|British]]. It is the headquarters of the [[Pattukkottai taluk]] of Thanjavur district and is one of the two municipalities in the district.<ref>[http://123.63.242.116/pattukkottai/pattuccp.pdf Unknown]{{Dead link|date=December 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>\n\nPattukkottai comes under the [[Pattukkottai (State Assembly Constituency)|Pattukkottai assembly]] constituency which elects a member to the [[Tamil Nadu Legislative Assembly]] once every five years and it is a part of the [[Thanjavur (Lok Sabha constituency)]] which elects its Member of Parliament (MP) once in five years. The town is administered by the Pattukkottai municipality, which covers an area of {{convert|21.83|sqkm|sqmi|abbr=on}}. As of 2011, the town had a population of 73,135. The town is a part of the fertile [[Cauvery Delta|Cauvery delta region]], but the fishery is the major occupation. Roadways and railways are the major mode of transportation to Pattukkottai and the nearest [[international airport]] is [[Tiruchirapalli Airport]], located {{convert|100|km|mi|abbr=on}} away from the town, in the city of Tiruchirappalli.&nbsp;"
+}
+}
+}
+]
+},
+{
+"pageid": 5806136,
+"ns": 0,
+"title": "Payal, India",
+"revisions": [
+{
+"revid": 1377069482,
+"parentid": 1369799955,
+"timestamp": "2026-09-27T19:18:34Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=December 2014}}\n{{Use dmy dates|date=May 2026}}\n{{Infobox settlement\n| name = Payal\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = city\n| image = \n| alt = \n| caption = \n| pushpin_map = India Punjab#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|30.7363|N|76.0665|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Ludhiana district|Ludhiana]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipal corporation]]\n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 8150\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 141416\n| area_code_type = Telephone code\n| area_code = 01628\n| registration_plate = PB-55\n| website = \n| footnotes =\n}}\n\n'''Payal''' (ਪਾਯਲ) is a city in [[Ludhiana district]] in [[Punjab, India|Punjab]], India. It was earlier known as Sahibgarh, named after [[Bibi Sahib Kaur|Rani Sahib Kaur]] of Patiala State.<ref name=\":0\">Payal - A Town of Ludhiana - [https://ludhianaonline.com/pages/payal/ ludhianaonline.com]</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5806183,
+"ns": 0,
+"title": "Pehowa",
+"revisions": [
+{
+"revid": 1387455342,
+"parentid": 1379794249,
+"timestamp": "2026-11-24T00:51:25Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=January 2022}}\n{{Use dmy dates|date=October 2017}}\n{{Use Indian English|date=October 2017}}\n{{Infobox settlement\n| name                   = Pehowa\n| native_name            = \n| native_name_lang       = \n| other_name             = Prithudak\n| nickname               = \n| type                   = Town\n| image                  = Sarawati River and Temple - Pitrudhak Teerth - Pehowa.jpg\n| alt                    = Sarasvati River and temple, Pehowa\n| caption                = Sarasvati River and temple, Pehowa\n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|29.98|N|76.58|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Kurukshetra district|Kurukshetra]]\n| established_title      = <!-- Established -->\n| established_date       = \n| named_for              = \n| government_type        = democratic\n| Founded by             = \n| governing_body         = Municipal committee\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 224\n| population_total       = 38,853\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=61905|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| demographics1_title1   = Official\n| demographics1_info1    = [[punjabi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = HR 41\n| website                = {{URL|haryana.gov.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n| leader_title           = Member of Legislative Assembly\n| leader_name1           = Ashish\nChakrapani\n| leader_name            = [[Sandeep Singh]]\n| leader_title1          = Mayor\n| leader_party           = [[Bhartiya Janata Party]]\n}}\n\n'''Pehowa''' ({{IAST|Pehowā}}) (old name '''Pitrudhak Teerth''') is a town and a [[municipal committee]] in [[Kurukshetra district]] in the Indian [[States and territories of India|state]] of [[Haryana]]. It is an important sacred [[Hindu]] [[yatra|pilgrimage]] site, related to [[Krishna]] and the ''[[Mahabharata]]'', within the [[48 Kos Parikrama of Kurukshetra]]. The [[Hindu genealogy registers at Peohwa, Haryana]] are kept there at the ''Pruthudak Tirath'' on the banks of [[Sarasvati river]].\n\nPehowa is visited by thousands of Hindus and [[Sikhs]] to perform the last rites (pind daan)<ref>{{Cite web |title=Why is Pind Daan Important? |url=http://www.asthivisarjan.com/importance-of-pind-daan |access-date=2023-04-01 |website=www.asthivisarjan.com}}</ref> for their ancestors and loved ones.<ref>{{Cite web |title=Pind Daan in Kurukshetra – Pehowa, Sannihit Sarovar |url=http://www.asthivisarjan.com/pind-daan-in-kurukshetra |access-date=2023-04-01 |website=www.asthivisarjan.com}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5806318,
+"ns": 0,
+"title": "Pernem",
+"revisions": [
+{
+"revid": 1377363468,
+"parentid": 1370280450,
+"timestamp": "2026-09-29T02:30:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|the sub-district with the same name|Pernem taluka}}\n{{Use dmy dates|date=March 2019}}\n{{Use Indian English|date=March 2019}}\n{{Infobox settlement\n| name              = Pernem\n| other_name        = Pedne\n| type              = Town / [[Pernem taluka|Sub-District Capital]]\n| image             = Igreja_de_São_José_Pernem.jpg\n| image_size        = 250px\n| alt               = \n| caption           = Igreja de São José Pernem (1855)\n| map_size          = 150px\n| pushpin_map       = India Goa#India3\n| coordinates       = {{coord|15.716740|N|73.796996|E|region:IN|display=inline,title}}\n| subdivision_type  = Country\n| subdivision_name  = {{flagu|India}}\n| subdivision_type1 = [[States of India|State]]\n| subdivision_type2 = [[Districts of Goa|District]]\n| subdivision_type3 = [[Talukas of Goa|Sub District]]\n| subdivision_name1 = {{flagicon image|}} [[Goa]]\n| subdivision_name2 = [[North Goa district|North Goa]]\n| subdivision_name3 = \n| established_title = Established\n| established_date  = Early 1800s\n| founder           = \n| named_for         = \n| leader_title      = MLA\n| leader_name       = Pravin Prabhakar Arlekar\n| leader_title1     = Chairperson\n| leader_name1      = Manoj Harmalker\n\n| area_footnotes         = \n| area_total_km2         = 4\n| elevation_m            = 6\n| elevation_footnotes    = <ref>{{Cite web|url=http://www.fallingrain.com/world/IN/33/Pernem.html|title=Maps, Weather, and Airports for Pedne, India|website=www.fallingrain.com|access-date=2019-07-09}}</ref>\n| population_total       = 70,726\n| population_as_of       = 2011\n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics_type2     = Religions<ref name=C1>{{Cite web|url=https://www.census2011.co.in/data/town/803241-pernem-goa.html|title=Pernem Municipal Council City Population Census 2011-2022 &#124; Goa}}</ref>\n| demographics2_title1   = Dominant\n| demographics2_info1    = Hinduism 93.13%\n| postal_code_type       = Postcode\n| postal_code            = 403512\n| area_code              = 0832 2201\n| area_code_type         = Telephone code\n| website                = \n| footnotes              = \n| demographics1_info1    = [[Konkani language|Konkani]]\n| demographics1_title2   = Also spoken\n| demographics1_info2    = [[English language|English]], [[Portuguese language|Portuguese]], [[Marathi language|Marathi]]\n| demographics1_title3   = Historical\n| demographics1_info3    = \n| demographics2_title2   = Minor\n| demographics2_info2    = Christianity 5.08%\n| demographics2_title3   = Historical\n| demographics2_info3    = [[Roman Catholicism]]\n| time_zone              = [[Indian Standard Time|IST]]\n| utc_offset             = +5:30\n| official_name          = \n| population_demonym     = Pednekar, Pernecar\n}}\n'''Pernem''' (''Peddnne''; {{IPA|kok|pɛːɽɳɛ̃ː|}}) is a town and a [[municipal council]] in [[North Goa district]] in the Indian state of [[Goa]]. It is the capital of the [[Pernem taluka|Pernem Sub-District]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5806538,
+"ns": 0,
+"title": "Pipar City",
+"revisions": [
+{
+"revid": 1383916680,
+"parentid": 1383883546,
+"timestamp": "2026-11-05T15:48:17Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{AI-generated|date=September 2026}}\n{{Use dmy dates|date=February 2019}}\n{{Use Indian English|date=February 2019}}\n{{Infobox settlement\n| name                   = Pipar City\n| other_name             = Pipar\n| nickname               = \n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Rajasthan#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Rajasthan, India\n| coordinates            = {{coord|26.3880|N|73.5300|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Rajasthan]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Jodhpur district|Jodhpur]]\n| subdivision_type3      = [[Tehsil]]\n| subdivision_name3      = [[Pipar City tehsil|Pipar City]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 269\n| population_total       = 36816\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = PIN\n| postal_code            = 342601\n| registration_plate     = \n| website                = \n| footnotes              = \n}}\n\n'''Pipar City''' is a town and a [[municipality]] in [[Jodhpur district]] in the Indian [[States and territories of India|state]] of [[Rajasthan]]. [[Jojari River]], the tributary of [[Luni River]], passes through this town."
+}
+}
+}
+]
+},
+{
+"pageid": 5806959,
+"ns": 0,
+"title": "Punganur",
+"revisions": [
+{
+"revid": 1381739774,
+"parentid": 1381449649,
+"timestamp": "2026-10-24T13:39:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=July 2022}}\n{{Use dmy dates|date=November 2018}}\n{{Use Indian English|date=November 2018}}\n{{Infobox settlement\n| name                   = Punganur\n| nicknames              = Pungapuri, Pulinaadu\n| other_name             = Punganuru\n| type                   = [[Town]]\n| image                  = Punganur palace.jpg\n| alt                    = \n| caption                = \n| pushpin_map            = India Andhra Pradesh\n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|13.3667|N|78.5833|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Annamayya district|Annamayya]]\n| subdivision_type3      = [[List of mandals in Andhra Pradesh|Mandal]]\n| subdivision_name3      = Punganur\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipality]]\n| governing_body         = Punganur Municipality\n| unit_pref              = Metric\n| area_footnotes         = <ref>{{cite web|title=Punganuru Municipality |url=http://cdma.ap.gov.in/Punganuru/Basic_information_Municipality.html|website=Commissioner & Director of Municipal Administration|publisher=Municipal Administration and Urban Development Department, Govt. of Andhra Pradesh|accessdate=19 August 2014}}</ref>\n| area_rank              = \n| area_total_km2         = 32.28\n| elevation_footnotes    = \n| elevation_m            = 764\n| population_total       = 54,746\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Telugu language|Telugu]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 517 247\n| area_code_type         = Telephone code\n| area_code              = +91–8581\n| registration_plate     = AP 03\nAP 39\n| custom_label1_sec1     = Assembly Constituency\n| custom_data1_sec1      = [[Punganur Assembly constituency|Punganur]]\n| custom_label2_sec1     = [[Lok Sabha]] Constituency\n| custom_data2_sec1      = [[Rajampet Lok Sabha constituency|Rajampeta]]\n| website                = {{URL|cdma.ap.gov.in/Punganuru/|Punganur Municipality}}\n| footnotes              = \n}}\n\n'''Punganur''' or '''Punganuru''', is a Municipality in [[Annamayya district]] of the [[India]]n state of [[Andhra Pradesh]].<ref>{{Cite web |title=About Punganur Municipality |url=https://cdma.ap.gov.in/en/about-punganur-municipality}}</ref> It is the mandal headquarters of Punganur mandal in [[Madanapalle revenue division]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5813196,
+"ns": 0,
+"title": "Paramathi Velur",
+"revisions": [
+{
+"revid": 1382080499,
+"parentid": 1382079080,
+"timestamp": "2026-10-26T13:46:51Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=August 2021}}\n{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{for|other places with same/similar name|Paramathi-Velur (disambiguation)}}\n{{Infobox settlement\n| name                   = Paramathi Velur\n| other_name             = Paramathi Velur\n| nickname               = PaVel\n| type                   = panchayat Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|11.1121|N|78.0044|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = [[Tamil Nadu]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Namakkal district|Namakkal]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 25,012\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 638182\n| registration_plate     = TN-88\n| website                = \n| footnotes              = \n| postal2_code           = 638182\n| translit_lang1         = \n| area_code              = 04268\n| area_code_type         = STD Code\n}}\n\n'''Paramathi Velur''', a [[Nagar panchayat]] in [[Paramathi-Velur taluk]], [[Namakkal]] District, Tamil Nadu, India is situated just off the [[Srinagar]] - [[Kanyakumari]] [[National Highway 44 (India)]]. This  city is also called as Paramathi Velur, with STD Code  04268 & Postal code 638182.{{cn|date=November 2023}}\n\n[[Paramathi-Velur (State Assembly Constituency)|Paramathi Velur]] is also a state assembly constituency in Tamil Nadu, India. It was formed after constituency delimitations in 2008 and forms a part of the Namakkal parliamentary constituency.{{cn|date=November 2023}}"
+}
+}
+}
+]
+},
+{
+"pageid": 6137431,
+"ns": 0,
+"title": "Pathanapuram",
+"revisions": [
+{
+"revid": 1378395785,
+"parentid": 1377207795,
+"timestamp": "2026-10-04T07:45:00Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|the Block Panchayat|Pathanapuram Block Panchayat}}\n{{More citations needed|date=September 2007}}\n{{use dmy dates|date=February 2018}}\n{{use Indian English|date=February 2018}}\n{{Infobox settlement\n| name                   = Pathanapuram\n| other_name             = Elephant Town\n| type                   = [[Town]] and [[Taluk]]\n| image                  = File:Peccolg.jpg\n| alt                    = \n| caption                = Pathanapuram Engineering College\n| pushpin_map            = India Kerala\n| pushpin_label_position = right\n| pushpin_alt            = \n| coordinates            = {{coord|9.0927|N|76.8612|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Kollam district|Kollam]]\n| subdivision_type3      = [[Taluk]]\n| subdivision_name3      = Pathanapuram\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = elephant town\n| government_type        = Taluk\n| governing_body         = Gram panchayath\n| unit_pref              = Metric\n| area_footnotes         = <ref name=census>{{cite web|title=District Census Handbook - Kollam |url=http://www.censusindia.gov.in/2011census/dchb/3213_PART_B_KOLLAM.pdf|website=Census of India|access-date=5 March 2016|page=138}}</ref>\n| area_rank              = \n| area_total_km2         = 24.2\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 32,339\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"census\" />\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English<ref>{{cite web |title=The Kerala Official Language (Legislation) Act, 1969 |url=http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|archive-url=https://web.archive.org/web/20140911111246/http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|url-status=usurped|archive-date=11 September 2014}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 689695\n| area_code_type         = Telephone code\n| area_code              = 0475\n| registration_plate     = KL-80\n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = [[Pathanamthitta]] [[Punalur]]\n| custom_label2_sec1     = [[Lok Sabha]] constituency\n| custom_data2_sec1      = Mavelikara\n| custom_label4_sec1     = [[Literacy]]\n| custom_data4_sec1      = 93.63%\n| custom_label3_sec1     = Assembly constituency\n| custom_data3_sec1      = Pathanapuram\n| website                = {{URL|http://kollam.nic.in/patha.html/}}\n| footnotes              = \n}}\n\n'''Pathanapuram''' is a Town in Pathanapuram Taluk [[Kollam district]], [[Kerala]], India.<ref>{{Cite web |url=https://www.tripoto.com/kollam/places-to-visit/pathanapuram |title=Pathanapuram: View Images, Timing and Reviews |website=Tripoto |language=en |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://www.makemytrip.com/tripideas/attractions/pathanapuram |title=Pathanapuram {{!}} Kollam - What to Expect {{!}} Timings {{!}} Tips - Trip Ideas by MakeMyTrip |website=Where2Go by MakeMyTrip |access-date=2026-08-09}}</ref> Pathanapuram is a part of Grama Panchayat and [[Pathanapuram Block Panchayat|Block panchayat]] of same name and part of [[Kollam district|Kollam]] District Panchayat."
+}
+}
+}
+]
+},
+{
+"pageid": 7238141,
+"ns": 0,
+"title": "Puducherry district",
+"revisions": [
+{
+"revid": 1386949004,
+"parentid": 1386653645,
+"timestamp": "2026-11-21T17:23:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|city and capital of the union territory of Puducherry|Puducherry (city)}}\n{{Use dmy dates|date=February 2020}}\n{{Use Indian English|date=February 2020}}\n{{Infobox settlement\n| name                   = Puducherry district\n| official_name          = \n| other_name             = \n| type                   = District of Puducherry\n| image                  = Pondicherrry ,Puducherry.JPG\n| alt                    = \n| caption                = \n| pushpin_map            = India Pondicherry#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Pondicherry in Puducherry\n| coordinates            = {{coord|11|55|N|79|49|E|display=inline,title}}\n| subdivision_type       = [[Country]]\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|Union Territory]]\n| subdivision_name1      = [[Puducherry (union territory)|Puducherry]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| seat_type              = Headquarters\n| seat                   = [[Puducherry (city)|Pondicherry]]\n| parts_type             = [[Tehsil|Taluks]]\n| parts                  = [[Bahour taluk|Bahour]], [[Puducherry taluk|Puducherry]], [[Uzhavarkarai taluk|Uzhavarkarai]], [[Villianur taluk|Villianur]]\n| government_type        = City Municipal Council\n| governing_body         = [[Pondicherry Municipal Council]] (PDY)\n| leader_title1          = [[District Collector]]\n| leader_name1           = Shri. A. Kulothungan, [[Indian Administrative Service|IAS]]\n| leader_title2          = [[Senior Superintendent of Police]]\n| leader_name2           = Rahul Alwal, [[Indian Police Service|IPS]]\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 293\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 3\n| population_total       = 950,289\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_title2   = Additional\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 605xxx\n| area_code              = 0413\n| area_code_type         = Telephone code\n| iso_code               = IN-PY\n| registration_plate     = PY-01\n| custom_label1_sec1     = Nearest districts\n| custom_data1_sec1      = [[Viluppuram district|Viluppuram]], [[Cuddalore district|Cuddalore]]\n| website                = {{URL|https://puducherry-dt.gov.in/}}\n| footnotes              = \n| demographics1_info1    = [[Tamil language|Tamil]]\n| demographics1_info2    = [[English language|English]], [[French language|French]]<ref>{{cite web |url=https://districts.ecourts.gov.in/pondicherry/history |title=Official Languages of Pondicherry - E-Courts Mission, Government of India |access-date=2015-06-12 |url-status=dead |archive-url=https://web.archive.org/web/20150402195506/http://ecourts.gov.in/pondicherry/history |archive-date=2 April 2015}}</ref>\n| custom_label2_sec1     = [[IUCN protected area categories|IUCN category]]\n| custom_data2_sec1      = <!-- for protected areas only -->\n| custom_label3_sec1     = Central location:\n| custom_data3_sec1      = {{coord|11|13|N|78|10|E}}\n}}\n\n'''Puducherry district''', also known by its former name '''Pondicherry district''', is one of the four districts of the [[union territory]] of [[Puducherry (union territory)|Puducherry]] in [[South India]]. The district occupies an area of {{convert|290|km2|sqmi}},<ref name='Reference Annual'>{{cite book | editor = Srivastava, Dayawanti | title = India 2010: A Reference Annual | chapter = States and Union Territories: Pondicherry: Government | edition = 54th | publisher = Additional Director General, Publications Division, [[Ministry of Information and Broadcasting (India)]], [[Government of India]] | year = 2010 | location = New Delhi, India | pages = 1222 <!--| access-date = 2011-10-11--> | isbn = 978-81-230-1617-7}}</ref> spread over 12 non-contiguous [[enclaves]] lying on or near the [[Bay of Bengal]] within a compact area in the state of [[Tamil Nadu]]. According to the [[2011 census of India|2011 census]], the district has a population of 950,289.<ref name=districtcensus>{{cite web | url = https://www.census2011.co.in/district.php | title = District Census 2011 | access-date = 2011-09-30 | year = 2011 | publisher = Census2011.co.in}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 7983272,
+"ns": 0,
+"title": "Pulivendula",
+"revisions": [
+{
+"revid": 1386193551,
+"parentid": 1385505021,
+"timestamp": "2026-11-17T05:26:17Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=December 2018}}\n\n{{Use Indian English|date=December 2018}}\n{{Infobox settlement\n| name = Pulivendula\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name =\n| type = [[Town]]\n| image = \n| alt =\n| caption = \n| nickname =\n| pushpin_map = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt =\n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates = {{coord|14|25|10|N|78|13|30|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_name2 = [[YSR Kadapa district|YSR Kadapa]]\n| established_title = <!-- Established -->\n| established_date =\n| founder =\n| named_for =\n| parts_type = [[Taluka]]s\n| parts = Pulivendula\n| government_type = Municipality\n| governing_body = Pura Palaka\n| leader_title = Member of Legislative Assembly\n| leader_name = [[Y. S. Jaganmohan Reddy]]<ref>{{cite web|title=Member of Legislative Assembly|url=http://www.ysrcongress.com/en/leader_cat/MLAs/|publisher=ysrcongress.com|access-date=19 November 2014|archive-url=https://web.archive.org/web/20141102010516/http://www.ysrcongress.com/en/leader_cat/MLAs|archive-date=2 November 2014|url-status=dead}}</ref>\n| unit_pref = Metric\n| area_footnotes = <ref name=\"profile\">{{cite web|title=Basic Information of Municipality|url=http://cdma.ap.gov.in/PULIVENDULA/Basic_information_Municipality.html|website=Commissioner & Director of Municipal Administration|publisher=Municipal Administration & Urban Development Department, Govt. of Andhra Pradesh|access-date=19 November 2014}}</ref>\n| area_total_km2 = 8.53\n| area_rank = 0\n| elevation_footnotes =\n| elevation_m = 272\n| population_total = 65,706\n| population_as_of = 2011\n| population_footnotes =\n| population_density_km2 = auto\n| population_rank =\n| population_demonym =\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 516390\n| area_code = 08568\n| area_code_type = Telephone code\n| registration_plate = AP–04\n| website = {{URL|cdma.ap.gov.in/PULIVENDULA/|Pulivendula Municipality}}\n| footnotes =\n| demographics1_info1 = [[Telugu language|Telugu]]\n}}\n'''Pulivendula'''  is a town located in the [[YSR Kadapa district]], [[Andhra Pradesh| Andhra Pradesh, India]].  It is a small town which became 3rd grade municipality in 2008 from nagar Panchayat.\n\nIt is located in Pulivendula [[mandal]] and is the headquarters of the [[Pulivendula revenue division|Pulivendala revenue division]].<ref>{{cite web|date=2026-09-26|title=MAP OF DISTRICT|url=https://kadapa.ap.gov.in/map-of-district/|website=YSR Kadapa District|publisher=[[Government of India]]|access-date=2026-11-13}}</ref><ref>{{cite web|date=2026-24-01|title=Revenue Mandals|url=https://kadapa.ap.gov.in/revenue-mandals/ \n|website=YSR Kadapa District|publisher=[[Government of India]]|access-date=2026-11-13}}</ref> It is located near [[Kadiri]] which is around 40&nbsp;km away."
+}
+}
+}
+]
+},
+{
+"pageid": 8135947,
+"ns": 0,
+"title": "Pileru",
+"revisions": [
+{
+"revid": 1379067218,
+"parentid": 1377372106,
+"timestamp": "2026-10-07T19:06:21Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=March 2019}}\n{{Use Indian English|date=March 2019}}\n{{Infobox settlement\n| name                   = Pileru\n| other_name             = \n| nickname               = PLR\n| type                   = [[Town]]\n| image                  = {{Photomontage\n|size = 250\n|photo1a = Pileru rly.station.JPG\n|photo2a = Pileru Cross Roads .jpg\n}}\n| alt                    = \n| caption                = Pileru Railway Road, Pileru NH Cross Roads\n| pushpin_map            = India Andhra Pradesh#India#Asia\n| pushpin_caption        = Location in Andhra Pradesh, India\n| pushpin_label          = <!-- only necessary if \"name\" or \"official_name\" are too long -->\n| pushpin_label_position = right\n| mapframe               = yes\n| mapframe-zoom          = 13\n| coordinates            = {{Coord|13.6549|N|78.9471|E|display=inline,title}}\n| subdivision_type       = [[List of sovereign states|Country]]\n| subdivision_name       = {{IND}}\n| subdivision_type1      = [[States of India|State]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_type2      = [[List of regions of India|Region]]\n| subdivision_name2      = [[Rayalaseema]]\n| subdivision_type3      = [[List of districts in India|District]]\n| subdivision_name3      = [[Annamayya district|Annamayya]]\n| subdivision_type4      = [[List of subdistricts in India|Sub-District/Mandal]]\n| subdivision_name4      = [[Piler mandal|Pileru]]\n| established_title      = <!-- Established -->\n| leader_party           = [[YSR Congress Party|YSRCP]]\n| leader_title           = [[Parliament of India|MP]]\n| leader_name            = [[P. V. Midhun Reddy]]\n| leader_title1          = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name1           = [[N. Kishore Kumar Reddy]] ([[Telugu Desam Party|TDP]])\n| leader_title2          = [[List of constituencies of the Andhra Pradesh Legislative Assembly|Assembly]]\n| leader_name2           = [[Pileru Assembly constituency|Pileru]]\n| leader_title3          = [[Lok Sabha]]\n| leader_name3           = [[Rajampet Lok Sabha constituency|Rajampeta]]\n\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Nagar Panchayat|Major Panchayath]]\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 15.85\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 60,253\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Telugu language|Telugu]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 517214 (Urban)<br>5172XX (Rural)\n| area_code_type         = Telephone code\n| area_code              = +91–8584\n| registration_plate     = AP-03 (until 2019)<br>AP-39, AP-40\n| custom_label3_sec1     = [[List of Regional Transport Office districts in India|RTO]]\n| custom_data3_sec1      = AP403- MVI Office Pileru\n| website                = \n| footnotes              = \n}}\n\n'''Pileru''' is a town in the [[Annamayya district]] of the [[Rayalaseema]] region of the Indian state of [[Andhra Pradesh]]. Pileru is located 197 kilometers northeast of [[Bangalore]], the capital city of [[Karnataka]], 189 kilometers northwest of [[Chennai]], the capital city of [[Tamil Nadu]], and 464 kilometers south of the state capital [[Amaravati]]. It is the [[mandal]] headquarters of the [[Pileru mandal]] in the [[Pileru revenue division]]. The name \"Pileru\" means a \"small river stream\" or \"Pilla Eru\" in [[Telugu language|Telugu]]."
+}
+}
+}
+]
+},
+{
+"pageid": 9204362,
+"ns": 0,
+"title": "Perambra",
+"revisions": [
+{
+"revid": 1391133353,
+"parentid": 1385944020,
+"timestamp": "2026-12-12T15:40:01Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=August 2025}}\n{{Use Indian English|date=February 2019}}\n{{Infobox settlement\n| name                   = Perambra\n| other_name             = \n| nickname               = \n| type                   = Town\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|11.5575|N|75.7605|E|display=inline,title}}\n[[File:Perambra town.jpg|thumb|left|Perambra town]]\n| subdivision_type       = Country\n| subdivision_name       = {{flagu|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Kozhikode district|Kozhikode]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Panchayat\n| governing_body         = Perambra Grama Panchayat\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 26.12\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 32,784\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], [[English language|English]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 673 525\n| area_code_type         = Telephone code\n| area_code              = 91 496\n| registration_plate     = KL-77\n| website                = {{URL|www.kozhikode.nic.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-KL]]\n| footnotes              = \n}}\n\n'''Perambra''' is a major town in [[Koyilandy]] [[taluk]] of [[Kozhikode]] district in Malabar region of [[Kerala]] state, India.<ref>{{Cite web |url=https://kozhikode.nic.in/en/024-perambra-2/ |title=024 PERAMBRA {{!}} Kozhikode District Website {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://mindtrip.ai/location/perambra-kerala/perambra/lo-ZdnlfWCg |title=mindtrip |website=Mindtrip |language=en |access-date=2026-08-09}}</ref> Perambra is the anglicized form of the original name Payyormala, given during British rule. It is one of the 140 assembly constituencies in Kerala, and one of the 12 block [[Panchayati raj in India|Panchayat]]s in Kozhikode district. Perambra lies almost at the centre of the district.\nThe area which was formerly known as Payyormalanadu, eventually became Perambra. It is located 22&nbsp;km from [[Vatakara|Vadakara]], 13&nbsp;km from [[Kuttiady|Kuttiadi]] and 38&nbsp;km from [[Kozhikode]]. Perambra is situated in the slopes of the Western Ghats."
+}
+}
+}
+]
+},
+{
+"pageid": 9988085,
+"ns": 0,
+"title": "Piduguralla",
+"revisions": [
+{
+"revid": 1391617264,
+"parentid": 1379654962,
+"timestamp": "2026-12-15T06:48:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=March 2019}}\n{{Use Indian English|date=March 2019}}\n{{Infobox settlement\n| name = Piduguralla\n| native_name = పిడుగురాళ్ళ\n| native_name_lang = te\n| other_name = Lime city\n| nickname = \n| type = [[Town]]\n| alt = \n| caption = \n| pushpin_map = India Andhra Pradesh\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates = {{coord|16.480368|N|79.889170|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Palnadu district|Palnadu]]\n| established_title = <!-- Established -->\n| established_date = \n| named_for = \n| government_type = municipality\n| governing_body = \n| unit_pref = Metric\n| area_footnotes = <ref name=municipality>{{cite web|title=Basic Information of Municipality|url=http://cdma.ap.gov.in/PIDUGURALLA/Basic_information_Municipality.html|website=Commissioner & Director of Municipal Administration|publisher=Municipal Administration & Urban Development Department, Govt. of Andhra Pradesh|access-date=17 January 2015}}</ref>\n| area_rank = \n| area_total_km2 = 31.49\n| elevation_footnotes = \n| elevation_m = \n| population_total = {{#property:P1082|from=Q10989700}}\n| population_as_of = \n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=629434|publisher=The Registrar General & Census Commissioner, India|access-date=24 August 2014}}</ref><ref>{{cite web |title=Statistical Abstract of Andhra Pradesh, 2015 |url=https://desap.cgg.gov.in/jsp/website/gallery/Statistical%20Abstract%202015.pdf |website=Directorate of Economics & Statistics |publisher=Government of Andhra Pradesh |access-date=26 April 2019 |pages=43 |format=PDF |archive-url=https://web.archive.org/web/20190714020914/https://desap.cgg.gov.in/jsp/website/gallery/Statistical%20Abstract%202015.pdf |archive-date=14 July 2019 |url-status=dead }}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Telugu language|Telugu]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 522413\n| area_code_type = [[Telephone numbers in India|Telephone code]]\n| area_code = +91–8649\n| registration_plate = AP\n| website = {{URL|http://cdma.ap.gov.in/PIDUGURALLA/|Piduguralla Municipality}}\n| footnotes = \n| official_name = \n| image = Piduguralla railway station name board.jpg\n}}\n\n'''Piduguralla''' is a Town in [[Palnadu district]] of the [[India]]n state of [[Andhra Pradesh]]. The Town is the headquarters of Piduguralla mandal and administered under [[Gurazala revenue division]].<ref>{{cite news|title=New Gurazala revenue division created|url=http://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/new-gurazala-revenue-division-created/article4868383.ece|archive-url=https://web.archive.org/web/20140831034627/http://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/new-gurazala-revenue-division-created/article4868383.ece|url-status=live|archive-date=31 August 2014|access-date=17 January 2015|work=The Hindu|date=1 July 2013 |url-access=subscription|location=Gurazala (Guntur District)}}</ref> The Town is also known as ''Lime City of India '' as there are abundant reserves of limestone."
+}
+}
+}
+]
+},
+{
+"pageid": 11131585,
+"ns": 0,
+"title": "Patti, Punjab",
+"revisions": [
+{
+"revid": 1391722673,
+"parentid": 1384675434,
+"timestamp": "2026-12-15T18:48:24Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Copy edit|date=December 2026}}\n{{Use dmy dates|date=September 2019}}\n{{Use Indian English|date=April 2018}}\n{{Distinguish|Patti (subdivision)}}{{Infobox settlement\n| name                   = Patti\n| other_name             = \n| nickname               = \n| type                   = Old City\n| pushpin_map            = India Punjab#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|31.28|N|74.86|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Tarn taran district|Tarn Taran]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| leader_title           = Member of Parliament\n| leader_name            = Amritpal Singh (IND)\n| leader_title1          = Member of Legislative Assembly\n| leader_name1           = Laljit Singh Bhullar (AAP)\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 209\n| population_total       = 40976\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"Census2011Gov\"/>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]<ref>{{cite web|title=52nd REPORT OF THE COMMISSIONER FOR LINGUISTIC MINORITIES IN INDIA|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=Nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|accessdate=30 August 2019|page=32|url-status=dead|archiveurl=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archivedate=25 May 2017}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] --> PIN Code\n| postal_code            = 143416\n| area_code_type         = Telephone code\n| area_code              = 01851[area code]\n| registration_plate     = PB 38\n| website                = \n| footnotes              = \n| subdivision_type3      = Nearest city\n| subdivision_name3      = [[Tarn Taran Sahib]] and [[Amritsar]]\n}}\n'''Patti''' is an old city, near [[Tarn Taran Sahib|Tarn Taran Sahib city]] and a [[municipal council]] of the [[Tarn Taran district]] in the [[Majha]] region of Indian [[States and territories of India|state]] of [[Punjab (India)|Punjab]], located 47&nbsp;Kilometres from [[Amritsar]]. Patti city is situated close to the Pakistani border. It is connected through a rail network starting from Amritsar station to [[Khem Karan]] station, with Khem Karan being its last station of India.\n\nPatti was a residence of Rai Duni Chand, a rich landlord, one of whose daughters, Bibi Rajni was a known devotee of [[Guru Ram Das|Guru Ram Das Ji]].<ref>The Golden Temple Amritsar official site. http://www.goldentempleamritsar.org/places-to-visit-in-golden-temple-amritsar/dukh-bhanjani-beri.php</ref> Mughal Governor of Punjab during Mughal period also lived in Patti. Before independence, Patti was a [[Tehsil]] of the [[Lahore]] district. The city houses a historic [[Mughal Empire|Mughal]] Fort and remains of the city wall as well as a number of other historical and religious places. Nowadays Patti is developing rapidly but economy of the city is still largely dependent on agriculture and allied activities. There are a number of colleges and schools. Patti has become the first border town<ref>{{Cite web|last=Service|first=Tribune News|title=Patti first to achieve 100% target of first dose|url=https://www.tribuneindia.com/news/amritsar/patti-first-to-achieve-100-target-of-first-dose-312427|access-date=2021-09-18|website=Tribuneindia News Service|language=en}}</ref> in Punjab where all eligible beneficiaries are vaccinated with the first dose of the COVID-19 vaccine and has become an example for other areas in Punjab. The vaccination drive ran under leadership of Dr. Gursimran Singh, a young medical officer working at a local government hospital.<ref>{{Cite web|title=pehredar, 18 September 2021 : readwhere|url=https://epaper.dailypehredar.com/m5/3230811/pehredar/18-September-2021#page/1/1|access-date=2021-09-18|website=epaper.dailypehredar.com}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 14527201,
+"ns": 0,
+"title": "Parassala",
+"revisions": [
+{
+"revid": 1386241174,
+"parentid": 1374786330,
+"timestamp": "2026-11-17T12:48:35Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=January 2020}}\n{{Use Indian English|date=August 2018}}\n{{multiple issues|\n{{more footnotes needed|date=December 2014}}\n{{one source|date=December 2014}}\n{{more citations needed|date=December 2014}}\n}}\n{{Infobox settlement\n| name                   = Parassala\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|8.3431|N|77.1526|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = State\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Thiruvananthapuram district|Thiruvananthapuram]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 10.81\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 34,096\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 695502\n| area_code_type         = Telephone code\n| area_code              = 0471-220\n| registration_plate     = KL-19\n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = Thiruvananthapuram (29&nbsp;km)\n| custom_label2_sec1     = [[Lok Sabha]] constituency\n| custom_data2_sec1      = Thiruvananthapuram\n| custom_label1_sec2     = [[Climate of India|Climate]]\n| custom_data1_sec2      = [[Climatic regions of India|monsoon climate]] <small>([[Köppen climate classification|Köppen]])</small>\n| website                = \n| footnotes              = \n}}\n\n'''Parassala''' is a small town in Neyyatinkara taluk of [[Thiruvananthapuram district]] in  [[Kerala]], India.<ref>{{Cite web |url=https://mindtrip.ai/location/parassala-kerala/parassala/lo-2TyKpEPa |title=mindtrip |website=Mindtrip |language=en |access-date=2026-08-09}}</ref><ref>{{Cite web |author=Economic Research India Pvt Ltd |url=https://projectstoday.ai/News/Railways-approves-three-overbridges-in-Parassala-Kerala |title=Railways Approves Three Overbridges In Parassala Kerala - PT Pulse |website=projectstoday.ai |language=en |access-date=2026-08-09}}</ref> It is situated 29&nbsp;km south east of state capital [[Thiruvananthapuram]] in [[Kerala]], bordering [[Tamil Nadu]]."
+}
+}
+}
+]
+},
+{
+"pageid": 21648560,
+"ns": 0,
+"title": "Parvathipuram",
+"revisions": [
+{
+"revid": 1284150518,
+"parentid": 1186922063,
+"timestamp": "2025-04-05T21:37:57Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "'''Parvathipuram''' or '''Parvatipuram''' may refer to these places in India:\n\n*[[Parvathipuram, Andhra Pradesh]], town\n**[[Parvathipuram railway station]]\n**[[Parvathipuram Town railway station]]\n**[[Parvathipuram (Assembly constituency)]]\n**[[Parvathipuram (Lok Sabha constituency)]]\n**[[Parvathipuram Manyam district]]\n**[[Parvathipuram revenue division]]\n*[[Parvathipuram, Tamil Nadu]]"
+}
+}
+}
+]
+},
+{
+"pageid": 25832037,
+"ns": 0,
+"title": "Pooh, India",
+"revisions": [
+{
+"revid": 1377095370,
+"parentid": 1359442714,
+"timestamp": "2026-09-27T21:36:45Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{pp-semi-vandalism|small=yes}}\n{{Infobox settlement\n| name = Pooh\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = \n| alt = \n| caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.7667|N|78.5833|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kinnaur district|Kinnaur]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n\n| \n| governing_body = [[Nagar Palika]]\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 2262\n| population_total = 1,192\n| population_as_of = \n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Bhoti Kinnauri]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = \n| registration_plate = \n| website = \n| footnotes =\n}}\n[[File:Poo Town.jpg|thumb|280px|Poo Town, [[Kinnaur]], [[Himachal Pradesh]], India.]]\n[[File:Sakya Muni Buddha Puh Gompa.jpg|thumb|Sakya Muni Buddha Puh Gompa]]\n[[File:Ancient Wooden door - Puh Gompa.jpg|thumb|Ancient Wooden door - Puh Gompa]]\n{{Tibetan Buddhism}}\n'''Pooh''', or '''Poo''', also known as '''Spuwa''' (altitude 2,662 metres or 8,736&nbsp;ft), is a small town in [[Kinnaur district]], [[Himachal Pradesh]], India. The approximate population given within a 7&nbsp;km radius of the town is 1,192.<ref>[http://www.fallingrain.com/world/IN/11/Poo.html Poo, India Page]. fallingrain.com</ref> It is roughly 18 km from the [[Line of Actual Control]].\n\nPooh is 58 km from Powari village along [[National Highway 5 (India)|National Highway 5]] (formerly [[National Highway 22 (India)|NH-22]]. In 2020, construction of a roughly 150 km road between Pooh and [[Chumar]] was approved, to shorten the existing 720 km connection between the border towns.<ref>{{Cite web |last=Dutta |first=Amrita Nayak |date=2020-09-15 |title=Modi govt's infra push along China border — 2 new roads, alternate route to Daulat Beg Oldie |url=https://theprint.in/defence/modi-govts-infra-push-along-china-border-2-new-roads-alternate-route-to-daulat-beg-oldie/502013/ |access-date=2025-08-20 |website=ThePrint}}</ref>\n\nIt is known for its natural environment, green fields, apricot orchards, vineyards and almond trees.{{fact|date=May 2017}} Inscriptions suggest that Poo was an important trading center in the early 11th century.\n\nWhen [[August Hermann Francke (Tibetologist)|A. H. Francke]] arrived in Poo from the south in July, 1910, it was the first village he found where the language was \"entirely Tibetan\".<ref>Francke (1914), p. 18.</ref>  \n\nThere is an ancient temple, Lotsaba-bai-lha-khang, dedicated to [[Shakyamuni]] or [[Buddha]] and attributed to the translator (or ''Lotsaba''), [[Rinchen Zangpo]] (958–1055).<ref>Francke (1914), p. 20.</ref> The shrine has wooden columns supporting a high ceiling. It has murals and a painted door from the period of Rinchen Zangpo (10th to 11th century), though they are in a poor state of preservation.<ref>Handa (1987), pp. 108–109.</ref> \n\nThere is a local pre-Buddhist deity, Dablā, who has no dwelling or altar in Poo (although he has a [[devata]] temple devoted to him at [[Kanum]]).<ref>Handa (1987), p. 108.</ref> His only manifestation is a pole with a small idol set on its upper portion and adorned with yak tail hair and long pieces of coloured cloth.<ref>[http://www.himachalhotels.in/pooh.html Kinnaur / Pooh]. himachalhotels.in</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 35577272,
+"ns": 0,
+"title": "Perinthalmanna",
+"revisions": [
+{
+"revid": 1391280168,
+"parentid": 1391279761,
+"timestamp": "2026-12-13T10:28:51Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{pp-extended|small=yes}}\n{{pp-move|small=yes}}\n{{Use Indian English|date=December 2020}}\n{{Use dmy dates|date=December 2020}}\n{{Infobox settlement\n| name = Perinthalmanna\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT guideline. -->\n| native_name_lang = ml\n| other_name = \n| type = [[Town]] / [[Municipality]]\n| image = Perinthalmanna.jpg\n| alt = \n| caption = Night view of Perinthalmanna  Municipal town\n| pushpin_map = India#Kerala\n| pushpin_label_position = \n| pushpin_relief = yes\n| mapframe = yes\n| mapframe-point = none\n| pushpin_alt = \n| pushpin_caption = Location in Kerala, India\n| subdivision_type = Country\n| subdivision_name = {{Flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Malappuram district|Malappuram]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Second Grade Municipality\n| governing_body = Perinthalmanna Municipality\n| unit_pref = Metric\n| area_footnotes = <ref name=\"Malappuram_municipalities\"/>\n| area_rank = \n| area_total_km2 = 34.41\n| elevation_footnotes = \n| elevation_m = \n| population_total = 49723\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=\"Malappuram_municipalities\"/>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 679322\n| area_code_type = Telephone code\n| area_code = 04933\n| registration_plate = [[List of RTO districts in India#KL.E2.80.94Kerala|KL]]-53\n| website = {{URL|https://perinthalmannamunicipality.lsgkerala.gov.in/}}\n| footnotes = \n| official_name = Perintalmanna\n| coordinates = {{Coord|10.9765415|N|76.2269231|E|display=inline,title}}\n| subdivision_type3 = Taluk\n| subdivision_name3 = [[Perinthalmanna taluk|Perinthalmanna]]\n| custom_data_sec1 = [[Perinthalmanna (State Assembly constituency)|Perinthalmanna LAC]]\n| custom_label_sec1 = State Assembly Constituency\n| custom_label_sec2 = Lok Sabha Constituency\n| custom_data_sec2 = [[Malappuram (Lok Sabha constituency)|Malappuram HPC]]\n| leader_party = [[Indian Union Muslim League|IUML]]\n| leader_title = Chairperson\n| leader_name = Surayya Farooq\n| leader_title1 = Vice Chairperson\n| leader_title2 = M.L.A\n| government_footnotes = \n| leader_name1 = M.B Mohammed Fasal ([[Indian National Congress|INC]])\n| leader_name2 = [[Najeeb Kanthapuram]] (UDF)\n| parts_type = Revenue villages\n| parts = Perintalmanna<br />Pathaikkara\n}}\n\n'''Perinthalmanna''' is a town and a [[List of urban local bodies in Kerala|municipality]] in [[Malappuram district]], Kerala, India.<ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991057/12 |title=Kudumbashree {{!}} About City in NULM - Perinthalmanna |website=www.kudumbashree.org |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://malappuram.nic.in/en/public-utility/perinthalmanna-muncipality/ |title=Perinthalmanna Muncipality {{!}} Welcome to Malappuram {{!}} India |language=en-US |access-date=2026-08-09}}</ref> It serves as the administrative centre for the [[Perinthalmanna taluk]], as well as a [[List of revenue divisions of Kerala|revenue division]], a [[community development block]], and a police sub-division bearing the same name.<ref name=\"block\">{{Cite web |url = https://dop.lsgkerala.gov.in/en/node/1030 |title=Perinthalmanna Block |website = lsgkerala.gov.in}}</ref> It was the headquarters of the former Walluvanad Taluk in [[Malabar District|Malabar district]] during British rule.<ref>{{Cite web |title=History {{!}} മലപ്പുറത്തേയ്ക്ക് സ്വാഗതം {{!}} India |url=https://malappuram.nic.in/en/history/ |access-date=2026-05-18 |language=en-US}}</ref> The town is located {{Convert|20|km|mi|abbr=on}} southwest of the district headquarters [[Malappuram]]<ref>{{cite web |url=https://www.keralatourism.org/routes-locations/perinthalmanna/id/13631 |title=Routes & Locations |website=keralatourism org}}</ref> at the centre of the [[Kozhikode]]–[[Palakkad]] [[National Highway 966 (India)|National Highway 966]].<ref>{{Cite news |url=https://www.thehindu.com/news/national/kerala/new-roads-new-vistas/article23344113.ece |archive-url=https://web.archive.org/web/20201107234905/https://www.thehindu.com/news/national/kerala/new-roads-new-vistas/article23344113.ece |url-status=live |archive-date=7 November 2020 |title=New Roads, New Vistas |last=S. Anil Radhakrishnan |date=24 March 2018 |url-access=limited |work=The Hindu}}</ref>"
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Paonta%20Sahib|Paramakudi|Paramathi%20Velur%20%28Namakkal%20district%29|Parassala|Parvathipuram|Parvathipuram%2C%20Andhra%20Pradesh|Parwanoo|Pataudi|Pathanapuram|Pattambi|Patti%2C%20Punjab|Pattran|Pattukottai|Pauri|Payal%2C%20India|Payyannur|Peddapuram|Peddapuram%2C%20Andhra%20Pradesh|Pehowa|Perambra|Perinthalmanna|Pernem|Perumbavoor|Perundurai|Phagwara|Phaltan|Phillaur|Piduguralla|Piduguralla%2C%20Andhra%20Pradesh|Piler|Piler%2C%20Andhra%20Pradesh|Pimpri-Chinchwad|Piparcity|Pokhran|Pollachi|Ponda%2C%20Goa|Ponnani|Poo%2C%20India|Poonamallee|Port%20Blair|Port%20Blair%2C%20Andaman%20and%20Nicobar%20Islands|Proddutur|Proddutur%2C%20Andhra%20Pradesh|Puducherry%20district|Pudukottai|Pulivendula|Pulivendula%2C%20Andhra%20Pradesh|Punalur|Punganur|Punganur%2C%20Andhra%20Pradesh",
+"titles_asked": [
+"Paonta Sahib",
+"Paramakudi",
+"Paramathi Velur (Namakkal district)",
+"Parassala",
+"Parvathipuram",
+"Parvathipuram, Andhra Pradesh",
+"Parwanoo",
+"Pataudi",
+"Pathanapuram",
+"Pattambi",
+"Patti, Punjab",
+"Pattran",
+"Pattukottai",
+"Pauri",
+"Payal, India",
+"Payyannur",
+"Peddapuram",
+"Peddapuram, Andhra Pradesh",
+"Pehowa",
+"Perambra",
+"Perinthalmanna",
+"Pernem",
+"Perumbavoor",
+"Perundurai",
+"Phagwara",
+"Phaltan",
+"Phillaur",
+"Piduguralla",
+"Piduguralla, Andhra Pradesh",
+"Piler",
+"Piler, Andhra Pradesh",
+"Pimpri-Chinchwad",
+"Piparcity",
+"Pokhran",
+"Pollachi",
+"Ponda, Goa",
+"Ponnani",
+"Poo, India",
+"Poonamallee",
+"Port Blair",
+"Port Blair, Andaman and Nicobar Islands",
+"Proddutur",
+"Proddutur, Andhra Pradesh",
+"Puducherry district",
+"Pudukottai",
+"Pulivendula",
+"Pulivendula, Andhra Pradesh",
+"Punalur",
+"Punganur",
+"Punganur, Andhra Pradesh"
+]
+}

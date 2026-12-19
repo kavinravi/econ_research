@@ -1,0 +1,30 @@
+{
+"batchcomplete": true,
+"query": {
+"pages": [
+{
+"pageid": 39077853,
+"ns": 0,
+"title": "Sholinganallur taluk",
+"revisions": [
+{
+"revid": 1387755021,
+"parentid": 1382241580,
+"timestamp": "2026-11-25T08:36:53Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Human settlement in India}}\n{{Use dmy dates|date=August 2020}}\n{{Use Indian English|date=August 2020}}\n{{Infobox settlement\n| name                   = Sholinganallur\n| type                   = Taluk\n| mapframe               = yes\n| mapframe-zoom          = 11\n| area_total_km2         = 116\n| population_total       = 5,48,654\n| population_as_of       = 2011\n| population_density_km2 = auto\n}}\n'''Sholinganallur ''taluk''''' is a ''[[taluk]]'' of the district of [[Chennai district|Chennai]] in the [[Indian state]] of [[Tamil Nadu]]. It was created in 2009 by the trifurcation of [[Tambaram taluk]] in [[Chennai district]]. The centre of the ''taluk'' is the neighbourhood of [[Sholinganallur]]. The headquarters of  its [[Guindy division]]. On 4 January 2018, Chennai district was expanded by annexing Sholinganallur ''taluk''.<ref>{{cite news|title=Chennai district doubles in size|url=https://www.thehindu.com/news/cities/chennai/chennai-district-doubles-in-size/article61496857.ece|archive-url=https://web.archive.org/web/20220527010815/https://www.thehindu.com/news/cities/chennai/chennai-district-doubles-in-size/article61496857.ece|url-status=live|archive-date=27 May 2022|work=The Hindu|access-date=17 January 2018|url-access=limited|date=5 January 2018}}</ref>"
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Sholinganallur%20taluk",
+"titles_asked": [
+"Sholinganallur taluk"
+]
+}

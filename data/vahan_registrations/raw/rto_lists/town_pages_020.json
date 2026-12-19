@@ -1,0 +1,30 @@
+{
+"batchcomplete": true,
+"query": {
+"pages": [
+{
+"pageid": 25527646,
+"ns": 0,
+"title": "Kamrup Metropolitan district",
+"revisions": [
+{
+"revid": 1379136944,
+"parentid": 1359425337,
+"timestamp": "2026-10-08T04:26:12Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=October 2017}}\n{{Use Indian English|date=October 2017}}\n{{Infobox settlement\n<!-- See Template:Infobox settlement for additional fields and descriptions -->\n| name = Kamrup Metropolitan district\n| official_name = Guwahati district\n| type = [[List of districts of Assam|District]] of [[Assam]]\n| image = {{Photomontage\n|size = 250\n|photo1a = Kamakhya Temple - DEV 8829.jpg\n|photo2a = View of Guwahati city from atop Nilachal hill.jpg\n}}\n| alt = \n| caption = Top: [[Kamakhya Temple]]<br>Bottom: View of [[Guwahati]] from Nilachal Hill\n| image_flag = \n| flag_alt = \n| image_seal = \n| seal_alt = \n| image_shield = \n| shield_alt = \n| nickname = \n| motto = \n| mapframe = yes\n| mapframe-point = none\n| map_alt = \n| map_caption = Location in Assam\n| coordinates = {{coord|26|11|0|N|91|44|0|E|display=inline,title}}\n| coor_pinpoint = \n| coordinates_footnotes = \n| subdivision_type = Country\n| subdivision_name = {{IND}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Assam]]\n| subdivision_type2 = [[Divisions of Assam|Division]]\n| subdivision_name2 = [[Central Assam Division|Central Assam]]\n| subdivision_type3 = \n| subdivision_name3 = \n| established_title = \n| established_date = \n| founder = \n| seat_type = Headquarters\n| seat = [[Guwahati]]\n| government_footnotes = \n| leader_party = \n| leader_title = [[Lok Sabha|Lok Sabha constituencies]]\n| leader_name = [[Gauhati (Lok Sabha constituency)|Gauhati]]\n| leader_title1 = [[Vidhan Sabha|Vidhan Sabha constituencies]]\n| leader_name1 = [[Jalukbari (Vidhan Sabha constituency)|Jalukbari]], [[Dispur (Vidhan Sabha constituency)|Dispur]], [[Gauhati East (Vidhan Sabha constituency)|Gauhati East]], [[Gauhati West (Vidhan Sabha constituency)|Gauhati West]]\n| leader_title2 = \n| leader_name2 = \n| unit_pref = Metric<!-- or US or UK -->\n<!-- ALL fields with measurements have automatic unit conversion -->\n<!-- for references: use <ref> tags -->\n| area_footnotes = \n| area_magnitude = <!-- <ref> </re> -->\n| dunam_link = <!-- which dunam to link -->\n| area_total_km2 = 1527.84\n| area_total_ha = \n| area_total_dunam = \n| area_land_km2 = \n| area_land_ha = \n| area_land_dunam = \n| area_water_km2 = \n| area_water_ha = \n| area_water_dunam = \n| area_water_percent = \n| area_urban_km2 = \n| area_urban_ha = \n| area_urban_dunam = \n| area_rural_km2 = \n| area_rural_ha = \n| area_rural_dunam = \n| area_metro_km2 = \n| area_metro_ha = \n| area_metro_dunam = \n| area_rank = \n| area_blank1_title = \n| area_blank1_km2 = \n| area_blank1_ha = \n| area_blank1_dunam = \n| area_blank2_title = <!-- square kilometers -->\n| area_blank2_km2 = <!-- hectares -->\n| area_blank2_ha = <!-- dunams used in Middle East articles only -->\n| area_blank2_dunam = \n| area_note = \n| dimensions_footnotes = \n| length_km = \n| width_km = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 1,253,938\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_demonym = \n| population_note = \n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +05:30\n| time_zone1_DST = \n| utc_offset1_DST = \n| postal_code_type = \n| postal_code = \n| area_code = \n| area_code_type = \n| iso_code = [[ISO 3166-2:IN|IN-AS]]\n| website = [https://kamrupmetro.assam.gov.in/ https://kamrupmetro.assam.gov.in/]\n| footnotes = \n| area_urban_footnotes = <!-- <ref> </re> -->\n| area_rural_footnotes = <!-- <ref> </re> -->\n| area_metro_footnotes = <!-- <ref> </re> -->\n}}\n\n'''Kamrup Metropolitan district''' is one of the 35 [[Districts of Assam|districts]] in [[Assam]] state in north-eastern [[India]]. It was carved out of the erstwhile [[undivided Kamrup district]] in 2003 and covers an area equivalent to the area under the jurisdiction of the [[Guwahati Metropolitan Development Authority]] area. Dispur Legislative Assembly Constituency in Guwahati Metro district with 3.53 lakh voters is the largest constituency in Assam.<ref>{{cite web|url=http://timesofindia.indiatimes.com/city/guwahati/KamrupMetro-plan-to-increase-voters-turnout/articleshow/51275206.cms|title=Kamrup(Metro) plan to increase voters' turnout}}</ref>"
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Kamrup%20Metropolitan%20district",
+"titles_asked": [
+"Kamrup Metropolitan district"
+]
+}

@@ -1,0 +1,877 @@
+{
+"batchcomplete": true,
+"query": {
+"redirects": [
+{
+"from": "Panchmahal District",
+"to": "Panchmahal district"
+},
+{
+"from": "Nawanshahar",
+"to": "Nawanshahr district"
+},
+{
+"from": "Nellore, Andhra Pradesh",
+"to": "Nellore"
+},
+{
+"from": "Palacode",
+"to": "Palakkodu"
+},
+{
+"from": "Palampur",
+"to": "Palampur, Himachal Pradesh"
+},
+{
+"from": "Pangi, Himachal Pradesh",
+"to": "Pangi Valley"
+}
+],
+"pages": [
+{
+"ns": 0,
+"title": "Palasa, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Palamaner, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Palakonda, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Palakole, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Palakole",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Pakke Kesang, Arunachal Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Pakke Kesang",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Paderu, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Nuzvid, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Nongstoin, Meghalaya",
+"missing": true
+},
+{
+"pageid": 69973,
+"ns": 0,
+"title": "Ooty",
+"revisions": [
+{
+"revid": 1390305121,
+"parentid": 1387733740,
+"timestamp": "2026-12-08T18:31:49Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Hill station in Tamil Nadu, India}}\n{{About|the place in Tamil Nadu|the Indian film|Ooty (film)}}\n{{Use Indian English|date=May 2016}}\n{{Use dmy dates|date=February 2024}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Ooty\n| official_name = Udagamandalam\n| other_name = Ootacamund\n| type = Town\n| nickname = Queen of hill stations<ref name=\"HT\">{{cite news|url=https://www.hindustantimes.com/travel/Queen-of-Hill-Stations-ooty/story-8hzUEFwYQSNKw1CQUUUmBJ.html|title=Queen of hill stations-Ooty|date=9 October 2012|newspaper=[[Hindustan Times]]|access-date=1 December 2023|archive-date=27 December 2023|archive-url=https://web.archive.org/web/20231227165251/https://www.hindustantimes.com/travel/queen-of-hill-stations-ooty/story-8hzUEFwYQSNKw1CQUUUmBJ.html|url-status=live}}</ref>\n| image = {{multiple image\n| border      = infobox\n| align       = center\n| total_width = 250\n| perrow      = 1/1/1\n| image1      = Ooty lake.jpg\n| caption1    = [[Ooty Lake]]\n| image2      = Pykara Falls (16473434961).jpg\n| caption2    = [[Pykara|Pykara falls]]\n| image3      = Government Botanical Garden Ooty India.jpg\n| caption3    = [[Government Botanical Garden]]\n}}\n| pushpin_map = India Tamil Nadu\n| pushpin_label_position = right\n| coordinates = {{coord|11.41|N|76.70|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = State\n| subdivision_type2 = \n| subdivision_type3 = District\n| subdivision_name1 = [[Tamil Nadu]]\n| subdivision_name2 = \n| subdivision_name3 = [[The Nilgiris District|Nilgiris District]]\n| established_date = 1821\n| government_type = Special Grade Municipality\n| governing_body = Udagamandalam Municipality\n| leader_party = [[Dravida Munnetra Kazhagam|DMK]]\n| leader_title = Chairperson\n| leader_name = M. Vanieshwari<ref name=\"Muncip\">{{cite web|url=https://www.tnurbantree.tn.gov.in/uthagamandalam/municipal-councillor/|title=Municipal details, Uthagamandalam|work=[[Government of Tamil Nadu]]|access-date=1 June 2025|archive-date=14 February 2025|archive-url=https://web.archive.org/web/20250214004606/https://www.tnurbantree.tn.gov.in/uthagamandalam/municipal-councillor/|url-status=live}}</ref>\n| leader_title1 = Vice Chairman\n| leader_name1 = J. Ravikumar<ref name=\"Muncip\"/> ([[Dravida Munnetra Kazhagam|DMK]])\n| leader_title2 = MLA\n| leader_name2 = [[M. Bhojarajan]] ([[Bharatiya Janata Party|BJP]])\n| unit_pref = Metric\n| area_footnotes = <ref name=\"MT\">{{cite web|url=https://www.tnurbantree.tn.gov.in/uthagamandalam/|title=Udagamandalam|publisher=[[Government of Tamil Nadu]]|access-date=1 December 2023|archive-date=8 December 2022|archive-url=https://web.archive.org/web/20221208041652/https://www.tnurbantree.tn.gov.in/uthagamandalam/|url-status=live}}</ref>\n| area_total_km2 = 30.36\n| elevation_m = 2240\n| elevation_footnotes = <ref name=\"MT\"/>\n| population_total = 88,430\n| population_as_of = 2011\n| population_footnotes = <ref name=\"Census2011\">{{cite web|url=http://www.census2011.co.in/data/town/803564-udagamandalam-tamil-nadu.html|title=Udagamandalam, Tamil Nadu|work=Census 2011|access-date=14 August 2024|archive-date=14 August 2024|archive-url=https://web.archive.org/web/20240814113553/https://www.census2011.co.in/data/town/803564-udagamandalam-tamil-nadu.html|url-status=live}}</ref>\n| population_density_km2 = auto\n| population_demonym = Ootian, Ootacamandian, Udagaikaran\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 643001\n| area_code = 91423\n| area_code_type = Telephone\n| registration_plate = TN-43\n| demographics1_info1 = [[Tamil language|Tamil]]\n| population_density_sq_mi = auto\n}}\n\n'''Ooty'''{{efn|name=Ooty|({{IPA|ta|uːʈ(ː)i|lang|Ooty.ogg}}; officially '''Udagamandalam''' ({{IPA|ta|uðɐhɐmɐɳɖɐlɐm|lang}}), [[Anglicisation|anglicised]]: '''Ootacamund''' {{audio|Ootacamund.ogg|listen}}, abbreviated as '''Udagai''', {{IPA|ta|uðɐhɐi|lang}})}} is a town and seat of the [[Nilgiris district]] in the Indian [[States and territories of India|state]] of [[Tamil Nadu]]. It is located at an altitude of {{cvt|2240|m}}, in the [[Nilgiri Mountains]], which forms part of the [[Western Ghats]], and is known by the epithet \"Queen of Hill Stations\".\n\nThe earliest reference to the Nilgiri Mountains is found in the Tamil [[Sangam literature]]. The region was originally occupied by several hill tribes such as [[Badaga people|Badagas]], [[Toda people|Todas]], [[Kota people (India)|Kotas]], [[Irula people|Irulas]] and [[Kurumba (tribe)|Kurumbas]]. Over the centuries, it was part of the various kingdoms that ruled over South India. It came under the rule of the [[East India Company]] in the 18th century. In the early 19th century, Ooty was developed as a [[sanatorium]] around an [[Ooty Lake|artificial lake]]. It was made a municipality in 1866, and later served as the [[summer capital]] of the [[Madras Presidency]].\n\nPost Indian independence, the town developed into a popular hill station and recreational area. The economy of the town is majorly based on [[tourism]] and [[agriculture]]. The town is connected to the plains by the [[Nilgiri Ghat Roads|Nilgiri ghat roads]] and the [[Nilgiri Mountain Railway]]. It also hosts the [[Ooty Radio Telescope]] at Muthorai, and the [[Defence Services Staff College]] of the [[Indian Army]] at nearby fisbWellingon.\n\nOoty forms part of the [[Nilgiri Biosphere Reserve]], the largest protected forest area in India. The region is part of the [[South Western Ghats montane rain forests]] ecoregion and harbours thousands of plant species. The native vegetation consisted of [[meadows]] and grasslands on the hillsides with [[shola]] forets in the valleys. The [[Government Botanical Garden]], laid out in 1842, has several species of indigenous and exotic plants. The region hosts several faunal species, including significant population of [[Bengal tiger]] and [[Indian elephant]]."
+}
+}
+}
+]
+},
+{
+"pageid": 176756,
+"ns": 0,
+"title": "Pala, Kerala",
+"revisions": [
+{
+"revid": 1391133266,
+"parentid": 1388045668,
+"timestamp": "2026-12-12T15:39:02Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{pp|small=yes}}{{Use dmy dates|date=May 2018}}{{Use Indian English|date=May 2018}}\n\n{{about|the municipality|the constituency|Pala (State Assembly constituency)|other|Pala (disambiguation)}}\n{{Infobox settlement\n| name = Pala\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name = \n| type = [[Municipalities of Kerala|Municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref>\n| image = File:Pala town.jpg\n| image_size = 250px\n| alt = \n| caption = Pala town\n| nickname = \n| map_alt = \n| map_caption = \n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|9|42|47|N|76|41|00|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = State\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = District\n| subdivision_name2 = [[Kottayam district|Kottayam]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipalities of Kerala|Municipality]]\n| governing_body = [[Municipalities of Kerala|Pala Municipality]]\n| leader_title = Municipal Chairperson\n| leader_name = Maya Rahul\n| leader_title1 = Member of the Legislative Assembly of Kerala (MLA)\n| leader_name1 = [[Mani C. Kappan]]\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 16.06\n| elevation_footnotes = \n| elevation_m = 31\n| population_total = 22,056\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam]], English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 686573, 686574, 686575\n| area_code_type = Telephone code\n| area_code = +9148 22\n| registration_plate = KL 35, KL 67\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = [[Kottayam]]\n| custom_label2_sec1 = [[Vidhan Sabha]] constituency\n| custom_data2_sec1 = Pala\n| custom_label3_sec1 = [[Lok Sabha]] constituency\n| custom_data3_sec1 = Kottayam\n| custom_label1_sec2 = Official website\n| custom_data1_sec2 = \n| footnotes =\n}}\n\n'''Pala''' ({{IPA|ml|paːlaː|IPA}}) is a [[Municipalities of Kerala|municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref> in the [[Kottayam district]] of Kerala, India.<ref>{{Cite web |url=https://kottayam.nic.in/en/public-utility/pala-ps/ |title=Pala PS {{!}} Kottayam District, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://maps.apple.com/place?auid=12727547416416697165 |title=Pala |website=maps.apple.com |language=en-US |access-date=2026-08-09}}</ref> It is located {{convert|28|km|1|abbr=on}} north of the district headquarters in [[Kottayam]] and about {{convert|167|km|1|abbr=on}} north of the state capital [[Thiruvananthapuram]]. Pala also serves as the headquarters of Meenachil Taluk.<ref>{{Cite web |title=Revenue Portal |url=https://landrevenue.kerala.gov.in/core/Office_websites/indexor.php?nm=776Vallichiravillageoffice |access-date=2026-04-19 |website=landrevenue.kerala.gov.in}}</ref>  As per the [[2011 Indian census]], Pala has a population of 22,056, and a population density of {{convert|1373|/sqkm|abbr=on}}. \n\nPala is on the banks of the [[Meenachil River]] and is a major hub of [[St. Thomas Christian|Syrian Christian]] culture in Kerala.<ref>{{Cite web | title=Pala- A Rurban Town in Kerala {{!}} CEPT - Portfolio | url=https://portfolio.cept.ac.in/2020/M/fp/understanding-the-city-studio-up4002-monsoon-2020-8121/pala-a-rurban-town-in-kerala-monsoon-2020-pup20270 | archive-url=https://web.archive.org/web/20240520163847/https://portfolio.cept.ac.in/2020/M/fp/understanding-the-city-studio-up4002-monsoon-2020-8121/pala-a-rurban-town-in-kerala-monsoon-2020-pup20270 | access-date=2025-03-18 | archive-date=2024-05-20}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 298028,
+"ns": 0,
+"title": "Panaji",
+"revisions": [
+{
+"revid": 1377350514,
+"parentid": 1375668584,
+"timestamp": "2026-09-29T01:35:15Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Capital city of the Indian state of Goa}}\n{{Redirect-distinguish|Panjim|Panjin}}\n{{Use dmy dates|date=February 2022}}\n{{Use Indian English|date=August 2015}}\n{{Infobox settlement\n| name = Panaji\n| native_name = {{nativename|gom|Ponnjem}}<br /> {{nativename|pt|Nova Goa, Pangim}}\n| other_name = Panjim\n| type = [[List of capitals in India|State capital city]]\n| image = {{multiple image\n| border      = infobox\n| total_width = 280\n| image_style = \n| perrow      = 1/2/2/2/2\n| image8      = 0437 Panaji - Church of Our Lady of the Immaculate Conception 2006-02-13 13-44-45 (10543360026).jpg\n| caption8    = [[Our Lady of the Immaculate Conception Church, Goa|Church in Panaji]]\n| image1      = Panaji City.JPG\n| caption1    = Panaji city view\n| image3      = Gallery de Fontainhas.jpg\n| caption3    = People's Art Gallery & Café\n| image6      = Road along Vasco-da-gama residence in Fontainhas, Panaji.jpg\n| caption6    = Road along Vasco-da-gama\n| image7      = Scenes of Panjim (Panaji), capital of Goa, India 08.jpg\n| caption7    = Mandovi bridge\n| image2      = Atal Setu and bridges across Rio de Ourem, Panaji.jpg\n| caption2    = [[Atal Setu, Goa|Atal Setu]]\n| image5      = \n| caption5    = \n| image4      = India Goa Panjim.jpg\n| caption4    = Street of Panjim\n}}\n| image_map = {{maplink|frame=yes|frame-align=center|plain=y|type=shape-inverse|id=Q1171|frame-width=270|frame-height=340|frame-lat=15.34|frame-long=74.06|stroke-width=3|zoom=9|type2=point|coord2={{coord|15|29|56|N|73|49|40|E}}|marker-size2=medium}}\n| map_caption = Location of Panaji in [[Goa]]\n| pushpin_map = \n| pushpin_label_position = \n| pushpin_caption = \n| coordinates = {{coord|15|29|56|N|73|49|40|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Goa]]\n| subdivision_type2 = [[List of districts of Goa|District]]\n| subdivision_name2 = [[North Goa]]\n| subdivision_type3 = Sub-district\n| subdivision_name3 = [[Tiswadi]]\n| established_title = Elevated to Capital\n| established_date = 1843\n| government_type = [[Municipal corporation (India)|Municipal Corporation]]\n| governing_body = [[ Corporation of the City of Panaji]]\n| leader_title = [[Mayor]]\n| leader_name = Rohit Monserrate\n| leader_title1 = [[Deputy Mayor]]\n| leader_name1 = Sanjeev Naik<ref>{{cite news | url=https://timesofindia.indiatimes.com/city/goa/rohit-gets-second-term-as-ccp-mayor/articleshow/90552266.cms | title=Rohit gets second term as CCP mayor | newspaper=The Times of India | date=31 March 2022 }}</ref>\n| total_type = City\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 8.27\n| area_metro_km2 = 76.3\n| area_metro_sq_mi = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 7\n| population_total = 40017\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_metro = 114,759\n| population_rank = 3rd in Goa\n| population_demonym = ''Ponnjekar'', ''Panjimite''\n| time_zone1 = [[India Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 403001\n| area_code = 0832\n| area_code_type = Telephone code\n| registration_plate = GA-01, GA-07\n| website = {{URL|ccpgoa.com}}\n| leader_title2 = Member of the [[Legislative Assembly of Goa]]\n| leader_name2 = [[Atanasio Monserrate]] ([[Bharatiya Janta Party|BJP]])\n| area_metro_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_title2 = Additional/Cultural\n| demographics1_info1 = {{hlist|[[Konkani language|Konkani]]|[[Indian English|English]]}}\n| demographics1_info2 = {{hlist|[[Portuguese language in Goa|Portuguese]]<ref>Portuguese is culturally present as various creoles, and in places like churches.</ref>}}\n| official_name =\n}}\n\n'''Panaji''' (formerly '''Nova Goa'''; {{IPAc-en|ˈ|p|ʌ|n|ə|dʒ|i}}; {{langx|gom|Ponnjem}}, {{IPA|kok|pɵɳd͡ʑɛ̃|IPA}} ; {{langx|pt|Pangim}}), also known as '''Panjim''', is the capital of the Indian state of [[Goa]] and the headquarters of the [[North Goa district]]. It was previously the territorial capital of the former [[Portuguese India]] (''Estado da Índia''). It lies on the banks of the [[Mandovi river]] estuary in the [[Tiswadi]] sub-district (''[[taluka]]''). With a population of 114,759 in the metropolitan area, Panaji is Goa's largest [[urban agglomeration]], ahead of [[Margão]] and [[Mormugão]].\n\nPanaji has terraced hills, concrete buildings with balconies and red-tiled roofs, churches, and a riverside promenade. There are avenues lined with [[gulmohar]], [[acacia]] and other trees. The [[baroque]] [[Our Lady of the Immaculate Conception Church, Goa|Our Lady of the Immaculate Conception Church]] is located overlooking the main square known as ''Praça da Igreja''. Panaji has been selected as one of a hundred Indian cities to be developed as a [[smart city]] under the [[Smart Cities Mission]].<ref>{{Cite web |title=IPSCDL - Panaji Smart City |url=https://imaginepanaji.com/ |access-date=2023-11-18 |website=imaginepanaji.com}}</ref> Panaji's HDI (United Nations Human Development Index) is almost around 0.80, and is considered to be the best amongst other major Indian cities.\n\nThe city was built with stepped streets and a {{convert|7|km|mi|0|adj=mid|-long|abbr=off}} promenade on a planned [[Grid plan|grid]] system after the [[Portuguese Goa|Portuguese]] relocated the capital from [[Old Goa]] in the 17th century.<ref>{{Cite web |title=Corporation of The City of Panaji: Official Site |url=http://ccpgoa.com/index.php |access-date=7 May 2018 |website=ccpgoa.com |language=en |archive-date=25 April 2018 |archive-url=https://web.archive.org/web/20180425061215/http://ccpgoa.com/index.php |url-status=live }}</ref> It was elevated from a town to a city on 22 March 1843.<ref>{{Cite news |date=23 March 2017 |title=Panaji Completes 174 Years as State's Capital City |language=en |work=The Times of India |url=https://timesofindia.indiatimes.com/city/goa/panaji-completes-174-years-as-states-capital-city/articleshow/57781746.cms |access-date=7 May 2018 |archive-date=8 May 2018 |archive-url=https://web.archive.org/web/20180508061922/https://timesofindia.indiatimes.com/city/goa/panaji-completes-174-years-as-states-capital-city/articleshow/57781746.cms |url-status=live }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 312477,
+"ns": 0,
+"title": "Nellore",
+"revisions": [
+{
+"revid": 1388091522,
+"parentid": 1384497244,
+"timestamp": "2026-11-26T15:14:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=September 2022}}\n{{Use dmy dates|date=August 2016}}\n{{Infobox settlement\n| name = Nellore\n| type = City\n| other_name = Vikrama Simhapuri\n| image = {{multiple image\n| border      = infobox\n| total_width = 290\n| image_style = border:1;\n| perrow      = 1/2/2/2\n| image1      = Sri Ranganathaswamy Temple, Galigopuram, Nellore (4).jpg\n| caption1    = [[Gopuram]] of [[Sri Talpagiri Ranganadha Swamy Temple, Nellore]]\n}}\n| nickname = Shrimp Capital of India\n| pushpin_map = India Andhra Pradesh#India#Asia\n| pushpin_caption = Location in Andhra Pradesh, India\n| pushpin_label = <!-- only necessary if \"name\" or \"official_name\" are too long -->\n| pushpin_label_position = right\n| coordinates = {{coord|14|26|35|N|79|59|10|E|display=inline,title}}\n| coordinates_footnotes = <!-- for references: use <ref>tags -->\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_name1 = [[Andhra Pradesh]]{{flagicon image|}}\n| subdivision_type2 = [[List of districts in India|District]]\n| subdivision_name2 = [[Nellore district|Nellore]]\n| subdivision_type3 = Region\n| subdivision_name3 = [[Coastal Andhra]]\n| established_title = <!-- Founded -->\n| established_date = <!-- requires established_title= -->\n| established_title1 = Incorporated (Municipality)\n| established_date1 = 1 November 1866\n| established_title2 = Incorporated (Corporation)\n| established_date2 = 2004\n| named_for = [[Indian gooseberry]]\n| government_type = [[Municipal corporation (India)|Municipal Corporation]]\n| governing_body = [[Nellore Municipal Corporation]]\n| leader_title = [[Mayor]]\n| leader_name = Poluboina Roopkumar Yadav, [[Telugu Desam Party|TDP]]\n| leader_title1 = [[Member of Legislative Assembly (India)|MLAs]]\n| leader_name1 = {{Collapsible list\n| title       = List of MLAs\n| frame_style = border:none; padding: 0;\n| list_style  = text-align:left;\n\n| [[Ponguru Narayana]] <br> <small>([[Nellore City (Assembly constituency){{!}}Nellore City]])</small>\n| [[Kotamreddy Sridhar Reddy]] <small>([[Nellore Rural (Assembly constituency){{!}}Nellore Rural]])</small>\n}}\n| leader_title4 = [[Nellore (Lok Sabha constituency)|MP]]\n| leader_name4 = [[Vemireddy Prabhakar Reddy]], [[Telugu Desam Party|TDP]]\n| unit_pref = Metric\n| area_footnotes = <ref name=\"profile\" /><ref name=\"pop census\"/>\n| area_total_km2 = 149.2\n| population_as_of = 2011\n| population_footnotes = <ref name=\"profile\">{{cite report |title=Integrated Municipal Solid Waste (MSW) Management Project: Draft Detailed Project Report for Nellore (CLUSTER V) Nellore Cluster |author=((Swachha Andhra Corporation)) |url=http://sac.ap.gov.in/sac/UserInterface/Downlaods/MSWMReports/DPR%20Nellore.pdf |archive-date= 17 October 2020 |archive-url=https://web.archive.org/web/20201017083721/http://sac.ap.gov.in/sac/UserInterface/Downlaods/MSWMReports/DPR%20Nellore.pdf |publisher=Government of Andhra Pradesh |access-date=9 June 2019 |chapter=4.0 Brief about the Project Area |page=20 |date=October 2016}}</ref><ref name=\"pop census\"/><ref name=\"city\">{{cite news|last1=Ravikiran|first1=G.|title=Fertile lands turning into concrete jungle|url=https://www.thehindu.com/news/national/andhra-pradesh/Fertile-lands-turning-into-concrete-jungle/article11332649.ece|archive-url=https://web.archive.org/web/20201024212311/https://www.thehindu.com/news/national/andhra-pradesh/Fertile-lands-turning-into-concrete-jungle/article11332649.ece|url-status=live|archive-date=24 October 2020|access-date=18 May 2017|work=The Hindu|url-access=limited|language=en}}</ref>\n| population_total = 6,00,869\n| pop_est_as_of = 2011\n| population_rank = [[List of cities in Andhra Pradesh by population|4th <small>(in AP)</small>]]\n| population_density_km2 = auto\n| population_metro_footnotes = <ref name=\"pop census\">{{citation |date=June 2014 |title=District Census Handbook – Sri Potti Sriramulu Nellore: Village and Town Wise Primary Census Abstract (PCA) |publisher= Directorate of Census Operations Andhra Pradesh |url=https://spsnellore.ap.gov.in/document/nellore-district-census-handbook-2011/ |author=((Office of the Registrar General and Census Commissioner, India)) |work=2011 Census of India |access-date=14 November 2015 |pages=27, 427–441 |id=Series 29 — Part XII B}} [https://censusindia.gov.in/nada/index.php/catalog/151/download/254/DH_2011_2819_PART_B_DCHB_SRI_POTTI_SRIRAMULU_NELLORE.pdf (PDF file download– 5MB)] {{webarchive |url =https://web.archive.org/web/20220602083031/https://cdn.s3waas.gov.in/s39c82c7143c102b71c593d98d96093fde/uploads/2019/08/2019080553.pdf |date=2 June 2022}}</ref>\n| population_metro = 6,00,869\n| population_demonym = Nellorean\n| population_note = \n| demographics_type1 = Literacy\n| demographics1_title1 = Literates\n| demographics1_info1 = \n| demographics1_title2 = Literacy rate\n| demographics1_info2 = \n| demographics_type2 = Languages\n| demographics2_title1 = Official\n| demographics2_info1 = [[Telugu language|Telugu]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 524001-524007\n| area_code_type = <!-- defaults to: Area code(s) -->\n| area_code = +91–861\n| registration_plate_type = [[Vehicle registration plates of India|Vehicle registration]]\n| registration_plate = AP-39\n| custom_label_sec1 = [[Nominal GDP]](2023-24)\n| website = {{URL|http://nellore.cdma.ap.gov.in/}}\n| footnotes = \n| official_name = \n| native_name = Nelluru\n| mapframe = yes\n| mapframe-zoom = 12\n| map_caption = Interactive map\n| custom_data_sec1 = {{INRConvert|16989|c|=2024}}<ref>{{Cite web | title=:: DES-AP :: | url=https://des.ap.gov.in/MainPage.do?mode=menuBind&tabname=publications | archive-url=https://web.archive.org/web/20220609015545/https://des.ap.gov.in/MainPage.do?mode=menuBind&tabname=publications | access-date=2025-06-15 | archive-date=2022-06-09}}</ref>\n| custom_label1_sec1 = [[Köppen climate classification|Climate]]\n| custom_data1_sec1 = [[Tropical savanna climate|As]]\n}}\n\n'''Nellore''', also spelt as '''Nelluru''', is a city located on the banks of [[Penna River]],<ref>{{cite news|last1=Ravikiran|first1=G.|title=Lakhs celebrate 'gobbemma festival'|url=https://www.thehindu.com/news/national/andhra-pradesh/lakhs-celebrate-gobbemma-festival/article4315907.ece|archive-url=https://web.archive.org/web/20210616071215/https://www.thehindu.com/news/national/andhra-pradesh/lakhs-celebrate-gobbemma-festival/article4315907.ece|url-status=live|archive-date=16 June 2021|access-date=18 May 2017|work=The Hindu|url-access=limited|language=en}}</ref> in [[Nellore district]] of [[Andhra Pradesh]], India.<ref name=\"census\">{{citation |date=June 2014 |title=District Census Handbook – Sri Potti Sriramulu Nellore: Village and Town Wise Primary Census Abstract (PCA)|author=(( Office of the Registrar General and Census Commissioner, India)) |url=https://spsnellore.ap.gov.in/document/nellore-district-census-handbook-2011/ |publisher=Directorate of Census Operations Andhra Pradesh |work=2011 Census of India |access-date=14 November 2015 |page=25 |id=Series 29 — Part XII B}} [https://censusindia.gov.in/nada/index.php/catalog/151/download/254/DH_2011_2819_PART_B_DCHB_SRI_POTTI_SRIRAMULU_NELLORE.pdf (PDF file download– 5MB)] {{webarchive |url =https://web.archive.org/web/20220602083031/https://cdn.s3waas.gov.in/s39c82c7143c102b71c593d98d96093fde/uploads/2019/08/2019080553.pdf |date=2 June 2022}}</ref> It serves as the headquarters of the district, as well as [[Nellore Urban mandal]], Nellore Rural mandal and [[Nellore revenue division]].<ref name=\"map\">{{cite web |title=District Census Hand Book : Guntur (Part A) |url=http://www.censusindia.gov.in/2011census/dchb/2819_PART_A_DCHB_SRI%20POTTI%20SRIIAMULU%20NELLORE.pdf |website=[[Census of India]] |publisher=Directorate of Census Operations, Andhra Pradesh |access-date=1 June 2019 |pages=164 |date=2011}}</ref> It is the [[List of cities in Andhra Pradesh|fourth most populous]] city in the state. It is at a distance of {{convert|279|km}} from [[Vijayawada]], {{convert|660|km}} from [[Visakhapatnam]], {{convert|455|km}} from [[Hyderabad]] and about {{cvt|170|km}} north of [[Chennai]], Tamil Nadu and also about {{cvt|380|km}} east-northeast of [[Bangalore]], Karnataka. It is the administrative headquarters of [[Nellore District]]."
+}
+}
+}
+]
+},
+{
+"pageid": 709131,
+"ns": 0,
+"title": "Omalur",
+"revisions": [
+{
+"revid": 1385875092,
+"parentid": 1384972468,
+"timestamp": "2026-11-15T19:03:47Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2018}}\n{{Use Indian English|date=February 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Omalur\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = [[Panchayat town]]\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|11.745|N|78.047|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Salem district|Salem]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 5.5\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 16279\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = \n| website                = \n| footnotes              = \n}}\n[[File:MVR-Omalur-Toll-Plaza.JPG | thumb | right | alt=A road with cars stopped at a toll station | Omalur Toll Plaza]]\n'''Omalur'''  is a [[panchayat town]] in [[Salem district]] in the Indian state of [[Tamil Nadu]]. It is one of the 31 panchayat towns in the district, and the administrative seat of [[Omalur taluk]]. Spread across an area of {{cvt|5.5|km2}}, it had a population of 16,279 individuals as per the [[2011 Census of India|2011 census]]."
+}
+}
+}
+]
+},
+{
+"pageid": 837702,
+"ns": 0,
+"title": "Neyyattinkara",
+"revisions": [
+{
+"revid": 1391133183,
+"parentid": 1390893118,
+"timestamp": "2026-12-12T15:38:08Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the town|the taluk|Neyyattinkara taluk}}\n{{EngvarB|date=January 2014}}\n{{Use dmy dates|date=January 2014}}\n{{short description|Suburb of Thiruvananthapuram, Kerala, India}}\n{{Infobox settlement\n| name                   = Neyyattinkara\n| other_name             = \n| type                   = Municipal Town\n| image                  = Neyyattinkara.jpg\n| caption                = Neyyattinkara Temple\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = left\n| coordinates            = {{coord|8.4|N|77.08|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Thiruvananthapuram District|Thiruvananthapuram]]\n| established_title      = <!-- Established -->\n| established_date       = \n| governing_body         = Neyyattinkara Municipality <br>(Rating: First Grade since 2014)<br>or Neyyattinkara Municipal Council (NMC)\n| leader_title1          = Chairperson\n| leader_name1           = P K Rajmohan, ([[CPI(M)]] party)\n| leader_title2          = Vice Chairman\n| leader_name2           = \n| leader_title3          = [[Member of the Legislative Assembly (India)]]\n| leader_name3           = Sri [[K. Ansalan]], ([[Communist Party of India(Marxist)]])\n| leader_title4          = [[Member of Parliament]]\n| leader_name4           = [[Shashi Tharoor]], ([[Indian National Congress]] party, Re-elected in [[2024 Indian general election]])\n| unit_pref              = Metric\n| area_total_km2         = 29.5\n| elevation_footnotes    = \n| elevation_m            = 26\n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=674300|publisher=censusindia.gov.in|access-date=10 May 2015|archive-date=30 December 2020|archive-url=https://web.archive.org/web/20201230112715/https://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=674300|url-status=live}}</ref>\n| population_total       = 70,850\n| population_as_of       = 2011\n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 695 121\n| area_code_type         = Telephone code\n| area_code              = 91 (0)471 XXX XXXX\n| registration_plate     = KL-20\n| custom_label2_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data2_sec1      = 1064\n| custom_label3_sec1     = Literacy\n| custom_data3_sec1      = 98.72%\n| custom_label1_sec2     = [[Climate of India|Climate]]\n| custom_data1_sec2      = [[Climatic regions of India|Am/Aw]] {{small|([[Köppen climate classification|Köppen]])}}\n| custom_label2_sec2     = [[Precipitation (meteorology)|Precipitation]]\n| custom_data2_sec2      = {{convert|1700|mm|in}}\n| custom_label3_sec2     = Avg. annual temperature\n| custom_data3_sec2      = {{convert|27.2|°C|°F}}\n| custom_label4_sec2     = Avg. summer temperature\n| custom_data4_sec2      = {{convert|35|°C|°F}}\n| custom_label5_sec2     = Avg. winter temperature\n| custom_data5_sec2      = {{convert|24.4|°C|°F}}\n| website                = {{URL|www.neyyattinkaramunicipality.in}}\n}}\n\n'''Neyyattinkara''' is a municipal town situated 18&nbsp;km south east of [[Thiruvananthapuram]] city and about 30 km south of [[Nedumangad]] in [[Thiruvananthapuram district]], [[Kerala]], India.<ref>{{Cite web |url=https://trivandrum.nic.in/en/tehsil/neyyattinkara/ |title=Neyyattinkara {{!}} District Thiruvananthapuram, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991076/12 |title=Kudumbashree {{!}} About City in NULM - Neyyattinkara |website=www.kudumbashree.org |access-date=2026-08-09}}</ref> It also serves as the administrative headquarters of [[Neyyattinkara taluk]]. Nestled along the banks of the Neyyar River, one of the district's principal rivers, the town derives its name from its location, with 'Neyyatinkara' in Malayalam translating to 'the shore of the river Neyyar.' Notably, the [[Vizhinjam International Seaport Thiruvananthapuram]] is situated within Neyyattinkara taluk.\""
+}
+}
+}
+]
+},
+{
+"pageid": 839661,
+"ns": 0,
+"title": "Nedumangad",
+"revisions": [
+{
+"revid": 1391133144,
+"parentid": 1389864699,
+"timestamp": "2026-12-12T15:37:49Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=November 2026}}\n{{other uses}}\n{{Use dmy dates|date=December 2020}}\n{{Use Indian English|date=October 2018}}\n{{Infobox settlement\n| name                   = Nedumangad\n| other_name             = \n| nickname               = \n| type                   = Municipality\n| image                  = Sky view of nedumangad town.jpg\n| alt                    = \n| caption                = Aerial view of Nedumangad town\n| pushpin_map            = India Kerala #India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala\n| coordinates            = {{coord|8|36|12|N|77|00|10|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Thiruvananthapuram district|Thiruvananthapuram]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipality]]\n| governing_body         = Nedumangad Municipality (Rating: A Grade since 2014)\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = 1st\n| area_total_km2         = 32.52\n| elevation_footnotes    = \n| elevation_m            = 68\n| population_total       = 60161\n| population_as_of       = 2011\n| population_rank        = 2nd\n| population_density_km2 = 1850\n| population_demonym     = \n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title= Nedumangad Municipality |url=http://www.nedumangadmunicipality.in/about|access-date=15 July 2018}}</ref>\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|Postal code]]\n| postal_code            = 695541, 695561\n| postal2_code_type      = \n| area_code              = 0472\n| registration_plate     = KL–21\n| website                = {{URL|http://www.nedumangadmunicipality.in|Official website}}\n| demographics_type2     = Languages\n| demographics2_title1   = Official\n| demographics2_info1    = [[Malayalam language|Malayalam]], [[English language|English]]\n}}\n\n[[File:Koyikkal Palace Nedumangadu.jpg|thumb|Koyikkal palace]]\n\n'''Nedumangad''' is a [[Municipalities of Kerala|municipal town]] in the [[Thiruvananthapuram district]] in the Indian state of [[Kerala]].<ref>{{Cite web |url=https://trivandrum.nic.in/en/tehsil/nedumangadu/ |title=Nedumangadu {{!}} District Thiruvananthapuram, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://nedumangadmunicipality.lsgkerala.gov.in/en |title={{!}} Nedumangad Municipality |website=nedumangadmunicipality.lsgkerala.gov.in |access-date=2026-08-09}}</ref> It is the headquarters of [[Nedumangad (tehsil)|Nedumangad Tehsil]] and Nedumangad Revenue Division. It is a [[suburb]] of the extended [[Thiruvananthapuram metropolitan area|metropolitan region]] of [[Thiruvananthapuram]]. It is located around {{Convert|16|km|abbr=on}} to the north-east of Thiruvananthapuram on the [[State Highway 2 (Kerala)|State Highway 2]]. \n  \nIt is an important centre for commercial trade in hill products such as [[Black pepper|pepper]] and [[rubber]]. A wholesale market set up by the Department of Agriculture (with the assistance of the [[European Union]]) is also situated there."
+}
+}
+}
+]
+},
+{
+"pageid": 867750,
+"ns": 0,
+"title": "Navi Mumbai",
+"revisions": [
+{
+"revid": 1389324971,
+"parentid": 1388233412,
+"timestamp": "2026-12-03T02:14:31Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in Maharashtra, India}}\n{{Distinguish|Mumbai (Bombay)|Third Mumbai}}\n{{Use Indian English|date=June 2016}}\n{{Use dmy dates|date=September 2023}}\n{{Infobox settlement\n| name = Navi Mumbai\n| native_name = ''Navī Muṁbaī'' ([[Marathi language|Marathi]])\n| other_name = New Bombay\n| type = [[City]]\n| image = {{multiple image\n| border      = infobox\n| total_width = 270\n| image_style = \n| perrow      = 1/2/2/2\n| image1      = Vashi_Skyline.jpg\n| caption1    = [[Vashi]] skyline\n| image2      = Dronagiri Skyline.jpg\n| caption2    = Dronagiri Skyline\n| image3      = Navi Mumbai Skyline.jpg\n| caption3    = [[Palm Beach Road]]\n| image4      = Jawaharlal Nehru Port (JNPT).jpg\n| caption4    = [[Jawaharlal Nehru Port]]\n| image5      = Vashi Railway Station.jpg\n| caption5    = [[Vashi railway station]]\n| image6      = Navi Mumbai Municipality Corporation.jpeg\n| caption6    = [[Navi Mumbai Municipal Corporation|NMMC]] headquarter\n| image7      = \n| caption7    = \n| image8      = \n| caption8    = \n| image9      = \n| caption9    = \n| image10     = \n| caption10   = \n| image11     = \n| caption11   = \n| image12     = \n| caption12   = \n}}\n| alt = Navi Mumbai\n| image_map = \n| map_alt = Navi Mumbai\n| map_caption = \n| pushpin_map = India Maharashtra#India#\n| pushpin_label_position = \n| pushpin_relief = Yes\n| mapframe = Yes\n| mapframe-caption = Location of Navi Mumbai\n| mapframe-custom = Navi Mumbai map.svg\n| mapframe-id = Q61445\n| mapframe-coordinates = 19°02′N 73°01′E\n| mapframe-point = On\n| pushpin_alt = Navi Mumbai\n| mapframe-marker = 19°02′N 73°01′E\n| mapframe-geomask = Red pog.svg\n| mapframe-zoom = 10\n| coordinates_footnotes = 19° 01′ 59″ N, 73° 01′ 47″ E\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_type2 = [[Divisions of Maharashtra|Division]]\n| subdivision_type3 = [[List of districts of Maharashtra|District]]\n| subdivision_name1 = {{flagicon image|Seal of Maharashtra.svg}} [[Maharashtra]]\n| subdivision_name2 = [[Konkan division|Konkan]]\n| subdivision_name3 = {{plainlist|\n*[[Thane district]]\n*[[Raigad district]]\n}}\n| established_title = Planned and Developed by\n| established_date = [[City and Industrial Development Corporation]] <!-- CIDCO is the supreme authority for developing cities in Maharashtra and, therefore it develops nodes of Navi Mumbai and than hand it over to NMMC --><!-- CIDCO is the supreme authority for developing cities in Maharashtra and, therefore it develops nodes of Navi Mumbai and than hand it over to NMMC -->\n| government_type = [[Municipal Corporations in India|Municipal Corporation]]<br />\n[[List of planning agencies in India|Urban planning agency]]\n| elevation_m = 14\n| population_density_km2 = 4700\n| population_total = 1,618,000\n| population_demonym = Navi Mumbaikar\n| registration_plate = MH-43 ([[Thane district]])<br />MH-46 ([[Raigad district]])\n| custom_label_sec1 = [[International Airport]]\n| custom_data_sec1 = [[Navi Mumbai International Airport]]\n| custom_label1_sec1 = [[Transit system|Transit]]\n| custom_data1_sec1 = '''[[Rapid Transit]]''': [[Navi Mumbai Metro]] <br />'''[[Commuter rail]]''': [[Mumbai Suburban Railway]]\n| image_shield = \n| governing_body = {{plainlist|\n*[[Navi Mumbai Municipal Corporation]] 109.59 Km²([[Thane district]])<br />\n*[[Panvel Municipal Corporation]] 110.06 Km² ([[Raigad district]])<br />\n*[[CIDCO]] 124.05 Km² ([[Raigad district]])\n}}\n| nickname = Flamingo City\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| unit_pref = Metric\n| area_total_km2 = 343.70\n}}\n\n'''Navi Mumbai''' ({{IPA|mr|nəʋiː mumbəi|lang}}; also known as '''New Bombay''',<ref>{{cite web | url=https://books.google.com/books?id=3DYZwpHuqvUC&q=new+Bombay+planning | title=Bombay, New Bombay, and Metropolitan Region: Growth Process and Planning Lessons | last1=Verma | first1=Harnam Singh | date=5 January 1985 | access-date=5 January 2024 | archive-date=22 September 2024 | archive-url=https://web.archive.org/web/20240922035622/https://books.google.com/books?id=3DYZwpHuqvUC&q=new+Bombay+planning#v=snippet&q=new%20Bombay%20planning&f=false | url-status=live }}</ref> its official name until 1995<!-- The area was officially known as New Bombay until 1995, before the Shiv Sena party changed city names. Do not add nodes of Kharghar, Kalamboli, Taloja, New Panvel, Panvel as this comes under Panvel Municipal Corporation. Reference map provided in references.  -->) is a city in the [[Mumbai Metropolitan Region]], located in the [[Konkan division]] of the [[Western India|Western Indian]] state of [[Maharashtra]]. Navi Mumbai is situated on the Indian mainland, opposite [[Salsette Island]] and the city of [[Mumbai]], and is part of [[Thane district]] (North) and [[Raigad district|Raigad]] district ([[South Navi Mumbai|South]]), respectively \n\nThe area within the [[Navi Mumbai Municipal Corporation]] has been ranked third among 73 cities surveyed for cleanliness and hygiene by the [[Ministry of Housing and Urban Affairs|Union Ministry of Urban Development]] and the [[Quality Council of India]] as part of [[Swachh Bharat Abhiyan]], and is being modified through various projects and developments. Navi Mumbai has, for two consecutive years (2022 and 2023), held on to the third rank in the Indian Commonwealth Cleanliness Survey (Swachh Survekshan) — a nationwide sanitation survey of cities — while Mumbai's ranking slipped to 37 in 2023 from 31 in 2022.<ref>{{cite web|url=http://pib.nic.in/newsite/mbErel.aspx?relid=136427|title=Swachh Survekshan −2016 – ranks of 73 cities|website=pib.nic.in|access-date=10 August 2017|archive-url=https://web.archive.org/web/20160220130401/http://pib.nic.in/newsite/mbErel.aspx?relid=136427|archive-date=20 February 2016|url-status=live}}</ref>\n\nNavi Mumbai is home to various educational institutions. Several [[multinational corporation]]s have their head offices or branches across the city, making it an active business hub. [[Airoli]], [[Thane–Belapur Road]], [[Vashi]], [[Nerul|Nerul MIDC]], [[Seawoods]],[[CBD Belapur]] and [[Palm Beach Marg|Palm Beach Road]] are major business attractions and upmarket residential areas, respectively. Navi Mumbai is emerging as a data center powerhouse of India.<ref>{{cite web |url=https://www.forbesindia.com/article/news/maharashtra-is-indias-startup-and-fintech-capital-devendra-fadnavis/2992535/1 |title=Maharashtra Economy Aims To Compete With Countries: Devendra Fadnavis |website=forbesindia.com |access-date=13 November 2026}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 986046,
+"ns": 0,
+"title": "Noida",
+"revisions": [
+{
+"revid": 1391070247,
+"parentid": 1391070183,
+"timestamp": "2026-12-12T04:59:09Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|City in Uttar Pradesh, India}}\n{{distinguish|Greater Noida}}\n{{Use Indian English|date=June 2026}}\n{{Use dmy dates|date=June 2026}}\n{{Infobox settlement\n| name = Noida\n| other_name = \n| type = [[City]]\n| official_name = New Okhla Industrial Development Authority\n| image = {{Multiple image\n|border              = infobox\n|total_width         = 350\n|image_style         = border:1;\n|perrow              = 2/2/2/1\n| image1 = Noida Sector 50.jpg\n| caption1 = Skyline of Noida Sector 50 \n| image5             = IT Park, Noida, Uttar Pradesh (2011-06-18) (2).jpg\n|caption5=  [[Sector 62, Noida|Sector 62]]\n| image7             = Efficiency in the shape.jpg\n| caption7 = [[GAIL]] Jubilee Tower\n| image3             = Noidancrdelhiskyline.jpg\n\n| image6 = Noida Sector 50 75 Skyline.jpg\n| caption6 = Skyline of 75 with Spectrum Mall\n| caption3 = [[Supernova Spira]]\n| image2             = HCL Tech Noida SEZ Campus.png\n| caption2 = [[HCLTech]] Headquarters }}\n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Uttar Pradesh\n| pushpin_alt = Noida is in Uttar Pradesh, India.\n| pushpin_caption = Location of Noida in [[Uttar Pradesh]], India\n| pushpin_label = Noida\n| pushpin_label_position = right\n| coordinates = {{coord|28.57|77.32|display=inline,title}}\n| subdivision_type = [[Country]]\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[Divisions of Uttar Pradesh|Division]]\n| subdivision_type3 = [[List of districts of India|District]]\n| subdivision_name1 = {{flagicon image|Flag of Uttar Pradesh.svg}} [[Uttar Pradesh]]\n| subdivision_name2 = [[Meerut Division|Meerut]]\n| subdivision_name3 = [[Gautam Buddha Nagar]]\n| established_title = Established\n| established_date = 17 April 1976\n| founder = \n| named_for = New Okhla Industrial Development Authority\n| government_type = Industrial-Development Authority\n| governing_body = Noida Authority\n| leader_title = Chairman, Noida Authority\n| leader_name = Deepak Kumar (IAS)\n| leader_title1 = CEO, Noida Authority\n| leader_name1 = Krishna Karunesh (IAS)\n| leader_title2 = Commissioner, Meerut Division\n| leader_name2 = Selva Kumari J.\n| leader_name3 = Medha Roopam<ref>{{cite web |title=DM's Profile |url=https://gbnagar.nic.in/dms-profile/ |website=GautamBuddha Nagar, India |access-date=11 August 2025}}</ref> (IAS)\n| leader_title3 = District Magistrate and Collector\n| leader_title4 = Commissioner of Police\n| leader_name4 = J Ravinder Goud (IPS)\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 203\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 200\n| population_total = 637,272\n| population_as_of = 2011\n| population_footnotes = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=128539|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| population_density_km2 = 2463\n| population_rank = [[List of cities in India by population|71st]]\n| population_demonym = Noidite /Noidawallah\n| demographics_type1 = [[Language]]\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 201301 to 201307\n| area_code = 0120\n| area_code_type = Telephone code\n| registration_plate = UP-16\n| custom_label_sec1 = [[Lok Sabha]] Constituency\n| custom_data_sec1 = [[Gautam Buddha Nagar Lok Sabha constituency|Gautam Buddha Nagar]]\n| custom_label1_sec1 = [[Vidhan Sabha]] Constituencies\n| custom_data1_sec1 = [[Noida Assembly constituency|Noida]] , [[Dadri, Uttar Pradesh Assembly constituency |Dadri]]\n| custom_label2_sec1 = [[Gross domestic product|GDP]] ([[Gautam Buddha Nagar district]])\n| custom_data2_sec1 = {{INR| 2.63 trillion|link=yes}} (2023-24) ~ USD 31.62 Billion<ref>{{cite web |title= The curious case of a UP district that beats Japan in income |url= https://m.economictimes.com/news/india/the-curious-case-of-a-up-district-that-beats-japan-in-income/articleshow/122247104.cms?utm_source=whatsapp_pwa&utm_medium=social&utm_campaign=socialsharebuttons}}</ref>\n| custom_label3_sec1 = [[Gross domestic product|GDP per capita]] (Noida)\n| custom_data3_sec1 = {{INR|8,48,000 |link=yes}} (2024-25) ~ USD 9,000\n| custom_label_sec2 = [[Rapid Transit]]\n| custom_data_sec2 = [[Noida Metro]] and [[Delhi Metro]]\n| website = {{URL|https://www.noidaauthorityonline.in/}}\n| demographics1_info1 = [[Hindi]]<ref name=\"langoff\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |publisher=[[Ministry of Minority Affairs]]|access-date=4 January 2019|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}} See page numbered 49 (frame54 on the pdf) 14.3 b. Additional Official Language: English has been declared as the Additional Official Language of the State.</ref>\n| demographics1_title2 = Additional&nbsp;official\n| demographics1_info2 = [[English language|English]]<ref name=\"langoff\"/>\n| demographics1_title3 = Regional\n| demographics1_info3 = {{hlist|[[Braj Bhasha]] |[[Kauravi dialect|Khariboli]]}}\n| image_blank_emblem = Noida-brandmark-English.png\n| blank_emblem_type = [[Brandmark]]\n| translit_lang1_type = [[ISO 15919]]\n| image_seal = Noida Logo.jpg\n| seal_alt = Brandmark of Noida in English\n| native_name = \n| native_name_lang = iast\n| blank_emblem_size = 150px\n}}\n\n'''Noida''', short for '''New Okhla Industrial Development Authority''',<ref>{{Cite web |title=नवीन ओखला औद्योगिक विकास प्राधिकरण, उत्तर प्रदेश, भारत की आधिकारिक वेबसाइट |trans-title=Official Website of New Okhla Industrial Development Authority, Uttar Pradesh, India |url=https://noidaauthorityonline.in/hi |access-date=19 August 2024 |website=noidaauthorityonline.in |archive-date=19 August 2024 |archive-url=https://web.archive.org/web/20240819131810/https://noidaauthorityonline.in/hi |url-status=dead }}</ref> is a city located in [[Gautam Buddha Nagar district]] in the Indian state of [[Uttar Pradesh]]. It is a part of the [[National Capital Region (India)|National Capital Region (NCR)]]. Situated in the floodplain region between the [[Yamuna]] and the [[Hindon River|Hindon]] rivers, the city was established in 1976, and is regarded as one of the most systematically planned cities in India. It was designed under the NCR planning strategy to decentralise growth from Delhi. The Gautam Buddha Nagar District, which includes the cities of Noida, [[Greater Noida]] and [[YEIDA City]] contributes, over 10% to the Uttar Pradesh [[GSDP of Indian states|GSDP]], more than 2.5 times the state capital district of [[Lucknow]], which contributes 4%.<ref>{{Cite web |title=Economic Snapshot |url=https://invest.up.gov.in/economic-snapshot/ |access-date=18 February 2026 |website=Invest UP |publisher=Government of Uttar Pradesh, India}}</ref> It is India’s 4th richest City by GDP per capita as per FY2024-25 behind only Rangareddy (Telangana), Gurugram (Haryana) and Bengaluru Urban (Karnataka).<ref>{{Cite web |title=Richest District in India 2025 by GDP and Per Capita Income |url=https://www.jaincollege.ac.in/blogs/richest-district-in-india-2025-top-25-districts-by-gdp-and-per-capita-income |access-date=2026-10-19 |website=JAIN College - JAIN Group Initiative}}</ref><ref>{{Cite news |title=India’s richest districts in 2026: 10 wealthiest destinations every traveller should explore |url=https://timesofindia.indiatimes.com/life-style/travel/things-to-do/indias-richest-districts-in-2026-10-wealthiest-destinations-every-traveller-should-explore/amp_articleshow/132343079.cms |access-date=2026-10-19 |work=The Times of India |issn=0971-8257}}</ref>\n\nNoida is frequently ranked as one of India's [[Sustainable city|greenest cities]], boasting over 50% green cover, including [[Botanical garden|botanical gardens]] and [[biodiversity]] parks. The city emphasises sustainable development, green corridors, and high-quality landscaping. Noida has 163 sectors under its master plan, with sector numbers running from Sector 1 to Sector 168. The numbering isn't completely continuous as Sectors 13, 103, 109, 111, and 114 do not exist. As per provisional reports of [[Census of India]], the population of Noida in 2011 was 642,381.<ref name=\":3\" /> The city is managed and maintained by the New [[Okhla]] Industrial Development Authority (NOIDA).<ref>{{Cite web|title=New Okhla Industrial Development Authority, Uttar Pradesh, India.|url=https://noidaauthorityonline.in/|access-date=31 July 2020|website=noidaauthorityonline.in|archive-date=27 March 2022|archive-url=https://web.archive.org/web/20220327164342/https://noidaauthorityonline.in/ |url-status=dead}}</ref> The district's administrative headquarters are in the nearby city of [[Greater Noida]]. The city is a part of the [[Noida Assembly constituency|Noida (Vidhan Sabha)]] constituency and [[Gautam Buddha Nagar (Lok Sabha constituency)|Gautam Buddha Nagar (Lok Sabha)]] constituency. Noida was ranked as the \"Best City in Uttar Pradesh\" in the \"Best City Awards\" conducted by [[ABP News]] in 2015.<ref>{{cite news|url=http://www.abplive.in/india/2015/03/11/article524150.ece/Mumbai-wins-the-Best-City-Award-2015|title=Mumbai wins the Best City Award 2015 |work=[[ABP News]] |date=11 March 2021 |archive-url=https://web.archive.org/web/20150312225833/http://www.abplive.in/india/2015/03/11/article524150.ece/Mumbai-wins-the-Best-City-Award-2015 |archive-date=12 March 2015}}</ref><ref name=\":0\">{{cite news|url=http://tennews.in/abp-news-awards-noida-city-for-housing-and-best-city-in-uttar-pradesh/|title=ABP News awards Noida city for housing and best city in Uttar Pradesh |work=Ten News Network |date=11 March 2014 }}</ref> It is also ranked the cleanest city in medium category cities (cities with a population of 300,000 to 1,000,000) and 4th cleanest city among cities with less than 1,000,000 people.<ref>{{Cite news|title=Noida 25th cleanest city among cities with less than 10 lakh people|work=[[The Economic Times]] |url=https://economictimes.indiatimes.com/news/politics-and-nation/noida-25th-cleanest-city-among-cities-with-less-than-10-lakh-people/articleshow/77660015.cms|date=20 August 2020}}</ref>\n\nNoida is a prominent IT hub of India, for several software development companies, such as [[Microsoft]],<ref name=\"The Economic Times\">{{cite news |last1=Gaur |first1=Vatsala |title=Microsoft to open a 4000-employee campus in Uttar Pradesh |url=https://economictimes.indiatimes.com/tech/ites/microsoft-to-open-a-4000-employee-campus-in-uttar-pradesh/articleshow/76695414.cms |access-date=15 September 2020 |work=The Economic Times}}</ref> [[Arm Holdings]],<ref name=\"Business Standard India\">{{cite news |last1=Punit |first1=Itika Sharma |title=British multinational ARM opens second design center in India |url=https://www.business-standard.com/article/companies/british-multinational-arm-opens-second-design-center-in-india-113101000414_1.html |access-date=15 September 2020 |work=Business Standard India |date=10 October 2013}}</ref> [[HCL Technologies|HCL]],<ref name=\"mint\">{{cite news |title=HCL Technologies launches hackathon to identify solutions for covid impact |url=https://www.livemint.com/news/india/hcl-technologies-launches-hackathon-to-identify-solutions-for-covid-impact-11597928329529.html |access-date=15 September 2020 |work=mint |date=20 August 2020 |language=en}}</ref> [[Samsung]] and [[Barclays]].<ref name=\"www.millenniumpost.in\">{{cite news |title=6 injured as transformer blasts outside Barclays building in Noida Sector 62 |url=http://www.millenniumpost.in/delhi/6-injured-as-transformer-blasts-outside-barclays-building-in-noida-sector-62-396182 |access-date=15 September 2020 |work=www.millenniumpost.in |date=17 January 2020 |language=en}}</ref> The city has evolved into a prominent economic engine, owing to concentrations of [[information technology]] firms, [[electronics]] assembly, automotive production, logistics facilities and [[news broadcasting]] houses. As of August 2025, Noida accommodates approximately 11,000 industrial units.<ref>{{cite news |last1=Dev |first1=Aditya |date=2 August 2025 |title=GB Nagar industries helping GDP? Survey will find out |url=https://timesofindia.indiatimes.com/city/noida/gb-nagar-industries-helping-gdp-survey-will-find-out/articleshow/123051174.cms |work=The Times of India |access-date=19 June 2026}}</ref><ref>{{cite news |title=The curious case of a UP district that beats Japan in income |url=https://economictimes.indiatimes.com/news/india/the-curious-case-of-a-up-district-that-beats-japan-in-income/articleshow/122247104.cms |work=The Economic Times |date=4 July 2025 |access-date=19 June 2026}}</ref> Noida is the leading mobile manufacturing hub in India, home to the Samsung, [[Xiaomi]], [[Google Pixel]], [[Vivo (technology company)|Vivo]] and [[OPPO]], collectively responsible for over 60% of India's mobile production.<ref>{{cite news |last1=Phartiyal |first1=Sankalp |date=9 July 2018 |title=Samsung opens world's largest phone factory in India |url=https://www.reuters.com/article/us-samsung-elec-india/samsung-opens-worlds-largest-phone-factory-in-india-idUSKBN1JZ1EP/ |work=Reuters |access-date=13 November 2025}}</ref> A new planned city, [[Greater Noida]] extensions further expand capacity with new SEZs and tech parks.<ref>{{cite news |title=Why tech giants are racing to Grater Noida's Rs. 10,000 Cr township? |url=https://content.techgig.com/technology/tech-giants-flock-to-greater-noida-a-10000-crore-transformation/articleshow/121216314.cms |work=TechGig |date=16 May 2025 |access-date=19 June 2026}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1053111,
+"ns": 0,
+"title": "Nilambur",
+"revisions": [
+{
+"revid": 1391133189,
+"parentid": 1388146643,
+"timestamp": "2026-12-12T15:38:12Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=June 2015}}\n{{Use Indian English|date=June 2015}}\n{{Infobox settlement\n| name = Nilambur\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name = \n| nickname = ''The Teak Town''<ref>{{Cite news|title=Nilambur: A Visual And Sensory Delight in Kerala|url=https://www.india.com/travel/articles/nilambur-a-visual-and-sensory-delight-in-kerala-3698525/|last=Chowdary|first=Charu|date=24 June 2019|access-date=4 June 2021|work=www.india.com}}</ref><ref>{{Cite news|title=A teak museum in the forests of Nilambur|url=https://www.asianage.com/life/travel/111117/a-teak-museum-in-the-forests-of-nilambur.html|last=|date=11 November 2017|access-date=4 June 2021|work=Asian Age}}</ref>\n| type = [[Town]] / [[Municipality]]\n| image = Great Horn Bill 1.jpg\n| alt = \n| caption = A resort at Nilambur\n| pushpin_map = India Kerala#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in [[Kerala]]##Location in India\n| coordinates = {{coord|11.2855|N|76.2386|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = State\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = District\n| subdivision_name2 = [[Malappuram]]\n| subdivision_type3 = Taluk\n| subdivision_name3 = Nilambur\n| area_total_km2 = 30.79\n| government_type = [[Municipal Council (India)|Municipal council]]\n| governing_body = Nilambur Municipality\n| leader_title = Chairperson\n| leader_name = Padmini Gopinath ([[Indian National Congress|INC]])\n| leader_title1 = Vice Chairperson\n| leader_name1 = Shoukath ali Koomanchery ([[IUML]])\n| area_footnotes = <ref name=\"Malappuram_municipalities\">{{cite web |url=https://censusindia.gov.in/2011census/dchb/3205_PART_B_MALAPPURAM.pdf |website=censusindia.gov.in |title=Malappuram census handbook}}</ref>\n| elevation_m = 50.53\n| population_total = 46366\n| population_as_of = 2011\n| population_footnotes = <ref name=\"Malappuram_municipalities\"/>\n| postal_code = 679329, 679330\n| registration_plate = KL-71\n| website = {{URL|https://nilamburmunicipality.lsgkerala.gov.in/en}}\n| leader_name2 = [[Aryadan Shoukath]] ([[Indian National Congress|INC]])\n| leader_title2 = [[Nilambur Assembly constituency|MLA]]\n}}\n\n'''Nilambur''' ({{IPA|ml|n̪ilɐmbuːr|lang}}) is a major town, a municipality and a taluk in the [[Malappuram district]] of the Indian state of [[Kerala]].<ref>{{Cite web |url=https://www.keralatourism.org/campaigns/kerala365/nilambur-malappuram-kerala |title=Nilambur {{!}} #BucketListDestinations {{!}} Kerala 365 {{!}} Kerala Tourism |website=Kerala Tourism Kerala 365 |language=en |access-date=2026-07-27}}</ref><ref>{{Cite web |url=https://maps.apple.com/place?auid=11045785144207982384 |title=Nilambur |website=maps.apple.com |language=en-US |access-date=2026-07-27}}</ref><ref>[https://www.uil.unesco.org/en/learning-cities/nilambur Nilambur, India]</ref> It is located close to the [[Nilgiri Mountains|Nilgiris]] range of the [[Western Ghats]] on the banks of the [[Chaliyar River]].<ref>{{Cite web |url=https://www.dtpcmalappuram.com/destination/nilambur-malappuram |title=Nilambur {{!}} DTPC |website=DTPC malappuram |language=en |access-date=2026-07-27}}</ref><ref>{{cite web |title=Census of India: Search Details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=715572 |website=censusindia.gov.in |date=2011 |access-date=9 December 2019}}</ref> This place is also known as 'Teak Town' because of the abundance of Nilambur teaks, which is a variety of a large, deciduous tree that occurs in mixed hardwood forests. Unlike many municipalities of India, Nilambur is covered with large amounts of vegetation, making it very scenic. \n[[File:Coconut Tree - Flickr - sajinrajknilambur.jpg|thumbnail|Nilambur]]\nIn the British records, Nilambur and its surroundings are collectively described as ''Nilambur Valley''.<ref name=\"Malabar\">{{Cite book|title=1951 census handbook - Malabar district|publisher=Government of Madras|year=1953|location=Chennai|pages=1|url=http://lsi.gov.in:8081/jspui/bitstream/123456789/6425/1/20493_1951_MAL.pdf}}</ref> The bank of river Chaliyar at Nilambur region is also known for natural [[gold]] fields.<ref>{{Cite web|url=http://dmg.kerala.gov.in/index.php?option=com_content&view=article&id=55&Itemid=61|title=Mineral Deposits in Kerala}}</ref> Explorations done at the valley of the river Chaliyar in Nilambur has shown reserves of the order of 2.5&nbsp;million cubic meters of placers with 0.1 gram per cubic meter of gold.<ref name=\"geographymalappuram\">{{cite web |url=http://censusindia.gov.in/2011census/dchb/3205_PART_A_MALAPPURAM.pdf |website= censusindia.gov.in |title=Physical divisions of Malappuram |pages = 21–22}}</ref> The hilly forested area of Nilambur [[Tehsil|Taluk]] forms a portion of the [[Nilgiri Biosphere Reserve]] of rich biodiversity. Nilambur is located about {{cvt|90|km}} west of [[Ooty]] and {{cvt|48|km}} southwest of [[Gudalur, Nilgiris|Gudalur]] town, and {{cvt|27|km}} northeast of [[Manjeri]], on [[Ooty]]-[[Gudalur, Nilgiris|Gudalur]]-Nilambur-[[Kozhikode|Calicut]] road.\n\nThe {{cvt|2554|m}} m high [[Mukurthi]] peak, which is situated in the border of [[Nilambur Taluk]] and  [[Ooty]] Taluk, and is also the fifth-highest peak in [[South India]] as well as the third-highest in Kerala after [[Anamudi]] ({{cvt|2696|m|disp=sqbr}}) and [[Meesapulimala]] ({{cvt|2651|m|disp=sqbr}}), is the highest point of elevation in Malappuram district. It is also the highest peak in Kerala outside the [[Idukki district]]. The {{cvt|2383|m}} high [[Anginda peak]], which is located closer to [[Malappuram district|Malappuram]]-[[Palakkad district|Palakkad]]-[[Nilgiris district|Nilgiris]] district border is the second-highest peak. [[Vavul Mala]], a {{cvt|2339|m|disp=sqbr}} high peak situated on the trijunction of Nilambur Taluk of Malappuram, [[Wayanad district|Wayanad]], and [[Thamarassery]] Taluk of [[Kozhikode district|Kozhikode]] districts, is the third-highest point of elevation in the district. The Nilambur Taluk has several small and medium-sized tributaries of Chaliyar river.\n\n[[UNESCO]] has included Nilambur in its Global Network of Learning Cities (GNLC) in recognition of its outstanding efforts to make lifelong learning a reality for all at the local level.<ref name=\"UNESCO-GNLC\">{{cite web|title=UNESCO Global Network of Learning cities - Nilambur, India|url=https://www.uil.unesco.org/en/learning-cities/nilambur|access-date=29 November 2024|publisher=UNESCO}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1083066,
+"ns": 0,
+"title": "Ottapalam",
+"revisions": [
+{
+"revid": 1387772177,
+"parentid": 1378782467,
+"timestamp": "2026-11-25T10:40:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2015}}\n{{Use Indian English|date=September 2015}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                    = Ottapalam\n| official_name           = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name             = \n| native_name_lang        = \n| other_name              = \n| type                    = Town\n| image                   = Ottapalam near Bustand.jpg\n| alt                     = \n| caption                 = Ottapalam bus stand\n| pushpin_label_position  = right\n| pushpin_map             = India Kerala\n| pushpin_alt             = \n| pushpin_caption         = Location in Kerala, India\n| coordinates             = {{coord|10.77|N|76.38|E|format=dms|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = India\n| subdivision_type1       = [[States and territories of India|State]]\n| subdivision_name1       = [[Kerala]]\n| subdivision_type2       = [[List of districts of India|District]]\n| subdivision_name2       = [[Palakkad district|Palakkad]]\n| established_title       = \n| established_date        = \n| founder                 = \n| named_for               = \n| seat_type               = [[Lok Sabha]] constituency\n| seat1_type              = [[Kerala Legislature|Assembly]] constituency\n| seat1                   = Ottapalam\n| government_type         = \n| governing_body          = [[Municipality]]\n| leader_party            = [[Communist Party of India (Marxist)|CPI(M)]]\n| leader_title1           = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name1            = Adv. K. Premkumar\n| leader_title2           = [[Chairperson]]\n| leader_name2            = K Janaki Devi\n| area_footnotes          = \n| area_magnitude          = \n| area_total_km2          = 32.7\n| elevation_footnotes     = \n| elevation_m             = 54\n| elevation_max_m         = \n| elevation_min_m         = \n| population_footnotes    = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| population_total        = 53,790\n| population_as_of        = 2011\n| population_rank         = 2nd in [[Palakkad district]]\n| pop_est_footnotes       = \n| population_est          = \n| pop_est_as_of           = \n| population_density_km2  = auto\n| population_note         = \n| population_demonym      = \n<!-- demographics (section 1) -->\n| demographics_type1      = Languages\n| demographics1_footnotes = \n| demographics1_title1    = Official\n| demographics1_info1     = [[Malayalam]]\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN code]]\n| postal_code             = 679 101-679 104\n| area_code_type          = Telephone code\n| area_code               = 0466\n| geocode                 = \n| iso_code                = \n| registration_plate      = KL-51\n| custom_label1_sec1      = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1       = 1000:1121 [[male|♂]]/[[female|♀]]\n| custom_label2_sec2      = [[Literacy Rate]]\n| custom_data2_sec2       = 91%\n| website                 = {{URL|http://www.ottapalammunicipality.lsgkerala.gov.in/}}\n}}\n\n'''Ottapalam''' (also spelled '''Ottappalam''') is a town, taluk, and municipality in the [[Palakkad district|Palakkad District]] of [[Kerala, India]].<ref>{{cite web|url=http://www.ottapalammunicipality.in/|title=Ottapalam|access-date=28 September 2016|archive-date=6 December 2022|archive-url=https://web.archive.org/web/20221206024136/http://www.ottapalammunicipality.in/|url-status=dead}}</ref><ref>{{Cite web |url=https://palakkad.nic.in/en/public-utility/ottapalam-municipality/ |title=Ottapalam Municipality {{!}} Palakkad {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://indianexpress.com/elections/ottapalam-election-result-live-updates-kerala-assembly-election-results-winner-10669248/ |title=Ottapalam Election Result 2026 LIVE Updates: Kerala (Ottapalam) Assembly Election Results 2026 Winner, Vote Counting, Runner-up |date=2026-05-04 |website=The Indian Express |language=en |access-date=2026-08-09}}</ref> It is the administrative headquarters of Ottapalam taluk<ref>{{Cite web |title=Taluks {{!}} Palakkad {{!}} India |url=https://palakkad.nic.in/taluks/ |access-date=2022-08-29 |language=en-US}}</ref> and is located approximately 34 km (21 mi) from the [[Palakkad]] (district HQ), along the banks of the [[Bharathapuzha]] River, the second-longest river in the state.\n\nIt is one of the major commercial centres in the district. It is also one of the major filming locations in Kerala, including the 2010 feature film ''[[Pokkiri Raja (2010 film)|''Pokkiri Raja'']]''.<ref>{{cite web |title=Life is the location |url=https://timesofindia.indiatimes.com/blogs/tracking-indian-communities/life-is-the-location/?source=app&frmapp=yes |website=Times of India |access-date=4 March 2024}}</ref><ref>{{cite web |last1=SHAJI |first1=K.A. |title=Ottappalam will soon have its film city |url=https://www.thehindu.com/news/national/kerala/ottappalam-will-soon-have-its-film-city/article7363196.ece |archive-url=https://web.archive.org/web/20240304215826/https://www.thehindu.com/news/national/kerala/ottappalam-will-soon-have-its-film-city/article7363196.ece |url-status=live |archive-date=4 March 2024 |website=The Hindu |url-access=limited |access-date=4 March 2024}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1400525,
+"ns": 0,
+"title": "Panchmahal district",
+"revisions": [
+{
+"revid": 1390352614,
+"parentid": 1378131610,
+"timestamp": "2026-12-09T00:42:18Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|the building|Panch Mahal, Fatehpur Sikri}}\n{{Use dmy dates|date=December 2026}}\n{{Use Indian English|date=December 2026}}\n{{Infobox settlement\n| name                   = Panchmahal district\n| type                   = [[List of districts of Gujarat|District]] of [[Gujarat]]\n| image                  = {{Photomontage\n|size = 250\n|photo1a = Jain temple 03.jpg\n|photo1b = Two minars at front of main entrance of prayer hall.JPG\n|photo2a = Nehru Park Godhra.jpg\n|photo2b = પાળિયા,તળાવ સ્થિત.jpg\n|photo3a = Dudhiyu talav - panoramio.jpg\n}}\n| alt                    = \n| caption                = Clockwise from top-left: Suparshvanatha Temple, Jamia Masjid in [[Champaner-Pavagadh Archaeological Park|Champaner]], Hero stones in Tarkhanda, Dudhiyu Talav in [[Pavagadh Hill]], Nehru Park in [[Godhra]]\n| image_map              = \n| map_caption            = \n| coordinates            = {{Coord|region:IN-GJ|format=dms|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Gujarat]]\n| established_title      = <!-- Established -->\n| seat_type              = Headquarters\n| seat                   = [[Godhra]]\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 5,219\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 1,642,268\n| population_as_of       = 2011\n| population_density_km2 = auto\n| population_footnotes   = <ref name=districtcensus />\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]], [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| registration_plate     = GJ 17\n| website                = {{URL|https://panchmahals.nic.in/}}\n| image_map1             = Panchmahal in Gujarat (India).svg\n| map_caption1           = Location of the district in Gujarat\n}}\n\n'''Panchmahal district''', is a district in the eastern portion of [[Gujarat]] State western [[India]]. ''Panch-mahal'' means \"five tehsils/talukas\" (5 sub-divisions), and refers to the five sub-divisions that were transferred by the [[Maharaja]] [[Jivajirao Scindia]] of [[Gwalior State]] to the [[United Kingdom|British]]: [[Godhra]], [[Dahod]], [[Halol]], [[Kalol (Panchmahal)|Kalol]] and [[Jhalod]], [[Devgadh Baria]]. The district had a population of 2,390,776 of which 12.51% were urban as of 2001.\n\nThe district is located on the eastern end of the state. It is bordered by [[Dahod district]] to the north-east & east, [[Vadodara district]] to the southwest and [[Chhota Udaipur]] district to southeast, [[Kheda district]] to the west and [[Mahisagar district]] to the north.<ref>{{cite news|title=Modi Announces Creation of New District|url=http://news.outlookindia.com/items.aspx?artid=774814|access-date=23 February 2013|newspaper=Outlook|date=10 September 2012|archive-url=https://web.archive.org/web/20131105102113/http://news.outlookindia.com/items.aspx?artid=774814|archive-date=5 November 2013|url-status=dead}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1698758,
+"ns": 0,
+"title": "Nongpoh",
+"revisions": [
+{
+"revid": 1376936138,
+"parentid": 1289015709,
+"timestamp": "2026-09-27T01:56:04Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2019}}\n{{Use Indian English|date=May 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Nongpoh\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| type                   = Town\n| image                  = Nongpoh, Meghalaya.jpg\n| alt                    = \n| caption                = Nongpoh town road\n| nickname               = \n| image_map              = \n| map_alt                = \n| map_caption            = \n| pushpin_map            = India Meghalaya#India#Asia\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location of Nongpoh in Meghalaya\n| coordinates            = {{coord|25.9|N|91.88|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Meghalaya]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Ri Bhoi district|Ri Bhoi]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 554\n| population_total       = 17055\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"Census2011Gov\"/>\n| demographics_type1     = [[Language]]\n| demographics1_title1   = Regional\n| demographics1_info1    = [[Khasi language|Khasi]]<ref name=\"langoff\">{{cite web|title=52nd REPORT OF THE COMMISSIONER FOR LINGUISTIC MINORITIES IN INDIA|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|accessdate=30 March 2019|url-status=dead|archiveurl=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archivedate=25 May 2017}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = ML-10\n| custom_label_sec1      = [[Köppen climate classification|Climate]]\n| custom_data_sec1       = [[Humid subtropical climate|Cwa]]\n| website                = \n| footnotes              = \n}}\n'''Nongpoh''' ({{IPA|kha|nɒŋˈpɒ(ə)|lang}}) is the administrative centre of [[Ri-Bhoi]] district in the [[Republic of India|Indian]] state of [[Meghalaya]]. Nongpoh is located on [[National Highway 40 (India)|National Highway 40]], fifty-two kilometers from the state capital [[Shillong]] and forty-eight kilometers from [[Guwahati]] in the state of [[Assam]]."
+}
+}
+}
+]
+},
+{
+"pageid": 1698761,
+"ns": 0,
+"title": "Nongstoin",
+"revisions": [
+{
+"revid": 1386948670,
+"parentid": 1384235439,
+"timestamp": "2026-11-21T17:21:39Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Multiple Issues|{{refimprove|date=October 2017}}\n{{update|date=October 2017}}}}\n{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Nongstoin\n| native_name            = \n| native_name_lang       = \n| other_name             = Nongstiiñ\n| nickname               = \n| type                   = Town\n| image                  = Langshiang Falls Located in Sangriang, Nongstoin.jpg\n| alt                    = \n| caption                = Langshiang Falls near Nongstoin\n| pushpin_map            = India Meghalaya#India\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location in Meghalaya, India\n| coordinates            = {{coord|25.52|N|91.27|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Meghalaya]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[West Khasi Hills district|West Khasi Hills]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 1409\n| population_total       = 28,742\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=295470|publisher=censusindia.gov.in|accessdate=10 May 2015}}</ref>\n| demographics1_title1   = Official\n| demographics1_info1    = [[English language|English]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 793119\n| registration_plate     = ML 06\n| custom_label_sec1      = [[Köppen climate classification|Climate]]\n| custom_data_sec1       = [[Oceanic climate#Subtropical highland variety (Cfb, Cwb)|Cwb]]\n| website                = \n| footnotes              = \n}}\n\n'''Nongstoin''' (IPA: ˈnɒŋˌstɔɪn) is the headquarters of [[West Khasi Hills]] district in the state of [[Meghalaya]] in [[India]]. As of the 2011 census, it had a population of 28,742."
+}
+}
+}
+]
+},
+{
+"pageid": 1710789,
+"ns": 0,
+"title": "Panruti",
+"revisions": [
+{
+"revid": 1377352524,
+"parentid": 1322482254,
+"timestamp": "2026-09-29T01:44:28Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{pp-extended|small=yes}}\n{{pp-move|small=yes}}\n{{Use Indian English|date=July 2018}}\n{{Use dmy dates|date=July 2018}}\n{{Infobox settlement <!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n| name                   = Panruti\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = Panruti arch.jpg\n| alt                    = Panruti - center\n| caption                = Center of Panruti\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{Coord|11.77|N|79.55|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{Flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Cuddalore district|Cuddalore]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = Cashew bowl of Tamil Nadu\n| government_type        = First Grade Municipality\n| governing_body         = Panruti Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 32\n| population_total       = 60,323\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = Panrutian\n| population_footnotes   = <ref name=2011census/>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 607106\n| area_code_type         = Telephone code\n| area_code              = 04142[[Pannurutti]]\n| registration_plate     = TN-31\n| website                = {{URL|http://www.panruti.do.am/ |Panruti Municipality}}\n| footnotes              = \n| official_name          = Panruti\n}}\n\n'''Panruti''' is a town, [[municipality]] and [[taluk]] headquarters of [[Cuddalore district]], Tamil Nadu, India, between [[Cuddalore]] and [[Neyveli]]."
+}
+}
+}
+]
+},
+{
+"pageid": 1775051,
+"ns": 0,
+"title": "Panvel",
+"revisions": [
+{
+"revid": 1391891170,
+"parentid": 1391462840,
+"timestamp": "2026-12-16T14:42:52Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|the newly developed area|New Panvel}}\n{{more citations needed|find=https://panvelcorporation.maharashtra.gov.in/public/map/PMC%20DP%20Report.pdf|date=July 2013}}\n{{Use dmy dates|date=April 2022}}\n{{Use Indian English|date=July 2017}}\n{{Infobox settlement\n| name = Panvel\n| type = City [[Navi Mumbai]]\n| nickname = \n| map_alt = \n| map_caption = Panvel Map\n| pushpin_map = Mumbai\n| pushpin_label_position = left\n| mapframe = yes\n| pushpin_alt = \n| pushpin_caption = Location in Mumbai environs\n| coordinates = {{coord|18|59|40|N|73|06|50|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = State\n| subdivision_name1 = [[Maharashtra]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Raigad district|Raigad]]\n| subdivision_type3 = [[Taluka]]\n| subdivision_name3 = [[Panvel taluka|Panvel]]\n| established_title = \n| established_date = \n| founder = \n| named_for = Paneli\n| government_type = [[Municipal Corporation]]\n| governing_body = [[Panvel Municipal Corporation]]\n| leader_title2 = Mayor\n| leader_name2 = Nitin Patil ([[Bharatiya Janata Party|BJP]])\n| leader_title = Municipal Commissioner\n| leader_name = Mangesh Chitale (IAS)\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 110.06\n| elevation_footnotes = \n| elevation_m = 28\n| population_total = 311,434\n| population_as_of = 2021\n| population_rank = \n| population_density_km2 = 4632.94\n| population_demonym = Panvelkar/Panvelite\n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = Marathi\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 410206/ 410217/ 410208/410218.\n| area_code_type = Telephone code\n| area_code = 022\n| registration_plate = MH-46\n| custom_label1_sec1 = \n| custom_data1_sec1 = \n| website = {{URL|www.panvelcorporation.com}}\n| footnotes = \n| official_name = \n}}\n\n'''Panvel''' ({{IPA|mr|pənʋeːl}}) is a node in Navi Mumbai situated in the [[Raigad district]] of [[Maharashtra]]. It is highly populated due to its proximity to [[Mumbai]]. [[Panvel Municipal Corporation]] is the first municipal corporation in Raigad and the first municipal corporation of Maharashtra State.<ref>{{Cite web|url=https://www.hindustantimes.com/mumbai-news/panvel-becomes-first-municipal-corporation-in-raigad-district/story-geylIiqSQ3KioMhyO70GYO.html|title = Panvel becomes first municipal corporation in Raigad district|date = October 2016}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2310275,
+"ns": 0,
+"title": "Palani",
+"revisions": [
+{
+"revid": 1378667021,
+"parentid": 1378665737,
+"timestamp": "2026-10-05T15:37:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Redirect|Pazhani|the films|Pazhani (1965 film)|and|Pazhani (2008 film)}}\n{{About|the pilgrim city in Tamil Nadu, India|the temple|Palani Murugan Temple|the village in Iran|Palani, Iran}}\n{{Use dmy dates|date=April 2023}}\n{{more citations needed|date=March 2014}}\n{{Use Indian English|date=July 2013}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Palani<!-- Please do not add any Indic script in this infobox, or the lead, per WP:INDICSCRIPT policy. See \"Etymology\" section below. -->\n| nickname               = Thiru-Avinankudi\n| type                   = [[Town]]\n| image                  = Palani Montage.png\n| alt                    = \n| caption                = Clockwise from top left: Gopuram of [[Palani Murugan temple]], [[Winch]] pulled car climbing uphill, Vaiyapuri Pond, View of temple atop the hill\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Palani, Tamil Nadu\n| coordinates            = {{coord|10.450000|N|77.516100|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type3      = [[Region]]\n| subdivision_name3      = [[Kongu Nadu]]<ref>{{cite web |title=Kongu Nadu |url=http://www.coimbatore.com/kongunadu |website=coimbatore.com |access-date=3 December 2019}}</ref>\n| subdivision_type4      = [[List of districts in India|District]]\n| subdivision_name4      = [[Dindigul district|Dindigul]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Special Grade Municipality\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 341\n| population_total       = 70467\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=2011census/>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 624 601\n| area_code_type         = Telephone code\n| area_code              = 04545\n| registration_plate     = '''TN''' '''94'''\n| website                = {{URL|palanimurugantemple.org}}\n| footnotes              = \n| official_name          = \n}}\n\n[[File:Palani Town.jpg|thumb|270x270px|'''View of Palani Town''']]\n\n'''Palani''' or '''Pazhani''' ({{IPA|ta|paɻani|lang}}) is a town in [[Dindigul district]] of [[Tamil Nadu]] state in [[India]]. It is located about {{convert|60|km|mi}} west of [[Dindigul]], {{convert|106|km|mi}} south-east of [[Coimbatore]], {{convert|122|km|mi}} north-west of [[Madurai]], {{convert|67|km|mi}} from Kodaikanal. The [[Palani Murugan Temple]] or Arulmigu Dhandayuthapani Swamy Temple (Thiru Avinankudi), dedicated to Murugan is situated on a hill overlooking the town. The temple is visited by more than 7 million pilgrims each year. As of 2011, the town had a population of 70,467 and the Taluk had a population of 292,301<ref>{{cite web | url=https://www.censusindia2011.com/tamil-nadu/dindigul/palani-population.html#google_vignette | title=Palani Population (2021/2022), Taluk Village List in Dindigul, Tamil Nadu }}</ref> which makes it the second largest town in the district after Dindigul.<ref>{{Cite web |title=Arulmigu Dhandayuthapani Swamy Temple, Palani {{!}} Dindigul District {{!}} India |url=https://dindigul.nic.in/tourist-place/arulmigu-dhandayuthapani-swamy-temple-palani/ |access-date=2022-06-19 |language=en-US}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3426595,
+"ns": 0,
+"title": "North Paravur",
+"revisions": [
+{
+"revid": 1391779117,
+"parentid": 1391133218,
+"timestamp": "2026-12-16T00:11:03Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Municipality in Kerala}}\n{{About|a town in Ernakulam district ||Paravur (disambiguation){{!}}Paravur}}\n{{More citations needed|date=September 2021}}\n{{Use dmy dates|date=July 2015}}\n{{Use Indian English|date=July 2015}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = North Paravur\n| other_name = \n| type = [[Municipalities of Kerala|Municipality]]<ref>{{Cite web | title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-date=17 April 2018 | access-date=19 May 2024 | url-status=dead }}</ref>\n| nickname = \n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|10.15|N|76.23|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flagu|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Ernakulam district|Ernakulam]]\n| subdivision_type3 = [[List of million-plus agglomerations in India|City UA]]\n| subdivision_name3 = [[Kochi]]\n| established_title = <!-- Established -->\n| established_date = 1912\n| founder = \n| named_for = \n| government_type = Municipality\n| governing_body = Municipal Council of North Paravur\n| leader_title = Chairperson\n| leader_name = Ramesh D Kurup\n| leader_title1 = Vice Chairperson\n| leader_name1 = Laiji Biju\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 9.02\n| elevation_footnotes = \n| elevation_m = 13\n| population_total = 31,503\n| population_as_of = \n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 683513\n| area_code_type = Telephone code\n| area_code = 0484\n| registration_plate = KL-42\n| website = [https://northparavurmunicipality.lsgkerala.gov.in/en North Paravur Municipality]\n| footnotes =\n}}\n\n'''North Paravur''' ({{IPA|ml|vɐɖɐkːɐn pɐrɐʋuːr|IPA}}; commonly known as '''Paravur''' or '''Parur''', is a [[Municipalities of Kerala|municipality]]<ref>{{Cite web | title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-date=17 April 2018 | access-date=19 May 2024 | url-status=dead }}</ref> is a major town and municipality in the northwestern part of the [[Kochi metropolitan area]] in the Indian state of [[Kerala]].<ref>{{Cite web |url=https://northparavurmunicipality.lsgkerala.gov.in/index.php/en/node/125 |title={{!}} Northparavur Municipality |website=northparavurmunicipality.lsgkerala.gov.in |access-date=2026-08-09}}</ref><ref>{{Cite web |url=https://mindtrip.ai/location/north-paravur-kerala/north-paravur/lo-R9jkCjsJ |title=mindtrip |website=Mindtrip |language=en |access-date=2026-08-09}}</ref> Situated near the confluence of the Periyar River, Chalakudy River, and the Arabian Sea, it serves as an important residential, commercial, and administrative centre in Ernakulam district. North Paravur is part of the [[Kochi metropolitan area]] and is located {{convert|26|km|1|abbr=on}} north of the [[Kochi]] city centre.\n\nNorth Paravur is noted for its rich cultural, religious, and historical heritage. The town has been an important centre of trade and settlement since ancient times and formed part of the historic [[Kingdom of Cochin]]. It is home to several ancient Hindu temples, churches, and mosques, including the historic Jewish and Syrian Christian heritage sites, most notable being the [[Chendamangalam Synagogue]]. North Paravur also occupies an important place in Kerala's maritime history due to its proximity to the ancient port of [[Muziris]]. Historically, the town developed as a thriving commercial settlement connected to inland waterways and coastal trade routes."
+}
+}
+}
+]
+},
+{
+"pageid": 3515569,
+"ns": 0,
+"title": "Nuzvid",
+"revisions": [
+{
+"revid": 1387732815,
+"parentid": 1376755937,
+"timestamp": "2026-11-25T06:49:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name = Nuzvid\n| official_name = \n| other_name = \n| nickname = \n| type = Town\n| image = File:Nuzvid Fort Gate.jpg\n| alt = \n| caption = Nuzvid Fort Gate\n| pushpin_map = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates = {{coord|16.7881|N|80.8465|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_type2 = [[List of districts in Andhra Pradesh|District]]\n| subdivision_name2 = [[Eluru district|Eluru]]\n| subdivision_type3 = [[List of mandals in Andhra Pradesh|Mandal]]\n| subdivision_name3 = [[Nuzvid mandal|Nuzvid]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_footnotes = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|access-date=29 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016|format=PDF}}</ref>\n| government_type = [[Municipality]]\n| governing_body = Nuziveedu Municipality\n| leader_title = [[Member of Legislative Assembly (India)|MLA]]\n| leader_name = Kolusu Partha Sarathi // TDP\n| unit_pref = Metric\n| area_footnotes = <ref name=civicbody />\n| area_rank = \n| area_total_km2 = 8.69\n| elevation_footnotes = \n| elevation_m = 81\n| population_total = 1,48,590\n| population_as_of = 2014\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=630278|publisher=The Registrar General & Census Commissioner, India|access-date=24 July 2014}}</ref>\n| demographics_type1 = Languages = Telugu\n| demographics1_title1 = \n| demographics1_info1 = [[Telugu language|Telugu]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = \n| registration_plate = AP 39\n| custom_label4_sec1 = [[List of constituencies of the Lok Sabha#Andhra Pradesh (25)|Lok Sabha constituency]]\n| custom_data4_sec1 = [[Eluru (Lok Sabha constituency)|Eluru]]\n| custom_label5_sec1 = [[List of constituencies of Andhra Pradesh Legislative Assembly|Assembly constituency]]\n| custom_data5_sec1 = [[Nuzvid (Assembly constituency)|Nuzvid]]\n| website = [http://www.nuzvidthemangocity.com www.nuzvidthemangocity.com]\n| footnotes =\n}}\n\n'''Nuzvid''', natively spelled '''Nuzividu''' or '''Nuziveedu''' is a town in the [[Eluru district]] of the [[India]]n state of [[Andhra Pradesh]]. It serves as the administrative headquarters for [[Nuzvid mandal]] and [[Nuzvid revenue division]].<ref>{{cite web|title=Administrative Setup|url=http://krishna.nic.in/admin-setup.aspx|publisher=Krishna District Official Website|access-date=20 November 2014|archive-url=https://web.archive.org/web/20141020223104/http://krishna.nic.in/admin-setup.aspx|archive-date=20 October 2014|url-status=dead}}</ref><ref>{{cite web|title=Krishna District Mandals |url=http://censusindia.gov.in/2011census/maps/atlas/28part31.pdf|publisher=Census of India|access-date=18 January 2015|page=486|format=PDF}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3654646,
+"ns": 0,
+"title": "Neyveli",
+"revisions": [
+{
+"revid": 1388146546,
+"parentid": 1376929275,
+"timestamp": "2026-11-26T20:17:59Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=August 2011}}\n{{Use dmy dates|date=March 2014}}\n{{Use Indian English|date=March 2014}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Neyveli\n| other_name             = \n| type                   = [[Industrial city]] and [[Township]]\n| image                  = Neyveli.jpg\n| alt                    = \n| caption                = Neyveli Thermal Power plant\n| nickname               = Powercity\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|11.533307|N|79.483297|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_name2      = [[Cuddalore district|Cuddalore]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Municipality\n| governing_body         = Neyveli Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 87\n| population_total       = 105,687\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 607802\n| registration_plate     = TN-31 (Old), TN-91 (New)\n| website                = https://www.nlcindia.com\n| footnotes              = \n| demographics1_info1    = [[Tamil language|Tamil]]\n}}\n\n'''Neyveli''' is an [[Industrial city]] in the [[Cuddalore district]] in the state of [[Tamil Nadu]], India. It is located {{convert|22.87|km|mi}} inland from [[Bay of Bengal|the Bay of Bengal]], west of [[Pondicherry (city)|Pondicherry]] and {{convert|197|km|mi}} south of [[Chennai]]. The city was developed in 1956 after the establishment of [[Neyveli Lignite Corporation]], a [[public sector]] enterprise."
+}
+}
+}
+]
+},
+{
+"pageid": 4444965,
+"ns": 0,
+"title": "Nawanshahr district",
+"revisions": [
+{
+"revid": 1376922816,
+"parentid": 1367494200,
+"timestamp": "2026-09-27T00:42:09Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|District in Punjab, India}}\n{{Use Indian English|date=January 2015}}\n{{Use dmy dates|date=January 2015}}\n{{Infobox settlement\n| name                   = Shaheed Bhagat Singh Nagar district\n| other_name             = Nawanshahr district\n| type                   = [[List of districts of Punjab, India|District of Punjab, India]]\n| image                  = Guru Teg Bhadur Gate Banga - panoramio.jpg\n| caption                = Guru Teg Bahadur Gate in [[Banga, India|Banga]]\n| image_map              = Shahid Bhagat Singh Nagar in Punjab (India).svg\n| image_map1             = \n| map_alt                = \n| map_caption            = Location in Punjab\n| pushpin_map            = \n| coordinates            = {{coord|31|7|31|N|76|6|59|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = {{flagicon image|Emblem of Punjab (India) on a white background (1).png}} [[Punjab, India|Punjab]]\n| subdivision_type2      = Region of Punjab\n| subdivision_name2      = [[Doaba]]\n| established_title      = \n| established_date       = \n| named_for              = [[Bhagat Singh]]\n| seat_type              = Headquarters\n| seat                   = [[Nawanshahr]]\n| leader_title2          = Deputy Commissioner\n| leader_name2           = [[Navjot Pal Singh Randhawa]]\n| unit_pref              = Metric\n| area_total_km2         = 1,266\n| elevation_footnotes    = \n| elevation_m            = \n| population_footnotes   = {{cref|‡}}\n| population_total       = 612,310\n| population_as_of       = 2011\n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| area_code_type         = Telephone code\n| area_code              = 01823 for Nawanshahr and Banga<br />01885 for Balachaur\n| custom_label1_sec1     = Literacy\n| custom_data1_sec1      = 80.3%\n| website                = {{URL|nawanshahr.nic.in}}\n| official_name          = \n}}\n\n'''Nawanshahr district''', officially named '''Shaheed Bhagat Singh Nagar district''', is one of twenty-three districts of state of [[Punjab, India|Punjab]], [[India]]. It is located in [[Doaba]] region. It consists of three [[Subdivisions of India|subdivision]]s, [[Nawanshahr]], [[Banga, India|Banga]], and [[Balachaur]].\nThere are three legislative seats in the district, Nawanshahr, Balachaur and Banga. They fall under the [[Anandpur Sahib]] [[Lok Sabha]] Constituency. [[Nawanshahr]], the district headquarters is about {{Convert|92|km|mi|abbr=}} from [[Chandigarh]], the state's capital.<ref>{{Cite web|title=About District {{!}} Shaheed Bhagat Singh Nagar, Government of Punjab {{!}} India|url=https://nawanshahr.nic.in/about-district/|language=en-US|access-date=2020-06-01}}</ref> The district is part of the [[Ropar division]].<ref name=\":022\">{{Cite journal |last=Kaler |first=Sunita |date=June 2016 |title=Administrative Structure of Punjab |url=https://renupublishers.com/images/article/1476701350CH%2011.pdf |journal=Advances in Social Research |volume=2 |issue=1 |pages=59–62 |via=renupublishers.com}}</ref><ref name=\":1\">{{Cite web |title=Divisions of Punjab |url=https://www.punjabdata.com/Divisions-of-Punjab.aspx |access-date=16 July 2026 |website=Punjab Data}}</ref>\n\nAs of 2011, it is the third least populous district of Punjab (out of [[List of districts of Punjab, India|22]]), after [[Barnala district|Barnala]] and [[Fatehgarh Sahib district|Fatehgarh Sahib]].<ref name=\"districtcensus\">{{cite web |title=District Census Hand Book – Shahid Bhagat Singh Nagar |url=https://censusindia.gov.in/nada/index.php/catalog/1018/download/3086/DH_2011_0305_PART_A_DCHB_SHAHID_BHAGAT_SINGH_NAGAR.pdf |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 4778404,
+"ns": 0,
+"title": "Palampur, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1382037043,
+"parentid": 1374546026,
+"timestamp": "2026-10-26T04:34:10Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Himachal Pradesh, India}}\n{{Use dmy dates|date=April 2026}}\n{{Use Indian English|date=April 2026}}\n{{Infobox settlement\n| name = Palampur\n| official_name = \n| native_name = \n| native_name_lang = \n| other_name = \n| type = Town\n| image = {{Photomontage |photo1a=A view of Palampur Himachal Pradesh India.jpg |photo2b=Taragarh Palace - 03.jpg |photo2a=Maranda Railway station.jpg |photo3a=Palampur tea plantation, Himachal Pradesh, India.jpg\n|size=250\n|position=center\n|spacing=2\n|color=#FFFFFF\n|border=1\n|color_border = white\n}}\n| alt = \n| caption = <div style=\"background:#CEE0F2;\"> '''From top, left to right:<br />'''View of [[Dhauladhar|Dhauladhars]] from Palampur, [[Palampur Himachal railway station]], [[Taragarh Palace]], Tea Gardens of Palampur</div>\n| nickname = \n| pushpin_map = India Himachal Pradesh#India#Asia\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|32.109722|N|76.536641|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_name2 = [[Kangra district|Kangra]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = Combination of 3 words: ''Pani'', ''Alam'', & ''Pur'', meaning \"lots of water\" in local parlance<ref name=\"tcp.hp.gov.in\"/>\n| government_type = Municipal Corporation\n| governing_body = Municipal Corporation Palampur<ref>{{cite web |title=Municipal Council Palampur {{!}} District Kangra, Government of Himachal Pradesh {{!}} India |url=https://hpkangra.nic.in/public-utility/municipal-council-palampur-2/ |website=hpkangra.nic.in |access-date=24 February 2021}}</ref>\n| seat_type = [[Himachal Pradesh Legislative Assembly|Member of legislative Assembly]]\n| seat = Ashish Butail<ref>{{cite web|url=https://evidhan.nic.in/Member/Details/453 |title=Personal information\n|website=evidhan.nic.in|access-date=25 September 2023}}</ref> {{flagicon image|INC Logo.png}}\n| unit_pref = Metric\n| area_footnotes = <ref name=\"PMC\"/>\n| area_total_km2 = 14.96\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 1,256\n| population_total = 40385<ref name=\"PMC\"/><ref name=\"Census2011Gov\"/>\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = [[List of cities in Himachal Pradesh by population|4th in HP]]\n| population_demonym = \n| demographics_type1 = Language\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi]]<ref name=langoff>{{cite web |url = http://www.nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |title = Report of the Commissioner for linguistic minorities: 52nd report (July 2014 to June 2015) |pages = 33–34 |publisher = Commissioner for Linguistic Minorities, Ministry of Minority Affairs, Government of India |access-date = 16 February 2016 |df = dmy-all |archive-url = https://web.archive.org/web/20171228171523/http://www.nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |archive-date = 28 December 2017}}</ref>\n| demographics1_title2 = Additional&nbsp;official\n| demographics1_info2 = [[Sanskrit]]<ref>{{cite news |title=Bill to make Sanskrit second official language of HP passed |url=https://www.tribuneindia.com/news/archive/himachal/bill-to-make-sanskrit-second-official-language-of-hp-passed-730075/ |date=17 February 2019 |access-date=18 February 2019 |work=[[The Tribune (Chandigarh)|The Tribune]] |author=Pratibha Chauhan |location=Shimla |archive-url=https://web.archive.org/web/20190218081810/https://www.tribuneindia.com/news/himachal/bill-to-make-sanskrit-second-official-language-of-hp-passed/730075.html |archive-date=18 February 2019 |url-status=live}}</ref>\n| demographics1_title3 = Regional\n| demographics1_info3 = [[Kangri language|Kangri]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 176061\n| area_code_type = Telephone code\n| area_code = +91 01894\n| registration_plate = HP-37\n| custom_label1_sec2 = Avg. annual temperature\n| custom_data1_sec2 = {{convert|16.8|°C|°F}}\n| custom_label2_sec2 = Avg. summer temperature\n| custom_data2_sec2 = {{convert|24|°C|°F}}\n| custom_label3_sec2 = Avg. winter temperature\n| custom_data3_sec2 = {{convert|2|°C|°F}}\n| custom_label4_sec2 = [[Köppen climate classification|Climate]]\n| custom_data4_sec2 = [[Humid subtropical climate|Cwa]]\n| website = {{URL|https://mcpalampur.in/}}\n| footnotes =\n}}\n'''Palampur''' is a hill station and a [[municipal corporation]] situated in the [[Kangra District]] in the [[Indian state]] of Himachal Pradesh. Palampur is served by the [[Palampur Himachal railway station]] (PLMX), situated in [[Maranda, India|Maranda]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5695601,
+"ns": 0,
+"title": "North Bengal State Transport Corporation",
+"revisions": [
+{
+"revid": 1388147143,
+"parentid": 1346297690,
+"timestamp": "2026-11-26T20:20:34Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Transport company in West Bengal, India}}\n{{more citations needed|date=July 2020}}\n{{Use dmy dates|date=September 2016}}\n{{Use Indian English|date=September 2016}}\n{{Infobox bus company\n| name             = North Bengal State Transport Corporation\n| logo             =\n| founded          = {{Start date and age|df=yes|1960}}<ref>{{Cite web |date=1999 |title=ORGANISATION STRUCTURE OF NBSTC AND PERFORMANCE DURING 1980-81 TO 1997-98. |url=https://ir.nbu.ac.in/bitstream/123456789/565/9/09_CHAPTER_04.pdf |access-date=2024-04-05 |website=[[University of North Bengal]]}}</ref>\n| headquarters     = Paribahan Bhavan, Sagar Dighi West, Coochbehar-736101\n| service_area     = West Bengal, [[Assam]], [[Sikkim]], [[Bihar]] and [[Jharkhand]]\n| service_type     = Bus transport network\n| routes           = 459 <ref>{{Cite web |title=Bus Routes Of North Bengal State Transport Corporation |url=https://nbstc.in/bus-routes.php |access-date=2024-04-05 |website=nbstc.in}}</ref>\n| destinations     = \n| stations         = \n| lounge           = \n| depots           = 21 <ref>{{Cite web |title=Depots & Divisions - North Bengal State Transport Corporation |url=https://nbstc.in/depots-division.php |access-date=2024-04-05 |website=nbstc.in}}</ref>\n| fleet            = 650+ in service<ref>{{Cite web |last=MPost |date=2023-08-31 |title=Cooch Behar: NBSTC revamps bus fleet |url=https://www.millenniumpost.in/bengal/cooch-behar-nbstc-revamps-bus-fleet-531235 |access-date=2024-04-05 |website=www.millenniumpost.in |language=en}}</ref>\n| ridership        = 100,000+<ref>{{Cite web |title=North Bengal State Transport Corporation |url=https://nbstc.in/index.php |access-date=2024-04-05 |website=nbstc.in}}</ref>\n| annual_ridership = 1.2 million+\n| fuel_type        = [[Diesel fuel]]\n| operator         = [[Government of West Bengal]]\n| ceo              = {{Flatlist|\n* Partha Pratim Ray (Chairman)\n* Dipankar Piplai (Managing Director)<ref>{{Cite web |title=Management - North Bengal State Transport Corporation |url=https://nbstc.in/managment.php |access-date=2024-04-05 |website=nbstc.in}}</ref>\n}}\n| website          = {{URL|nbstc.in}}\n}}\n\n'''North Bengal State Transport Corporation''' ('''NBSTC''') is a [[state government]] [[Public Sector Undertaking|run]] transport corporation in [[West Bengal]], [[India]]. It plies [[buses]] mainly in [[North Bengal]] but operates services to other parts of West Bengal and neighboring states like Sikkim, Assam, and Bihar.<ref>{{cite web|url=http://www.wbgov.com/E-gov/English/Departments/DeptDetails.asp?DpId=250&LinkId=8&type=1|title=Department of Transport from the Government of West Bengal}}</ref> The corporation runs premium long haul buses as well as local buses. It is one of the most favoured bus operators in West Bengal."
+}
+}
+}
+]
+},
+{
+"pageid": 5742778,
+"ns": 0,
+"title": "Oddanchatram",
+"revisions": [
+{
+"revid": 1380527641,
+"parentid": 1378792968,
+"timestamp": "2026-10-16T07:26:47Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Oddanchatram\n| native_name            = \n| native_name_lang       = ta\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|10.4800|N|77.7500|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = [[Kongu Nadu]]\n\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Dindigul district|Dindigul]]\n| established_title      = \n<!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Municipality\n| governing_body         = Oddanchatram Municipal Council\n| leader_title1          = [[Municipal Chairman|Chairman]]\n| leader_name1           = Thirumalaisamy\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 30,064\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=2011census />\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 624619\n| area_code_type         = Telephone code\n| area_code              = 04553\n| registration_plate     = TN 94Z (before TN57)\n| website                = {{URL|oddanchatram.in}}\n| footnotes              = \n| official_name          = \n}}\n[[File:Oddanchatram.jpg|thumb|Hills nature place]]'''Oddanchatram''' ({{IPA|ta|oʈʈansattiɾam|lang}}) is a town in the [[Dindigul district]] of [[Tamil Nadu]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5803986,
+"ns": 0,
+"title": "Natham",
+"revisions": [
+{
+"revid": 1389015300,
+"parentid": 1387510756,
+"timestamp": "2026-12-01T09:19:08Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|the taluk in Dindigul district|Natham taluk}}\n{{Use dmy dates|date=November 2018}}\n{{Use Indian English|date=November 2018}}\n{{Infobox settlement\n| name                     = Natham\n| other_name               = \n| nickname                 = \n| type                     = [[Town Panchayat]]\n| image            = \n| alt                = \n| caption            = \n| pushpin_map              = India Tamil Nadu\n| pushpin_label_position   = right\n| pushpin_alt          = \n| pushpin_caption      = Location in Tamil Nadu, India\n| coordinates              = {{coord|10.184385|N|78.422159|E|display=inline,title}}\n| subdivision_type         = Country\n| subdivision_name         = India\n| subdivision_type1        = [[States and territories of India|State]]\n| subdivision_name1        = [[Tamil Nadu]]\n| subdivision_type2        = [[List of districts of India|District]]\n| subdivision_name2        = [[Dindigul district|Dindigul]]\n| established_title        = <!-- Established -->\n| established_date         = \n| founder                  = \n| named_for                = \n| government_type          = \n| governing_body           = Natham Town panchayat\n| unit_pref                = Metric\n| area_footnotes           = \n| area_rank                = \n| area_total_km2           = 12.43\n| elevation_footnotes      = \n| elevation_m              = \n| population_total         = 23660\n| population_as_of         = 2011\n| population_rank          = \n| population_density_km2   = auto\n| population_demonym       = \n| population_footnotes     = \n| demographics_type1       = Languages\n| demographics1_title1     = Official\n| demographics1_info1      = \n| time_zone1                = [[Indian Standard Time|IST]]\n| utc_offset1              = +5:30\n| postal_code_type         = [[Postal Index Number|PIN]]\n| postal_code              = 624 401\n| area_code_type           = Telephone code\n| area_code                = \n| registration_plate       = TN 57\n| custom_label1_sec1         = \n| custom_data1_sec1         = \n| custom_label2_sec1         = \n| custom_data2_sec1         = \n| custom_label3_sec1         = \n| custom_data3_sec1         = Dindigul\n| custom_label4_sec1         = \n| custom_data4_sec1         = Natham\n| custom_label1_sec2         = \n| custom_data1_sec2         = \n| website                  = \n| footnotes                = \n}}\n'''Natham''' is a [[town panchayat]] in [[Natham taluk]], [[Dindigul district]] in the Indian [[States and territories of India|state]] of [[Tamil Nadu]]. It is located about {{cvt|37|km}} from [[Dindigul]]. Spread across an area of {{cvt|12.43|km2}}, the town panchayat is divided into 18 wards. It had a population of 23,660 as per the [[2011 census of India|2011 census]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5804552,
+"ns": 0,
+"title": "Nohar",
+"revisions": [
+{
+"revid": 1376935469,
+"parentid": 1316828421,
+"timestamp": "2026-09-27T01:52:50Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{pp|small=yes}}\n{{refimprove|date=April 2015}}\n{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Nohar [City of Regars]\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Rajasthan#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Rajasthan, India\n| coordinates            = {{coord|29.18|N|74.77|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Rajasthan]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Hanumangarh district|Hanumangarh]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Municipal Council\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 186\n| population_total       = 49835\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=65958|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 335523\n| registration_plate     = RJ 49\n| website                = \n| footnotes              = \n}}\n'''Nohar''' is a city and a [[municipality]] in [[Hanumangarh district]] in the [[India]]n [[States and territories of India|state]] of [[Rajasthan]] India"
+}
+}
+}
+]
+},
+{
+"pageid": 5804565,
+"ns": 0,
+"title": "Nokha, Bikaner",
+"revisions": [
+{
+"revid": 1390541497,
+"parentid": 1383357658,
+"timestamp": "2026-12-09T21:19:10Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{refimprove|date=June 2017}}{{Infobox settlement\n| name = Nokha\n| nickname = Dharam Nagri\n| type = City\n| pushpin_map = Bikaner District#India Rajasthan#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Rajasthan, India\n| coordinates = {{coord|27|33|29.008|N|73|28|27.46|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Rajasthan]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Bikaner district|Bikaner]]\n| established_title = <!-- Established -->\n| established_date = 19 Sep.1927\n| founder = [[Maharaja Ganga Singh]]\n| named_for = \n| government_type = [[Municipality]]\n| governing_body = Nokha Municipality<ref>{{cite web |title= Nokha Municipality |url=https://lsg.rajasthan.gov.in/ulbnokha/#/home/dptHome |date=24 June 2024}}</ref>\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 325\n| population_total = 120000\n| population_as_of = 2017\n| population_rank = \n| population_density_km2 = 70\n| population_demonym = \n| population_footnotes = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=80087|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| demographics1_title1 = Official\n| demographics1_info1 = [[Marwari language|Marwari]], Hindi, English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN 334803]]\n| postal_code = 334803\n| registration_plate = RJ-50\n| website = {{URL|https://lsg.rajasthan.gov.in/ulbnokha/#/home/dptHome|Nokha Municipality}}\n| footnotes =\n}}\n'''Nokha''' is a town and [[municipality]] in the [[Bikaner district]] of the [[States and union territories of India|state]] of [[Rajasthan]], India.<ref>{{cite web |title=Bikaner District Map & Administrative Units |url=https://bikaner.rajasthan.gov.in/ |publisher=District Administration Bikaner, Government of Rajasthan |access-date=2026-11-02}}</ref> It serves as a major agricultural and commercial center in the region."
+}
+}
+}
+]
+},
+{
+"pageid": 5804687,
+"ns": 0,
+"title": "Nurpur, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1386369374,
+"parentid": 1386336156,
+"timestamp": "2026-11-18T04:32:13Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{travel guide|date=April 2018}}\n{{Use dmy dates|date=November 2025}}\n{{Use Indian English|date=November 2025}}\n{{refimprove|date=December 2015}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Nurpur\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = \n| alt = \n| caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Kangra District, Himachal Pradesh, India\n| coordinates = {{coord|32.3|N|75.9|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kangra district|Kangra]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 643\n| population_total = 9807([[Himachal Pradesh Cities and Towns ranking by population|17th]])\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Kangri language|Kangri]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = \n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal_Pradesh|HP]]-\n| website = \n| footnotes =\n}}\n'''Nurpur''' is a town and a [[municipal council]] in [[Kangra district]] in the [[India]]n [[States and territories of India|state]] of [[Himachal Pradesh]]. It was formerly part of the [[Nurpur State]] since the 11th century AD. It got its name from [[Nur Jahan]], the wife of [[Mughal emperor]] [[Jahangir]], when they visited Kangra (Nagarkot) after [[Jahangir]]'s successful conquest of the Kangra Fort."
+}
+}
+}
+]
+},
+{
+"pageid": 5805064,
+"ns": 0,
+"title": "Padrauna",
+"revisions": [
+{
+"revid": 1384238800,
+"parentid": 1384238419,
+"timestamp": "2026-11-07T07:46:17Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                            = Padrauna\n| other_name                      = \n| nickname                        = \n| type                            = City\n| image                           = Main Gate of the Palace.jpg\n| alt                             = Darbar dwar\n| caption                         = Entrance Gate of Padrauna Palace\n\n| pushpin_map                     = India Uttar Pradesh\n| pushpin_label_position          = left\n| pushpin_alt                     = \n| pushpin_relief                  = 1\n| pushpin_caption                 = Location in Uttar Pradesh, India\n| coordinates                     = {{coord|26.9|N|83.98|E|display=inline,title}}\n| subdivision_type                = Country\n| subdivision_name                = {{flag|India}}\n| subdivision_type1               = [[States and territories of India|State]]\n| subdivision_name1               = [[Uttar Pradesh]]\n| subdivision_type2               = [[List of districts of India|District]]\n| subdivision_name2               = [[Kushinagar district|Kushinagar]]\n| established_title               = <!-- Established -->\n| established_date                = \n| founder                         = \n| named_for                       = \n| government_type                 = Democratic\n| governing_body                  = Municipal board\n| unit_pref                       = Metric\n| area_footnotes                  = <ref name=2011townlist>{{cite web |url= https://censusindia.gov.in/nada/index.php/catalog/42878/download/46546/CLASS_III.xlsx |title= Class III towns and urban agglomerations|access-date=21 July 2024 |publisher=[[Census India]]}}</ref>\n| area_rank                       = \n| area_total_km2                  = 6.89\n| elevation_footnotes             = \n| elevation_m                     = \n| population_total                = 49723\n| population_as_of                = 2011\n| population_rank                 = 300+\n| population_density_km2          = auto\n| population_demonym              = \n| population_footnotes            = <ref name=2011townlist/>\n| demographics_type1              =\n| demographics1_title1            = \n| demographics1_info1             = [[Hindi language|Hindi]]\n| time_zone1                      = [[Indian Standard Time|IST]]\n| utc_offset1                     = +5:30\n| postal_code_type                = [[Postal Index Number|PIN]]\n| postal_code                     = 274304\n| area_code_type                  = Telephone code\n| area_code                       = 05564\n| registration_plate              = UP-57\n| custom_label1_sec1              = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1               = 950 (approx.) [[male|♂]]/[[female|♀]]\n| website                         = {{URL|http://www.kushinagar.nic.in/}}\n| footnotes                       = \n| official_name                   = \n}}\n'''Padrauna''' is a city and headquarter of [[Kushinagar district]] in the [[India]]n [[States and territories of India|state]] of [[Uttar Pradesh]]. It is the place where [[Rama]] spent a few days of his life. After passing from Padrauna, Rama reached at [[Ramkola]] where he made a hut with his wife [[Sita]] and younger brother [[Lakshman]] to stay. It is situated {{convert|19|km}} northeast of [[Kushinagar International Airport]]. Udit Narayan Intermediate College is the biggest College in the [[Kushinagar district]]. Padrauna was also the seat of a local zamindari estate known as the '''Padrauna Estate'''.<ref>{{cite web |title=Padrauna |url=https://rajputs.net/view/padrauna |website=Rajputs.net |access-date=27 September 2026}}</ref>\n\nPadrauna is expanding its territory to the east by adding a town called Khirkiya. Khirkiya Mata Mandir is one of the most famous temples across the region. To solve Padrauna's congestion and traffic a bypass road starting from Khirkiya to [[Tamkuhi Raj Assembly constituency|Tamkuhi]]-[[Gopalganj district, India|Gopalganj]] NH 28 Road are inaugurated in 2025."
+}
+}
+}
+]
+},
+{
+"pageid": 5805136,
+"ns": 0,
+"title": "Palakkodu",
+"revisions": [
+{
+"revid": 1377346715,
+"parentid": 1334822468,
+"timestamp": "2026-09-29T01:19:05Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=December 2017}}\n{{Use Indian English|date=December 2017}}\n{{Infobox settlement\n| name                   = Palacode\n| native_name            = \n| native_name_lang       = \n| other_name             = Palacode\n| Kalavaraboomi          = \n| type                   = Town panchayat\n| image                  = Palacode Road Junction.jpg\n| alt                    = \n| caption                = Road Junction in Palacode\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|12.303|N|78.073|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = \n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Dharmapuri district|Dharmapuri]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = municipality\n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 533\n| population_total       = 20,959\n| population_as_of       = 2011 to 2019\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 636808\n| registration_plate     = '''TN-29'''\n| website                = \n| footnotes              = \n}}\n'''Palacode'''  (also known as '''Palakodu''' or '''Palacode''') is a [[panchayat town]] in [[Dharmapuri district]] in the [[India]]n [[States and territories of India|state]] of [[Tamil Nadu]]."
+}
+}
+}
+]
+},
+{
+"pageid": 8605488,
+"ns": 0,
+"title": "Palamaner",
+"revisions": [
+{
+"revid": 1377346788,
+"parentid": 1355853766,
+"timestamp": "2026-09-29T01:19:22Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=June 2018}}\n{{Use Indian English|date=June 2018}}\n{{Infobox settlement\n| name                   = Palamaner\n| native_name            = \n| native_name_lang       = te\n| other_name             = \n| type                   = [[Town]]\n| image                  = \n| alt                    = \n| caption                = \n| nickname               = \n| pushpin_map            = India Andhra Pradesh\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|13.2000|N|78.7500|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Chittoor district|Chittoor]]\n| subdivision_type3      = [[List of mandals in Andhra Pradesh|Mandal]]\n| subdivision_name3      = Palamaner\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipality]]\n| governing_body         = Palamaner Municipality, [[Palamaner Kuppam Madanapalle Urban Development Authority|PKMUDA]]\n| unit_pref              = Metric\n| area_footnotes         = <ref name=\"basic info\">{{cite web|title=Basic Information of Municipality|url=http://cdma.ap.gov.in/Palamaner/Basic_information_Municipality.html|website=Commissioner & Director of Municipal Administration|publisher=Municipal Administration & Urban Development Department, Govt. of Andhra Pradesh|access-date=19 November 2014|archive-url=https://web.archive.org/web/20140627040526/http://cdma.ap.gov.in/Palamaner/Basic_information_Municipality.html|archive-date=27 June 2014|url-status=dead}}</ref>\n| area_total_km2         = 17.69\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = \n| population_footnotes   = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/(S(x2013u55qh33cx45x2fhmgqs))/pca/SearchDetails.aspx?Id=641062|publisher=The Registrar General & Census Commissioner, India|access-date=19 November 2014}}</ref>\n| population_total       = 54,035\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Telugu language|Telugu]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 517408\n| area_code_type         = [[Telephone numbers in India|Telephone code]]\n| area_code              = +91–8579\n| registration_plate     = AP–39\n| website                = {{URL|https://palamaner.emunicipal.ap.gov.in|Palamaner Municipality}}\n| footnotes              = \n}}\n\n'''Palamaner''' or '''Palamaneru''' is a town in [[Chittoor district]] of the [[India]]n state of [[Andhra Pradesh]]. It is the mandal headquarters of Palamaner mandal and [[Palamaner Revenue Division]]<ref name=map>{{cite web|title=Chittoor District Mandals |url=http://censusindia.gov.in/2011census/maps/atlas/28part32.pdf|publisher=Census of India |access-date=19 June 2015|pages=498, 519|format=PDF}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 9873431,
+"ns": 0,
+"title": "Palakonda",
+"revisions": [
+{
+"revid": 1387796248,
+"parentid": 1377544858,
+"timestamp": "2026-11-25T14:01:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=June 2018}}\n{{Use Indian English|date=June 2018}}\n{{Infobox settlement\n| name                    = Palakonda\n| native_name             = \n| native_name_lang        = te\n| other_name              = \n| type                    = [[Town]]\n| image                   = Palakonda, Sri Kota Durgamma Temple.jpg\n| caption                 = Sri kota durga temple\n| nickname                = \n| pushpin_map             = India Andhra Pradesh\n| pushpin_label_position  = left\n| pushpin_alt             = \n| pushpin_caption         = Location in Andhra Pradesh, India\n| coordinates             = {{coord|18.6000|N|83.7500|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = [[India]]\n| subdivision_type1       = [[States and territories of India|State]]\n| subdivision_type2       = [[List of districts of India|District]]\n| subdivision_name1       = [[Andhra Pradesh]]\n| subdivision_name2       = [[Parvathipuram Manyam district]]\n| established_title       = <!-- Established -->\n| established_date        = \n| founder                 = \n| named_for               = \n| government_type         = \n| governing_body          = \n| unit_pref               = Metric\n| area_footnotes          = <ref name=\"ulb\">{{cite web |title=STATISTICAL INFORMATION OF ULBs & UDAs |url=http://dtcp.ap.gov.in/dtcpweb/ulbs/List%20of%20ULBs-27-2-2019.pdf |website=Directorate of Town and Country Planning |publisher=Government of Andhra Pradesh |accessdate=24 April 2019 |page=1 |archive-date=17 July 2019 |archive-url=https://web.archive.org/web/20190717151418/http://dtcp.ap.gov.in/dtcpweb/ulbs/List%20of%20ULBs-27-2-2019.pdf |url-status=dead }}</ref>\n| area_total_km2          = 6.50\n| area_rank               = \n| elevation_footnotes     = \n| elevation_m             = \n| population_total        = 31425\n| population_as_of        = 2011\n| population_footnotes    = <ref name=\"ulb\" />\n| population_density_km2  = auto\n| population_rank         = \n| population_demonym      = \n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 532440\n| area_code               = 08941\n| area_code_type          = Telephone code\n| registration_plate_type = [[Vehicle registration plates of India|Vehicle Registration]]\n| registration_plate      = [[List of RTO districts in India|AP30 (former)]]<br /> AP39 (from 30 January 2019)<ref>{{cite news |title=New 'AP 39' code to register vehicles in Andhra Pradesh launched |url=http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |archive-url=https://web.archive.org/web/20190203234146/http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |url-status=dead |archive-date=3 February 2019 |accessdate=9 June 2019 |work=The New Indian Express |date=31 January 2019 |location=Vijayawada}}</ref>\n| custom_label1_sec1      = [[Lok Sabha]] constituency\n| custom_data1_sec1       = [[Araku Lok Sabha constituency|Araku]]\n| website                 = {{URL|http://palakonda.cdma.ap.gov.in/}}\n| footnotes               = \n| demographics1_info1     = [[Telugu language|Telugu]]\n| custom_label2_sec1      = [[Vidhan Sabha]] constituency\n| custom_data2_sec1       = [[Palakonda Assembly constituency|Palakonda]]\n| official_name           = \n| leader_title            = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name             = [[Nimmaka Jayakrishna ]]\n}}\n\n'''Palakonda''' is a town in [[Parvathipuram Manyam district]] of the [[Indian state]] of [[Andhra Pradesh]]. It is a [[nagar panchayat]] and the mandal headquarters of Palakonda [[mandal]] in [[Palakonda revenue division]]<ref name=map>{{cite web|title=Srikakulam district mandals |url=http://www.censusindia.gov.in/2011census/maps/atlas/28part31.pdf|website=Census of India|publisher=The Registrar General & Census Commissioner, India|accessdate=18 May 2015 |pages=175, 209}}</ref><ref>{{cite news|title=Nagar panchayat chief in ACB net – The Times of India|url=https://timesofindia.indiatimes.com/city/visakhapatnam/Nagar-panchayat-chief-in-ACB-net/articleshow/26119978.cms|accessdate=21 December 2015|work=The Times of India}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 9873434,
+"ns": 0,
+"title": "Palasa",
+"revisions": [
+{
+"revid": 1383581472,
+"parentid": 1377347241,
+"timestamp": "2026-11-03T13:51:22Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Palasa}}\n{{Use dmy dates|date=June 2018}}{{Use Indian English|date=June 2018}}\n{{Infobox settlement\n| name = Palasa\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name = \n| type = Town\n| image = {{multiple image\n| border      = infobox\n| total_width = 290\n| image_style = border:1;\n| perrow      = 1/2/2/2/1\n| image1      = Palasa Railway Station Entrance 1.jpg\n| image2      = Indira chowk palasa.jpg\n| image3      = Palasa Railway Station Entrance 2.jpg\n| image4      = Palasa centre.jpg\n| image5      = Palasa Railway Staion.jpg\n| image6      = Palasa Mandal Executive Megistrate Office (Tehsildar office).jpg\n| image7      = View of west palasa and dabbala chruvu from nemalikonda.jpg\n}}\n| alt = \n| caption = Clockwise from top: Palasa Railway Station Entrance, Railway Station, View of palasa from nemalikonda, Mandal office, Cashew statue, Indira chowk\n| nickname = White Gold City\n| pushpin_map = India Andhra Pradesh#India#Asia#Earth\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Palasa in Andhra Pradesh, India\n| coordinates = {{coord|18.773095|N|84.407830|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_name2 = [[Srikakulam district|Srikakulam]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipality]]\n| governing_body = [[Palasa-Kasibugga Municipality]], [[Srikakulam Urban Development Authority|SUDA]]\n| unit_pref = Metric\n| area_footnotes = <ref name=\"ulb\">{{cite web |title=STATISTICAL INFORMATION OF ULBs & UDAs |url=http://dtcp.ap.gov.in/dtcpweb/ulbs/List%20of%20ULBs-27-2-2019.pdf |website=Directorate of Town and Country Planning |publisher=Government of Andhra Pradesh |access-date=24 April 2019 |page=1 |format=PDF |archive-date=17 July 2019 |archive-url=https://web.archive.org/web/20190717151418/http://dtcp.ap.gov.in/dtcpweb/ulbs/List%20of%20ULBs-27-2-2019.pdf |url-status=dead }}</ref>\n| area_total_km2 = 32.75\n| area_rank = 1 (In Srikakulam)\n| elevation_footnotes = \n| elevation_m = 38\n| population_total = 57,507\n| population_as_of = 2011\n| population_footnotes = <ref name=population>{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=619589|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 532221,532222\n| area_code = 08945\n| area_code_type = [[Telephone numbers in India|Telephone code]]\n| registration_plate = AP–39\n| website = {{URL|http://palasakasibugga.cdma.ap.gov.in/en/palasa-kasibugga-municipality|Palasa–Kasibugga Municipality}}\n| footnotes = \n| demographics1_info1 = [[Telugu language|Telugu]]\n| leader_title = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name = [[Gouthu Sireesha]] (2024-Present)\n| leader_title1 = [[Municipal council (India)|Municipal Chairman]]\n| leader_name1 = Vajja Gangabhavani (2026- Present)\n}}\n\n'''Palasa''' is a town located in the [[Srikakulam district]] of [[Andhra Pradesh]], [[India]]. The town is situated between [[Srikakulam]] and [[Brahmapur, Odisha|Berhampur]].<ref>{{cite web |date=28 November 2007 |title=Leaders out to woo voters |url-access=subscription |url=https://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/Leaders-out-to-woo-voters/article14883811.ece |archive-url=https://web.archive.org/web/20231010035126/https://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/Leaders-out-to-woo-voters/article14883811.ece |url-status=live |archive-date=10 October 2023 |via=www.thehindu.com}}</ref> It is categorized as a second grade [[municipality]]. Also the town serves as the headquarters of Palasa Mandal.<ref name=\"map\">{{cite web |title=Srikakulam district mandals |url=http://www.censusindia.gov.in/2011census/maps/atlas/28part31.pdf |access-date=18 May 2015 |website=Census of India |publisher=The Registrar General & Census Commissioner, India |pages=175, 209 |format=PDF}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 9946863,
+"ns": 0,
+"title": "Paderu",
+"revisions": [
+{
+"revid": 1377544670,
+"parentid": 1362623849,
+"timestamp": "2026-09-29T23:28:22Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                    = Paderu\n| native_name             = \n| native_language         = \n| other_name              = \n| nickname                = \n| type                    = [[Village]]\n| image                   = View in the way to Paderu.jpg\n| alt                     = \n| caption                 = View of Eastern Ghats near Paderu\n| mapframe                = yes\n| mapframe-zoom           = 14\n| pushpin_map             = India Andhra Pradesh\n| pushpin_label_position  = right\n| pushpin_alt             = \n| pushpin_caption         = Location in Andhra Pradesh, India\n| coordinates             = {{coord|18.0833|N|82.6667|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = {{flag|India}}\n| subdivision_type1       = [[States and territories of India|State]]\n| subdivision_name1       = [[Andhra Pradesh]]\n| subdivision_type2       = [[List of districts of India|District]]\n| subdivision_name2       = [[Alluri Sitharama Raju district|Alluri Sitharama Raju]]\n| established_title       = <!-- Established -->\n| established_date        = \n| founder                 = \n| named_for               = \n| government_type         = \n| governing_body          = \n| unit_pref               = Metric\n| area_footnotes          = \n| area_rank               = \n| area_total_km2          = \n| elevation_footnotes     = \n| elevation_m             = 904\n| population_total        = \n| population_as_of        = \n| population_rank         = \n| population_density_km2  = auto\n| population_demonym      = \n| population_footnotes    = \n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Telugu language|Telugu]]\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 531 024\n| registration_plate_type = [[Vehicle registration plates of India|Vehicle Registration]]\n| registration_plate      = [[List of RTO districts in India|AP31 (Former)]]<br /> AP39 (from 30 January 2019)<ref>{{cite news |title=New ‘AP 39’ code to register vehicles in Andhra Pradesh launched |url=http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |archive-url=https://web.archive.org/web/20190203234146/http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |url-status=dead |archive-date=3 February 2019 |accessdate=9 June 2019 |work=The New Indian Express |date=31 January 2019 |location=Vijayawada}}</ref>\n| website                 = \n| footnotes               = \n| leader_title            = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name             = [[Vishweshwara Rao ]]\n}}\n'''Paderu''' is a village located in the Indian state of [[Andhra Pradesh]]. It is the administrative headquarters of [[Alluri Sitharama Raju district|ASR district]], and the Headquarters of [[Paderu revenue division]] and Paderu Mandal."
+}
+}
+}
+]
+},
+{
+"pageid": 10158936,
+"ns": 0,
+"title": "Nelamangala",
+"revisions": [
+{
+"revid": 1376924728,
+"parentid": 1354402927,
+"timestamp": "2026-09-27T00:52:38Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2018}}\n{{Use Indian English|date=September 2018}}{{Infobox settlement\n| name = Nelamangala\n| native_name = ನೆಲಮಂಗಲ\n| native_name_lang = kn\n| other_name = \n| nickname = Logistics Hub of Karnataka\n| type = City\n| image = \n| alt = \n| caption = \n| pushpin_map = India Karnataka#India#Asia\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Karnataka, India\n| coordinates = {{coord|13.102|N|77.374|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Karnataka]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Bangalore Rural district|Bengaluru North District]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = City Municipal Council\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 24.50\n| area_rural_km2 = 507\n| elevation_footnotes = \n| elevation_m = 882\n| population_total = 70393\n| population_rural = 173657\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref>{{cite web|url= http://www.nelamangalacity.mrc.gov.in/en/city-summary|access-date= 13 May 2024|title= info drawn from Nelamangala CMC}}{{Dead link|date=August 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>\n| demographics1_title1 = Official\n| demographics1_info1 = [[Kannada]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 562 123\n| area_code_type = Telephone code\n| area_code = 08118\n| registration_plate = KA-52\n| website = \n| footnotes = \n| leader_party = [[Indian National Congress|INC]]\n| leader_title = [[Member of Legislative Assembly|MLA]]\n| leader_name = Sri. Shreenivasaiah N\n| population_est = \n| pop_est_as_of = \n| population_urban =\n}}\n\n'''Nelamangala''' is a town and a taluk headquarter in [[Bangalore Rural district|Bengaluru North District]] of Karnataka, India, north-west of the capital city of Bengaluru."
+}
+}
+}
+]
+},
+{
+"pageid": 34087787,
+"ns": 0,
+"title": "Pangi Valley",
+"revisions": [
+{
+"revid": 1384471106,
+"parentid": 1379829350,
+"timestamp": "2026-11-08T11:04:30Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Pangi (disambiguation){{!}}Pangi}}\n{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name                    = Pangi\n| native_name             =\n| native_name_lang        =\n| other_name              =\n| nickname                =\n| type                    = [[Tehsil]]\n| image                   = {{multiple image\n | border       = infobox\n | total_width  = 270\n | perrow       = 2/3\n | image_style  = object-fit:cover; margin:1px;\n | image1       = Pangi_valley_from_kumar-june_20_2023.jpg\n | alt1         = View of the valley\n | image2       = Chandrabhaga_river.jpg\n | alt2         = Chandrabhaga River\n | image3       = Pasture_in_pangi_valley.jpg\n | alt3         = A meadow in Pangi Valley\n | image4       = Shiva_peak.jpg\n | alt4         = Shiva Peak\n | image5       = Sach_pass,pangi.jpg\n | alt5         = Sach Pass\n}}\n| caption                 = Clockwise from top left: View of the valley, Chandrabhaga River, Sach Pass, Shiva Peak, and a meadow in the valley\n| pushpin_map             = India Himachal Pradesh#India\n| pushpin_label_position  = right\n| pushpin_alt             = Location of Pangi in Himachal Pradesh\n| pushpin_caption         = Location in Himachal Pradesh, India\n| coordinates             = {{coord|33.084014|N|76.406980|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = [[India]]\n| subdivision_type1       = [[States and union territories of India|State]]\n| subdivision_name1       = [[Himachal Pradesh]]\n| subdivision_type2       = [[List of districts of Himachal Pradesh|District]]\n| subdivision_name2       = [[Chamba district|Chamba]]\n| established_title       =\n| established_date        =\n| founder                 =\n| named_for               =\n| governing_body          = Government of Himachal Pradesh\n| leader_title1           = [[Himachal Pradesh Legislative Assembly]]\n| leader_name1            = [[Janak Raj (politician)|Janak Raj]]\n| leader_title2           = [[Parliament of India|Member of Parliament]]\n| leader_name2            = [[Kangana Ranaut]]\n| unit_pref               = Metric\n| area_total_km2          = 1601\n| elevation_m             =\n| population_total        = 18,868\n| population_as_of        = 2011\n| population_density_km2  = auto\n| population_demonym      = [[Pangwala people|Pangwal]]\n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Hindi language|Hindi]]\n| demographics1_title2    = Local\n| demographics1_info2     = [[Pangwali]]\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 176323\n| registration_plate      = HP 45\n| website                 =\n| footnotes               =\n}}\n\n'''Pangi''' is a [[tehsil]] in [[Chamba district|Chamba]], [[Himachal Pradesh]], India. Situated at the northern extreme of the state, it is an isolated valley bordered by the [[zanskar range|Zanskar Range]] to the north and the [[Pir Panjal Range]] to the south. According to the [[2011 census of India]], the Pangi Valley has a total population of 18,868.<ref>Editor-Director, 2013. Faunal Diversity of Pangi Valley, Chamba District, (Himachal Pradesh), Himalayan Ecosystem Series, 3 : 1-120, Plates I-XVI (Published by the Director, Zool Surv. India, Kolkata)https://archive.org/details/dli.zoological.ess.022/page/n1/mode/2up?view=theater</ref> It shares boundaries with [[Lahaul and Spiti district|Lahaul and Spiti]] on the eastern side and with Jammu and Kashmir on the northern and northwestern side. [[Chenab River|Chandrabhaga]] cuts across the terrain in a deep narrow gorge before entering [[Paddar]] region of [[Jammu and Kashmir (union territory)|Jammu and Kashmir]]. With its deep river gorges and barren mountain peaks, it offers a wide range of scenery and vegetation.<ref>Editor-Director, 2013. Faunal Diversity of Pangi Valley, Chamba District, (Himachal Pradesh), Himalayan Ecosystem Series, 3: p. 3.</ref>\nTill recently, this valley was the remotest [[Tribal]] area of Himachal Pradesh where road access to the rest of the state was established only in the mid-1990s.  So forbidding was this snowy range regarded in former times of the [[Princely state|Princely regime]], that every State official proceeding to Pangi on duty was granted a special allowance, under the head of ‘‘funeral expenses”, as his return, alive or dead, was not taken at all to be a matter of certainty or even of high expectation.<ref>THAKUR SEN NEGI IAS, State Editor, District Gazetteers, HIMACHAL PRADESH https://archive.org/details/dli.ministry.08235/page/5/mode/2up?view=theater</ref><ref>Editor-Director, 2013. Faunal Diversity of Pangi Valley, Chamba District, (Himachal Pradesh), Himalayan Ecosystem Series, 3: pp. 3-4</ref><ref>Dr.J. Hutchison, GAZETTEER OF THE CHAMBA STATE PART A-1904 p.3 https://archive.org/details/ChambaState/page/3/mode/2up?view=theater</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 39146370,
+"ns": 0,
+"title": "Nichar",
+"revisions": [
+{
+"revid": 1329517465,
+"parentid": 1294380091,
+"timestamp": "2025-12-26T14:21:23Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n'''Nichar''' is a village located in the [[Kinnaur district]] of [[Himachal Pradesh]] [[States of India|state]], India, at an altitude of 2100 meters. It is located on the old Hindustan-Tibet road. Most of the people follows Hinduism as well as Buddhism. It is known for natural water body called \"chhalang bayu\". The Usha Mata temple is in Nichar. The people of Nichar celebrate a fair called 'HU HU mela' (BAATI mela in local language). Nichar is one of the three administrative areas of Kinnaur distt. The region has a variety of flora and fauna and is home to wildlife species such as red bears, antelopes, and Ghoral. Nichar has wide range of alpine forest. That's why it is called as green valley. It is most green village in distt Kinnaur.{{fact|date=January 2021}} The temperature of Nichar remains moderate throughout the year and hence, tourist can visit here in any season. With its natural environment and wildlife, it has become one of the most sought-after places to visit in Kinnaur.{{fact|date=January 2021}} It has PIN-code 172103.{{r|\"PINCode\"}}\n\nThis village is situated between Taranda & [[Wangtu]]."
+}
+}
+}
+]
+},
+{
+"pageid": 45514705,
+"ns": 0,
+"title": "Nihal Singh Wala",
+"revisions": [
+{
+"revid": 1382220276,
+"parentid": 1298300248,
+"timestamp": "2026-10-27T11:02:00Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Town in Moga district, Punjab}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{more citations needed|date=December 2023}}\n[[File:Panorama of Nihal Singh Wala.jpg|thumb|Panorama of Nihal Singh Wala, Moga district]]\n'''Nihal Singh Wala''' is a town which falls in [[Moga district]], [[Punjab, India|Punjab]], [[India]]. It is also a major [[tehsil]] of Moga district. The town is situated at Guru Gobind Singh Marg. The nearest cities are Moga, Barnala, Bathinda, Faridkot and Ludhiana. There are about 34 villages under Nihal Singh Wala tehsil.  It was founded by 2 Dhaliwal brothers, Nihal Singh who the town is named after and Gulab Singh.\n\nNihal Singh Wala is the thirteenth town in Punjab to have more than 150 rice mills, behind Khanna and Baghapurana.\n\nThe town has a population of about 13000 and has municipal committee."
+}
+}
+}
+]
+},
+{
+"pageid": 47846666,
+"ns": 0,
+"title": "Nirmand",
+"revisions": [
+{
+"revid": 1376933740,
+"parentid": 1371399743,
+"timestamp": "2026-09-27T01:44:36Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Historic village in Kullu district, Himachal Pradesh, India}}\n{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Nirmand\n| other_name = Nirmund, Nermand\n| type = Village\n| image = Sunlight over Nirmand, Himachal Pradesh.jpg\n| caption = The village of Nirmand during sunrise\n| nickname = Kashi of the Himalayas\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_caption = Location in Himachal Pradesh, India\n| pushpin_label_position = right\n| coordinates = {{coord|31|25|59|N|77|34|59|E|type:city(6593)_region:IN-HP|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = State\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = District\n| subdivision_name2 = [[Kullu district|Kullu]]\n| subdivision_type3 = Tehsil\n| subdivision_name3 = Nermand\n| unit_pref = Metric\n| area_total_km2 = 11.02\n| elevation_m = 1450\n| population_total = 6593\n| population_as_of = 2011\n| population_density_km2 = auto\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 172023\n| registration_plate = HP-35AA\n| demographics1_info1 = [[Hindi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Kullui]] (Seraji)<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n}}'''Nirmand''' (also spelled '''Nirmund''' and '''Nermand''') is a large historic village in the Seraj (Outer Seraj) region of [[Kullu district]] in the [[States and union territories of India|Indian state]] of [[Himachal Pradesh]]. It serves as the headquarters of Nermand [[tehsil]] and the [[gram panchayat]] for a cluster of surrounding villages - it became a [[nagar panchayat]] in 2020.<ref>{{Cite web |title=Nagar Panchayat Nirmand |url=https://npnirmand.in/ |access-date=2025-12-06 |website=npnirmand.in}}</ref> Situated on terraces above the left (north) bank of the [[Sutlej River]], opposite [[Rampur, Himachal Pradesh|Rampur Bushahr]], Nirmand is known for its ensemble of medieval wooden-and-stone temples in the regional ''[[Kath kuni architecture|kath-kuni]]'' construction tradition and for its continuous ritual life.<ref name=\"onlinehimachal2\">{{cite web |title=Nirmand: The Oldest and Grandest Village of Kullu |url=https://www.onlinehimachal.com/blog/nirmand-kullu-himachal-pradesh/ |access-date=6 December 2025 |website=Online Himachal}}</ref><ref name=\"welch2\">{{cite web |last=Welch |first=Sarah |date=18 April 2023 |title=Nirmand, Kullu district, Himachal Pradesh |url=https://commons.wikimedia.org/wiki/File:Nirmand,_Kullu_district,_Himachal_Pradesh.jpg |access-date=6 December 2025 |website=Wikimedia Commons}}</ref>[[Shrikhand Mahadev]], one of the five kailash peaks is located in Nirmand sub-division.\n\nLocal literature and tourism promotion often describe Nirmand as the \"Kashi of the Himalayas\" because of its large number of shrines and its status as a regional pilgrimage centre.<ref name=\"onlinehimachal2\" /> The 2011 [[Census of India]] recorded Nermand village as having a population of 6,593 in 1,513 households.<ref name=\"census20112\">{{cite web |title=Nermand Village Population – Nermand – Kullu, Himachal Pradesh |url=https://www.census2011.co.in/data/village/12977-nermand-himachal-pradesh.html |access-date=6 December 2025 |website=Census 2011}}</ref>"
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Natham|Navi%20Mumbai|Nawanshahar|Nedumangad|Nelamangala|Nellore|Nellore%2C%20Andhra%20Pradesh|Neyveli|Neyyattinkara|Nichar|Nihal%20Singh%20Wala|Nilambur|Nirmand|Nohar|Noida|Nokha%2C%20Bikaner|Nongpoh|Nongstoin|Nongstoin%2C%20Meghalaya|North%20Bengal%20State%20Transport%20Corporation|North%20Paravur|Nurpur%2C%20Himachal%20Pradesh|Nuzvid|Nuzvid%2C%20Andhra%20Pradesh|Oddanchatram|Omalur|Ooty|Ottapalam|Paderu|Paderu%2C%20Andhra%20Pradesh|Padrauna|Pakke%20Kesang|Pakke%20Kesang%2C%20Arunachal%20Pradesh|Pala%2C%20Kerala|Palacode|Palakole|Palakole%2C%20Andhra%20Pradesh|Palakonda|Palakonda%2C%20Andhra%20Pradesh|Palamaner|Palamaner%2C%20Andhra%20Pradesh|Palampur|Palani|Palasa|Palasa%2C%20Andhra%20Pradesh|Panaji|Panchmahal%20District|Pangi%2C%20Himachal%20Pradesh|Panruti|Panvel",
+"titles_asked": [
+"Natham",
+"Navi Mumbai",
+"Nawanshahar",
+"Nedumangad",
+"Nelamangala",
+"Nellore",
+"Nellore, Andhra Pradesh",
+"Neyveli",
+"Neyyattinkara",
+"Nichar",
+"Nihal Singh Wala",
+"Nilambur",
+"Nirmand",
+"Nohar",
+"Noida",
+"Nokha, Bikaner",
+"Nongpoh",
+"Nongstoin",
+"Nongstoin, Meghalaya",
+"North Bengal State Transport Corporation",
+"North Paravur",
+"Nurpur, Himachal Pradesh",
+"Nuzvid",
+"Nuzvid, Andhra Pradesh",
+"Oddanchatram",
+"Omalur",
+"Ooty",
+"Ottapalam",
+"Paderu",
+"Paderu, Andhra Pradesh",
+"Padrauna",
+"Pakke Kesang",
+"Pakke Kesang, Arunachal Pradesh",
+"Pala, Kerala",
+"Palacode",
+"Palakole",
+"Palakole, Andhra Pradesh",
+"Palakonda",
+"Palakonda, Andhra Pradesh",
+"Palamaner",
+"Palamaner, Andhra Pradesh",
+"Palampur",
+"Palani",
+"Palasa",
+"Palasa, Andhra Pradesh",
+"Panaji",
+"Panchmahal District",
+"Pangi, Himachal Pradesh",
+"Panruti",
+"Panvel"
+]
+}

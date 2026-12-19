@@ -1,0 +1,866 @@
+{
+"batchcomplete": true,
+"query": {
+"redirects": [
+{
+"from": "Cuddapah",
+"to": "Kadapa"
+},
+{
+"from": "Chittur",
+"to": "Chittur-Thathamangalam"
+},
+{
+"from": "Dehra, Himachal",
+"to": "Dera Gopipur"
+},
+{
+"from": "Chikkaballapura",
+"to": "Chikkaballapur"
+},
+{
+"from": "Devarapalli",
+"to": "Devarapalle"
+},
+{
+"from": "Devbhoomi Dwarka District",
+"to": "Devbhumi Dwarka district"
+},
+{
+"from": "Dang District, India",
+"to": "Dang district, India"
+},
+{
+"from": "Chikkamagaluru",
+"to": "Chikmagalur"
+},
+{
+"from": "Chhatrapati Sambhajinagar",
+"to": "Aurangabad"
+}
+],
+"pages": [
+{
+"ns": 0,
+"title": "Dharamavaram",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Devarapalli, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Dehra, Himachal Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Dehra",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Darsi, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Cuddapah, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chirala, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chintoor, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chintoor",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chilakaluripeta, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chilakaluripeta",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chandigarh Ut, Chandigarh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Chandigarh Ut",
+"missing": true
+},
+{
+"pageid": 211915,
+"ns": 0,
+"title": "Chandigarh",
+"revisions": [
+{
+"revid": 1392219913,
+"parentid": 1388452112,
+"timestamp": "2026-12-18T10:59:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Union territory and capital of Punjab and Haryana, India}}\n{{pp-extended|small=yes}}\n{{pp-move|small=yes}}\n{{Use Indian English|date=September 2025}}\n{{Use dmy dates|date=September 2025}}\n{{Infobox Indian state or territory\n| name = Chandigarh\n| official_name = Union Territory of Chandigarh\n| image_skyline = {{multiple image\n |border = infobox\n |total_width = 300\n |perrow = 1/2/2/1\n |caption_align = center\n |image1 = Palace of Assembly Chandigarh 2006.jpg\n |caption1 = [[Palace of Assembly (Chandigarh)|Palace of Assembly]]\n |image2 = Open Hand monument, Chandigarh.jpg\n |caption2 = [[Open Hand Monument]]\n |image3 = Chandigarh hockey stadium.JPG\n |caption3 = [[Sector 42 Stadium]]\n |image4 = Gandhi Bhavan Chandigarh.jpg\n |caption4 = [[Gandhi Bhawan, Chandigarh|Gandhi Bhawan]] at [[Panjab University]]\n |image5 = Rock Garden, Chandigarh-statues.jpg\n |caption5 = [[Rock Garden of Chandigarh]]\n |image6 = Rajiv Gandhi Chandigarh Technology Park (RGCTP).jpg\n |caption6 = [[Chandigarh IT Park]]\n }}\n| type = Union Territory and City\n| image_seal = File:Emblem_of_Chandigarh.svg\n| nickname = \"The City of Beauty\"\n| image_map = IN-CH.svg\n| coordinates = {{coord|format=dms|display=it}}\n| formation_date4 = 7 October 1953\n| capital = Chandigarh\n| districts = 01\n| administrator = [[Gulab Chand Kataria]]\n| chief_secretary = Rajesh Prasad, IAS (Adviser to the Administrator)\n| rajya_sabha_seats = N/A\n| lok_sabha_seats = 1 seat<br/>Manish Tewari\n| judiciary = [[Punjab and Haryana High Court]]\n| area_total_km2 = 114\n| area_rank = 35th\n| elevation_m = 321\n| elevation_max_m = 479\n| elevation_max_point = ''Unnamed point'' near Khuda Ali Sher Village\n| elevation_min_m = \n| elevation_min_point = ''Unnamed point''\n| population_footnotes = <ref name=\"PBD1\">{{cite web |url=https://www.citypopulation.de/India-Chandigarh.html |archive-url=https://web.archive.org/web/20170409111737/https://www.citypopulation.de/India-Chandigarh.html |archive-date=9 April 2017 |title=Chandigarh (India): Union Territory & Agglomeration – Population Statistics in Maps and Charts |access-date=6 July 2019 }}</ref><ref name=\"chandigarh.official\" />\n| population_total = {{Increase}} 1,055,450\n| population_as_of = 2011\n| population_rank = 31st\n| population_density = 9,262\n| population_urban = 1,025,682 (51st)<ref name=Cities1Lakhandabove>{{Cite web |url=http://censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf |title=Provisional Population Totals, Census of India 2011; Cities having population 1 lakh and above |publisher=Office of the Registrar General & Census Commissioner, India |access-date=26 March 2012 |archive-date=27 October 2011 |archive-url=https://web.archive.org/web/20111027022540/http://censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf |url-status=live }}</ref>\n| population_demonym = Chandigarhian\n| official_langs = [[English language|English]]<ref name=\"langoff\">{{Cite web |title=52nd Report of the Commissioner for Linguistic Minorities in India |url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |website=nclm.nic.in |publisher=[[Ministry of Minority Affairs]] |access-date=8 July 2019 |url-status=dead |archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |archive-date=25 May 2017 |page=8}}</ref>\n| GDP_total = {{Increase}}{{INRConvert|0.49|t|lk=r|0}}\n| GDP_year = 2023–24\n| GDP_rank = 25th\n| GDP_per_capita = {{Increase}}{{INRConvert|430119|lk=r}}\n| GDP_per_capita_rank = 4th\n| HDI = {{Increase}} 0.796 {{Color|green|high}}<ref name=\"UNDP\">{{cite report |title=Subnational HDI |url=https://globaldatalab.org/shdi/table/shdi/IND/?levels=1+4&interpolation=0&extrapolation=0 |access-date=1 April 2026 |work=Global Data Lab, [[United Nations Development Programme]] |archive-date=8 February 2023 |archive-url=https://web.archive.org/web/20230208071728/https://globaldatalab.org/shdi/table/shdi/IND/?levels=1+4&interpolation=0&extrapolation=0 |url-status=live }}</ref>\n| HDI_year = 2023\n| HDI_rank = 3rd\n| literacy = 93.7%<ref>{{Cite book |url=https://www.mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf |title=Annual Report, Periodic Labour Force Survey (PLFS) (July 2023 – June 2024) |date=23 September 2024 |publisher=National Sample Survey Office, Ministry of Statistics and Programme Implementation, Government of India |pages=A-10 |chapter=Appendix-A: Detailed tables, Table (7): Literacy rate (in per cent) of persons of different age groups for each State/UT (persons, age-group (years): 7 & above, rural+urban (column 6)) |archive-date=11 June 2025 |access-date=8 June 2025 |archive-url=https://web.archive.org/web/20250611105708/https://mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf |url-status=live }}</ref>\n| literacy_year = 2024\n| literacy_rank = 6th\n| sex_ratio = 818[[female|♀]]/1000 [[male|♂]]\n| sexratio_year = 2011\n| sexratio_rank = 34th\n| iso_code = IN-CH\n| registration_plate = CH01, CH02, CH03, CH04, PB01, HR70\n| mammal = [[Indian grey mongoose]]<ref name=\"Service 2015\">{{Cite web |work=The Tribune |title=Corbusier's creation |date=12 October 2015 |url=https://www.tribuneindia.com/news/archive/corbusier-s-creation-142344/ |access-date=13 October 2015 |archive-url=https://web.archive.org/web/20151015224628/http://www.tribuneindia.com/news/trends/corbusier-s-creation/142344.html |archive-date=15 October 2015 |url-status=live }}</ref><ref name=\"chandigarh-official-abft\">{{Cite web |title=State Animal, Bird, Tree and Flower of Chandigarh |url=http://chandigarh.gov.in/pdf/forest-state-abft.pdf |access-date=8 June 2020 |archive-date=22 December 2018 |archive-url=https://web.archive.org/web/20181222184127/http://chandigarh.gov.in/pdf/forest-state-abft.pdf |url-status=live }}</ref>\n| bird = [[Indian grey hornbill]]\n| fish = \n| flower = [[Butea monosperma|Dhak]]\n| tree = ''[[Mangifera indica]]''<ref name=\"chandigarh-official-abft\" />\n| fruit = [[Mango]]\n| website = chandigarh.gov.in\n}}\n\n'''Chandigarh'''{{Efn|[[Hindi language|Hindi]] and {{Indic Transl|pa|Caṇḍīgaṛha|t͡ʃəɳˈɖiːɡəɽʱ}}; {{Literally|fortress of ''[[Chandi]]''}}}} is a city and [[union territory]] in northwestern India, serving as a shared capital for the [[States of india|state]]s of [[Punjab, India|Punjab]] and [[Haryana]]. Situated near the foothills of the [[Sivalik|Shivalik]] range of [[Himalayas]], it borders Haryana to the east and Punjab in the remaining directions. Chandigarh constitutes the bulk of the [[Chandigarh Capital Region]] or Greater Chandigarh, which also includes the adjacent [[Satellite city|satellite cities]] of [[Panchkula]] in Haryana and [[Mohali]] in Punjab. It is located 260&nbsp;km (162 miles) northwest of [[New Delhi]] and 229&nbsp;km (143 miles) southeast of [[Amritsar]] and 104&nbsp;km (64 miles) southwest of [[Shimla]].\n\nChandigarh was established in the immediate aftermath of the [[independence of India]] in 1947 and the accompanying [[Partition of India|partition]]. Refugee and economic crises, and scattered administration, necessitated a new capital for the [[East Punjab]] state after the former capital of the undivided British Punjab province, [[Lahore]], was ceded to newly formed Pakistan. A masterplan for a [[Modernism (architecture)|modernist]] city, to be developed on land in the erstwhile Ambala district, was prepared by Swiss-French architect [[Le Corbusier]]. Most of the city’s government buildings and housing were designed by a team of European and Indian architects headed by Corbusier. The initial phases of the city were constructed in the 1950s and 60s.\n\nIn 1966, the former state was [[Punjab Reorganisation Act, 1966|reorganised and divided]] into the present-day states of Haryana and Punjab, with Chandigarh made into a union territory serving as the joint capital of both the states. Conflict over the city’s status has persisted since the reorganisation; it was originally allocated to Haryana and thereafter granted to Punjab in exchange for areas of the Punjab state, but has remained a union territory. Surveys indicate the city’s own inhabitants prefer the UT status. The region surrounding the city urbanised rapidly, and the satellite towns of [[Mohali]] and [[Panchkula]] were developed in Punjab and Haryana respectively.\n\nChandigarh was one of the first and most significant city-building projects of the [[World War II|post-war world]].{{sfn|Evenson|1966|pages=3–4}} The city, and especially its [[Chandigarh Capitol Complex|Capitol Complex]], was the culmination of Le Corbusier’s architectural career;{{sfn|Evenson|1966|page=4}} the complex was designated a [[World Heritage Site]] by UNESCO as part of [[The Architectural Work of Le Corbusier|a global ensemble]] of Corbusier's buildings in 2016.<ref name=\"OpenHand\">{{cite book |url=https://books.google.com/books?id=qG-9cwHOcCIC&pg=PA613 |title=Frommer's India |archive-url=https://web.archive.org/web/20160105043629/https://books.google.com/books?id=qG-9cwHOcCIC&pg=PA613 |archive-date=5 January 2016 |year=2010 |author=Pippa de Bruyn |publisher=John Wiley & Sons |page=613 |isbn=9780470556108 }}</ref> Architectural and town planning elements of Chandigarh were replicated in other towns in India and elsewhere.{{efn|These included [[Nangal]] and [[Talwara]].{{sfn|Evenson|1966|page=91}} The tree-planting work at Chandigarh became the blueprint for all future work of that kind in India.{{sfn|Kalia|1987|page=120}} Chandigarh also partly inspired the creation of the city of [[Islamabad]] in neighbouring Pakistan.<ref>{{cite book |last=Daechsel |first=Markus |title=Islamabad and the Politics of International Development in Pakistan |date=2015 |pages=221–223 |publisher=[[Cambridge University Press]] |isbn= 9781107298033 }}</ref>}} The tri-city metropolitan area has a combined population of over 1,611,770.<ref>{{cite news |date=6 January 2014 |title=Tricity residents to get Emaar MGF's Central Plaza soon |url=http://www.financialexpress.com/news/tricity-residents-to-get-emaar-mgf-s-central-plaza-soon/1216018 |newspaper=[[The Financial Express (India)|The Financial Express]] |archive-url=https://web.archive.org/web/20140109105308/http://www.financialexpress.com/news/tricity-residents-to-get-emaar-mgf-s-central-plaza-soon/1216018 |archive-date=9 January 2014 |url-status=live }}</ref> The city has one of the highest per capita incomes in the country. The union territory has the third-highest [[Human Development Index]] among Indian states and territories.<ref>{{Cite web |url=https://globaldatalab.org/shdi/table/shdi/IND |title=Subnational HDI - Subnational HDI - Table |website=Global Data Lab |archive-url=https://web.archive.org/web/20250703142606/https://globaldatalab.org/shdi/table/shdi/IND/ |archive-date=3 July 2025 |url-status=live |access-date=2 August 2025 }}</ref> In 2015, a survey by [[LG Electronics]] ranked it as the happiest city in India on the happiness index.<ref>{{Cite news |url=http://www.business-standard.com/article/current-affairs/chandigarh-happiest-city-claims-lg-survey-115061200038_1.html |title=Chandigarh 'happiest' city, claims LG survey |date=12 June 2015 |archive-url=https://web.archive.org/web/20151222173822/http://www.business-standard.com/article/current-affairs/chandigarh-happiest-city-claims-lg-survey-115061200038_1.html |archive-date=22 December 2015 |url-status=live }}</ref><ref>{{Cite news |url=http://chandigarhmetro.com/chandigarh-happiest-city-of-india-lg-survey/ |title=Chandigarh is the Happiest City of India – LG Survey |last=Ajay Deep |archive-url=https://web.archive.org/web/20151218180505/http://chandigarhmetro.com/chandigarh-happiest-city-of-india-lg-survey/ |archive-date=18 December 2015 |url-status=live }}</ref><ref>{{cite news |title=Chandigarh happiest city in India, Guwahati least: LG Survey |url=https://economictimes.indiatimes.com/news/politics-and-nation/chandigarh-happiest-city-in-india-guwahati-least-lg-survey/articleshow/47628946.cms |access-date=17 September 2019 |work=The Economic Times |date=11 June 2015 |archive-date=9 March 2024 |archive-url=https://web.archive.org/web/20240309225810/https://economictimes.indiatimes.com/news/politics-and-nation/chandigarh-happiest-city-in-india-guwahati-least-lg-survey/articleshow/47628946.cms |url-status=live }}</ref> In 2015, an article published by the [[BBC]] identified Chandigarh as one of the few master-planned cities in the world to have succeeded in terms of combining monumental architecture, cultural growth, and modernisation.<ref>{{Cite web |title=Is this the perfect city? |date=11 December 2015 |url=http://www.bbc.com/culture/story/20151211-is-this-the-perfect-city |publisher=BBC |access-date=22 December 2015 |archive-url=https://web.archive.org/web/20151216113741/http://www.bbc.com/culture/story/201511-is-this-the-perfect-city |archive-date=16 December 2015 |url-status=live }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 247868,
+"ns": 0,
+"title": "Changanassery",
+"revisions": [
+{
+"revid": 1391129370,
+"parentid": 1387987747,
+"timestamp": "2026-12-12T15:04:08Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Kerala, India}}\n{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n| name                   = Changanassery\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT guideline. -->\n| native_name_lang       = \n| other_name             = Changanacherry\n| type                   = [[List of urban local bodies in Kerala|Municipality]]<ref name=\"auto1\">{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref>\n| image                  = {{multiple image\n| border      = infobox\n| total_width = 300\n| image_style = \n| perrow      = 2/2/1\n| image1      = SB College, Changanassery, Kerala, India.JPG\n| image2      = ChanganasseryAnchuVilakku.jpg\n| image3      = Ilamkavu Devi temple.jpg\n| image4      = Changanssery Boat Jetty with Market Church.jpg\n| image5      = NSS Hindu College, Changanassery.jpg\n}}\n| alt                    = \n| caption                = Clockwise, top to bottom: [[St. Berchmans College]]; The Anchuviḷakku; Iḷamkavu Devi Temple; The boat jetty; [[NSS Hindu College, Changanassery|NSS Hindu College]]\n| nickname               = \n| map_alt                = \n| map_caption            = \n| pushpin_map            = India Kerala#India\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = \n| coordinates            = {{coord|9.466667|N|76.55|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_type2      = [[List of districts in India|District]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_name2      = [[Kottayam district|Kottayam]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = Municipality\n| leader_title           = Chairman\n| leader_name            = \n| leader_title1          = Vice Chairman\n| leader_name1           = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 13.5\n| area_metro_km2         = 43.8\n| population_total       = 47,485\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_metro       = 127,987\n| population_demonym     = \n| population_note        = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam]], English<ref>{{cite web |title=The Kerala Official Language (Legislation) Act, 1969 |url=http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf |access-date=10 August 2022 |archive-date=20 April 2016 |archive-url=https://web.archive.org/web/20160420030352/http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf |url-status=usurped }}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| elevation_footnotes    = \n| elevation_m            = 11\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 686101\n| area_code_type         = Telephone code\n| area_code              = 0481\n| registration_plate     = KL 33\n| custom_label1_sec1     = Nearest cities\n| custom_data1_sec1      = \n[[Kottayam]] (18&nbsp;km), [[Alappuzha]] (28&nbsp;km)\n| website                = \n| footnotes              = \n| official_name          = \n}}\n\n'''Changanassery''', ({{IPA|ml|t͡ʃɐŋːɐnaːʃeːɾi|IPA}}) is a [[List of urban local bodies in Kerala|municipality]]<ref name=\"auto1\"/> in the [[Kottayam district]] of [[Kerala]], India.<ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991038/12 |title=Kudumbashree {{!}} About City in NULM - Changanassery |website=www.kudumbashree.org |access-date=2026-08-06}}</ref><ref>{{Cite web |author=Tripoto |url=https://www.tripoto.com/changanassery |title=Changanassery Travel Guide 2026: Best of Changanassery Tourism |website=Tripoto |language=en |access-date=2026-08-06}}</ref> It is located {{convert|17|km|1|abbr=on}} south of the district headquarters in [[Kottayam]] and around {{convert|115|km|1|abbr=on}} north of the state capital [[Thiruvananthapuram]]. As per the [[2011 census of India|2011 Indian census]], Changanassery has a population of 47,485 people, and a population density of {{convert|3517|/sqkm|abbr=on}}.\n\nChanganassery is an important market town, was historically one of the centres of administration and culture in the [[Central Division (Travancore)|Central Travancore]] region. The Changanassery market, established in AD 1805, served as the main trading point in the transport of rice, pepper, dry ginger, and piece goods between the coastal areas in the west and the mountains of the east. The \"Anchu Vilakku\" lamps were installed by the locals in 1905 near the boat jetty, and continues to serve as a symbol of the religious and ethnic harmony of the region.<ref>{{cite web | url=http://livelifeveryday.blogspot.com/2017/10/changanacherry-market.html | title=Changanacherry Market }}</ref><ref>{{cite web | url=https://www.onmanorama.com/travel/kerala/2021/11/30/tourism-in-changanasherry-kerala-tourism.html | title=From Anchuvilakku to Vandipetta, Changanassery beckons tourists with heritage sites }}</ref> Changanassery is also famous for [[St. Berchmans College|SB College]], one of the oldest and prestigious institutions established by the [[Syro-Malabar Church | Catholic Church]] in 1922 and for providing higher education to Travancore Region in Kerala in the beginning of the 20th century. The College Tower of SB College, with [[Christ the King|Christ The King]] on top of it, continues to stand as symbol for wisdom and education in Kerala.<ref>{{Cite news |author=Staff Reporter |date=2021-06-17 |title=Historic SB college to celebrate 100 years |url=https://www.thehindu.com/news/national/kerala/historic-sb-college-to-celebrate-100-years/article34841306.ece |archive-url=https://web.archive.org/web/20210617134122/https://www.thehindu.com/news/national/kerala/historic-sb-college-to-celebrate-100-years/article34841306.ece |url-status=live |archive-date=17 June 2021 |access-date=2024-10-04 |work=The Hindu |language=en-IN |url-access=limited |issn=0971-751X}}</ref><ref>{{Cite web |last=Mathews |first=Stephen |date=2020-12-11 |title=ST BERCHMANS COLLEGE : CHRIST KING CAMPUS |url=https://smusings.in/2020/12/11/st-berchmans-college-christ-king-campus/ |access-date=2024-10-04 |website=Stephen Musings |language=en}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 546024,
+"ns": 0,
+"title": "Aurangabad",
+"revisions": [
+{
+"revid": 1392256237,
+"parentid": 1390381882,
+"timestamp": "2026-12-18T17:24:21Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Metropolis in Maharashtra, India}}\n{{other uses|Aurangabad (disambiguation)}}\n{{protection padlock|small=yes}}\n{{Use dmy dates|date=February 2026}}\n{{Use Indian English|date=February 2026}}\n{{Infobox settlement\n| name = Aurangabad<!-- Please do NOT change this as per [[WP:COMMONNAME]]. -->\n| official_name = Chhatrapati Sambhajinagar<!-- Please do NOT change this as per [[WP:OFFICIALNAMES]]. -->\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| type = City\n| image = {{multiple image\n   | border       = infobox\n   | image_gap        = 2\n   | total_width  = 275\n   | perrow       = 1/2/2/1\n   | image1       = Aurangabad, Bibi Ka Maqbara, mausoleo per la prima moglie di aurangzaeb Dilras Banu Begum, 1660-69 ca., corpo centrale e minareti 03.jpg\n   | image4       = Ajanta Caves-Aurangabad-Maharashtra-1.jpg\n   | image2       = Ghrishneshwar Jyotirling.JPG \n   | image3       = AURANGABAD CAVES AURANGABAD MAHARASHTRA 012.jpg\n   | image7       = Prozone Aurangabad 2.jpg\n   | image6       = Ajanta Cave 26 Dagoba with praying monks.jpg\n   | footer_align = center\n   | footer       = ''From top, then left to right'': \n [[Bibi Ka Maqbara]], [[Grishneshwar Temple]], [[Tourism in Marathwada#Caves|Carvings in caves of Aurangabad]], [[Prozone Mall Aurangabad|Prozone Mall]]\n}}\n| alt = \n| nickname = [[Gates in Aurangabad|City of Gates]]\n| mapframe = yes\n| mapframe-zoom = 6\n| map_alt = \n| map_caption = Aurangabad in Maharashtra\n| pushpin_label_position = \n| coordinates = {{coord|19.88|N|75.32|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type4 = [[List of districts of India|District]]\n| subdivision_name1 = Maharashtra\n| subdivision_name4 = [[Aurangabad district, Maharashtra|Aurangabad]]\n| established_title = Established\n| established_date = {{Start date and age|1610|df=yes}}\n| founder = [[Malik Ambar]]\n| leader_title = [[Mayor]]\n| leader_name = Sameer Rajurkar<ref>{{cite news |last1=लाटे |first1=सुनिल |last2=राऊत |first2=सुशील |date=6 February 2026 |title=छत्रपती संभाजीनगरात भाजपचे समीर राजुरकर महापौर, पण उपमहापौरपदाचा पेच कायम; शिंदे सेनेचे दोन नेते इच्छुक, काय घडतंय? |url=https://maharashtratimes.com/maharashtra/aurangabad/sameer-rajurkar-elected-new-mayor-of-chhatrapati-sambhajinagar-bjp/articleshow/127982269.cms |work=Maharashtra Times |language=mr |access-date=8 February 2026}}</ref>\n| leader_title2 = [[Member of Parliament#India|MP]]\n| leader_name2 = [[Sandipanrao Bhumre]] ([[Shiv Sena (1966–2022)|Shiv Sena]])\n| area_total_km2 = 141\n| elevation_m = 568\n| population_total = 1,175,116\n| population_as_of = 2011\n| population_footnotes = <ref name=\"Census2011\"/>\n| population_density_km2 = auto\n| population_metro = 1,193,167\n| population_metro_footnotes = <ref name=\"Paper 2\"/>\n| population_rank = India: [[List of cities in India by population|32nd]]<br />[[Maharashtra]]: [[List of cities in Maharashtra|6th]]<br />[[Marathwada]]: [[Marathwada|1st]]\n| population_blank1_title = Metro rank\n| population_blank1 = [[List of million-plus agglomerations in India|43rd]]\n| population_demonym = Aurangabadkar, Aurangabadi\n| custom_label_sec2 = {{nowrap|[[Official language]]}}\n| custom_data_sec2 = [[Marathi language|Marathi]]<ref name=\"NCLMreport\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India |url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=14 January 2019|page=108|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 431 001\n| area_code = 0240\n| area_code_type = Telephone code 0240\n| registration_plate = MH 20\n| leader_title4 = MLAs\n| leader_name4 = * \n* [[Sanjay Shirsat]] ([[Aurangabad West (Vidhan Sabha constituency)|Aurangabad West]])\n* [[Atul Moreshwar Save]] ([[Aurangabad East (Vidhan Sabha constituency)|Aurangabad East]])\n*  [[Pradeep Jaiswal]] ([[Aurangabad Central (Vidhan Sabha constituency)|Aurangabad Central]])\n| named_for = [[Aurangzeb]]\n| custom_label_sec1 = [[Gross domestic product|Nominal GDP]]\n| custom_data_sec1 = [[US dollar|US$]]7 billion+<ref name=autogenerated1>{{cite web |last1=Records |first1=Official |title=District Domestic Product of Maharashtra 2011-12 to 2019-20 |url=https://mahades.maharashtra.gov.in/files/report/DDP_Final_04.08.2021.pdf |website=Planning Department, Government of Maharashtra, India |publisher=Directorate of Economics and Statistics |access-date=6 November 2021 |archive-date=6 November 2021 |archive-url=https://web.archive.org/web/20211106121820/https://mahades.maharashtra.gov.in/files/report/DDP_Final_04.08.2021.pdf |url-status=live }}</ref>(2019-20)\n| government_type = [[Municipal Corporation]]\n| governing_body = [[Aurangabad Municipal Corporation]]\n| website = {{URL|chhsambhajinagarmc.org}}\n| pushpin_caption = \n| pushpin_label = \n}}\n\n'''Aurangabad''' ({{audio|Aurangabad.ogg|pronunciation}}),<ref>{{Cite news |date=16 July 2022 |title=Eknath Shinde renames Aurangabad as Sambhajinagar again, says 'legal' this time |url=https://www.hindustantimes.com/india-news/eknath-shinde-renames-aurangabad-as-sambhajinagar-again-says-legal-this-time-101657955911434.html |access-date=20 July 2022 |first1=Poulomi |last1=Ghosh |newspaper=[[Hindustan Times]] |archive-date=20 July 2022 |archive-url=https://web.archive.org/web/20220720141903/https://www.hindustantimes.com/india-news/eknath-shinde-renames-aurangabad-as-sambhajinagar-again-says-legal-this-time-101657955911434.html |url-status=live }}</ref><ref name=\"HindustanTimes-25Apr23\">{{Cite news |last=Dodhiya |first=K. A. Y |date=25 April 2023 |title=It's Aurangabad for now, says HC |url=https://www.hindustantimes.com/cities/mumbai-news/bombay-hc-restrains-use-of-chhatrapati-sambhaji-nagar-as-aurangabad-s-new-name-in-official-communication-pending-petition-decision-101682362577949.html |newspaper=Hindustan Times |access-date=31 January 2024 |archive-date=17 May 2023 |archive-url=https://web.archive.org/web/20230517115351/https://www.hindustantimes.com/cities/mumbai-news/bombay-hc-restrains-use-of-chhatrapati-sambhaji-nagar-as-aurangabad-s-new-name-in-official-communication-pending-petition-decision-101682362577949.html |url-status=live }}</ref> officially '''Chhatrapati Sambhajinagar'''<ref name=\"IndianExpress-24Feb23\">{{Cite news |title=Aurangabad and Osmanabad finally renamed as Chhatrapati Sambhaji Nagar and Dharashiv |url=https://indianexpress.com/article/cities/mumbai/aurangabad-osmanabad-renamed-chhatrapati-sambhaji-nagar-dharashiv-8465248/ |newspaper=[[The Indian Express]] |date=24 February 2023 |access-date=25 February 2023 |archive-date=25 February 2023 |archive-url=https://web.archive.org/web/20230225141812/https://indianexpress.com/article/cities/mumbai/aurangabad-osmanabad-renamed-chhatrapati-sambhaji-nagar-dharashiv-8465248/ |url-status=live}}</ref><ref name=\"Hindu-08May24\">{{Cite news |date=8 May 2024 |title=Renaming of Aurangabad, Osmanabad {{!}} Bombay High Court validates Maharashtra government's notifications |url=https://www.thehindu.com/news/cities/mumbai/renaming-of-aurangabad-osmanabad-bombay-high-court-validates-maharashtra-governments-notifications/article68152975.ece |archive-url=https://web.archive.org/web/20240508101051/https://www.thehindu.com/news/cities/mumbai/renaming-of-aurangabad-osmanabad-bombay-high-court-validates-maharashtra-governments-notifications/article68152975.ece |url-status=live |archive-date=8 May 2024 |access-date=23 July 2024 |newspaper=[[The Hindu]] |url-access=limited |issn=0971-751X}}</ref><ref>{{Cite news |date=24 February 2023 |title=Centre approves renaming of Aurangabad and Osmanabad |url=https://www.thehindu.com/news/national/other-states/centre-approves-renaming-of-aurangabad-and-osmanabad/article66550195.ece |archive-url=https://web.archive.org/web/20230224165415/https://www.thehindu.com/news/national/other-states/centre-approves-renaming-of-aurangabad-and-osmanabad/article66550195.ece |url-status=live |archive-date=24 February 2023 |access-date=3 January 2025 |newspaper=The Hindu |language=en-IN |url-access=limited |issn=0971-751X}}</ref> is a city in the Indian state of [[Maharashtra]].<ref name=\"Hindu-08May24\"/> It is the administrative headquarters of [[Aurangabad district, Maharashtra|Aurangabad district]] and is the largest city in the [[Marathwada]] region.<ref>{{cite book |last1=Sohoni |first1=Pushkar |title=Aurangabad with Daulatabad, Khuldabad and Ahmadnagar |date=2015 |publisher=Jaico |location=Mumbai |isbn=9788184957020}}</ref> Located on a hilly upland terrain in the [[Deccan Traps]], Aurangabad is the fifth-most populous urban area in Maharashtra, after [[Mumbai]], [[Pune]], [[Nagpur]] and [[Nashik]], with a population of 1,175,116.\n\nThe city is a major production center of cotton textile and artistic silk fabrics. Several prominent educational institutions, including [[Dr. Babasaheb Ambedkar Marathwada University]], are located in the city. The city is also a popular tourism hub, with attractions like the [[Ajanta Caves|Ajanta]] and [[Ellora Caves|Ellora]] caves lying on its outskirts, both of which have been designated as [[UNESCO]] [[World Heritage Site]]s since 1983,<ref name=\"Madan\">{{cite book |title=India through the ages |last=Gopal |first=Madan |year=1990 |page=174 |editor=K.S. Gautam |publisher=Publication Division, Ministry of Information and Broadcasting, Government of India}}</ref> the [[Aurangabad Caves]], [[Daulatabad Fort|Devagiri Fort]], [[Grishneshwar Temple]], [[Jama Mosque, Aurangabad|Jama Mosque]], [[Bibi Ka Maqbara]], [[Himayat Bagh]], [[Panchakki]] and [[Salim Ali Lake]]. Historically, there were 52 [[gates in Aurangabad]], some of them still extant, which have earned Aurangabad the nickname the \"City of Gates\".<ref>{{Cite web |title=Aurangabad Smart City |url=https://aurangabadsmartcity.in/show_page?page_name=tourism%20city&tabs=menu_x_explore#:~:text=Chhatrapati%20Sambhajinagar,%20also%20known%20as,Bibi%20ka%20Maqbara%20and%20Aurangabad |access-date=1 March 2025 |website=aurangabadsmartcity.in}}</ref> In 2019, the [[Aurangabad Industrial City]] (AURIC) became the first [[greenfield project|greenfield]] industrial [[smart city]] of India under the country's flagship [[Smart Cities Mission]].<ref>{{Cite news|url=https://timesofindia.indiatimes.com/city/aurangabad/indias-first-industrial-integrated-smart-city-set-for-inauguration/articleshow/70999244.cms|title=India's first industrial integrated smart city set for inauguration|date=6 September 2019|newspaper=[[The Times of India]]|access-date=6 September 2019|archive-date=1 October 2019|archive-url=https://web.archive.org/web/20191001222949/https://timesofindia.indiatimes.com/city/aurangabad/indias-first-industrial-integrated-smart-city-set-for-inauguration/articleshow/70999244.cms|url-status=live}}</ref><ref>{{Cite magazine|url=https://www.indiatoday.in/business/story/pm-modi-opens-first-greenfield-industrial-smart-city-in-aurangabad-1596666-2019-09-07|title=PM Modi opens first greenfield industrial smart city in Aurangabad|date=7 September 2019|magazine=[[India Today]]|access-date=7 September 2019|archive-date=8 September 2019|archive-url=https://web.archive.org/web/20190908144015/https://www.indiatoday.in/business/story/pm-modi-opens-first-greenfield-industrial-smart-city-in-aurangabad-1596666-2019-09-07|url-status=live}}</ref>\n\n[[Paithan]], the imperial capital of the [[Satavahana dynasty]] (1st century BCE–2nd century CE), as well as [[Devagiri|Dēvagirī]], the capital of the [[Seuna (Yadava) dynasty|Yadava dynasty]] (9th century CE–14th century CE), were located within the boundaries of modern Aurangabad. In 1308, the region was [[Alauddin Khalji's conquest of Devagiri|annexed]] by the [[Delhi Sultanate]] during the rule of Sultan [[Alauddin Khalji]].<ref>{{Cite web |date=23 July 2024 |title=This Fort In Aurangabad Is Known For Its Three-Layer Defense System |url=https://www.timesnownews.com/travel/destinations/this-fort-in-aurangabad-is-known-for-its-three-layer-defense-system-article-111957896 |access-date=1 March 2025 |publisher=Times Now |language=en}}</ref> In 1327, the capital of the Delhi Sultanate was shifted from [[Delhi]] to [[Daulatabad Fort|Daulatabad]] (in present-day Aurangabad) during the rule of Sultan [[Muhammad bin Tughluq]], who ordered the mass relocation of Delhi's population to Daulatabad.<ref>{{Cite web |title=Google Search |url=https://www.google.com/search?q=Muhammad+bin+Tughluq,+who+ordered+the+mass+migration+of+Delhi's+population+to+Daulatabad.&start=10&sstk=Af40H4XgYBj108rYWvEtotmeSDL7KaQ3OKqojdDBsb71oC91lYKQDbu2KauZhDFYV_QJQPqHSH8wFRdGYsP3w9CSxSfRhmeWh9bGew |access-date=1 March 2025 |website=www.google.com}}</ref>{{better source needed|date=May 2025}} However, Muhammad bin Tughluq reversed his decision in 1334, and the capital was shifted back to Delhi. In 1499, Daulatabad became a part of the [[Ahmadnagar Sultanate]]. In 1610, a new city named Khaḍkī was established at the location of modern Aurangabad to serve as the capital of the Ahmadnagar Sultanate by the [[Ethiopians|Ethiopian]] military leader [[Malik Ambar]],<ref name=\"DeccanHerald-04Jan21\">{{Cite news |title=Aurangabad: The city that has many names |url=https://www.deccanherald.com/india/aurangabad-the-city-that-has-many-names-934992.html |date=4 January 2021 |first1=Mrityunjay |last1=Bose |access-date=1 March 2025 |newspaper=[[Deccan Herald]] |language=en}}</ref> who was brought to India as a slave but rose to become a popular prime minister of the Ahmadnagar Sultanate. Malik Ambar was succeeded by his son [[Fath Khan|Fateh Khan]], who changed the name of the city to Fatehnagar. In 1636, [[Aurangzeb]], who was then the [[Mughal Empire|Mughal]] viceroy of the [[Deccan Plateau|Deccan region]], annexed the city into the Mughal Empire. In 1653, Aurangzeb renamed the city as Aurangabad and made it the capital of the Deccan region.<ref name=\"DeccanHerald-04Jan21\"/> In 1724, the Mughal governor of the Deccan, [[Nizam-ul-Mulk, Asaf Jah I|Nizam Asaf Jah I]], seceded from the Mughal Empire and founded [[Asaf Jahi dynasty|his own dynasty]]. The dynasty established the [[Hyderabad State (1948–1956)|State of Hyderabad]], with their capital initially at Aurangabad, until they transferred it to the city of [[Hyderabad]] in 1763. Hyderabad State became a [[princely state]] during the [[British Raj]] and remained so for 150 years (1798–1948). Until 1956, Aurangabad remained part of Hyderabad State. In 1960, Aurangabad and the larger [[Marathi language|Marathi]]-speaking [[Marathwada]] region became part of the state of Maharashtra."
+}
+}
+}
+]
+},
+{
+"pageid": 1306955,
+"ns": 0,
+"title": "Chidambaram",
+"revisions": [
+{
+"revid": 1388812368,
+"parentid": 1387988835,
+"timestamp": "2026-11-30T06:02:53Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Tamil Nadu, India}}\n{{About|the city in Tamil Nadu, India|}}\n{{Use dmy dates|date=October 2016}}\n{{Use Indian English|date=October 2016}}\n{{Infobox settlement\n| name = Chidambaram\n| native_name = \n| native_name_lang = \n| other_name = Thillai\n| type = [[Town]]\n| image = Chidambaram Temple.jpg\n| alt = Chidambaram Nataraja Temple\n| caption = Thillai Nataraja Temple\n| nickname = Temple City\n| map_alt = \n| map_caption = \n| pushpin_map = India Tamil Nadu#India3\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Chidambaram, Tamil Nadu\n| coordinates = {{coord|11.407000|N|79.691200|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{IND}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Tamil Nadu]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Cuddalore district|Cuddalore]]\n| subdivision_type3 = Region\n| subdivision_name3 = [[Chola Nadu]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Selective Grade Municipality\n| governing_body = Chidambaram Municipality\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 31\n| population_total = 62,153\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = Chidambaran\n| population_footnotes = <ref>{{cite web|url=http://www.citypopulation.de/php/india-tamilnadu.php|title=Tamil Nadu (India): Districts, Cities, Towns and Outgrowth Wards - Population Statistics in Maps and Charts|access-date=3 March 2016|archive-url=https://web.archive.org/web/20160308193757/http://www.citypopulation.de/php/india-tamilnadu.php|archive-date=8 March 2016|url-status=live}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Tamil language|Tamil]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 608001\n| area_code_type = Telephone code\n| area_code = +91-4144\n| registration_plate = '''TN-91'''\n| website = http://Cuddalore.tn.nic.in\n| footnotes = \n| official_name =\n}}\n'''Chidambaram''' (also known as '''Thillai''') is a major town and [[municipality]] in [[Cuddalore district]] in the [[Indian state]] of [[Tamil Nadu]], on the banks of the [[Vellar River (Northern Tamil Nadu)|Vellar River]] where it meets the [[Bay of Bengal]]. It is the headquarters of the Chidambaram [[Tehsil|taluk]]. The town is believed to be of significant antiquity and has been ruled, at different times, by the [[Pallavas]] until ninth century, [[Medieval Cholas]], [[Later Cholas]], [[Pandya dynasty#Second Pandya Empire (13th and 14th centuries)|Later Pandyas]], [[Vijayanagar Empire|Vijayanagara Empire]], [[Thanjavur Nayak kingdom|Thanjavur Nayakas]], [[Thanjavur Maratha kingdom|Marathas]] and the [[British Raj|British]]. The town is known for the [[Nataraja Temple, Chidambaram|Thillai Nataraja Temple]] and [[Thillai Kali Temple, Chidambaram|Thillai Kali Temple]], \nand the annual [[Temple car|chariot]] festival held in the months of December–January (In the Tamil month of Marghazhi known as \"Margazhi Urchavam\") and June to July (In the Tamil month of Aani known as \"Aani Thirumanjanam\"). One of the Divya Desams [[Govindaraja Perumal Temple|Divya Sri Govindaraja Perumal Temple (Thiruchitrakoodam)]] is a part of Thillai Nataraja Temple complex. [[Tiruvetkalam Pasupatheswarar Temple|Thiruvetkalam Shiva Temple, Vadakiruppu]], [[Sivapuri Uchinathar Temple|Thirunelvayil Shiva Temple, Sivapuri]] and [[Tirukkazhippalai Palvannanathar Temple]] are the other three ancient Shiva temples in the region.\n\nChidambaram covers an area of {{convert|25.5|sqkm|sqmi|abbr=on}} and had a population of 1,15,913 as of 2011. It is administered by a [[Local administration in Tamil Nadu#Urban Local Bodies|Selective grade municipality]]. Tertiary sector involving tourism is the major occupation. Roadways are the major means of transportation with a total of {{convert|64.12|km|mi|abbr=on}} of district roads including one national highway passing through the town. As of 2011, there were eleven government schools: six primary schools, three middle schools and two higher secondary schools in Chidambaram. [[Annamalai University]], established in 1929 in Chidambaram, is one of the oldest and most prominent universities in the state."
+}
+}
+}
+]
+},
+{
+"pageid": 1702759,
+"ns": 0,
+"title": "Chhapra",
+"revisions": [
+{
+"revid": 1388571195,
+"parentid": 1388539941,
+"timestamp": "2026-11-28T21:22:09Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in Bihar, India}}\n{{About|the municipality in Bihar, India|its namesake district|Saran District}}\n{{Use Indian English||date=January 2024}}\n{{Use dmy dates|date=January 2024}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Chhapra\n| native_name            = Chaparā\n| native_name_lang       = hi\n| other_name             = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| type                   = City\n| image                  = {{Photomontage | photo1a = Rajendra College Chhapra.jpg | photo2a = Chhapra Railway Station built under Nitish Kumar.jpg | size = 280 | spacing = 1 | position = centre | border = 0 | color = white  }}\n| alt                    = \n| caption                = [[Rajendra College, Chapra]]\n| coordinates            = {{coord|25.7848|N|84.7274|E|display=inline,title}}\n| subdivision_type       = [[Country]]\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_type6      = [[List of regions of India|Region]]\n| subdivision_type3      = Division\n| subdivision_type4      = [[List of districts of India|District]]\n| subdivision_type5      = Ward\n| subdivision_name1      = {{flagicon image|Bihar_Government_Banner.png}} [[Bihar]]\n| subdivision_type2      = [[Proposed states and union territories of India|Region]]\n| subdivision_name2      = [[Bhojpuri region|Bhojpur]]\n| subdivision_name3      = [[Saran division|Saran]]\n| subdivision_name4      = [[Saran district|Saran]]\n| subdivision_name5      = 45\n| government_footnotes   = \n| government_type        = [[Mayor–council government|Mayor–Council]]\n| governing_body         = Chhapra Municipal Corporation\n| leader_title1          = Mayor\n| leader_name1           = Laxmi Narayan Gupta<ref>{{cite news |last1=नाथ |first1=आशुतोष |date=24 January 2024 |title=छपरा में मेयर उपचुनाव के परिणाम ने चौंकाया, लालू यादव और तेज प्रताप ने अलग-अलग कैंडिडेट का किया था समर्थन |url=https://www.abplive.com/states/bihar/lakshmi-narayan-gupta-defeated-lalu-yadav-and-tej-pratap-candidates-in-chhapra-mayor-by-election-ann-2594146 |work=ABP |language=hi |access-date=26 January 2024}}</ref>\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_urban_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 36\n| elevation_ft           = \n| population_total       = 201597\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_urban       = 212955\n| population_rank        = \n| population_demonym     = Chaprahiya\n| demographics_type1     = [[Language]]\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]<ref name=\"langoff\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=9 March 2019|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[Urdu]]<ref name=\"langoff\"/>\n| demographics1_title3   = Regional\n| demographics1_info3    = [[Bhojpuri language|Bhojpuri]]<ref>{{cite web |title=Bhojpuri |url=https://www.ethnologue.com/language/bho |website=Ethnologue |access-date=22 September 2020 |language=en}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|Pincode(s)]]\n| postal_code            = 84120X\n| area_code              = [[Telephone numbers in India|+91-(0)6152]]\n| area_code_type         = [[Area Code]](s)\n| registration_plate     = BR-04\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]] (2011)\n| custom_data1_sec1      = 1015(females per 1000 males)<ref>{{cite web|url=http://www.census2011.co.in/census/city/167-chapra.html|title=Chapra City Census 2011 data|website=www.census2011.co.in}}</ref> [[male|♂]]/[[female|♀]]\n| website                = {{URL|saran.bih.nic.in}}<br />{{url|chapra.biharurban.in}}\n| footnotes              = \n| unemployment_rate      = \n| leader_title2          = Deputy Mayor\n| leader_name2           = Ragini Devi\n| custom_label2_sec1     = Literacy (2011)\n| custom_data2_sec1      = 81.30%\n| custom_label3_sec1     = [[Lok Sabha]] constituencies\n| custom_data3_sec1      = [[Saran (Lok Sabha constituency)|Saran]]\n| custom_label4_sec1     = [[Vidhan Sabha]] constituencies\n| custom_data4_sec1      = [[Chapra, Saran (Vidhan Sabha constituency)|Chapra (118)]]\n| custom_label5_sec1     = \n| custom_data5_sec1      = \n| custom_label4_sec2     = Avg. annual temperature\n| custom_data4_sec2      = {{convert|26|°C|°F}}\n| custom_label5_sec2     = Avg. summer temperature\n| custom_data5_sec2      = {{convert|32|°C|°F}}\n| custom_label6_sec2     = Avg. winter temperature\n| custom_data6_sec2      = {{convert|20|°C|°F}}\n}}\n'''Chhapra''' (ISO 15919: ''Chaparā'') is a city and the administrative headquarters of [[Saran district]] in the Indian state of [[Bihar]], India. It also serves as the headquarters of the [[Saran division]]. The city is situated near the confluence of the [[Ghaghara River]] and the [[Ganges River]] in the north-western part of Bihar."
+}
+}
+}
+]
+},
+{
+"pageid": 1702795,
+"ns": 0,
+"title": "Dang district, India",
+"revisions": [
+{
+"revid": 1388121698,
+"parentid": 1376424509,
+"timestamp": "2026-11-26T18:15:42Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the district in Gujarat, India|the district in Nepal|Dang District, Nepal}}\n{{Infobox settlement\n| name                   = Dang district\n| other_name             = Dandakaranya\n| nickname               = \n| type                   = [[List of districts of Gujarat|District]] of [[Gujarat]]\n| coordinates            = {{Coord|region:IN-GJ|format=dms|display=inline,title}}\n| image                  = Saputara Hill Station, 2006-10-25.jpg\n| alt                    = \n| caption                = Lakes near [[Saputara]]\n| mapframe               = yes\n| mapframe-point         = none\n| map_caption            = \n| latd                   = \n| latm                   = \n| lats                   = \n| latNS                  = \n| longd                  = \n| longm                  = \n| longs                  = \n| longEW                 = \n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Gujarat]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| seat_type              = Headquarters\n| seat                   = [[Ahwa]]\n| government_type        = \n| governing_body         = \n| leader_title           = District Collectorate\n| leader_name            = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 1,764\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 228,291\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = [[Languages]]\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]]\n| demographics1_title2   = Spoken\n| demographics1_info2    = [[Khandeshi language|Khandeshi]], [[Gujarati language|Gujarati]], [[Bhili language|Bhili]], [[Dhanki language|Dangi]], [[Marathi language|Marathi]], [[Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = GJ-30\n| website                = {{URL|dangs.nic.in}}\n| footnotes              = \n| official_name          = \n| image_map1             = Gujarat Dangs district.png\n| map_caption1           = Location of Dang district in Gujarat\n}}\n'''Dang district''' is a district in the southeastern part of the state of [[Gujarat]]. The administrative headquarters of the district are located in [[Ahwa]]. Dang has an [[area]] of 1,764&nbsp;km<sup>2</sup> and a population of 228,291 (as of 2011).<ref>{{cite web |url=http://www.censusindiamaps.net/page/India_WhizMap/IndiaMap.htm |title=Census GIS India |access-date=2009-08-27 |url-status=dead |archive-url=https://web.archive.org/web/20070703215108/http://www.censusindiamaps.net/page/India_WhizMap/IndiaMap.htm |archive-date=2007-07-03 }}</ref> As of 2011, it is the least populous of Gujarat's [[Districts of Gujarat|33]] districts.<ref name=\"districtcensus\">{{cite web |title=District Census Hand Book – Dangs |url=https://censusindia.gov.in/nada/index.php/catalog/414/download/1304/DH_2011_2422_PART_A_DCHB_THE_DANGS.pdf |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref> As per the Planning Commission, Dang is one of the most economically distressed districts out of 640 districts in India.<ref>[http://groundreport.com/Governance-in-Gujarat-Under-Modi-A-Critique/ \"Governance in Gujarat Under Modi - A Critique\"]</ref><ref>{{cite news |title=In Gujarat's Dangs District, Tribals Are Left With No Option but to Migrate For Survival |url=https://www.news18.com/news/india/in-gujarats-dang-district-tribals-are-left-with-no-option-but-to-migrate-for-survival-2089741.html |access-date=21 October 2022 |work=News18 |date=5 April 2019 |language=en}}</ref>  94% of the population belongs to one of the scheduled tribes.<ref>{{cite web|url=https://dangs.gujarat.gov.in/about-dang|title=About Dang}}</ref><ref>{{cite web|url=http://www.geocities.ws/prakashjm45/goa/eastindian.html|title=Konkanian Origin of the 'East Indians'}}</ref> The five Kings of Dangs are the only hereditary royals in India whose titles are currently recognized by the government owing to an agreement between the [[Government of India|East India Company]] and the Dang kings in 1842.<ref name=\"history1\" /><ref name=\"kings\">{{Cite web|title=DNA India {{!}} Latest News, Live Breaking News on India, Politics, World, Business, Sports, Bollywood|url=https://www.dnaindia.com/|access-date=2021-12-28|website=DNA India|language=en}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2101507,
+"ns": 0,
+"title": "Dalhousie, India",
+"revisions": [
+{
+"revid": 1375730319,
+"parentid": 1343944185,
+"timestamp": "2026-09-19T17:58:23Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Hill station in Himachal Pradesh, India}}\n{{Use dmy dates|date=April 2017}}\n{{Use Indian English|date=April 2017}}\n{{Infobox settlement\n| name = Dalhousie\n| native_name = {{lang|hi-Latn|ḍalhauzī}}\n| other_name = \n| type = [[Hill Station]]\n| image = {{Photomontage |photo1a=Dalhouise 1.jpg |photo2b=St John's Church, Dalhousie.jpg |photo2a=Kalatop Wildlife Sanctuary.JPG |photo3a=A landscape view of Banikhet.jpg |photo3b=Dalhousie in Winter.JPG |photo4b=Khajjiar lake.jpg\n|size=250\n|position=center\n|spacing=2\n|color=#FFFFFF\n|border=1\n|color_border = white\n}}\n| alt = \n| caption = <div style=\"background:#CEE0F2;\"> '''From top, left to right:<br />'''Uphill view of Dalhousie, [[Kalatop Khajjiar Sanctuary]], St. John's Church, Beautiful landscape of Dalhousie, Dalhousie covered in snow, [[Khajjiar]]</div>\n| nickname = \n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|32.53|N|75.98|E|display=inline,title}}\n| subdivision_type = [[Country]]\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = {{flagicon image|}} [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Chamba district|Chamba]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = [[James Broun-Ramsay, 1st Marquess of Dalhousie|Earl of Dalhousie]]\n| government_type = \n| governing_body = \n| leader_title = \n| leader_name = \n| unit_pref = \n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 1970\n| population_total = 7051\n| population_as_of = 2011\n| population_rank = [[List of cities in Himachal Pradesh by population|25 in HP]]\n| population_density_km2 = auto\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| population_footnotes = \n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 176304\n| area_code_type = Telephone code\n| area_code = +91 1899\n| registration_plate = HP-47\n| website = \n| footnotes = \n| demographics1_info1 = [[Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Chambeali]]\n}}\n'''Dalhousie''' ({{IPA|hi|ɖəlɦɔːziː}}) is a [[hill station]], near the [[town]] of [[Chamba, Himachal Pradesh|Chamba]] in [[Chamba district]] in the [[India|Indian]] state of [[Himachal Pradesh]]. It is situated across five hills and has an elevation of {{cvt|1,970|m}} above sea level.<ref name=Madan>{{cite book|title=India through the ages|url=https://archive.org/details/indiathroughages00mada|last=Gopal|first=Madan|year= 1990| page= [https://archive.org/details/indiathroughages00mada/page/177 177]|editor=K.S. Gautam|publisher=Publication Division, Ministry of Information and Broadcasting, Government of India}}</ref> It is {{Convert|17|km|mi}} from [[Khajjiar]] and {{Convert|35|km|mi}} from [[Chamba, Himachal Pradesh|Chamba]] town."
+}
+}
+}
+]
+},
+{
+"pageid": 2280740,
+"ns": 0,
+"title": "Cherthala",
+"revisions": [
+{
+"revid": 1391129404,
+"parentid": 1383714904,
+"timestamp": "2026-12-12T15:04:29Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=June 2014}}\n{{Use dmy dates|date=September 2021}}\n{{Infobox settlement\n| name                   = Cherthala\n| other_name             = \n| nickname               = \n| type                   = [[Municipalities of Kerala|Municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref>\n| image                  = Cherthala_Devi_temple_1.jpg\n| alt                    = Karthyayani Devi Temple\n| caption                = Cherthala\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|9|41|13|N|76|20|10|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts in India|District]]\n| subdivision_name2      = [[Alappuzha district|Alappuzha]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| leader_title           = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name            = [[P. Prasad]]\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 16.18\n| elevation_footnotes    = \n| elevation_m            = 2\n| population_total       = 45,827\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam]], [[English language|English]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 688524\n| area_code_type         = Telephone code\n| area_code              = 0478\n| registration_plate     = [[List of RTO districts in India#KL.E2.80.94Kerala|KL]]-32\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 1030 [[male|♂]]/[[female|♀]]\n| custom_label2_sec1     = [[Lok Sabha]] constituency\n| custom_data2_sec1      = Alappuzha\n| custom_label3_sec1     = [[Vidhan Sabha]] constituency\n| custom_data3_sec1      = [[Cherthala (State Assembly constituency)|Cherthala]]\n| custom_label4_sec1     = Nearest cities\n| custom_data4_sec1      = [[Alappuzha]] (22&nbsp;km),\n[[Kochi]] (40&nbsp;km)\n| website                = \n| footnotes              = \n| official_name          = \n}}\n\n'''Cherthala''' is a [[municipality]]  in the southern suburb of [[kochi]] situated within  [[Alappuzha district]] of Kerala, India,<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/cherthala/id/2594 |title=Cherthala, Alappuzha District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-06}}</ref><ref>{{Cite web |url=https://alappuzha.nic.in/en/15-cherthala/ |title=15-Cherthala {{!}} District Alappuzha, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-06}}</ref> located along the [[National Highway 66 (India)|National Highway 66]] of about {{convert|22|km|mi|abbr=on}} north of the district headquarters [[Alappuzha]] and {{convert|40|km|mi|abbr=on}} south of the commercial city [[Kochi]].\n\nAs per the [[2011 Indian census]], Cherthala has a population of 45,821 people, and a population density of {{convert|2727|/sqkm|abbr=on}}."
+}
+}
+}
+]
+},
+{
+"pageid": 3169237,
+"ns": 0,
+"title": "Chikmagalur",
+"revisions": [
+{
+"revid": 1389572710,
+"parentid": 1389567907,
+"timestamp": "2026-12-04T14:10:53Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the municipality in India|its namesake district|Chikmagalur district}}\n{{Use dmy dates|date=August 2026}}\n{{Use Indian English|date=August 2026}}\n{{Infobox settlement\n| name = Chikmagalur\n| official_name = Chikkamagaluru\n| native_name = \n| other_name = \n| type = [[City]]\n| image = Chikmagalur, India. (7793316622).jpg\n| alt = \n| caption = \n| nickname = The Land of Coffee\n| pushpin_map = \n| pushpin_alt = \n| pushpin_caption = \n| pushpin_label_position = \n| mapframe = yes\n| mapframe-zoom = 6\n| map_alt = \n| map_caption = Chikmagalur in Karnataka\n| coordinates = {{coord|13.325246|N|75.792399|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = {{flagicon image|Seal of Karnataka.svg|Emblem of Karnataka}} [[Karnataka]]\n| subdivision_type2 = [[District]]\n| subdivision_name2 = [[Chikmagalur district|Chikmagalur]]\n| subdivision_type3 = [[Region]]\n| subdivision_name3 = [[Malenadu]]<ref>https://urbanaut.app/spot/oh-malenadu-western-ghats-of-karnataka</ref>\n| established_title = <!-- Established -->\n| established_date = \n| founder = King Rukmangada\n| government_type = \n| governing_body = City Municipal Council\n| leader_title1 = CMC Commissioner\n| leader_name1 = B C Basavaraju\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 32.74\n| area_rural_km2 = 1581.53\n| area_rank = \n| elevation_footnotes = _at_[[Karnataka State Road Transport Corporation|bus]]_stand\n| elevation_m = 1040\n| population_as_of = 2011\n| population_footnotes = <ref>{{cite web|url=https://censusindia.gov.in/nada/index.php/catalog/601/download/2052/DH_2011_2916_PART_B_DCHB_CHIKMAGALUR.pdf|access-date= 30 July 2023|title= Census Data Handbook 2011}}</ref>\n| population_total = 118,401\n| population_rural = 186967\n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 577101, 577102 <ref>{{cite web|url=https://www.indiapost.gov.in/vas/pages/LocatePostOffices.aspx|access-date= 16 April 2024|title= Post Offices of Chikkamagaluru}}</ref>\n| registration_plate = [[List of RTO districts in India#KA—Karnataka|KA-18]]\n| website = {{URL|chickamagalurcity.mrc.gov.in}}\n| footnotes = |\n| demographics1_info1 = [[Kannada]]\n}}\n'''Chikmagalur''' (officially '''Chikkamagaluru''',<ref name=\"official_name\">{{cite news |title=Bangalore becomes 'Bengaluru'; 11 other cities renamed |url=https://economictimes.indiatimes.com/news/politics-and-nation/bangalore-becomes-bengaluru-11-other-cities-renamed/articleshow/45002333.cms |work=The Economic Times |agency=PTI |date=1 November 2014 |location=Bangalore |access-date=19 April 2024}}</ref> {{IPA|kn|t͡ʃikːɐmɐɡɐɭuːru|IPA}}), previously known as ''Kiriya-Muguli'',<ref>{{cite web|url=http://www.gazetteer.karnataka.gov.in/storage/pdf-files/Chikmagalur%201981%20Chapter%20(1).pdf|access-date=13 April 2024|title=Old name of Chikkamagaluru}}</ref> is a city, taluka and the headquarters of [[Chikmagalur district]] in the [[India]]n state of [[Karnataka]].<ref>{{Cite news |title=A bright shade of green |url=https://www.deccanherald.com/india/karnataka/a-bright-shade-green-2534783 |work=Deccan Herald |date=6 December 2010 |access-date=26 December 2024}}</ref> Located on the foothills of the [[Baba Budangiri|Chandra Drona Mountain range]] of the [[Western Ghats]], the city attracts tourists from around the world for its pleasant and favourable [[hill station]] climate, [[tropical rainforest]] and [[coffee]] estates. The pristine [[Baba Budangiri]] lies to the north of Chikmagalur, where it is believed that [[Baba Budan]] introduced coffee to India.<ref>{{Cite web |title=About Chikkamagaluru |url=http://www.chickmagalur.nic.in/htmls/about_chickmagalur.htm |archive-url=https://web.archive.org/web/20160201111442/http://www.chickmagalur.nic.in/htmls/about_chickmagalur.htm |archive-date=1 February 2016 |access-date=1 August 2026 |website=www.chickmagalur.nic.in}}</ref><ref>{{Cite web |title=Oh! Malenadu - Western Ghats of Karnataka {{!}} Experiences in Bengaluru |url=https://urbanaut.app/spot/oh-malenadu-western-ghats-of-karnataka |access-date=2026-12-04 |website=Urbanaut |language=en}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3245452,
+"ns": 0,
+"title": "Charkhi Dadri",
+"revisions": [
+{
+"revid": 1388593213,
+"parentid": 1373641962,
+"timestamp": "2026-11-28T23:27:14Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the town of Haryana|the town in Uttar Pradesh|Dadri}}\n{{Use dmy dates|date=October 2017}}\n{{Use Indian English|date=October 2020}}\n{{Infobox settlement\n| name = Charkhi Dadri\n| native_name = \n| native_name_lang = Hindi\n| other_name = \n| type = City\n| translit_lang1_info = \n| image = \n| alt = \n| caption = \n| nickname = \n| pushpin_map = India Haryana#India3\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Haryana, India\n| coordinates = {{coord|28.59|N|76.27|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Haryana]]\n| subdivision_name2 = [[Charkhi Dadri district|Charkhi Dadri]]\n| established_title = <!-- Established -->\n| established_date = 2016\n| named_for = \n| government_type = [[Municipal council (India)|Municipal Council]]\n| governing_body = Charkhi Dadri Municipal Council<ref>{{cite web |title= Charkhi Dadri Municipal Council |url=https://charkhidadri.gov.in/municipal-committee/ |date=June 2024}}</ref>\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = \n| population_as_of = \n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 127306\n| population_total = 44892\n| area_code = 01250\n| area_code_type = Telephone code\n| iso_code = [[ISO 3166-2:IN|IN-HR]]\n| registration_plate = HR-19, HR-84\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = [[Kosli]], [[Bhiwani]],  [[Rohtak]]\n| custom_label1_sec2 = [[Climate of India|Climate]]\n| custom_data1_sec2 = [[Climatic regions of India|Dry]] <small>([[Köppen climate classification|Köppen]])</small>\n| website = {{URL|charkhidadri.gov.in}}\n| footnotes = \n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Spoken\n| demographics1_info2 = [[Haryanvi]] ([[Bangru language (Haryana)|Bangru]] and [[Ahirwati]]), [[Hindi]]\n| custom_label2_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data2_sec1 = 54:46 [[male|♂]]/[[female|♀]]\n| custom_label3_sec1 = Literacy\n| custom_data3_sec1 = 70%\n| custom_label4_sec1 = [[Vidhan Sabha]] constituency\n| custom_data4_sec1 = [[Dadri (Haryana Vidhan Sabha constituency)]]\n}}\n\n'''Charkhi Dadri''' is a city and the headquarters of [[Charkhi Dadri district]] in the Indian state of [[Haryana]], about 90&nbsp;km from the national capital Delhi.<ref>{{cite web|title=Charkhi Dadri is state's 22nd district|url=https://www.tribuneindia.com/news/archive/charkhi-dadri-is-state-s-22nd-district-297332/|website=tribuneindia|publisher=The Tribune Trust|access-date=20 November 2016}}</ref> The town was made by joining the villages of Charkhi and Dadri after urban development. Charkhi Dadri is on [[National Highway 149B (India)|NH 148B]] between [[Narnaul]] to [[Bathinda]] and NH 348B between Meerut to Pilani segment passing through the city."
+}
+}
+}
+]
+},
+{
+"pageid": 3498179,
+"ns": 0,
+"title": "Devanahalli",
+"revisions": [
+{
+"revid": 1387994321,
+"parentid": 1387733078,
+"timestamp": "2026-11-26T07:34:15Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Devanahalli\n| native_name            = \n| native_name_lang       = \n| other_name             = Devanadoddi\n| nickname               = \n| type                   = Town\n| image                  = File:Devanahalli Montage.png\n| alt                    = \n| caption                = Devanahalli Montage Clockwise from Top to Bottom: [[Tipu Sultan]] Birthplace, Town view from the fort, Fort walls outside view, Inside fort view, Dmart Store\n| pushpin_map            = India Karnataka#India\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|13.23|N|77.7|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Bengaluru North District]]<ref name=\"DB\" />\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = Devanahalli Town Municipal Council{{efn|name=DevanahalliTMC|Devanahalli is governed by the Devanahalli Town Municipal Council (TMC). It is not part of the [[Bruhat Bengaluru Mahanagara Palike]] (BBMP). The TMC was established in 1938.}}\n| leader_title1          = [[Member of the Legislative Assembly (India)|Member of the Legislative Assembly]] - [[Karnataka Legislative Assembly]]\n| leader_name1           = [[K. H. Muniyappa]], MLA\n| leader_title2          = [[District magistrate|Deputy Commissioner]]\n| leader_name2           = Basavaraju A.B, [[Indian Administrative Service|IAS]]<ref>{{cite web|url=https://bangalorerural.nic.in/en/divisions/deputy-commissioners-office/|title=Deputy Commissioners Office - Bangalore Rural District |work=Bangalore|access-date=2025-07-03}}</ref>\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 16\n| area_rural_km2         = 413\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 28051 <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/587/download/1996/DH_2011_2929_PART_B_DCHB_BANGALORE_RURAL.pdf|access-date=29 September 2023|title=Census Data Handbook 2011}}</ref>\n| population_rural       = 146705\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Kannada]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 562110\n| registration_plate     = KA-43\n| website                = http://www.devanahallitown.mrc.gov.in\n| footnotes              = \n}}\n\n'''Devanahalli''', also called \"Devandahalli\", \"Dyaavandalli\", '''Devanadoddi''', and '''Devanapura''', is a town and [[Satellite city|satellite town]] of [[Bengaluru]]{{efn|name=DevanahalliTMC}} in [[Bengaluru North District]]{{efn|On July 2, 2025, the [[Government of Karnataka]] officially renamed [[Bangalore Rural district]] as [[Bengaluru North District]].<ref name=\"DB\">{{cite web|url=https://www.ndtv.com/india-news/karnataka-cabinet-renames-bengaluru-rural-as-bengaluru-north-8814053 |title=Karnataka Cabinet Renames Bengaluru Rural As Bengaluru North|publisher=[[NDTV]] |access-date=2025-07-03}}</ref>}} in the state of [[Karnataka]] in [[India]].<ref name=\"bangalorerural.kar.nic.in\">{{Cite web |url=http://bangalorerural.kar.nic.in/english/devenahalli.asp |title=Office of the Deputy Commissioner Bangaluru Rural District |access-date=20 June 2016 |archive-url=https://web.archive.org/web/20160619002146/http://bangalorerural.kar.nic.in/english/devenahalli.asp |archive-date=19 June 2016 }}</ref> The town is located next to [[Nandi Hills, India|Nandi Hills]]{{efn|Devanahalli is 19.9 km to [[Nandi Hills, India]].}} and {{Convert|40|km|mi}} to the north-east of Bengaluru.\n\nDevanahalli is the site of [[Kempegowda International Airport]]. A multibillion-dollar Devanahalli Business Park with two IT Parks are coming up on nearly {{convert|400|acre|km2}} adjoining the airport. An Aerospace Park, Science Park and a {{INRConvert|10|b}} Financial City are also coming up.<ref>{{cite web |url=http://www.igovernment.in/site/karnataka-approves-rs-943bn-investment-projects-37249 |title=Karnataka approves Rs 943bn investment projects |publisher=iGovernment.in |date=2010-03-30 |access-date=2013-08-18 |archive-url=https://web.archive.org/web/20120228205929/http://www.igovernment.in/site/karnataka-approves-rs-943bn-investment-projects-37249 |archive-date=2012-02-28 }}</ref> A new satellite ring road will connect the city with [[Doddaballapura|Doddaballapur]]. Devanahalli is situated near the upcoming {{INRConvert|1500|b}}, {{convert|12000|acre|km2|adj=on}} [[BIAL IT Investment Region]], to be the largest IT region in India.<ref>{{cite web|url=http://www.hindu.com/2010/01/29/stories/2010012953620400.htm |archive-url=https://web.archive.org/web/20100201235839/http://www.hindu.com/2010/01/29/stories/2010012953620400.htm |archive-date=2010-02-01 |title=Karnataka / Bangalore News: State Cabinet approves IT park near Devanahalli airport |date=2010-01-29 |work=[[The Hindu]] |access-date=2013-08-18}}</ref>\n\nTotal infrastructure development in the area is estimated to be well over {{INRConvert|20450|b}}  over the next two years. With significant commercial and residential development in the area, real estate is in high demand in the region.<ref>{{cite web|url=http://www.deccanherald.com/content/39488/devanahalli-aerospace-park-amp-sez.html |title=Devanahalli aerospace park & SEZ gathering steam |publisher=Deccanherald.com |access-date=2013-08-18}}</ref> Devanahalli is the birthplace of [[Tipu Sultan]], popularly known as the \"Tiger of Mysore\".<ref name=\"Hasan\">{{cite book |last=Hasan |first=Mohibbul |title=History of Tipu Sultan |url=https://books.google.com/books?id=hkbJ6xA1_jEC |access-date=19 January 2013 |year=2005 |publisher=Aakar Books |isbn=81-87879-57-2 |page=6 }}</ref>\n\nDevanahalli is considered the de facto capital of Bengaluru North District."
+}
+}
+}
+]
+},
+{
+"pageid": 3502894,
+"ns": 0,
+"title": "Chikkaballapur",
+"revisions": [
+{
+"revid": 1391775280,
+"parentid": 1391774669,
+"timestamp": "2026-12-15T23:49:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}{{More citations needed|date=December 2026}}{{For|the district|Chikkaballapura district}}{{Infobox settlement\n| name                   = Chikkaballapur\n| official_name          =\n| other_name             =\n| type                   = City\n| image                  =\n| alt                    =\n| caption                =\n| pushpin_map            =\n| pushpin_label_position =\n| pushpin_alt            =\n| pushpin_caption        =\n| mapframe               = yes\n| mapframe-zoom          = 6\n| map_alt                =\n| map_caption            = Chikkaballapur in Karnataka\n| coordinates            = {{coord|13|26|7.906|N|77|43|53.562|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| established_title      = <!-- Established -->\n| established_date       =\n| founder                =\n| named_for              =\n| government_type        =\n| governing_body         = City Municipal Council\n| unit_pref              = Metric\n| area_footnotes         =\n| area_total_km2         = 18.25\n| area_rural_km2         = 635\n| area_rank              =\n| elevation_footnotes    =\n| elevation_m            = 915\n| population_total       = 63652\n| population_rural       = 148884\n| population_as_of       = 2011\n| population_footnotes   = <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/599/download/2044/DH_2011_2928_PART_B_DCHB_CHIKKABALLAPURA.pdf|access-date=1 March 2024|title=Census Data Handbook 2011}}</ref>\n| population_density_km2 = auto\n| population_rank        =\n| population_demonym     =\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 562101<ref name=\"pincode\">{{cite web|url=https://pin-code.net/in-loc/chickballapur-pin-code/512053/|title=Chikkballapur Pin code|publisher=pin-code.net|accessdate=28 May 2021}}</ref>\n| registration_plate     = [[List of RTO districts in India#KA—Karnataka|KA-40]]\n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Chikballapur Lok Sabha constituency]]\n| website                = {{url\n|http://www.chikkaballapurcity.mrc.gov.in}}\n| footnotes              =\n| demographics1_info1    = [[Kannada]]\n}}\n\n'''Chikkaballapur''', or '''Chikkaballāpura''', is the district headquarters of the newly created [[Chikkaballapur district]] in the state of [[Karnataka]], India, which was carved out from [[Kolar district]]. It is located within {{Cvt|3|km}} of [[Muddenahalli]] (the birthplace of eminent engineer and statesman Sir [[Mokshagundam Visvesvarayya]]). A $400 million pharmaceutical special economic zone is being constructed in Chikkaballapur{{when|date=October 2025}} on {{cvt|1.32|km2}}, the first of its kind in India.<ref>{{Cite web |title=Business News Today: Latest Business News, Finance News |url=https://www.thehindubusinessline.com/ |access-date=15 December 2026 |website=BusinessLine |language=en}}</ref>  Furthermore, the noted Traveler Bungalow is being converted into a state-of-the-art bus terminus.{{when|date=October 2025}} A new district government headquarters and police headquarters<ref>http://www.expressbuzz.com/edition/story.aspx?Title=15+police+stations+sanctioned+for+state&artid=wmHvsIUM|eU=&SectionID=7GUA38txp3s=&MainSectionID=fyV9T2jIa4A=&SectionName=zkvyRoWGpmWSxZV2TGM5XQ==&SEO={{dead link|date=November 2016 |bot=InternetArchiveBot |fix-attempted=yes }}</ref> is being constructed at a cost of $5 million.{{when|date=October 2025}} In addition, the state government is releasing over $10 million to develop the city and expand underground sanitary systems. It is a regional transport and educational hub, and is a major site for [[grapes|grape]], [[grain]], and [[silk]] cultivation.{{cn|date=September 2024}}"
+}
+}
+}
+]
+},
+{
+"pageid": 3505837,
+"ns": 0,
+"title": "Kadapa",
+"revisions": [
+{
+"revid": 1388187994,
+"parentid": 1386330058,
+"timestamp": "2026-11-26T23:55:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in Andhra Pradesh, India}}\n{{About|the Kadapa city|Kadapa district|Kadapa district|other uses}}\n{{Use Indian English|date=August 2016}}\n{{Use dmy dates|date=August 2016}}\n{{Infobox settlement\n| name = Kadapa\n| image = 200 years memorable pylon.jpg\n| caption = Pylon commemorative of 200 years\n| official_name = \n| native_name = \n| other_name = Cuddapah\n| type = [[City corporation]]\n| total_type = [[City corporation]]\n| pushpin_map = India Andhra Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|14|28|11.425|N|78|49|26.352|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{IND}}\n| subdivision_type1 = State\n| subdivision_type2 = Region\n| subdivision_type3 = [[List of districts of India|District]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_name2 = [[Rayalaseema]]\n| subdivision_name3 = [[Kadapa district|YSR Kadapa District]]\n| governing_body = [[Kadapa Municipal Corporation]] [[Annamayya Urban Development Authority|Annamayya Urban Development Authority (AUDA)\n]]\n| leader_title1 = [[Andhra Pradesh Legislative Assembly|MLA]]\n| leader_name1 = [[Reddeppagari Madhavi Reddy]]([[Telugu Desam Party|TDP]])\n| leader_title2 = [[Parliament of India|MP]]\n| leader_name2 = [[Y. S. Avinash Reddy]]([[YSR Congress Party|YSRCP]])\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 164.08\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 138\n| population_total = 466,000\n| population_as_of = 2022\n| population_footnotes = \n| population_density_km2 = auto\n| population_ = \n| population_metro_footnotes = \n| population_rank = [[List of most populous cities in India|126th (India)]]<br />[[List of cities in Andhra Pradesh by population|8th (Andhra Pradesh)]]\n| population_demonym = Kadapollu\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 516001,002,003,004,005,126\n| area_code = 08562\n| area_code_type = [[Telephone code]]\n| registration_plate = AP-39 (now), AP-04 (previous)\n| website = {{URL|https://kmc.ap.gov.in/}}\n| footnotes = \n| demographics1_info1 = [[Telugu language|Telugu]] <br />[[Urdu language|Urdu]]\n| image_size = \n| alt = \n| image_flag = \n| image_blank_emblem = \n| image_seal = \n| established_title1 = Incorporated (Municipality)\n| established_date1 = 1868\n| established_title2 = Incorporated (Corporation)\n| established_date2 = 2004\n| government_type = [[Municipal corporation]]\n| leader_party = \n| leader_title = [[Kadapa Municipal Corporation|Mayor]]\n| leader_name = ''Vacant'' (since 18 March 2026)\n| mapframe = yes\n| mapframe-zoom = 12\n| mapframe-wikidata = yes\n| map_caption = Interactive map\n}}\n\n'''Kadapa''' is a city in the southern part of [[Andhra Pradesh]], India. It is located in the [[Rayalaseema]] region, and is the district headquarters of [[YSR Kadapa district]]. It is located {{convert|8|km|mi}} south of the [[Penna River]]. The city is surrounded on three sides by the [[Nallamala]] and [[Palkonda Hills]] lying on the tectonic landscape between the Eastern and Western ghats. Black and red ferrous soils occupy the region. The city is nicknamed \"Gadapa\" ('threshold') since it is the gateway from the west to the hills of [[Tirumala]].\n\nKadapa has been under different rulers in its history, including the [[Cholas]], the [[Vijayanagara Empire]] and the [[Kingdom of Mysore]]."
+}
+}
+}
+]
+},
+{
+"pageid": 3634380,
+"ns": 0,
+"title": "Cheyyar",
+"revisions": [
+{
+"revid": 1376682184,
+"parentid": 1374269700,
+"timestamp": "2026-09-25T17:04:47Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|other places with same/similar name|Cheyyar (disambiguation)}}\n{{Use dmy dates|date=January 2022}}\n{{Use Indian English|date=June 2018}}\n{{more citations needed|date=June 2017}}\n{{Infobox settlement\n| name             = Cheyyar\n| image            = File:Vedhapureshwar temple at bank of cheyyar river.jpg\n| native_name      = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = ta\n| other_name       = \n| type             = Town\n| alt              = \n| caption          = Tiruvetipuram  at Cheyyar river bank\n| nickname         = River Town\n| pushpin_map      = India\n\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Cheyyar, Tamil Nadu\n| coordinates            = {{coord|12.662000|N|79.543500|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Tiruvannamalai District]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Second Grade Municipality\n| governing_body         = Tiruvetipuram Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 123\n| population_footnotes   = \n| population_total       = 37802\n| population_metro       = 53802\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 604407\n| area_code_type         = Telephone code\n| area_code              = +91-4182 / 04182\n| registration_plate     = TN-97\n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Arani (Lok Sabha constituency)]]\n| custom_label2_sec1     = [[Vidhan Sabha]] constituency\n| custom_data2_sec1      = [[Cheyyar (State Assembly Constituency)]]\n| website                = \n| official_name          = Tiruvetipuram\n}}\n'''Cheyyar, '''officially '''Tiruvetipuram''' is a Town in the [[Tiruvannamalai District]] in the [[Tamil Nadu]] state of [[South India]]. The most common name of this town is Cheyyar but it is also referred to as Tiruvetipuram in many government records. The town has an ancient temple called [[Vedapureeswarar Temple, Cheyyar|Vedapureeswarar Temple]] situated on the banks of the river.<ref>{{cite web |url=http://www.templenet.com/Tamilnadu/s053.html |title= Vedapureeswarar temple |access-date=2007-03-13}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3688658,
+"ns": 0,
+"title": "Dandeli",
+"revisions": [
+{
+"revid": 1379501085,
+"parentid": 1379500756,
+"timestamp": "2026-10-10T10:32:50Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{EngvarB|date=September 2013}}\n{{Use dmy dates|date=November 2022}}<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Dandeli\n| type                   = City\n| image                  = Dandeli_1.jpg\n| alt                    = \n| caption                = Kali River\n| nickname               = Green City\n| pushpin_map            = India Karnataka\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|15.252257|N|74.622185|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_type2      = [[Region]]\n| subdivision_name2      = [[Malenadu]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Uttara Kannada district|Uttara Kannada]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Democratic\n| governing_body         = City Municipal Council\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 8.5\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 472\n| population_total       = 52108\n[https://web.archive.org/web/20120531135147/http://www.dandelicity.gov.in/]\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 581325<ref>{{cite web|url=https://www.indiapost.gov.in/post-office-details?pincode=581325|access-date=27 February 2026|title=Dandeli PIN Code}}</ref>\n| area_code              = +91 8284\n| area_code_type         = Telephone code\n| registration_plate     = KA 65\n| website                = {{URL|www.dandelicity.mrc.gov.in <!-- Only the official website goes here.  Other external links can go at end of article -->}}\n| footnotes              = \n| demographics1_info1    = [[Kannada]]\n}}\n\n'''Dandeli''' is a taluk in [[Uttara Kannada]] district of [[Karnataka]], India, in the [[Malenadu]] region."
+}
+}
+}
+]
+},
+{
+"pageid": 4024002,
+"ns": 0,
+"title": "Chengannur",
+"revisions": [
+{
+"revid": 1391129387,
+"parentid": 1388119873,
+"timestamp": "2026-12-12T15:04:17Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Municipal town in Kerala, India}}\n{{more citations needed|date=May 2021}}\n{{Use dmy dates|date=June 2018}}\n{{Use Indian English|date=June 2018}}\n{{Infobox settlement\n| official_name          = Chengannur\n| native_name            = \n| other_name             = \n| type                   = [[Municipalities of Kerala|Municipality]]<ref name=\"lsgkerala.gov.in\">{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref>\n| image_size             = \n| caption                = \n| image_flag             = \n| flag_size              = \n| image_seal             = \n| seal_size              = \n| nickname               = \n| motto                  = \n| image_map              = \n| map_size               = \n| map_caption            = \n| pushpin_map            = Kerala#India\n| pushpin_label_position = \n| pushpin_map_size       = \n| pushpin_caption        = \n| coordinates            = {{coord|9|19|6.54|N|76|36|50.46|E|display=inline}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States of India|State]]\n| subdivision_type2      = [[Districts of India|District]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_name2      = [[Alappuzha]]\n| established_title      = \n| established_date       = \n| government_type        = [[Municipalities of Kerala|Municipality]]\n| government_body        = \n| leader_title           = \n| leader_name            = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 14.60\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 7\n| elevation_ft           = \n| population_total       = 23,466\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| postal_code_type       = Post code\n| postal_code            = 689121\n| area_code              = 0479\n| custom_label1_sec1     = Vehicle Code\n| custom_data1_sec1      = [[List of RTO districts in India#KL.E2.80.94Kerala|KL-30]]\n| website                = {{URL|http://www.chengannurmunicipality.in/}}\n| footnotes              = \n| time_zone              = [[Indian Standard Time|IST]]\n| utc_offset             = +5.30\n| custom_label2_sec2     = Nearest cities\n| custom_data2_sec2      = [[Pathanamthitta]] (25&nbsp;km),\n[[Kottayam]] (36&nbsp;km), [[Alappuzha]] (43&nbsp;km), [[Kollam]] (58&nbsp;km)\n| name                   = \n}}\n\n[[File:Chengannur (CNGR).jpg|thumb|271x271px|Chengannur Railway Station]]\n\n'''Chengannur''' ({{IPA|ml|t͡ʃeŋ:e̞n:u:r|IPA}}) is a [[Municipalities of Kerala|municipality]]<ref name=\"lsgkerala.gov.in\">{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref> in the [[Alappuzha district]] of [[Kerala]], [[India]].<ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/881002/20 |title=Kudumbashree {{!}} City Profile in PMAY - Chengannur |website=www.kudumbashree.org |access-date=2026-08-06}}</ref><ref>{{Cite web |url=https://www.newsonair.gov.in/kerala-congress-president-mallikarjun-kharge-to-campaign-for-udf-in-chengannur-and-wayanad-today/ |title=Kerala: Congress president Mallikarjun Kharge to campaign for UDF in Chengannur and Wayanad today {{!}} DD News On Air |website=newsonair.gov.in |language=en |access-date=2026-08-06}}</ref> It is located {{convert|43|km|1|abbr=on}} southeast of the district headquarters in [[Alappuzha]] and about {{convert|117|km|1|abbr=on}} north of the state capital [[Thiruvananthapuram]]. Although Chengannur is part of Alappuzha district, it lies closer to the other district headquarters, [[Pathanamthitta]], about {{convert|24|km|mi|abbr=on}} to its northwest. As per the [[2011 Indian census]], Chengannur has a population of 23,466 people and a population density of {{convert|1607|/sqkm|abbr=on}}.\n\nToday, Chengannur is a primary economic and cultural hub of the [[Onattukara]] region. The town is noted for the [[Chengannur Mahadeva Temple]]<ref>{{cite web|url=http://chengannurtemple.com|title=Chengannur Mahadeva Temple|website=chengannurtemple.com}}</ref> and the [[Old Syrian Church, Chengannur|Old Syrian Church]] of the ancient [[Saint Thomas Christians|St. Thomas Christians]] community. It is also a major point for pilgrims to the [[Sabarimala Temple]], and thus has been described as \"The Gateway to Sabarimala\".<ref>{{cite news | url=https://www.thehindu.com/news/national/kerala/An-online-gateway-to-the-Sabarimala/article15721947.ece | archive-url=https://web.archive.org/web/20230822100142/https://www.thehindu.com/news/national/kerala/An-online-gateway-to-the-Sabarimala/article15721947.ece | url-status=live | archive-date=22 August 2023 | title=An online gateway to the Sabarimala | newspaper=The Hindu | url-access=limited | date=30 November 2010 }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5432670,
+"ns": 0,
+"title": "Contai",
+"revisions": [
+{
+"revid": 1391009798,
+"parentid": 1386159891,
+"timestamp": "2026-12-11T22:27:08Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the city in West Bengal, India|1 its namesake community development block|Contai I|2 another namesake community development block|Contai III}}\n{{Use dmy dates|date=September 2021}}\n{{Use Indian English|date=June 2018}}\n{{Infobox settlement\n| name                   = Contai\n| other_name             = Kanthi\n| type                   = City\n| image                  = \n| alt                    = \n| caption                = [[Contai railway station|Contai Railway Station]]\n| nickname               = Coastal City\n| pushpin_map            = India West Bengal#India3\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in West Bengal, India\n| coordinates            = {{coord|21.78|N|87.75|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[West Bengal]]\n| subdivision_name2      = [[Midnapore East]]\n| established_title      = <!-- Established -->\n| established_date       = 1958\n| founder                = \n| named_for              = \n| government_type        = [[Municipal Corporations in India|Municipality]]\n| governing_body         = Contai Municipality\n| leader_title           = Chairman\n| leader_name            = Manasi Panda\n| unit_pref              = Metric\n| area_footnotes         = <ref>{{cite web|title=Contai Municipality}}</ref>\n| area_total_km2         = 14\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 6\n| population_total       = 92,226\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = 4492\n| population_rank        = \n| population_demonym     = Medinipur\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 721401\n| area_code              = 91-3220\n| area_code_type         = Telephone code\n| registration_plate     = WB-31-xxxx, WB-32-xxxx\n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Contai (Lok Sabha constituency)|Contai]]\n| website                = {{URL|contaimunicipality.org.in/}}\n| footnotes              = \n| demographics1_info1    = [[Bengali language|Bengali]], English\n| custom_label2_sec1     = [[Vidhan Sabha]] constituency\n| custom_data2_sec1      = [[Contai South (Vidhan Sabha constituency)|Contai South]]\n| official_name          = Contai Municipality\n| subdivision_type3      = [[Subdivision (India)|Sub Division]]\n| subdivision_name3      = [[Contai subdivision]]\n}}\n\n'''Contai''', also known as '''Kanthi''' ({{Transliteration|bn|ISO|Kām̐thi}}, {{IPA|bn|kãt̪ʰi}}),<ref>[https://www.anandabazar.com/west-bengal/midnapore/no-maintenance-in-heritage-building-1.444530 Etymology of Kanthi]</ref> is a coastal and subdivisional city and a municipality in East Midnapore district, [[West Bengal]], India. It is the headquarters of the [[Contai subdivision]].<ref>{{Cite web |title=Subdivision & Blocks {{!}} Purba Medinipur {{!}} India |url=https://purbamedinipur.gov.in/subdivision-blocks/ |access-date=2024-01-24 |language=en-US}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5711993,
+"ns": 0,
+"title": "Chaupal, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1382927336,
+"parentid": 1377581218,
+"timestamp": "2026-10-31T01:17:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Chopal\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = Bijat Maharaj Temple-Sarain-Chaupal-Himachal Pradesh-India.JPG\n| alt = \n| caption = Bijat Maharaj Temple in Sarain village, Chopal.\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|30.95|N|77.58|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Shimla district|Shimla]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| leader_title = BJP\n| leader_name = Balbir Singh Verma\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 8\n| elevation_footnotes = \n| elevation_m = 2550\n| population_total = 7,886\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Mahasu Pahari]] (Bishashau)<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| demographics1_title3 = \n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 171211\n| area_code_type = Telephone code\n| area_code = 01783\n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal Pradesh|HP]]- 08, 08A, 08B, 08C\n| website = \n| footnotes =\n}}\n'''Chopal''' (also spelled '''Chaupal''') is a town and [[Nagar Panchayat]] in [[Shimla district]] of [[Himachal Pradesh]], India."
+}
+}
+}
+]
+},
+{
+"pageid": 5712308,
+"ns": 0,
+"title": "Chhota Udaipur",
+"revisions": [
+{
+"revid": 1389548130,
+"parentid": 1386289396,
+"timestamp": "2026-12-04T09:48:14Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=May 2018}}\n{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Chhota Udaipur\n| image                  = Kusum Vihar, Chhota Udaipur.png\n| alt                    = \n| caption                = Kusum Vihar  Palace\n| native_name_lang       = fg\n| type                   = Town\n| pushpin_map            = India Gujarat#India3\n| pushpin_label_position = left\n| pushpin_caption        = Location in Gujarat, India\n| coordinates            = {{coord|22|18|20|N|74|0|50|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Gujarat]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Chhota Udaipur district|Chhota Udaipur]]\n| established_title      = <!-- Established -->\n| unit_pref              = Metric\n| population_total       = 25,787\n| population_as_of       = 2011\n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]], [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 391165\n| registration_plate     = GJ-34\n| website                = {{URL|gujaratindia.com}}\n}}\n'''Chhota Udaipur''' is a City and a [[Municipality]] in [[Chhota Udaipur District]] of [[Gujarat]] in India. It's also a Administrative Headquarter of the district. It was established on August 15, 2013, by dividing [[Vadodara district]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5712619,
+"ns": 0,
+"title": "Chikkodi",
+"revisions": [
+{
+"revid": 1389737505,
+"parentid": 1380101539,
+"timestamp": "2026-12-05T09:54:19Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Karnataka, India}}\n{{Use dmy dates|date=May 2024}}\n{{Use Indian English|date=May 2018}}\n\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Chikkodi\n| other_name = \n| type = \n| image = Mini Vidhanasoudha Chikodi.jpg\n| alt = \n| caption = Mini Vidhanasoudha Chikodi\n| nickname = \n| pushpin_map = \n| pushpin_label_position = r\n| pushpin_alt = \n| pushpin_caption = \n| mapframe = yes\n| mapframe-zoom = 6\n| map_alt = \n| map_caption = Chikkodi in Maharashtra\n| coordinates = {{coord|16.425466|N|74.5869573|E|display=inline,title}}\n| subdivision_type = [[Country]]\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = {{flagicon image|Seal of Karnataka.svg|Emblem of Karnataka}} [[Karnataka]]\n| subdivision_name2 = [[Belagavi district|Belagavi]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = Town Municipal Council\n| leader_title = [[Member of parliament, Lok Sabha|Member of Parliament (MP)]]\n| leader_name = Priyankaa Jarakiholi\n| leader_title1 = [[Karnataka Legislative Assembly|Member of Legislative Assembly (MLA)]]\n| leader_name1 = [[Ganesh Hukkeri|Ganesh Prakash Hukkeri]]\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 18.48\n| area_rural_km2 = 1213.74\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 683\n| population_total = 38307\n| population_rural = 503838\n| population_as_of = 2011\n| population_footnotes = <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/589/download/2004/DH_2011_2901_PART_B_DCHB_BELGAUM.pdf|access-date=25 May 2024|title=Census Data Handbook 2011}}</ref>\n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = [[Languages]]\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 591201\n| area_code = 08338\n| area_code_type = [[Telephone code]]\n| registration_plate = KA 23\n| website = {{URL|chikkoditown.mrc.gov.in}}\n| footnotes = \n| demographics1_info1 = [[Kannada]]\n}}\n\n'''Chikodi''' is a city, [[taluka]] and one of three Subdivisional headquarter, in the [[Belagavi district]] of [[Karnataka]], India. Chikodi, [[Athani, Belgaum|Athani]], [[Hukkeri]], [[Raybag]], [[Nipani]] and Kagwad are the taluks that come under Chikodi Subdivision. It is 75 kilometers from the city of [[Belgaum]], 53 kilometres from [[Sangli]], 65 kilometers from [[Kolhapur]], 51 kilometers from [[Miraj]], 160 kilometers from [[Hubli]], and 570 kilometers from the capital of [[Karnataka]] state, [[Bangalore]]. Chikodi has many district level offices but it is not designated as a district by the [[Government of Karnataka]]. It is one of the major cities that lie in the border between [[Karnataka]] and [[Maharashtra]] states."
+}
+}
+}
+]
+},
+{
+"pageid": 5712756,
+"ns": 0,
+"title": "Chintamani, Karnataka",
+"revisions": [
+{
+"revid": 1386359823,
+"parentid": 1379818247,
+"timestamp": "2026-11-18T03:18:09Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{See also|Chintamani Taluk|Chintamani (1937 film)|Chintamani (1956 film)}}\n{{copy edit|date=December 2025}}\n{{Use British English|date=March 2012}}\n{{Use dmy dates|date=October 2021}}\n{{Infobox settlement\n| name                   = Chintamani\n| native_name_lang       = Kannada\n| other_name             = \n| nickname               = \n| type                   = [[Town]]\n| image                  = \n| alt                    = \n| caption                = Chintamani Town\n| pushpin_map            = India Karnataka\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|13.400|N|78.066|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_type2      = [[List of districts of Karnataka|District]]\n| subdivision_name2      = [[Chikkaballapur district|Chikkaballapur]]\n| subdivision_type3      = [[Taluks of Karnataka|Taluk]]\n| subdivision_name3      = [[Chintamani Taluk|Chintamani]]\n| established_title      = Municipality Established\n| established_date       = 28 November 1938\n| founder                = Chintamani Rao\n| named_for              = Gold & Silver Trade, Tomatoes, Mangoes, Snacks, Ground nut\n| government_type        = Municipal Council\n| governing_body         = City Municipal Council\n| leader_name1           = B.Mahesh Kumar\n| leader_title1          = Municipal Commissioner\n| leader_name2           = Dr. M C. Sudhakar\n| leader_title2          = MLA (Current)\n| leader_title3          = MLA (Preceding)\n| unit_pref              = Metric\n| area_footnotes         = of 867 km2\n| area_rank              = \n| area_total_km2         = 15.208\n| elevation_footnotes    = \n| elevation_m            = 865\n| population_total       = 76068\n| population_as_of       = \n| population_rank        = \n| population_density_km2 = 5001.84\n| population_demonym     = \n| population_footnotes   = (As per 2011 Census)\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Kannada]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| demographics_type2     = Temperature\n| demographics2_title1   = Summer\n| demographics2_info1    = 28&nbsp;°C to 34&nbsp;°C\n| demographics2_title2   = Winter\n| demographics2_info2    = 20&nbsp;°C to 25&nbsp;°C\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 563 125\n| area_code_type         = STD Code\n| area_code              = 08154-25xxxx\n| registration_plate     = KA-67\n| footnotes              = \n}}\n[[File:Chinthamani Taluk COVID Map.pdf|thumb|Chintamani Taluk Map]]\n'''Chintamani''' is a Taluk Headquarters in the [[India]]n [[States and union territories of India|state]] of [[Karnataka]], located on the [[Deccan Plateau]] in the south-eastern part of the state. Chintamani is one of the well-planned and developed towns in the [[District of Kolar]] (before splitting) and presently [[Chikkaballapur]].<ref>{{Cite news|url=https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/Chintamani-averse-to-joining-new-Chickballapur-district/article14788523.ece|title = Chintamani averse to joining new Chickballapur district|newspaper = The Hindu|date = 6 July 2007}}</ref> Chintamani is known for its silk and tomato production and its largest markets in Karnataka."
+}
+}
+}
+]
+},
+{
+"pageid": 5712925,
+"ns": 0,
+"title": "Chittur-Thathamangalam",
+"revisions": [
+{
+"revid": 1391129424,
+"parentid": 1374270677,
+"timestamp": "2026-12-12T15:04:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Chittoor (disambiguation)}}\n{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Chittur-Thathamangalam\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = [[Municipalities of Kerala|Municipality]]\n| image                  = Anikode, Chittur.jpg\n| alt                    = \n| caption                = Anikode, Chittur\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|10.70|N|76.75|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Palakkad district|Palakkad]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = [[Municipalities of Kerala|Municipality]]\n| unit_pref              = Metric\n| area_footnotes         = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| area_rank              = \n| area_total_km2         = 14.71\n| elevation_footnotes    = \n| elevation_m            = 131\n| population_total       = 32,298\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English <ref>{{cite web |title=The Kerala Official Language (Legislation) Act, 1969 |url=http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|archive-url=https://web.archive.org/web/20140911111246/http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|url-status=usurped|archive-date=11 September 2014}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 6781xx\n| registration_plate     = [[List of RTO districts in India#KL.E2.80.94Kerala|KL]]-70\n| website                = \n| footnotes              = \n| custom_label2_sec1     = Parliament constituency\n| custom_data2_sec1      = [[Alathur Lok Sabha constituency|Alathur]]\n| custom_label3_sec1     = Assembly constituency\n| custom_data3_sec1      = [[Chittur Assembly constituency|Chittur]]\n}}\n\n'''Chittur-Thathamangalam''' is a town and municipality in the [[Palakkad district]] of [[Kerala State]], India.<ref>{{Cite web |url=https://www.census2011.co.in/data/town/803276-chittur-thathamangalam-kerala.html |title=Chittur-Thathamangalam Municipality City Population Census 2011-2026 {{!}} Kerala |website=www.census2011.co.in |access-date=2026-08-06}}</ref><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991064/12 |title=Kudumbashree {{!}} About City in NULM - Chittur - Thathamangalam |website=www.kudumbashree.org |access-date=2026-08-06}}</ref> It is the headquarters of [[Chittur taluk]], {{cvt|13|km}} southeast of [[Palakkad]], on the banks of the [[Kannadipuzha]], a major headstream of the [[Bharathapuzha]], the second-longest river in Kerala. A mini civil station is also located here, which provides government-related services. It consists of two areas, Chittur and Thathamangalam, which together form the municipality."
+}
+}
+}
+]
+},
+{
+"pageid": 5712940,
+"ns": 0,
+"title": "Chomu",
+"revisions": [
+{
+"revid": 1377965543,
+"parentid": 1361759429,
+"timestamp": "2026-10-02T04:11:55Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{original research|date=May 2019}}\n\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name = Chomu\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = Dhundhadi\n| other_name = Noshi\n| type = [[Town]]\n| image = Chomu Rajasthan Assembly Map.svg\n| founder = Thankur Karan Singh\n| alt = \n| nickname = \n| pushpin_map = India Rajasthan#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Rajasthan, India\n| coordinates = {{coord|27.17|N|75.72|E|display=inline,title}}\n| subdivision_type = [[Country]]\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Rajasthan]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Jaipur district|Jaipur]]\n| established_date = 26 April 1595\n| government_type = \n| governing_body = Municipality of Chomu\n| leader_title = M.L.A.\n| leader_name = Dr.Shikha Meel Barala(Congress)\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = \n| population_footnotes = \n| population_total = 64417\n| population_as_of = census 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Dhundari|Dhundhari]], [[Rajasthani languages|Rajasthani]], [[Hindi language|Hindi]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 303702\n| iso_code = [[ISO 3166-2:IN|RJ-IN]]\n| registration_plate = RJ 41\n| official_name = \n| caption = Chomu, Jaipur, Rajasthan Assembly Map\n}}\n'''Chomu''' is a [[town]] and [[municipality]], near the [[Citigroup|city]] of [[Jaipur]] in [[Jaipur district]] in the state of [[Rajasthan]], [[India]]. From Chomu, [[Jaipur]] is 33 km south, [[Reengus]] (in [[Sri Madhopur]] tehsil) is 33 km northwest Chomu, [[Mundru]] village 29 km east."
+}
+}
+}
+]
+},
+{
+"pageid": 5725367,
+"ns": 0,
+"title": "Dasuya",
+"revisions": [
+{
+"revid": 1391612452,
+"parentid": 1384846464,
+"timestamp": "2026-12-15T06:19:38Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{EngvarB|date=March 2014}}\n{{Use dmy dates|date=March 2014}}\n{{Infobox settlement\n| name                   = \nDasuya\n| native_name            = \n| native_name_lang       = \n| other_name             = \nDasua\n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Punjab#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|31.813227|N|75.663734|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = State\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Hoshiarpur district|Hoshiarpur]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 7\n| elevation_footnotes    = \n| elevation_m            = 239\n| population_total       = 20118\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 144205\n| area_code_type         = Telephone code\n| area_code              = 01883\n| registration_plate     = PB21\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 1000: 976 [[male|♂]]/[[female|♀]]\n| website                = \n| footnotes              = \n| leader_party           = [[Aam Aadmi Party]]\n| leader_title           = Member of the Legislative Assembly (MLA)\n| leader_name            = [[Karamvir Singh Ghumman]]\n| pushpin_relief         = y\n}}\n'''Dasuya''' (Dasua) is a town and a [[municipal council]] in [[Hoshiarpur district]] in the state of [[Punjab (India)|Punjab]], India. It is one of the major subdivisions with 398 villages under its jurisdiction. This town has a great historical and mythological importance."
+}
+}
+}
+]
+},
+{
+"pageid": 5725590,
+"ns": 0,
+"title": "Dera Baba Nanak",
+"revisions": [
+{
+"revid": 1375774060,
+"parentid": 1346856124,
+"timestamp": "2026-09-20T00:24:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name                   = Dera Baba Nanak\n| nickname               = DBN\n| type                   = Town\n| image                  = Sri_Dera_Baba_Nanak_Sahib.jpg\n| image_size             = 270px\n| caption                = Sri Dera Baba Nanak Sahib Gurudwara, [[Gurdaspur district]], Punjab\n| pushpin_map            = India Punjab#India\n| coordinates            = {{coord|32.032|N|75.029|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Gurdaspur district|Gurdaspur]]\n| founder                = [[Guru Nanak]]\n| government_type        = Municipal Council\n| unit_pref              = Metric\n| area_footnotes         = majha\n| elevation_m            = 242\n| population_total       = ~10000\n| population_as_of       = 2021\n| population_density_km2 = auto\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code            = 143604\n| registration_plate     = PB-58\n| subdivision_type3      = Nearest city\n| subdivision_name3      = [[Gurdaspur]] [[city]]\n}}\n'''Dera Baba Nanak''' is a town and a [[municipal council]] in [[Gurdaspur district]], in the state of [[Punjab (India)|Punjab]], India. It is the sub-district headquarters of [[Dera Baba Nanak (Sub-district)|Dera Baba Nanak tehsil]]. It is 36 km away from [[Gurdaspur|Gurdaspur city]], the capital of the district. In November 2019, [[Kartarpur Corridor|a corridor]] between India and Pakistan was established at its shrine."
+}
+}
+}
+]
+},
+{
+"pageid": 5725596,
+"ns": 0,
+"title": "Dera Bassi",
+"revisions": [
+{
+"revid": 1367258064,
+"parentid": 1355717803,
+"timestamp": "2026-08-02T00:46:59Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name = Dera Bassi\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = Bassi\n| type = city\n| image = \n| alt = \n| pushpin_map = India Punjab\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|30.5872|N|76.8428|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Mohali district|Mohali]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 350\n| population_total = 26985\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 140507\n| registration_plate = PB70, PB65\n| website = \n| footnotes = \n}}\n'''Dera Bassi''' is a satellite city of Chandigarh and a [[municipal council]] in [[Mohali district]] in the state of [[Punjab (India)|Punjab]], [[India]]. Dera Bassi is located on the Chandigarh – Delhi National Highway, 8&nbsp;km from [[Chandigarh]]. It is located within 20&nbsp;km from Chandigarh, [[Mohali]] and [[Panchkula]]. It is strategically located near the boundary of [[Haryana]], Punjab and [[Union Territory of Chandigarh]]. Derabassi is most famous for its industrial belt, situated for the most part on Ramgarh and Barwala Road. The city and the nearby area host eight Engineering, B.Ed., Paramedical and Management institutes."
+}
+}
+}
+]
+},
+{
+"pageid": 5725600,
+"ns": 0,
+"title": "Dera Gopipur",
+"revisions": [
+{
+"revid": 1375774080,
+"parentid": 1372393793,
+"timestamp": "2026-09-20T00:25:05Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Dehra Gopipur\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = \n| alt = \n| caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.90|N|76.22|E|display=inline,title}}\n| subdivision_type = Administrative\nCountry\n| subdivision_name = Dehra Gopipur\n{{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kangra district|Kangra]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = Municipal Council\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 5\n| elevation_footnotes = \n| elevation_m = 503\n| population_total = 4816\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Kangri language|Pahari]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 177101\n| area_code_type = Telephone code\n| area_code = 01970\n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal_Pradesh|HP]]-36\n| website = \n| footnotes =\n}}\n\n'''Dehra Gopipur''' is a town, a Municipal Council, and a \nTehsil headquarter in [[Kangra district]]  in the state of [[Himachal Pradesh]], [[India]]. \nThe River [[Beas River|Beas]] divides the town into Dera (or '''Dehra''') & Gopipur. One can reach Dera by train up to [[Una Himachal railway station|Una]] (UHL) then by [[List of major district roads in Himachal Pradesh|MDR 46 road]] and [[National Highway 503 (India)|NH 503]],  nearest airports are [[Bhuntar Airport]] {{Airport codes|UAA|}} and [[Gaggal Airport]] {{Airport codes|DHM|VIGG}}."
+}
+}
+}
+]
+},
+{
+"pageid": 6502160,
+"ns": 0,
+"title": "Cooch Behar",
+"revisions": [
+{
+"revid": 1390883753,
+"parentid": 1389052224,
+"timestamp": "2026-12-11T09:01:52Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the municipality in West Bengal, India|the district|Cooch Behar district|the princely state|Cooch Behar State}}\n{{Use Indian English|date=September 2026}}\n{{Use dmy dates|date=September 2026}}\n{{Infobox settlement\n| name               = Cooch Behar\n| official_name      = \n| other_name         = Koch Bihar\n| type    = [[City]]\n| image      = {{multiple image\n| border      = infobox\n| total_width = 300\n| image_style =\n| perrow      = 1/2/3/2 \n| caption_align = center\n| image1      = \n| caption1    = [[Cooch Behar Palace]]\n| image2      = \n| caption2    = [[Madan Mohan Temple, Cooch Behar|Madanmohan Temple]]\n| image3      = \n| caption3    = [[Acharya Brojendra Nath Seal College|ABN Seal College]]\n| image4      = \n| caption4    = [[Cooch Behar railway station|Cooch Behar Railway Museum]]\n| image5      = \n| caption5    = [[Torsa River|Banks of the river Torsa]]\n| image6      = \n| caption6    = [[Suniti Academy|Sunity Academy]]\n| image7      = Sagar Dighi, Coochbehar.jpg\n| caption7    = Sagar Dighi Lake\n| image8      = Parijat Villa at Cooch Behar Town located under Cooch Behar district in West Bengal 01.jpg\n| caption8    = Parijat Villa}}\n| alt          = \n| caption      = \n| image_blank_emblem = \n| blank_emblem_type  = \n| blank_emblem_size  = 150px\n| nickname           = \n| mapframe = yes\n| mapframe-zoom = 8\n| mapframe-point = none\n| map_caption        = Location of Cooch Behar city in Coochbehar district\n| pushpin_map        = India West Bengal#India\n| pushpin_relief     = \n| pushpin_alt    = \n| pushpin_caption = Location in West Bengal, India\n| pushpin_label_position = left\n| coordinates        = {{coord|26|19|27.084|N|89|27|3.6|E|display=inline,title}}\n| subdivision_type   = Country\n| subdivision_name   = {{flag|India}}\n| subdivision_type1  = State\n| subdivision_type2  = [[List of districts of India|District]]\n| subdivision_name1  = {{flagicon image|}} [[West Bengal]]\n| subdivision_name2  = [[Cooch Behar district|Cooch Behar]]\n| established_title  = <!-- Established -->\n| established_date   = 12 September 1949\n| founder            = \n| named_for          = \n| government_type    = [[Municipal Corporations in India|Municipality]]\n| governing_body     = Cooch Behar Municipality\n| leader_title       = Chairman\n| leader_name        = [[Rabindra Nath Ghosh]] ([[All India Trinamool Congress]])\n| unit_pref          = Metric\n| area_footnotes     = <ref>{{cite web|title=Cooch Behar City|url=http://coochbeharmunicipality.com/content.php?id=5|website=coochbeharmunicipality.com|access-date=26 November 2020|archive-date=15 February 2020|archive-url=https://web.archive.org/web/20200215214246/http://coochbeharmunicipality.com/content.php?id=5|url-status=live}}</ref>\n| area_total_km2     = 8.29\n| area_rank          = \n| elevation_footnotes = \n| elevation_m        = \n| population_total   = 77,935\n| population_as_of   = 2011\n| population_footnotes = <ref name=\"coochbehar.gov.in\">{{Cite web |title=Demography {{!}} Cooch Behar District {{!}} India |url=https://coochbehar.gov.in/demography/ |access-date=1 May 2023 |language=en-US |archive-date=9 February 2023 |archive-url=https://web.archive.org/web/20230209102053/https://coochbehar.gov.in/demography/ |url-status=live }}</ref>\n| population_density_km2 = 832\n| population_metro   = \n| population_rank    = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Bengali language|Bengali]]<ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=wb.gov.in|access-date=15 January 2019|archive-date=14 June 2020|archive-url=https://web.archive.org/web/20200614062657/https://wb.gov.in/404-page.aspx?aspxerrorpath=%2Fportal%2Fweb%2Fguest%2F404-page.aspx|url-status=live}}</ref><ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=2 March 2019|page=85|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2 = Additional&nbsp;official\n| demographics1_info2 = English,<ref name=\"wblangoff\"/> [[Rajbongshi (language)|Rajbongshi]]<ref>{{cite magazine |last=PTI |date=28 February 2018 |title=Kamtapuri, Rajbanshi make it to list of official languages in |url=https://www.indiatoday.in/pti-feed/story/kamtapuri-rajbanshi-make-it-to-list-of-official-languages-in-1179890-2018-02-28 |magazine=India Today |access-date=11 October 2023 |archive-date=30 March 2018 |archive-url=https://web.archive.org/web/20180330143710/https://www.indiatoday.in/pti-feed/story/kamtapuri-rajbanshi-make-it-to-list-of-official-languages-in-1179890-2018-02-28 |url-status=live }}</ref>\n| demographics1_title3 = Regional\n| demographics1_info3 = Bengali, Rajbongshi\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +5:30\n| postal_code_type   = [[Postal Index Number|PIN]]\n| postal_code        = 736101<ref>{{cite web |title=Head Post Office Coochbehar |url=https://coochbehar.gov.in/public-utility-category/postal/ |website=Cooch Behar District - India |access-date=10 February 2026 |archive-date=11 December 2025 |archive-url=https://web.archive.org/web/20251211151133/https://coochbehar.gov.in/public-utility-category/postal/ |url-status=live }}</ref>\n| area_code          = 03582\n| area_code_type     = Telephone code\n| registration_plate = WB-64/63\n| custom_label1_sec1   = [[Lok Sabha]] constituency\n| custom_data1_sec1   = [[Cooch Behar (Lok Sabha constituency)|Cooch Behar (SC)]]\n| website            = {{URL|coochbehar.gov.in}} {{URL|coochbeharmunicipality.com}}\n| footnotes          = \n| custom_label2_sec1   = [[Vidhan Sabha]] constituency\n| custom_data2_sec1   = [[Cooch Behar Uttar (Vidhan Sabha constituency)|Cooch Behar Uttar (SC)]], [[Cooch Behar Dakshin (Vidhan Sabha constituency)|Cooch Behar Dakshin]], [[Natabari (Vidhan Sabha constituency)|Natabari]]\n}}\n[[File:ADMINISTRATIVE MAP.jpg|thumb|Administrative map of Cooch Behar]]\n'''Cooch Behar''' ({{IPA|bn|kot͡ʃ biɦar}}), also known as '''Koch Bihar''', is a city in the [[India]]n state of [[West Bengal]] and it stands on bank of the [[Torsa River|Torsa river]].<ref>{{Cite web |url=https://www.anandabazar.com/west-bengal/north-bengal/flood-prone-at-uttarbanga-after-continious-rain-1.60068 |title=Torsa river bank in Cooch Behar |access-date=22 April 2025 |archive-date=19 May 2025 |archive-url=https://web.archive.org/web/20250519133741/https://www.anandabazar.com/west-bengal/north-bengal/flood-prone-at-uttarbanga-after-continious-rain-1.60068 |url-status=live }}</ref> The city is the headquarters of the [[Cooch Behar district]].<ref>{{Cite web |title=Cooch Behar District {{!}} Cooch Behar – City of Beauty {{!}} India |url=https://coochbehar.gov.in/ |access-date=22 April 2025 |language=en-US |archive-date=8 December 2022 |archive-url=https://web.archive.org/web/20221208064736/https://coochbehar.gov.in/ |url-status=live }}</ref> During the [[British Raj]], Cooch Behar was the seat of the [[princely state]] of [[Cooch Behar State|Cooch Behar]].<ref>{{Cite web |last=Rathore |first=Abhinay |date=5 January 1954 |title=Cooch Behar (Princely State) |url=https://www.indianrajputs.com/view/cooch_behar |access-date=22 April 2025 |website=Rajput Provinces of India |language=en |archive-date=24 January 2025 |archive-url=https://web.archive.org/web/20250124002933/https://www.indianrajputs.com/view/cooch_behar |url-status=live }}</ref> In the [[North Bengal]] region, the only planned city with royal heritage is Cooch Behar. The city is a popular tourist destination and cultural hub in [[Bengal]].<ref>{{Cite web |title=History {{!}} District Court, Cooch Behar {{!}} India |url=https://coochbehar.dcourts.gov.in/about-department/history/#:~:text=Cooch%20Behar%20is%20the%20only,been%20declared%20a%20heritage%20town. |access-date=22 April 2025 |language=en-US |archive-date=19 November 2024 |archive-url=https://web.archive.org/web/20241119011612/https://coochbehar.dcourts.gov.in/about-department/history/#:~:text=Cooch%20Behar%20is%20the%20only,been%20declared%20a%20heritage%20town. |url-status=live }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 7392049,
+"ns": 0,
+"title": "Chirala",
+"revisions": [
+{
+"revid": 1387675237,
+"parentid": 1375623553,
+"timestamp": "2026-11-25T02:06:11Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=March 2020}}\n{{Use British English|date=March 2020}}\n{{Infobox settlement\n| name                   = Chirala\n| other_name             = \n| type                   = City\n| image                  = Clock Tower Centre, Chirala.jpg\n| alt                    = \n| caption                = Clock Tower Centre in Chirala\n| nicknames              = Chirala; Kshirapuri; Chinna Bombay or Small Mumbai\n| pushpin_map            = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|15.8246|N|80.3521|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = State\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_name2      = [[Bapatla district|Bapatla]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipal council]]\n| governing_body         = [[Chirala Municipality]]\n| unit_pref              = Metric\n| area_footnotes         = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of CIty and Country Planning|publisher=Government of Andhra Pradesh|access-date=29 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016}}</ref>\n| area_total_km2         = 13.26\n| area_rank              = \n| elevation_footnotes    = <ref name=geo>{{cite web|url=http://www.fallingrain.com/world/IN/02/Chirala.html|title=Maps, Weather, and Airports for Chirala, India|work=fallingrain.com}}</ref>\n| elevation_m            = 3\n| population_total       = 172,000\n| population_as_of       = 2011\n| population_footnotes   = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=669581|publisher=The Registrar General & Census Commissioner, India|access-date=25 July 2014}}</ref><ref>{{cite web |title=Statistical Abstract of Andhra Pradesh, 2015 |url=https://desap.cgg.gov.in/jsp/website/gallery/Statistical%20Abstract%202015.pdf |website=Directorate of Economics & Statistics |publisher=Government of Andhra Pradesh |access-date=27 April 2019 |pages=44 |archive-url=https://web.archive.org/web/20190714020914/https://desap.cgg.gov.in/jsp/website/gallery/Statistical%20Abstract%202015.pdf |archive-date=14 July 2019 |url-status=dead }}</ref>\n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Telugu language|Telugu]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 523 155\n| area_code              = +91–8594\n| area_code_type         = Telephone code\n| registration_plate     = AP-27\n| website                = {{URL|http://cdma.ap.gov.in/CHIRALA/|Chirala Municipality}}\n| footnotes              = \n}}\n\n'''Chirala''' ({{Audio|Chirala.ogg|pronunciation}}), is a coastal city in [[Bapatla district]] of the [[States and union territories of India|Indian state]] of [[Andhra Pradesh]]. It is a municipality and the headquarters of [[Chirala mandal]] in [[Chirala revenue division]].<ref name=\"census\">{{cite web|title=District Census Handbook – Prakasam |url=http://www.censusindia.gov.in/2011census/dchb/2818_PART_B_DCHB_PRAKASAM.pdf|website=Census of India|access-date=18 January 2015|pages=16–17, 44}}</ref><ref>{{cite web |title=Guntur District Mandals |url=http://censusindia.gov.in/2011census/maps/atlas/28part32.pdf|publisher=Census of India |access-date=19 January 2015|pages=141, 175}}</ref> {{As of|2011}}, it had a population of above 170,000.<ref name=\"population\" />\n\nChirala is the most populated city in Bapatla Lok Sabha Constituency."
+}
+}
+}
+]
+},
+{
+"pageid": 7455930,
+"ns": 0,
+"title": "Devikulam",
+"revisions": [
+{
+"revid": 1375775367,
+"parentid": 1374829639,
+"timestamp": "2026-09-20T00:33:36Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Devikulam\n| other_name             = \n| nickname               = \n| type                   = Village\n| image                  = Tea plantations at Devikulam in 2016.jpg\n| alt                    = \n| caption                = Tea plantations of Devikulam. Taken from [[National Highway 85 (India)|National Highway 85]]\n| pushpin_map            = India Kerala #India\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|10.062640|N|77.103990|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Idukki District|Idukki]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Panchayati raj (India)]]\n| governing_body         = Devikulam Grama Panchayat\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 215\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 23,709\n| population_as_of       = \n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam]], English<ref>{{cite web |title=The Kerala Official Language (Legislation) Act, 1969 |url=http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|archive-url=https://web.archive.org/web/20140911111246/http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|url-status=usurped|archive-date=11 September 2014}}</ref>\n| demographics1_title2   = Regional\n| demographics1_info2    = [[Malayalam]], [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 685613\n| area_code              = 04865\n| registration_plate     = KL-68\n| website                = \n| footnotes              = \n}}\n'''Devikulam''' is a [[Grama Panchayat]] and small [[hill station]] about {{convert|8|km}} away from [[Munnar]] in the [[Idukki District]] of [[Kerala]], India. It lies about {{convert|1800|m}} above sea level.<ref>{{cite web\n|url=http://www.hillstationsinindia.com/south-india-hill-stations/devikulam.html\n|archive-url=https://web.archive.org/web/20040820091338/http://www.hillstationsinindia.com/south-india-hill-stations/devikulam.html\n|url-status=usurped\n|archive-date=20 August 2004\n|title=Devikulam\n|publisher=Hill Stations in India\n|access-date=2006-10-15\n}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 9411193,
+"ns": 0,
+"title": "Chanchal",
+"revisions": [
+{
+"revid": 1377580417,
+"parentid": 1370429508,
+"timestamp": "2026-09-30T02:01:45Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{other uses}}\n{{Use dmy dates|date=March 2022}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n| name                   = Chanchal\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = Chanchal Rajbari.jpg\n| caption                = Chanchal Rajbari\n| pushpin_map            = India West Bengal#India3#Asia\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in West Bengal, India\n| coordinates            = {{coord|25.39|N|87.99|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[West Bengal]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Malda district|Malda]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 1.7896\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 5,570\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Bengali language|Bengali]]<ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=www.wb.gov.in|access-date=15 January 2019}}</ref><ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=15 January 2019|page=85|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = English<ref name=\"wblangoff\"/>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 732123\n| registration_plate     = WB 83/WB 84\n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Maldaha Uttar (Lok Sabha constituency)|Maldaha Uttar]]\n| custom_label2_sec1     = [[Vidhan Sabha]] constituency\n| custom_data2_sec1      = [[Chanchal (Vidhan Sabha constituency)|Chanchal]]\n| website                = {{URL|wb.gov.in}}\n| footnotes              = \n}}\n\n'''Chanchal''' is a [[census town]] in [[Malda district]] in the state of [[West Bengal]], India. It is the headquarters of the [[Chanchal subdivision]]."
+}
+}
+}
+]
+},
+{
+"pageid": 10929180,
+"ns": 0,
+"title": "Darsi",
+"revisions": [
+{
+"revid": 1377590771,
+"parentid": 1355021232,
+"timestamp": "2026-09-30T02:45:07Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description | Town in Prakasam district, India}}\n{{about|a municipality town in Prakasam district|the Assembly constituency|Darsi (Assembly constituency)|the racehorse|Darsi (horse)}}\n{{Use dmy dates|date=September 2018}}\n{{Use Indian English|date=September 2018}}\n{{Infobox settlement\n| name = Darsi\n| other_name = \n| nickname = \n| type = [[Town]]\n| image = {{multiple image\n |border      = infobox\n |total_width = 300\n |image_style = \n |perrow      = 1/1\n |image1      = darsi clock tower.jpg\n |caption1    = Clock tower, Darsi\n}}\n| pushpin_map = India Andhra Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates = {{coord|15.7667|N|79.6833|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Prakasam district|Prakasam]]\n| subdivision_type3 = [[List of mandals in Andhra Pradesh|Mandal]]\n| subdivision_name3 = Darsi\n| established_title = <!-- Established -->\n| established_date = \n| established_title1 = Incorporated (Municipality)\n| established_date1 = 2020\n| founder = \n| named_for = \n| parts_type = \n| parts = \n| government_type = [[Municipal Council]]\n| governing_body = Darsi Municipal Council\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 46.4\n| elevation_m = 110\n| population_total = 33,418\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Telugu language|Telugu]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 523247\n| area_code_type = Telephone code\n| area_code = +91–8407\n| registration_plate = AP 39, AP 40\n| website = \n| footnotes = \n| official_name = \n| mapframe = yes\n| mapframe-zoom = 12\n}}\n\n'''Darsi''' is a municipality town in [[Prakasam district]] of the [[Indian state]] of [[Andhra Pradesh]]. It is the mandal headquarters of Darsi mandal in [[Kanigiri revenue division]].<ref>{{cite web |title=Prakasam District Mandals |url=http://censusindia.gov.in/2011census/maps/atlas/28part32.pdf|publisher=Census of India |accessdate=19 June 2015|pages=132, 173|format=PDF}}</ref> It is located at the foot of the [[Nallamala Forest|Nallamala Hills]]. It is approximately {{Convert|60|km|mi}} away from [[Ongole]] and approx. {{Convert|33|km|mi}} away from [[Addanki]]."
+}
+}
+}
+]
+},
+{
+"pageid": 12034930,
+"ns": 0,
+"title": "Chandapura",
+"revisions": [
+{
+"revid": 1387673442,
+"parentid": 1378743663,
+"timestamp": "2026-11-25T01:57:55Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=October 2016}}\n{{Use dmy dates|date=August 2017}}\n{{Use Indian English|date=August 2017}}\n{{Infobox settlement\n| name                   = Chandapura\n| other_name             = \n| type                   = \n| image                  = Hosur-Road-Chandapura-flyover-Railway-Crossing.jpg\n| alt                    = \n| caption                = Chandapura-flyover on Hosur road, [[NH 44]]\n| nickname               = \n| map_alt                = \n| map_caption            = \n| pushpin_map            = India Karnataka#India\n| pushpin_label_position = right\n| pushpin_alt            = ±\n| pushpin_caption        = \n| coordinates            = {{coord|12.80009|N|77.71182|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Karnataka]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Bengaluru Urban district|Bengaluru]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| parts_type             = [[Taluk]]\n| parts                  = Anekal\n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = \n| population_as_of       = \n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Kannada]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 562107\n| area_code_type         = Telephone code\n| area_code              = 080\n| registration_plate     = \n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = Bengaluru\n| custom_label1_sec2     = [[Climate of India|Climate]]\n| custom_data1_sec2      = [[Tropical savannah climate]] <small>([[Köppen climate classification|Köppen]])</small>\n| website                = \n| footnotes              = \n}}\n'''Chandapura''' is a Town Municipality Council (TMC) in the [[Bengaluru]] urban district of [[Karnataka]] state in [[India]]. Chandapura is 6&nbsp;km from [[Electronics City]] on  [[National Highway 44 (India)|NH 44]] (widely known as [[Hosur Road]]). It has a Saturday [[market (place)|market]] for fresh fruits and vegetables and famous for Saturday traffic jams.<ref>{{cite news |title=Govt to collect vegetables directly from farm land |url=https://www.deccanherald.com/content/86925/govt-collect-vegetables-directly-farm.html |work=[[Deccan Herald]] |date=8 August 2010 |access-date=4 February 2011 }}</ref> Chandapura to get Namma Metro services by 2021,<ref>{{Cite news|url=http://epapervijayavani.in/archive/epaper.php?edition=Bengaluru&date=2017-08-25&pageno=4|title=Vijayavani|access-date=2017-09-07|archive-url=https://web.archive.org/web/20170907165707/http://epapervijayavani.in/archive/epaper.php?edition=Bengaluru&date=2017-08-25&pageno=4|archive-date=7 September 2017|url-status=dead}}</ref> Extending from Bommasandra.<ref>{{Cite news|url=https://www.thehindu.com/news/cities/bangalore/metro-work-on-bommasandrasilk-board-stretch-to-be-done-by-2020/article19190329.ece|archive-url=https://web.archive.org/web/20191230155104/https://www.thehindu.com/news/cities/bangalore/metro-work-on-bommasandrasilk-board-stretch-to-be-done-by-2020/article19190329.ece|url-status=live|archive-date=30 December 2019|title='Metro work on Bommasandra–Silk Board stretch to be done by 2020'|work=The Hindu|access-date=2017-09-07|url-access=limited|language=en}}</ref> Karnataka Housing Board  (Surya Nagar Phase 1) is just 200 metres from Chandapura and also Phase 2<ref>{{Cite web|url=https://www.google.co.in/maps/dir/Chandapura,+Bommasandra,+Karnataka+562107/Suryanagar+Phase+2+Bus+Stop,+Rajapura+Rd,+Karnataka+562106/@12.7946172,77.6829838,14z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x3bae6ddb611dc66f:0xbe494138de5f26f2!2m2!1d77.713612!2d12.8004945!1m5!1m1!1s0x3bae6e900629d6c1:0x7fc03a61296f8fe1!2m2!1d77.6872551!2d12.7793993|title=Google Maps|website=Google Maps|access-date=2017-09-07}}</ref> & 3 are close by to Chandapura. It is one of the industrial areas in [[Anekal]] taluk, with others being [[Attibele]], [[Bommasandra]], [[Electronic City]], [[Jigani]] and [[Sarjapura]].\n\nHeelalige (2&nbsp;km from Chandapura Circle) is a nearby railway station which connects to Bangalore City and Tamil Nadu. Phase II of Bangalore City Metro to be done from 2017 to 2022 has already got the Bommasandra neighbourhood of Chandapura circle included in the rail network."
+}
+}
+}
+]
+},
+{
+"pageid": 25779005,
+"ns": 0,
+"title": "Dhar Kalan",
+"revisions": [
+{
+"revid": 1378758019,
+"parentid": 1351148139,
+"timestamp": "2026-10-06T01:29:45Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name                    = Dhar Kalan\n| native_name             = \n| native_name_lang        = Phari Dogri\n| type                    = Village\n| pushpin_map             = India Punjab#India\n| pushpin_caption         = Location in Punjab, India\n| coordinates             = {{coord|32.4107214|N|75.7966358|E|display=inline,title}}\n| subdivision_type        = Country\n| subdivision_name        = {{flag|India}}\n| subdivision_type1       = [[States and territories of India|State]]\n| subdivision_name1       = [[Punjab, India|Punjab]]\n| subdivision_type2       = [[List of districts of India|District]]\n| subdivision_name2       = [[Pathankot district|Pathankot]]\n| subdivision_type3       = Tehsil\n| subdivision_name3       = Dhar Kalan\n| government_type         = [[Panchayati raj (India)|Panchayat raj]]\n| governing_body          = [[Gram panchayat]]\n| unit_pref               = Metric\n<!-- ALL fields with measurements have automatic unit conversion -->\n<!-- for references: use <ref>tags -->\n| elevation_m             = 524\n| population_as_of        = 2011\n| population_blank1_title = Total Households\n| population_blank1       = 266\n| population_footnotes    = <ref name=census>{{cite web|url=https://censusindia.gov.in/pca/SearchDetails.aspx?Id=29849|title=Dhar Kalan Population per Census India|work=[[Census of India, 2011]]}}</ref>\n| population_total        = 1441\n| population_density_km2  = auto\n| population_note         = [[Human sex ratio|Sex ratio]] 721/690 [[male|♂]]/[[female|♀]]\n| population_demonym      = \n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Punjabi language|Punjabi]]\n| demographics1_title2    = \n| demographics1_info2     = \n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 145022\n| area_total_ha           = 803\n| area_code_type          = Telephone\n| area_code               = 01870\n| registration_plate      = [[List of RTO districts in India#PB.E2.80.94Punjab|PB]]-68\n| iso_code                = IN-PB\n| custom_label1_sec2      = Post office\n| custom_data1_sec2       = \n| website                 = \n| footnotes               = \n}}\n\n'''Dhar Kalan''' is a village and administrative headquarter of Dhar Kalan tehsil in [[Pathankot district]] of [[Punjab, India|Punjab]] [[States and territories of India|State]], India.<ref>{{Cite web|last=|first=|date=|title=District Administration of Pathankot district|url=https://pathankot.nic.in/about-district/whos-who/|url-status=live|archive-url=https://web.archive.org/web/20190826145454/https://pathankot.nic.in/about-district/whos-who/ |archive-date=26 August 2019 |access-date=21 October 2020|website=Official website of Pathankot district}}</ref> It is located about {{convert|30|km}} from district headquarter [[Pathankot]] and {{convert|260|km}} from state capital [[Chandigarh]]. The village is [[Administration (government)|administrated]] by [[Sarpanch]] an elected representative of the village.\n\nBefore formation of Pathankot district on 27 July 2011, Dhar Kalan along with Pathankot district was part of Gurdaspur district. For 2011 census it is listed under Gurdaspur district as census was completed before formation of the new district of Pathankot.<ref name=census />"
+}
+}
+}
+]
+},
+{
+"pageid": 31219300,
+"ns": 0,
+"title": "Devarapalle",
+"revisions": [
+{
+"revid": 1243821613,
+"parentid": 1243818553,
+"timestamp": "2024-09-03T16:46:50Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "'''Devarapalle''' or '''Devarapalli''' may refer to:"
+}
+}
+}
+]
+},
+{
+"pageid": 40254292,
+"ns": 0,
+"title": "Devbhumi Dwarka district",
+"revisions": [
+{
+"revid": 1377971173,
+"parentid": 1369017547,
+"timestamp": "2026-10-02T04:52:23Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the district in Gujarat, India|the city|Dwarka}}\n{{EngvarB|date=November 2020}}\n{{Use dmy dates|date=November 2020}}\n{{Infobox settlement\n| name                   = Devbhumi Dwarka district\n| native_name            = \n| native_name_lang       = Gujarati\n| other_name             = \n| nickname               = \n| type                   = [[List of districts of Gujarat|District of Gujarat]]\n| image                  = Dwarkadhish Temple - Jagat Mandir - Dwarakadheesh and surroundings during Dwaraka DWARASPDB 2015 (86).jpg\n| alt                    = \n| caption                = [[Dwarkadhish Temple]]\n| mapframe               = yes\n| mapframe-point         = none\n| map_caption            = \n| coordinates            = {{Coord|region:IN-GJ|format=dms|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_name1      = [[Gujarat]]\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = Region\n| subdivision_name2      = [[Saurashtra (region)|Saurashtra]]\n| established_title      = <!-- Established -->\n| established_date       = 15 August 2013\n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = \n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 4051\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 752484\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]], [[Hindi language|Hindi]]\n| seat_type              = Headquarters\n| seat                   = [[Jamkhambhaliya]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = GJ-37\n| website                = [http://devbhumidwarka.gujarat.gov.in Official Website of Devbhumi Dwarka District]\n| footnotes              = \n| image_map1             = Gujarat Devbhumi Dwarka district locator map.png\n| map_caption1           = Location in Gujarat\n}}\n'''Devbhumi Dwarka district''' is a [[districts of India|district of India]] located on the southern coast of the [[Gulf of Kutch]] in the state of [[Gujarat]]. Its headquarters are located in the city of [[Jamkhambhaliya]]. The district was created on 15 August 2013 from [[Jamnagar district]].<ref>{{cite web|url=http://jamnagar-news.blogspot.co.uk/2013/08/independence-day-new-dwarka-district.html|title=Independence Day - new Dwarka district ~ Jamnagar News|work=jamnagar-news.blogspot.co.uk|date=14 August 2013 |access-date=25 April 2015}}</ref><ref>{{cite web|url=http://www.dnaindia.com/ahmedabad/1874372/report-seven-new-districts-as-gujarat-s-i-day-gift |title=Seven new districts as Gujarat's I-Day gift &#124; Latest News & Updates at |publisher=Dnaindia.com |date=14 August 2013 |access-date=4 March 2014}}</ref><ref>{{cite web|url=https://timesofindia.indiatimes.com/city/ahmedabad/7-new-districts-to-start-functioning-from-Independence-Day/articleshow/21821642.cms |archive-url=https://web.archive.org/web/20130817183451/http://articles.timesofindia.indiatimes.com/2013-08-14/ahmedabad/41408891_1_districts-talukas-independence-day |url-status=live |archive-date=17 August 2013 |title=7 new districts to start functioning from Independence Day |date=14 August 2013 |work=[[The Times of India]] |access-date=4 March 2014}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 41649511,
+"ns": 0,
+"title": "Chowari",
+"revisions": [
+{
+"revid": 1375634349,
+"parentid": 1033385226,
+"timestamp": "2026-09-19T01:41:17Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2017}}\n{{Use Indian English|date=April 2017}}\n{{Infobox settlement\n<!-- See Template:Infobox settlement for additional fields and descriptions -->\n| name                   = Chowari\n| native_name            = \n| native_name_lang       = <!-- ISO 639-2 code e.g. \"fr\" for French. If more than one, use {{lang}} instead -->\n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| image_flag             = \n| flag_alt               = \n| image_seal             = \n| seal_alt               = \n| image_shield           = \n| shield_alt             = \n| nickname               = \n| motto                  = \n| image_map              = \n| map_alt                = \n| map_caption            = \n| pushpin_map            = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt            = The location of Chowari as shown within the map of Himachal Pradesh\n| pushpin_caption        = Location in Himachal Pradesh\n| coordinates            = {{coord|32.433331|76.016673|region:IN-HP|display=inline,title}}\n| coor_pinpoint          = \n| coordinates_footnotes  = \n| subdivision_type       = Country\n| subdivision_name       = [[India]]\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Himachal Pradesh]]\n| subdivision_type2      = [[List of districts of Himachal Pradesh|District]]\n| subdivision_name2      = [[Chamba district|Chamba]]\n| subdivision_type3      = \n| subdivision_name3      = \n| established_title      = \n| established_date       = \n| founder                = \n| seat_type              = \n| seat                   = \n| government_footnotes   = \n| leader_party           = \n| leader_title           = \n| leader_name            = \n| unit_pref              = Metric\n<!-- ALL fields with measurements have automatic unit conversion -->\n<!-- for references: use <ref> tags -->\n| area_footnotes         = \n| area_urban_footnotes   = <!-- <ref> </ref> -->\n| area_rural_footnotes   = <!-- <ref> </ref> -->\n| area_metro_footnotes   = <!-- <ref> </ref> -->\n| area_magnitude         = <!-- <ref> </ref> -->\n| area_note              = \n| area_water_percent     = \n| area_rank              = \n| area_blank1_title      = \n| area_blank2_title      = \n<!-- square kilometers -->\n| area_total_km2         = \n| area_land_km2          = \n| area_water_km2         = \n| area_urban_km2         = \n| area_rural_km2         = \n| area_metro_km2         = \n| area_blank1_km2        = \n| area_blank2_km2        = \n<!-- hectares -->\n| area_total_ha          = \n| area_land_ha           = \n| area_water_ha          = \n| area_urban_ha          = \n| area_rural_ha          = \n| area_metro_ha          = \n| area_blank1_ha         = \n| area_blank2_ha         = \n| length_km              = \n| width_km               = \n| dimensions_footnotes   = \n| elevation_footnotes    = \n| elevation_m            = 1202\n| population_footnotes   = \n| population_total       = 3770\n| population_as_of       = 2011\n| population_density_km2 = auto\n| population_demonym     = \n| population_note        = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]\n| postal_code_type       = Post code\n| postal_code            = 176302\n| area_code              = +91-18992-xxxxx\n| registration_plate     = '''HP-57'''\n| website                = {{URL|http://hpchamba.nic.in/}}\n| time_zone              = [[Indian Standard Time|IST]]\n| utc_offset             = +5:30\n| footnotes              = \n}}\n'''Chowari''' (also known as '''[[Chuari Khas]]''' or '''Chuāri Khās''') is a town and a [[Nagar Panchayat]] (City  Council) in [[Chamba district]], in the [[India]]n state of [[Himachal Pradesh]]."
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Chanchal|Chandapura|Chandigarh|Chandigarh%20Ut|Chandigarh%20Ut%2C%20Chandigarh|Changanassery|Charkhi%20Dadri|Chaupal%2C%20Himachal%20Pradesh|Chengannur|Cherthala|Cheyyar|Chhapra|Chhatrapati%20Sambhajinagar|Chhota%20Udaipur|Chidambaram|Chikkaballapura|Chikkamagaluru|Chikkodi|Chilakaluripeta|Chilakaluripeta%2C%20Andhra%20Pradesh|Chintamani%2C%20Karnataka|Chintoor|Chintoor%2C%20Andhra%20Pradesh|Chirala|Chirala%2C%20Andhra%20Pradesh|Chittur|Chomu|Chowari|Contai|Cooch%20Behar|Cuddapah|Cuddapah%2C%20Andhra%20Pradesh|Dalhousie%2C%20India|Dandeli|Dang%20District%2C%20India|Darsi|Darsi%2C%20Andhra%20Pradesh|Dasuya|Dehra|Dehra%2C%20Himachal|Dehra%2C%20Himachal%20Pradesh|Dera%20Baba%20Nanak|Dera%20Bassi|Devanahalli|Devarapalli|Devarapalli%2C%20Andhra%20Pradesh|Devbhoomi%20Dwarka%20District|Devikulam|Dhar%20Kalan|Dharamavaram",
+"titles_asked": [
+"Chanchal",
+"Chandapura",
+"Chandigarh",
+"Chandigarh Ut",
+"Chandigarh Ut, Chandigarh",
+"Changanassery",
+"Charkhi Dadri",
+"Chaupal, Himachal Pradesh",
+"Chengannur",
+"Cherthala",
+"Cheyyar",
+"Chhapra",
+"Chhatrapati Sambhajinagar",
+"Chhota Udaipur",
+"Chidambaram",
+"Chikkaballapura",
+"Chikkamagaluru",
+"Chikkodi",
+"Chilakaluripeta",
+"Chilakaluripeta, Andhra Pradesh",
+"Chintamani, Karnataka",
+"Chintoor",
+"Chintoor, Andhra Pradesh",
+"Chirala",
+"Chirala, Andhra Pradesh",
+"Chittur",
+"Chomu",
+"Chowari",
+"Contai",
+"Cooch Behar",
+"Cuddapah",
+"Cuddapah, Andhra Pradesh",
+"Dalhousie, India",
+"Dandeli",
+"Dang District, India",
+"Darsi",
+"Darsi, Andhra Pradesh",
+"Dasuya",
+"Dehra",
+"Dehra, Himachal",
+"Dehra, Himachal Pradesh",
+"Dera Baba Nanak",
+"Dera Bassi",
+"Devanahalli",
+"Devarapalli",
+"Devarapalli, Andhra Pradesh",
+"Devbhoomi Dwarka District",
+"Devikulam",
+"Dhar Kalan",
+"Dharamavaram"
+]
+}

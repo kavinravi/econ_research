@@ -1,0 +1,37 @@
+state,in_source,offices_total,offices_resolved,offices_by_name,offices_by_list,offices_by_alias,share_2025_registrations_resolved,pulse_districts,pulse_districts_with_office,pulse_districts_without_office,districts_without_office
+andaman and nicobar islands,True,1,1,0,0,1,1.0,3,1,2,nicobar district; north and middle andaman district
+andhra pradesh,True,84,84,12,5,67,1.0,28,28,0,
+arunachal pradesh,True,28,28,24,1,3,1.0,28,28,0,
+assam,True,34,34,29,3,2,1.0,35,34,1,tamulpur district
+bihar,True,38,38,32,6,0,1.0,38,38,0,
+chandigarh,True,1,1,1,0,0,1.0,1,1,0,
+chhattisgarh,True,28,28,20,8,0,1.0,33,28,5,khairagarh chhuikhadan gandai district; manendragarh chirmiri bharatpur district; mohla manpur ambagarh chouki district; sakti district; sarangarh bilaigarh district
+dadra and nagar haveli and daman and diu,True,3,3,2,1,0,1.0,3,3,0,
+delhi,True,16,11,11,0,0,0.818,14,11,3,north district; north west district; shahdara district
+goa,True,10,10,0,10,0,1.0,3,3,0,
+gujarat,True,38,38,27,11,0,1.0,34,34,0,
+haryana,True,104,97,36,61,0,0.993,23,23,0,
+himachal pradesh,True,98,96,16,71,9,0.9979,12,12,0,
+jammu and kashmir,True,20,20,19,1,0,1.0,22,20,2,mirpur district; muzaffarabad district
+jharkhand,True,24,24,22,2,0,1.0,24,24,0,
+karnataka,True,67,67,21,46,0,1.0,31,31,0,
+kerala,True,87,85,12,73,0,0.9994,14,14,0,
+ladakh,False,0,0,0,0,0,,2,0,2,kargil district; leh ladakh district
+lakshadweep,True,9,9,9,0,0,1.0,1,1,0,
+madhya pradesh,True,52,52,49,2,1,1.0,55,52,3,maihar district; mauganj district; pandhurna district
+maharashtra,True,58,58,31,25,2,1.0,36,36,0,
+manipur,True,15,15,15,0,0,1.0,16,15,1,pherzawl district
+meghalaya,True,12,12,0,7,5,1.0,12,12,0,
+mizoram,True,11,11,10,1,0,1.0,11,11,0,
+nagaland,True,8,8,8,0,0,1.0,17,8,9,chumoukedima district; kiphire district; longleng district; meluri district; niuland district; noklak district; peren district; shamator district; tseminyu district
+odisha,False,0,0,0,0,0,,30,0,30,angul district; balangir district; balasore district; bargarh district; bhadrak district; boudh district; cuttack district; deogarh district; dhenkanal district; gajapati district; ganjam district; jagatsinghpur district; jajpur district; jharsuguda district; kalahandi district; kandhamal district; kendrapara district; kendujhar district; khordha district; koraput district; malkangiri district; mayurbhanj district; nabarangpur district; nayagarh district; nuapada district; puri district; rayagada district; sambalpur district; subarnapur district; sundargarh district
+puducherry,True,7,7,4,1,2,1.0,4,4,0,
+punjab,True,95,92,19,70,3,0.986,23,23,0,
+rajasthan,True,59,59,39,20,0,1.0,41,40,1,deeg district
+sikkim,True,8,7,5,2,0,0.9023,6,6,0,
+tamil nadu,True,147,147,50,19,78,1.0,38,38,0,
+telangana,False,0,0,0,0,0,,33,0,33,adilabad district; bhadradri kothagudem district; hanumakonda district; hyderabad district; jagtial district; jangaon district; jayashankar bhupalpally district; jogulamba gadwal district; kamareddy district; karimnagar district; khammam district; kumuram bheem asifabad district; mahabubabad district; mahabubnagar district; mancherial district; medak district; medchal malkajgiri district; mulugu district; nagarkurnool district; nalgonda district; narayanpet district; nirmal district; nizamabad district; peddapalli district; rajanna sircilla district; rangareddy district; sangareddy district; siddipet district; suryapet district; vikarabad district; wanaparthy district; warangal district; yadadri bhuvanagiri district
+tripura,True,8,8,7,1,0,1.0,8,8,0,
+uttar pradesh,True,76,76,60,15,1,1.0,75,75,0,
+uttarakhand,True,20,20,8,12,0,1.0,13,13,0,
+west bengal,True,56,56,15,37,4,1.0,23,23,0,

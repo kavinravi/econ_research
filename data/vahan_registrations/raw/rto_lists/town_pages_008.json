@@ -1,0 +1,960 @@
+{
+"batchcomplete": true,
+"query": {
+"redirects": [
+{
+"from": "Khanna (City)",
+"to": "Khanna, Ludhiana"
+},
+{
+"from": "Kharar, Mohali",
+"to": "Kharar, SAS Nagar"
+},
+{
+"from": "Kharkhoda (Haryana)",
+"to": "Kharkhoda, Haryana"
+},
+{
+"from": "Keylong",
+"to": "Kyelang"
+},
+{
+"from": "Khambhaliya",
+"to": "Khambhalia Assembly constituency"
+},
+{
+"from": "Kothamangalam",
+"to": "Kothamangalam, Kerala"
+},
+{
+"from": "Khadoor Sahib (Lok Sabha constituency)",
+"to": "Khadoor Sahib Lok Sabha constituency"
+},
+{
+"from": "Khetri",
+"to": "Khetri Nagar"
+}
+],
+"pages": [
+{
+"ns": 0,
+"title": "Kumarapalayam, Tamil Nadu",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Kumarapalayam",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Kovvuru, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Kovvuru",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Khliehriat, Meghalaya",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Kavali, Andhra Pradesh",
+"missing": true
+},
+{
+"pageid": 72742,
+"ns": 0,
+"title": "Kumbakonam",
+"revisions": [
+{
+"revid": 1391146975,
+"parentid": 1390192870,
+"timestamp": "2026-12-12T17:19:52Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Good article}}\n{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Kumbakonam\n| official_name = \n| other_name = \n| type = [[Municipal corporation]]\n| image = Kumbakonam Mahamaham Tank.jpg\n| alt = Mahamaham Tank\n| caption = \n| nickname = Temple city, Cambridge of South India\n| pushpin_map = India Tamil Nadu#India\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Kumbakonam, Tamil Nadu\n| coordinates = {{coord|10.960200|N|79.384500|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[District]]\n| subdivision_type3 = [[Region]]\n| subdivision_name1 = [[Tamil Nadu]]\n| subdivision_name2 = [[Thanjavur District]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = City Municipal Corporation\n| governing_body = [[Kumbakonam Municipal Corporation]]\n| leader_title = Corporation Mayor\n| leader_name = Saravanan (INC)\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 42.95\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 53\n| population_total = 140,156\n| population_as_of = 2021\n| population_footnotes = \n| population_density_km2 = auto\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 612001-6\n| area_code = (91) 435\n| area_code_type = Telephone code\n| registration_plate = TN 68\n| website = \n| footnotes = \n| demographics1_info1 = [[Tamil language|Tamil]]\n| subdivision_name3 = [[Cauvery Delta]]\n}}\n\n'''Kumbakonam'''{{efn|name=City|Anglicised as Coombaconum or Combaconum<ref>{{cite EB1911|wstitle=Combaconum|volume=6|page=750}}</ref>}} or '''Kudanthai''' is a city municipal corporation in the [[Thanjavur district]], [[Tamil Nadu]], [[India]]. Located {{convert|40|km|mi|abbr=on}} from [[Thanjavur]] and {{convert|282|km|mi|abbr=on}} from [[Chennai]] and it is the headquarters of the [[Kumbakonam taluk]]. It is the second-largest city in the district after [[Thanjavur]] and is bounded by two rivers: the [[Kaveri River|Kaveri]] to the north and [[Arasalar River|Arasalar]] to the south. Kumbakonam is known as temple city due to its high concentration of Hindu shrines and it hosts [[Mahamaham festival|''Mahamaham'' festival]] every 12 years, attracting pilgrims from all over the country.\n\nKumbakonam dates back to the [[Sangam period]] and was historically ruled by the [[Early Cholas]], [[Pallavas]], [[Mutharaiyar dynasty|Mutharaiyars]], [[Medieval Cholas]], [[Later Cholas]], [[Pandya]]s, the [[Vijayanagara Empire]], the [[Madurai Nayaks|Madurai]] and [[Thanjavur Nayaks]] and the [[Thanjavur Marathas]]. It was the seat of medieval Cholas between the 7th and 8th centuries CE. During the [[British Raj]], the city developed into a major center for Hindu scholarship and Western education, earning the name, the \"[[Cambridge]] of [[South India]]\". Kumbakonam was initially constituted as a municipality in 1866, it was upgraded to a municipal corporation on 24 August 2021 and comprises 48 wards."
+}
+}
+}
+]
+},
+{
+"pageid": 840551,
+"ns": 0,
+"title": "Kodungallur",
+"revisions": [
+{
+"revid": 1391131908,
+"parentid": 1384996586,
+"timestamp": "2026-12-12T15:27:35Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{distinguish|Kadungallur}}\n{{about|the developed town|the palace of the same name|Kodungallur Kovilakam||}}\n{{Use Indian English|date=February 2016}}\n{{Use dmy dates|date=November 2019}}\n{{Infobox settlement\n| name = Kodungallur\n<!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->| other_name = Cranganore\n| type = [[Municipality]]\n| image = Cranganore in Cranganore.jpg\n| alt = \n| caption = Dutch East India Company ships in Kodungallur (1708)\n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|10.233761|N|76.194634|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Thrissur district|Thrissur]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = Kodungallur Municipality\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 29.24\n| elevation_footnotes = \n| elevation_m = 9\n| population_total = 70,868\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/881082/20#:~:text=Kodungallur%20Municipality%20And%20Out%20Growth,the%20state%20Kerala%20in%20India. |title=Profile - Kodungallur Municipality}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], [[English language|English]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 680664\n| area_code_type = Telephone code\n| area_code = 0480\n| registration_plate = KL-47\n| website = \n| footnotes = \n}}\n\n'''Kodungallur''' ({{IPA|ml|koɖuŋːɐlːuːr|lang}}; formerly also known as '''Cranganore''' ([[Anglicisation|anglicised]] name), '''Cranganor''' ([[Portuguese language|Portuguese]]), '''Mahodayapuram''', '''Shingly''', '''Vanchi,''' and '''[[Muziris]]'''/'''Muchiri'''/'''Muyirikkode''') is a historically significant [[town]] located on the banks of the [[Periyar (river)|river Periyar]] on the [[Malabar Coast]] in [[Thrissur District|Thrissur district]] of [[Kerala]], India.<ref>{{Cite web |url=https://www.keralatourism.org/destination/kodungalloor-thrissur/164/ |title=Kodungalloor in Thrissur {{!}} Kerala Tourism |website=www.keralatourism.org |language=en |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://kodungalloormunicipality.lsgkerala.gov.in/en/node/32 |title={{!}} Kodungalloor Municipality |website=kodungalloormunicipality.lsgkerala.gov.in |access-date=2026-08-07}}</ref> It is {{convert|36|km}} north of [[Kochi|Kochi (Cochin)]] by [[National Highway 66 (India)|National Highway 66]] and {{cvt|38|km}} from [[Thrissur]]. Kodungallur, being a port city at the northern end of the [[Kerala backwaters|Kerala lagoons]], was a strategic entry point for the naval fleets to the extensive [[Kerala backwaters]]. Kodungallur is recognised as one of the world’s notable early [[Interfaith dialogue|interfaith]] centres, linked to the arrival of Christian, Muslim, and Jewish communities in India and to early [[History of Buddhism in India|Buddhist]] presence in South India, in addition to its longstanding [[Shaivism|Shaiva]], [[Vaishnavism|Vaishnava]] and [[Shaktism|Shakta]] traditions.\n\nAs of the [[2011 census of India|2011 India Census]], Kodungallur Municipality had a population of 33,935. It had an average literacy rate of 95.10%.<ref>{{Cite web|url=http://censusindia.gov.in/pca/SearchDetails.aspx?Id=716550|title=India Census 2011}}</ref> Around 64% of the population follows Hinduism, 32% Islam, and 4% Christianity. Scheduled Caste (SC) constitutes 7.8%, while Scheduled Tribe (ST) was 0.1% of the total population in Kodungallur.<ref name=\":0\">{{cite web|url=http://www.janasevanakendram.org/Content/M080300.htm|title=Profile|publisher=Janasevana Kendram|archive-url=https://web.archive.org/web/20110324193505/http://www.janasevanakendram.org/Content/M080300.htm|archive-date=24 March 2011|url-status=dead|access-date=7 December 2010}}</ref>\n\nKodungallur is the headquarters of the Kodungallur sub-district (tehsil) in [[Thrissur district]].<ref name=\":0\" /> Kodungallur Kerala Legislative Assembly constituency is a part of [[Chalakudy Lok Sabha constituency|Chalakudy Lok Sabha Constituency]].<ref>{{cite web|url=http://archive.eci.gov.in/se2001/background/S11/KL_Dist_PC_AC.pdf|title=Assembly Constituencies – Corresponding Districts and Parliamentary Constituencies|work=Kerala|publisher=Election Commission of India|archive-url=https://web.archive.org/web/20090304011026/http://archive.eci.gov.in/se2001/background/S11/KL_Dist_PC_AC.pdf|archive-date=4 March 2009|url-status=dead|access-date=19 October 2008}}</ref> Kodungallur is well connected to other towns in Kerala through the road network. [[Aluva railway station|Aluva Railway Station]] in [[Ernakulam]] district ({{cvt|28|km|disp=sqbr}}) is the major railway station near Kodungallur.\n\n[[Cranganore Fort|Fort Cranganore (Fortaleza São Tomé)]], known locally as Kottappuram Fort, was constructed in Kodungallur by the Portuguese in 1523. The fort was enlarged in 1565 and passed into the hands of the Dutch in 1663.<ref>{{cite web|url=http://www.keralatourism.org/muziris/kottappuram-fort.php|title=Kottappuram fort|work=muzirisheritage.org|publisher=Kerala Tourism Department|access-date=24 August 2012}}</ref> \n\nThiruvanchikulam Mahadeva Temple, dedicated to the [[Shiva|god Shiva]], is one of the major [[Shiva Temples of Kerala|Shiva temples]] in South India. [[Shiva|Siva]] in the [[Thiruvanchikulam Temple]] was the patron deity of the Chera Perumals of Kerala and remains the family deity of the [[Cochin Royal Family]]. [[Kodungallur Bhagavathy Temple]] is a Hindu temple at Kodungallur dedicated to the [[Bhadrakali|goddess Bhadrakali]], a form of [[Mahakali]] or simply Durga or Aadi Parashakthi worshipped and significantly revered in Kerala. The goddess is known also by the name \"[[Sri Kurumba]]\"\" (The Mother of Kodungallur). This temple is the head of 64 Bhadrakali temples in Kerala and is one of the oldest functioning temples in India.\n\nIt was here that one of [[Disciple (Christianity)|Jesus's disciples]], [[Thomas the Apostle|St. Thomas]], is traditionally thought to have landed during the 1st century AD to preach Christianity."
+}
+}
+}
+]
+},
+{
+"pageid": 888193,
+"ns": 0,
+"title": "Kullu district",
+"revisions": [
+{
+"revid": 1386643189,
+"parentid": 1386603593,
+"timestamp": "2026-11-19T17:55:24Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|District of Himachal Pradesh, India}}\n{{Use dmy dates|date=April 2017}}\n{{Use Indian English|date=April 2017}}\n{{Infobox settlement\n| name = Kullu district\n| type = [[List of districts of Himachal Pradesh|District of Himachal Pradesh]]\n| total_type = Total\n| native_name = \n| image = {{Photomontage\n|size = 250\n|photo1a = Hadimba Devi Temple, Hidimba Devi Temple Dhungari Temple Manali and around vrtmrgmpksk (41).jpg\n|photo1b = Solang Valley 2.jpg\n|photo2a = Rakhundi Top.jpg\n|photo2b = Parbati Snow Range South Himachal Nov21 D72 21117.jpg\n|photo3a = Snow mountains and blue sky, Manali, Himachal Pradesh, India (2013).jpg\n}}\n| caption = Clockwise from top-left: [[Hidimba Devi Temple]], View from [[Solang Valley]], mountains in the [[Parvati River (Himachal Pradesh)|Parvati]] Valley, mountains near [[Manali, Himachal Pradesh|Manali]], Rakhundi Top in [[Great Himalayan National Park]]\n| mapframe = yes\n| mapframe-point = none\n| map_alt = \n| map_caption = Location in Himachal Pradesh\n| coordinates = {{coord|31.99|77.40|display=title,inline}}\n| coor_pinpoint = Kullu\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_name1 = {{seal|Himachal Pradesh}}\n| subdivision_type2 = \n| subdivision_name2 = \n| established_title = Established\n| established_date = \n| seat_type = Headquarters\n| seat = [[Kullu]]\n| parts_type = Sub-divisions\n| parts_style = para\n| p1 = Kullu, Banjar, Manali, Anni and Nirmand\n| area_total_km2 = 5503\n| area_footnotes = \n| population_as_of = 2011\n| population_total = 437,903\n| population_footnotes = \n| population_urban = 7.92%\n| population_density_km2 = auto\n| demographics_type1 = Demographics\n| demographics1_title1 = [[Literacy in India|Literacy]]\n| demographics_type2 = Languages\n| demographics1_info1 = 63.45%\n| demographics1_title2 = Sex ratio\n| demographics1_info2 = 105%\n| demographics2_title2 = Regional\n| demographics2_info2 = [[Kullui]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| leader_title = Constituencies\n| leader_name = Kullu, Banjar, Manali and Anni\n| leader_title1 = \n| leader_name1 = \n| leader_title2 = \n| leader_name2 = \n| demographics2_title1 = Official\n| demographics2_info1 = [[Hindi]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +05:30\n| registration_plate = \n| custom_label_sec1 = \n| custom_data_sec1 = \n| custom_label_sec2 = \n| custom_data_sec2 = \n| website = http://hpkullu.nic.in/\n}}\n\n'''Kullu district''' ({{indic Transl|hi|kullū|kʊlːuː}}) is a [[List of districts in India|district]] in [[Himachal Pradesh]], [[India]]. It borders [[Shimla district]] to the south, [[Mandi district|Mandi]] and [[Kangra district|Kangra]] districts to the west, [[Kinnaur district|Kinnaur]] to the east and the [[Lahaul and Spiti district|Lahaul and Spiti]] district to the north and east. The largest valley in this mountainous district is the [[Kullu Valley]], which follows the course of the [[Beas River]], and ranges in elevation from {{convert|833|m|ft}} at Aut to {{convert|3330|m|ft}} at the [[Atal Tunnel]] South Portal, below [[Rohtang Pass]]. The town of [[Kullu]], located on the right side of the Beas River, serves as the administrative headquarters of the Kullu district. The Kullu district also incorporates several riverine tributary valleys of the Beas, including those of the [[Parvati River (Himachal Pradesh)|Parvati]], Sainj, and Tirthan rivers, and thus some regions somewhat distant from the Kullu valley. The economy of the district relies mainly on horticulture, agriculture, tourism, and traditional handicrafts. Kullu district is part of the geographical, historical and cultural [[Mahasu (region)|Mahasu region]].<ref>{{Cite web |date=2022-02-01 |title=With scripts on brink of extinction, HP history buffs look to restore vanishing culture |url=https://www.hindustantimes.com/cities/chandigarh-news/with-scripts-on-brink-of-extinction-hp-history-buffs-look-to-restore-vanishing-culture-101643659534966.html |access-date=2025-12-27 |website=Hindustan Times |language=en}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1112228,
+"ns": 0,
+"title": "Kharagpur",
+"revisions": [
+{
+"revid": 1389705636,
+"parentid": 1388694326,
+"timestamp": "2026-12-05T05:24:02Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in West Bengal, India}}\n{{About|the city in West Bengal, India}}\n{{good article}}\n{{use Indian English|date=May 2014}}\n{{Use dmy dates|date=May 2014}}\n{{Infobox settlement\n| name                     = Kharagpur\n| native_name              = \n| native_name_lang         = bn\n| other_name               = \n| type          = [[City]]\n| image            =  {{multiple image\n| border = infobox\n| total_width = 275\n| image_style =\n| perrow = 1/2/2/2/1\n| image1 = Main Building - Indian Institute of Technology - Kharagpur - West Midnapore 2013-01-26 3692.JPG\n| alt1 = Main Building in IIT Kharagpur\n| caption1 = [[IIT Kharagpur]] \n| image2 = Vidyasagar Industrial Park.png\n| alt2 = Refer to caption\n| caption2 = Inside Vidyasagar Industrial Park at Kharagpur\n| image3 = Bubai Manna (Vinod gupta school of management ).jpg\n| alt3 = Refer to caption\n| caption3 = [[Vinod Gupta School of Management]]\n| image4 = Railway Overbridge - Keshiary Road - Kharagpur - West Midnapore 2015-09-28 4072.JPG\n| alt4 = Refer to caption\n| caption4 = Railway [[Overpass|overbridge]], [[Keshiary]] Road\n| image5 = Tata Hitachi Kharagpur.png\n| alt5 = Refer to caption\n| caption5 = [[Tata Hitachi Construction Machinery|Tata Hitachi]], Kharagpur\n| image6 = Kharagpur Railway Junction Station - Kharagpur - West Midnapore 2013-01-26 3621.JPG\n| alt6 = Refer to caption\n| caption6 = [[Kharagpur Junction railway station]], [[Railway platform#Longest railway platforms|fourth longest platform]] in the world, divisional headquarters of South-eastern zone of [[Indian Railways]]\n}}\n| nickname                 =\n| image_map                = \n| map_alt                  = \n| map_caption              = \n| pushpin_map              = India West Bengal#India3\n| pushpin_label_position   = \n| pushpin_alt          = \n| pushpin_caption      = Location in [[West Bengal]]##Location in [[India]]\n| coordinates              = {{coord|22.330239|N|87.323653|E|display=inline,title}}\n| subdivision_type         = Country\n| subdivision_name         = [[India]]\n| subdivision_type1        = State\n| subdivision_type2        = [[Administrative divisions of West Bengal|Division]]\n| subdivision_name1        = [[West Bengal]]\n| subdivision_name2        = [[Medinipur division|Medinipur]]\n| established_title        = <!-- Established -->\n| established_date         = \n| founder                  = \n| named_for                = [[Kharga Malla]]\n| government_type          = [[Municipal governance in India|Municipality]]\n| governing_body           = {{Bulleted list|Kharagpur Municipality|Midnapore Kharagpur Development Authority}}\n| leader_title             = MLA\n| leader_name              = [[Dilip Ghosh (politician)|Dilip Ghosh]]<ref>{{cite news |title=Kharagpur Sadar election result LIVE: Dilip Ghosh of BJP wins |url=https://www.news18.com/elections/kharagpur-sadar-west-bengal-assembly-2026-winner-live-updates-highlights-exaxt-en-liveblog-10071922.html |access-date=4 May 2026 |work=[[News18]] |date=4 May 2026}}</ref> ([[Bharatiya Janata Party|BJP]])\n| leader_title1            = Chairman\n| leader_name1             = Kalyani Ghosh<ref>{{cite news |title=রেলশহরের কল্যাণে কল্যাণী, তিন মাস পরে কাটল জট, প্রথম মহিলা পুরপ্রধান |url=https://www.anandabazar.com/west-bengal/midnapore/there-will-be-the-first-woman-municipality-chairman-in-kharagpur/cid/1421772 |access-date=12 April 2023 |work=www.anandabazar.com |publisher=[[Anandabazar Patrika]] |language=bn |archive-date=12 April 2023 |archive-url=https://web.archive.org/web/20230412072433/https://www.anandabazar.com/west-bengal/midnapore/there-will-be-the-first-woman-municipality-chairman-in-kharagpur/cid/1421772 |url-status=live }}</ref> ([[All India Trinamool Congress|TMC]])\n| unit_pref                = Metric\n| area_footnotes           = \n| area_total_km2           = 127\n| area_rank                = \n| elevation_footnotes      = \n| elevation_m              = 61\n| population_total         = 299683<ref name=\"census 2011\"/>\n| population_as_of         = 2011\n| population_footnotes     = <ref>{{cite web|url=http://www.citypopulation.de/php/india-westbengal.php|title=West Bengal (India): Districts, Cities, Towns and Outgrowth Wards - Population Statistics in Maps and Charts|access-date=8 April 2016|archive-date=17 November 2017|archive-url=https://web.archive.org/web/20171117131200/http://citypopulation.de/php/india-westbengal.php|url-status=live}}</ref>\n| population_density_km2   = auto\n| population_rank          =5th in West Bengal<br> 221st in India\n| population_demonym       =\n| demographics_type1       = Languages\n| demographics1_title1     = Official\n| time_zone1                = [[Indian Standard Time|IST]]\n| utc_offset1              = +5:30\n| postal_code_type         = [[Postal Index Number|PIN]]\n| postal_code              = 721301 - 721305\n| area_code                = 03222\n| area_code_type           = Telephone code\n| registration_plate       = [[List of RTO districts in India#WB—West Bengal|WB]]-36-xxxx\n| custom_label1_sec1         = [[Lok Sabha]] constituency\n| custom_data1_sec1         = [[Medinipur Lok Sabha constituency|Medinipur]]\n| website                  = {{URL|kharagpurmunicipality.org}}\n| iso_code                 = [[ISO 3166-2:IN|IN-WB]]\n| footnotes                = \n| demographics1_info1      = [[Bengali language|Bengali]], [[English language|English]]\n| custom_label2_sec1         = [[Vidhan Sabha]] constituency\n| custom_data2_sec1         = [[Kharagpur Sadar (Vidhan Sabha constituency)|Kharagpur Sadar]]\n| leader_title2            = MP\n| leader_name2             = [[June Malia]]<ref>{{cite news |title=২৭ হাজারেরও বেশি ভোটে জয়ী মেদিনীপুরের তৃণমূলের কংগ্রেসের প্রার্থী জুন মালিয়া |url=https://bengali.abplive.com/videos/elections/lok-sabha-elections-2024-result-midnipur-tmc-candidate-june-malia-won-by-more-than-27-thousand-votes-1072589 |access-date=5 June 2024 |work=bengali.abplive.com |publisher=[[ABP Ananda]] |date=4 June 2024 |language=bn |archive-date=5 June 2024 |archive-url=https://web.archive.org/web/20240605131014/https://bengali.abplive.com/videos/elections/lok-sabha-elections-2024-result-midnipur-tmc-candidate-june-malia-won-by-more-than-27-thousand-votes-1072589 |url-status=live }}</ref> ([[All India Trinamool Congress|TMC]])\n| leader_name3             =Khursheed Ali Qadri, [[Indian Administrative Service|IAS]]\n| leader_title3            = District Magistrate\n| subdivision_type3        = [[Subdivision (India)|Subdivision]]\n| subdivision_name3        = [[Kharagpur subdivision|Kharagpur]]\n| subdivision_type4        = [[List of districts of West Bengal|District]]\n| subdivision_name4        = [[Paschim Medinipur district|Paschim Medinipur]]\n}}\n\n'''Kharagpur''' ({{IPA|bn|kʰɔɽɔɡɔpuɾ|lang|Kharagpur.ogg}}) is a semi-[[planned community|planned]] [[Urban area|urban agglomeration]] and a major [[industrial city]] in the [[Paschim Medinipur district]] of [[West Bengal]], India. It is the headquarters of the [[Kharagpur subdivision]] and the largest city of the district. It is located {{convert|116|km}} west of [[Kolkata]]. Kharagpur is home to [[IIT Kharagpur]], the oldest and largest [[Indian Institutes of Technology|Indian Institute of Technology]]. The [[Kharagpur Junction railway station]] is the headquarters of the [[Kharagpur railway division|Kharagpur Division]] of the [[South Eastern Railway zone|South Eastern Railways]].\n\nFounded by [[Kharga Malla]] of the [[Mallabhum kingdom|Mallabhum Dynasty]] in 832 AD, Kharagpur was integrated into Hijli Kingdom and ruled by the Mallabhum Odia kings. During the reign of [[Mughal Empire]]'s [[Shaista Khan]] in 1687, Kharagpur developed into a port town. In February 1687, [[Job Charnock]] of the [[East India Company]] (EIC) with his English forces captured Hijli from the Mughals and later that year, the town was recaptured from the EIC with an ambush siege laid by Abdus Samad, a lieutenant serving under Shaista Khan. [[Bengal Subah]]'s loss at the [[Battle of Plassey]] in 1757 placed the Subah under the EIC. [[Hijli]], the only constituent of Kharagpur, as a province existed until 1886, covering parts of both Bengal and [[Odisha]]. In 1930, during the [[Indian independence movement]], Hijli detention camp was opened by the [[British Raj]] to detain [[political prisoner]]s. The \"Hijli firing\" on 16 September 1931 in which two prisoners died in the camp caused large-scale protests, including a condemnation by [[Subhas Chandra Bose|Subhash Chandra Bose]] and [[Rabindranath Tagore]]. In 1944, Kharagpur also served as a key airfield for [[Pacific War]] in the [[World War II]]. Post [[Partition of India|India's 1947 partition]], Kharagpur had rehabilitated migrant [[East Bengali refugees]] who fled from riots and unemployment crisis in the then-[[East Pakistan]] (now Bangladesh). In the 1990s, many farmers in the city were left landless after the [[government of West Bengal]] carried out land acquisition without paying them adequate compensation.\n\nWhile the Kharagpur subdivision covers an area of {{Convert|2913.17|km2}}, the Kharagpur proper covers an area of about {{Convert|127|km2}}. As of 2024, different private companies are operating in the city which contribute to its economic growth. Some of them are [[Tata Group]]'s subsidiaries, [[Godrej Industries Group|Godrej]], [[Indian Oil Corporation|Indian Oil]], and [[Aditya Birla Group]]. As of 2025, the Kharagpur Junction railway station has the fourth [[Railway platform#Longest railway platforms|longest railway platform]] in the world, with a length of {{Convert|1072|m|mi|abbr=in}}, after [[Hubballi Junction railway station|Hubbali]], [[Gorakhpur Junction railway station|Gorakhpur]], and [[Kollam Junction railway station|Kollam]] junctions."
+}
+}
+}
+]
+},
+{
+"pageid": 1396589,
+"ns": 0,
+"title": "Kavaratti",
+"revisions": [
+{
+"revid": 1388017436,
+"parentid": 1384148912,
+"timestamp": "2026-11-26T09:42:22Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Island capital of Lakshadweep, India}}\n{{Use dmy dates|date=December 2018}}\n{{Use Indian English|date=December 2018}}\n{{Infobox islands\n| name                    = Kavaratti\n| nickname                = \n| image                   = Kavaratii.jpg\n| image_size              = 250\n| image_caption           = Kavaratti Island\n| image_alt               = \n| pushpin_map             = India3#India Lakshadweep\n| map_alt                 = \n| pushpin_map_size        = \n| map_caption             = \n| coordinates             = {{coord|10.57|N|72.64|E|region:IN-LD_type:isle_dim:50000_source:GNS-enwiki|display=it}}\n| etymology               = \n| location                = [[Arabian Sea]]\n| archipelago             = [[Lakshadweep]]\n| waterbody               = [[Indian Ocean]]\n| total_islands           = 1\n| major_islands           = {{hlist|Kavaratti}}\n| area_km2                = 4.22\n| area_footnotes          = <ref name=\"Info\">{{cite web|url=https://lakshadweep.gov.in/islands/kavaratti/|title=Kavaratti|work=[[Government of Lakshadweep]]|access-date=1 June 2025|archive-date=22 June 2025|archive-url=https://web.archive.org/web/20250622175810/https://lakshadweep.gov.in/islands/kavaratti/|url-status=live}}</ref>\n| rank                    = \n| length_km               = 5.8\n| width_km                = 1.6\n| coastline_km            = 6\n| elevation_m             = 5\n| highest_mount           = \n| country                 = India\n| country_admin_divisions_title = [[Union territory]]\n| country_admin_divisions = [[Lakshadweep]]\n| country_admin_divisions_title_1 = [[List of districts in India#Lakshadweep (LD)|District]]\n| country_admin_divisions_1 = [[Lakshadweep]]\n| country_admin_divisions_title_2 = [[Island group]]\n| country_admin_divisions_2 = [[Laccadive Islands]]\n| country_admin_divisions_title_3 = [[Tehsils of India|Tehsil]]\n| country_admin_divisions_3 = Kavaratti\n| country_largest_city    = Kavaratti\n| population              = 11,210\n| population_as_of        = 2011\n| population_footnotes    = \n| population_rank         = \n| population_rank_max     = \n| density_km2             = 2920\n| density_rank            = \n| density_footnotes       = \n| ethnic_groups           = [[Malayali]], [[Mahl people|Mahls]]\n| timezone1               = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 682555\n| area_code_type          = Telephone code\n| area_code               = 04896\n| website                 = {{URL|http://lakshadweep.nic.in/ISLAND_web/kavaratti/index.htm}}\n| iso_code_type           = [[ISO 3166-2:IN|ISO code]]\n| iso_code                = IN-LD-05\n| additional_info         = {{Infobox\n| child=yes\n| label2 = Literacy\n| data2 = 88.6%\n| label3 = Avg. summer temperature\n| data3 ={{convert|35|°C|°F}}\n| label4 = Avg. winter temperature\n| data4 ={{convert|25|°C|°F}}\n| label5 = [[Human sex ratio|Sex ratio]]\n| data5 =1.227 [[male|♂]]/[[female|♀]]\n}}\n}}\n\n'''Kavaratti''' ({{IPAc-en|k|ʌ|v|@|'|r|ʌ|t|i}}, {{IPA|ml|kɐʋɐɾɐt̪ːi|lang}}) is an [[atoll]] in the Indian [[Union Territory]] of [[Lakshadweep]]. The [[census town]] of Kavaratti, which is the major settlement in the atoll, serves as the capital of Lakshadweep. It is located about {{cvt|360|km}} west of the [[Malabar coast]] in [[mainland India]]."
+}
+}
+}
+]
+},
+{
+"pageid": 1698710,
+"ns": 0,
+"title": "Kyelang",
+"revisions": [
+{
+"revid": 1389831345,
+"parentid": 1389831324,
+"timestamp": "2026-12-05T23:41:18Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Himachal Pradesh, India}}\n{{Use Indian English|date=February 2017}}\n{{Use dmy dates|date=February 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Kyelang\n| other_name = \n| type = Town\n| image = East Keylong Lahaul Himachal Oct22 A7C 04661.jpg\n| alt = \n| caption = East Kyelang\n| nickname = \n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|32|34|15|N|77|01|54|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = {{flagicon image|}} [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Lahaul and Spiti district|Lahaul and Spiti]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 3080\n| population_total = 1,150\n| population_as_of = \n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Lahuli–Spiti languages]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = \n| registration_plate = HP-42\n| website =\n}}\n{{refimprove|date=October 2024}}\n'''Kyelang''' (also spelled '''Keylong''') is a town and the administrative centre of the [[Lahaul and Spiti district]] in the [[India]]n state of [[Himachal Pradesh]], {{convert|71|km}} north of [[Manali, Himachal Pradesh|Manali]] via [[Atal Tunnel]] and {{cvt|120|km}} from the Indo-Tibetan border. It is located along the [[Manali-Leh Highway]] and on the banks of the Bhaga River. Kyelang lies about {{cvt|7|km|mi|frac=2}} northeast of where the [[Chenab Valley]] splits into the Chandra Valley and Bhaga Valley."
+}
+}
+}
+]
+},
+{
+"pageid": 1799174,
+"ns": 0,
+"title": "Kazhakoottam",
+"revisions": [
+{
+"revid": 1389063579,
+"parentid": 1389063334,
+"timestamp": "2026-12-01T16:30:59Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{refimprove|date=July 2019}}\n{{Use dmy dates|date=May 2018}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Kazhakkoottam\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = Suburb\n| image                  = Night View of Technopark Trivandrum.jpg\n| alt                    = \n| caption                = Skyline of Kazhakoottam area with the [[Technopark, Kerala|Technopark Phase I campus]]\n| pushpin_map            = India Kerala\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|8|33|56|N|76|52|29|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Thiruvananthapuram district|Thiruvananthapuram]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = [[Thiruvananthapuram Corporation]]\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = \n| population_as_of       = \n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = \n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], [[English language|English]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 695582, 695585\n| area_code_type         = Telephone code\n| area_code              = +91 471-XXXXXXX\n| registration_plate     = KL- 22\n| website                = \n| footnotes              = \n| official_name          = \n| translit_lang1         = \n| translit_lang1_type    = \n| leader_name            = [[V. Muraleedharan]] <br /> [[Bharatiya Janata Party|BJP]]\n| leader_title           = [[Member of the Legislative Assembly (India)|MLA]]\n}}\n'''Kazhakkoottam''' is a major urban area in the city of [[Thiruvananthapuram]], [[India]]. The largest IT park in the country in terms of developed area, [[Technopark Trivandrum|Technopark]], along with [[Technocity, Thiruvananthapuram|Technocity]]-an upcoming integrated IT township-is situated at 6km North of Kazhakoottam. Hence, it is known as the Information Technology capital of Kerala. It is one of the fastest-growing areas of the state."
+}
+}
+}
+]
+},
+{
+"pageid": 1933402,
+"ns": 0,
+"title": "Kovilpatti",
+"revisions": [
+{
+"revid": 1387707631,
+"parentid": 1377942198,
+"timestamp": "2026-11-25T04:49:13Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=September 2018}}\n{{Use dmy dates|date=September 2018}}\n{{Infobox settlement\n| name = Kovilpatti\n| type = Town\n| nickname = Hockeypatti<ref>{{cite web |last=Dass |first=S. Godson Wisely |date=19 September 2024 |title=Kovilpatti in the spotlight as seven players make it to Tamil Nadu hockey team |url=https://www.newindianexpress.com/states/tamil-nadu/2024/Sep/19/kovilpatti-in-the-spotlight-as-seven-players-make-it-to-tamil-nadu-hockey-team |access-date=1 June 2025 |work=[[The New Indian Express]] }}</ref>\n| image         = {{Photomontage\n| photo1a      = Kattabomman-memorial.jpg\n| photo2a      = Government_College_arts.jpg\n| photo3a      = Kathiresan_malai_temple.jpg\n| spacing      = 2\n| position     = center\n| size         = 250\n| border       = 0\n| color        = #000000\n| foot_montage = '''From top''':<br>[[Kattabomman]] Memorial; Government Arts College; Kathiresan malai temple\n}}\n| pushpin_map_size = 300\n| pushpin_label_position = left\n| pushpin_caption = Kovilpatti, Tamil Nadu\n| coordinates = {{coord|9|10|28|N|77|52|06|E|region:IN-TN|display=inline,title}}\n| pushpin_map = India Tamil Nadu\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Tamil Nadu]]\n| subdivision_name2 = [[Thoothukudi District|Thoothukudi]]\n| established_title = \n| founder = \n| named_for = \n| government_type = Municipality\n| governing_body = Kovilpatti Municipality\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 6.48\n| area_rank =\n| elevation_footnotes = \n| elevation_m = 130\n| population_total = 95,057\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| demographics_type1 = Languages\n| demographics1_title1 = Official Tamil\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 628501\n| registration_plate = TN 96\n| website = {{URL|https://www.tnurbantree.tn.gov.in/kovilpatti/}}\n| footnotes = \n| demographics1_info1 = [[Tamil language|Tamil]]\n}}\n\n'''Kovilpatti''' is a town in [[Thoothukudi District]], [[Tamil Nadu]], India."
+}
+}
+}
+]
+},
+{
+"pageid": 2178683,
+"ns": 0,
+"title": "Kolar Gold Fields",
+"revisions": [
+{
+"revid": 1373642486,
+"parentid": 1372102831,
+"timestamp": "2026-09-07T02:15:23Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2022}}\n{{Infobox settlement\n| name               = Kolar Gold Fields\n| other_name         = \n| native_name_lang   = Karnataka\n| type    = \n| image      = \n| alt          = Metal superstructure of a mine shaft, seen through a fence at ground level\n| caption      = \n| pushpin_map        = India Karnataka\n| pushpin_label_position = left\n| pushpin_alt    = \n| pushpin_caption = Location in Karnataka, India\n| coordinates        = {{coord|12.962|78.271|display=inline,title}}\n| subdivision_type   = Country\n| subdivision_name   = {{flag|India}}\n| subdivision_type1  = [[States and territories of India|State]]\n| subdivision_name1  = [[Karnataka]]\n| subdivision_type2  = [[List of districts of India|District]]\n| subdivision_name2  = [[Kolar district|Kolar]]\n| established_title  = <!-- Established -->\n| established_date   = \n| founder            = \n| named_for          = \n| government_type    = City Municipal Council\n| governing_body     = Robertsonpet City Municipal Council, K.G.F.\n| unit_pref          = Metric\n| area_footnotes     = \n| area_rank          = \n| area_total_km2     = 58.1234\n| elevation_footnotes = \n| elevation_m        = 848\n| population_total   = 163,643\n| population_as_of   = 2011\n| population_rank    = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = Kannada\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +5:30\n| postal_code_type   = [[Postal Index Number|PIN]]\n| postal_code        = 563115 -563122\n| area_code_type     = Telephone code\n| area_code          = 08153\n| registration_plate = KA 08\n| custom_label1_sec1   = \n| custom_data1_sec1   = \n| custom_label2_sec1   = Nearest city\n| custom_data2_sec1   = [[Kolar, Karnataka|Kolar]], [[Bangalore]], [[Chikkaballapur]]\n| custom_label3_sec1   = [[Lok Sabha]] constituency\n| custom_data3_sec1   = [[Kolar Lok Sabha constituency]]\n| custom_label4_sec1   = [[Vidhan Sabha]] constituency\n| custom_data4_sec1   = [[Kolar Gold Field Assembly constituency]]\n| custom_label1_sec2   = Avg. summer temperature\n| custom_data1_sec2   = {{convert|32|°C|°F}}\n| custom_label2_sec2   = Avg. winter temperature\n| custom_data2_sec2   = {{convert|12|°C|°F}}\n| website            = http://www.robertsonpetcity.mrc.gov.in/\n| footnotes          = \n| official_name      = \n}}\n[[File:Kolar Gold Fields - 1913.jpg|thumb|upright=1.2|Kolar Gold Fields, 1913]]\n[[File:KGF 008.JPG|thumb|upright=1.2|alt=Exterior of a long, white colonial-style building|KGF Club]]\n[[File:KGF 005.JPG|thumb|upright=1.2|alt=Grey plaque describing construction of the club house|Plaque at club entrance]]\n[[File:KGF Taluk COVID Map.pdf|thumb|KGF Taluk Map]]\n'''Kolar Gold Fields''' ('''K.G.F.''') is a mining region in K.G.F. [[tehsil|taluk]] (township), [[Kolar district]], [[Karnataka]], [[India]]. It is headquartered in [[Robertsonpet]], where employees of [[Bharat Gold Mines Limited]] (BGML) and [[BEML Limited]] (formerly Bharat Earth Movers Limited) and their families live. K.G.F. is about {{convert|30|km}} from [[Kolar, Karnataka|Kolar]], {{convert|100|km}} from [[Bengaluru]], capital of Karnataka, India. Over a century, the town has been known for gold mining. The mine closed on 28 February 2001 due to a fall in gold prices, despite gold still being present there. One of India's first power-generation units was built in 1889 to support mining operations. The mine complex hosted some [[Particle experiments at Kolar Gold Fields|particle physics experiments]] between the 1960s and 1992."
+}
+}
+}
+]
+},
+{
+"pageid": 2346175,
+"ns": 0,
+"title": "Kothamangalam, Kerala",
+"revisions": [
+{
+"revid": 1391131992,
+"parentid": 1378384126,
+"timestamp": "2026-12-12T15:28:15Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=March 2011}}\n{{Use dmy dates|date=September 2026}}\n{{Use Indian English|date=July 2015}}\n{{Infobox settlement\n| name = Kothamangalam\n| native name = \n| other_name = \n| type = [[Municipalities of Kerala|Municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref>\n| image = \n| alt = \n| caption = Kothamangalam Cheriyapally\n| pushpin_map = India Kerala#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Kerala, India\n| coordinates = {{coord|10.0683|N|76.59542|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_name2 = [[Ernakulam district|Ernakulam]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipality]]\n| governing_body = Kothamangalam Municipality\n| leader_party = [[Indian National Congress|INC]]\n| leader_title = Chairperson\n| leader_name = Bhanumathy Raju\n| leader_title1 = Member of Legislative Assembly\n| leader_name1 = [[Shibu Thekkumpuram]]([[United Democratic Front (Kerala)|UDF]])\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 40.04\n| area_rank = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 38837\n| population_as_of = 2011\n| population_footnotes = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 686691\n| area_code = 0485\n| area_code_type = Telephone code\n| registration_plate = [[List of RTO districts in India#KL.E2.80.94Kerala|KL]]-44\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = [[Kochi]]\n| custom_label2_sec1 = [[Assembly constituency]]\n| custom_data2_sec1 = [[Kothamangalam (State Assembly constituency)|Kothamangalam]]\n| custom_label3_sec1 = [[Lok Sabha]] constituency\n| custom_data3_sec1 = [[Idukki (Lok Sabha constituency)|Idukki]]\n| custom_label4_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data4_sec1 = 1019 [[male|♂]]/[[female|♀]]\n| website = {{URL|https://kothamangalammunicipality.lsgkerala.gov.in/en}}\n| footnotes = \n| leader_title2 = Deputy Chairperson\n| leader_name2 = Sindhu Ganeshan\n| leader_title3 = \n| government_blank1_title = Municipal wards\n| government_blank1 = 33\n| leader_name3 = \n| demographics1_info1 = [[Malayalam language|Malayalam]], English\n}}\n\n[[File:KSRTC Depo Kothamangalam.jpg|thumb|KSRTC Depo Kothamangalam on a rainy night]]\n\n'''Kothamangalam''' ({{IPA|ml|koːd̪ɐmɐŋgɐlɐm|}}) is a [[Municipalities of Kerala|municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref> at the foot of the Western Ghats in the [[Ernakulam district]] of [[Kerala]], India.<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/kothamangalam--i-/id/7618 |title=Kothamangalam (i), Ernakulam District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/881012/20 |title=Kudumbashree {{!}} City Profile in PMAY - Kothamangalam |website=kudumbashree.org |access-date=2026-08-07}}</ref> It is located {{convert|42|km|1|abbr=on}} east of the district collectorate in [[Thrikkakara]] and about {{convert|218|km|1|abbr=on}} north of the state capital [[Thiruvananthapuram]]. As per the [[2011 census of India]], Kothamangalam has a population of 38,837 people, and a population density of {{convert|969|/sqkm|abbr=on}}."
+}
+}
+}
+]
+},
+{
+"pageid": 2639552,
+"ns": 0,
+"title": "Kavali",
+"revisions": [
+{
+"revid": 1391919981,
+"parentid": 1388017428,
+"timestamp": "2026-12-16T19:00:41Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=December 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Kavali\n| other_name             = Kanakapatnam\n| type                   = Town\n| image                  = Kavali aerial view.jpg\n| caption                = Kavali aerial view\n| nickname               = \n| pushpin_map            = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|14.913001|N|79.992921|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = State\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = {{flagicon image|}}[[Andhra Pradesh]]\n| subdivision_name2      = [[Nellore district]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipal council (India)|Municipal Council]]\n| governing_body         = [[Kavali Municipal Council]]\n| leader_title1          = Chairman\n| leader_name1           = Vacant\n| leader_title2          = Deputy Chairman\n| leader_name2           = Vacant\n| leader_title3          = [[Kavali (Assembly constituency)|MLA]]\n| leader_name3           = DAGUMATI VENKATA KRISHNA REDDY ([[Telugu Desam Party|TDP]])\n| leader_title4          = [[Nellore (Lok Sabha constituency)|MP]]\n| leader_name4           = [[PRABHAKAR REDDY VEMIREDDY]]\n| unit_pref              = Metric\n| area_footnotes         = <ref name=\"ulb\">{{cite web |title=Statistical Information of ULBs and UDAs |url=http://www.dtcp.ap.gov.in/dtcpweb/ulbs/List%20of%20ULBs-27-2-2019.pdf |website=Directorate of Town and Country Planning |publisher=Government of Andhra Pradesh |access-date=20 May 2019 |page=3 |format=PDF |date=27 February 2019 |archive-date=8 April 2022 |archive-url=https://web.archive.org/web/20220408091521/http://www.dtcp.ap.gov.in/dtcpweb/ulbs/List%20of%20ULBs-27-2-2019.pdf |url-status=dead }}</ref>\n| area_total_km2         = 22.95\n| area_rank              = \n| elevation_footnotes    = <ref>{{cite web |title=Elevation for Rajam |url=http://veloroutes.org/elevation/?location=kavali&units=m |publisher=Veloroutes |access-date=21 August 2014 |archive-date=26 August 2014 |archive-url=https://web.archive.org/web/20140826120449/http://veloroutes.org/elevation/?location=kavali&units=m |url-status=dead }}</ref>\n| elevation_m            = 20\n| population_total       = 90099\n| population_as_of       = 2011\n| population_rank        = [[List of towns in Andhra Pradesh|4th <small>(Towns in AP)</small>]]\n| population_footnotes   = <ref name=\"ulb\" />\n| population_density_km2 = auto\n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 524201,02,03\n| registration_plate     = AP-39\n| website                = https://cdma.ap.gov.in/en/kavali-municipality\n| footnotes              = \n| demographics1_info1    = [[Telugu language|Telugu]]\n| official_name          = \n}}\n\n'''Kavali''' is a town<ref>{{cite web|url=http://censusindia.gov.in/towns/ap_towns.pdf|title=ALPHABETICAL LIST OF TOWNS AND THEIR POPULATION}}</ref><ref>{{cite web|url=http://censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf|title=Cities having population 1 lakh and above, Census 2011}}</ref> in Nellore district of [[Andhra Pradesh]] of India.<ref>{{Cite web|url=https://www.gktoday.in/gk/definition-of-towns-urban-agglomerations-and-tier-cities-in-india/|title=Definition of Towns, Urban Agglomerations and Tier Cities in India|website=GKToday|language=en-US|access-date=2020-03-27}}</ref><ref>{{Cite web|url=http://arthapedia.in/index.php?title=Cities_and_Towns|title=Cities and Towns - Arthapedia|website=arthapedia.in|access-date=2020-03-27}}</ref> It also serves as headquarters of [[Kavali mandal]] and [[Kavali revenue division]]. It is one of the few cities from Andhra Pradesh which were selected for Atal Mission for Rejuvenation and Urban Transformation (AMRUT) Scheme.<ref>{{Cite news|url=https://www.thehindu.com/news/cities/Vijayawada/amaravati-included-in-amrut-scheme/article7798528.ece|archive-url=https://web.archive.org/web/20200327130503/https://www.thehindu.com/news/cities/Vijayawada/amaravati-included-in-amrut-scheme/article7798528.ece|url-status=live|archive-date=27 March 2020|title=Amaravati included in AMRUT scheme|date=2015-10-24|work=The Hindu|access-date=2020-03-27|language=en-IN|url-access=limited|issn=0971-751X}}</ref><ref>{{Cite web|url=https://india.smartcitiescouncil.com/article/siddipet-kavali-selected-amrut-cities|title=Smart Cities Council India {{!}} Siddipet, Kavali selected for AMRUT Cities|website=india.smartcitiescouncil.com|access-date=2020-03-27}}</ref> and the distance from Nellore is 54 km."
+}
+}
+}
+]
+},
+{
+"pageid": 2651655,
+"ns": 0,
+"title": "Khetri Nagar",
+"revisions": [
+{
+"revid": 1376411120,
+"parentid": 1363453800,
+"timestamp": "2026-09-24T01:03:23Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=March 2025}}\n{{Use Indian English|date=July 2015}}\n{{Use dmy dates|date=May 2025}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Khetri\n| native_name = Mihot\n| native_name_lang = \n| other_name = Copper City\n| type = \n| image = Side View of Khetri Mahal.jpg\n| alt = \n| caption = Khetri Fort\n| nickname = \n| pushpin_map = India Rajasthan\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Location in Rajasthan, India\n| coordinates = {{coord|27.98|N|75.8|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Rajasthan]]\n| subdivision_name2 = [[Jhunjhunu]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = Khetri Municipality and Gothra Panchayat\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 484\n| population_total = 18209(Khetri) + 16933(Khetri Nagar) as per 2011 census of india\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 333504/333503\n| area_code = 01593\n| area_code_type = Telephone code\n| registration_plate = RJ53\n| website = \n| footnotes = \n| demographics1_info1 = Hindi\n}}\n\n'''Khetri Nagar''' is a town and tehsil in the [[Jhunjhunu|Jhunjhunu district]] of [[Rajasthan]] in India. It is a part of the [[Shekhawati]] region. Khetri consists of two towns, \"Khetri Town,\" founded by Raja Bhopal Singh Ji, and \"Khetri Nagar,\" which is about 10&nbsp;km away from Khetri."
+}
+}
+}
+]
+},
+{
+"pageid": 2947598,
+"ns": 0,
+"title": "Kishangarh",
+"revisions": [
+{
+"revid": 1376419827,
+"parentid": 1374884993,
+"timestamp": "2026-09-24T01:50:57Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|the city in Alwar|Kishangarh, Alwar}}\n{{About|city in Ajmer district}}\n{{Use Indian English|date=July 2015}}\n{{Use dmy dates|date=July 2015}}\n{{Infobox settlement\n| name                   = \n| other_name             = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT guideline. -->\n| type                   = city\n| image                  = {{multiple image\n| border      = infobox\n| total_width = 290\n| image_style = \n| perrow      = 1/2/2/2/1\n| image1      = Phoolmahalpalace.jpg\n| caption1    = Phool Mahal Palace\n| image2      = Kishangarh Fort Front.jpg\n| caption2    = Kishangarh Fort\n}}\n| nickname               = Marble City of India\n| pushpin_map            = India Rajasthan#India\n| pushpin_label_position = right\n| pushpin_caption        = Location in Rajasthan, India\n| coordinates            = {{coord|26.57|N|74.87|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Rajasthan]]\n| subdivision_name2      = [[Ajmer district|Ajmer]]\n| established_title      = <!-- Established -->\n| founder                = [[Kishan Singh of Kishangarh|Raja Kishan Singh]]\n| named_for              = [[Kishan Singh of Kishangarh|Raja Kishan Singh]]\n| government_type        = [[Municipal council (India)|Municipal Council]]\n| governing_body         = Kishangarh Municipal Council\n| leader_title           = \n| leader_name            = \n| leader_party           = \n| unit_pref              = Metric\n| area_total_km2         = 895.78\n| elevation_m            = 433\n| population_total       = 154886\n| population_as_of       = census 2011\n| population_density_km2 = auto\n| population_rank        = 13th in Rajasthan\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 305801, 305802\n| area_code              = 01463\n| area_code_type         = Telephone code\n| iso_code               = [[ISO 3166-2:IN|RJ-IN]]\n| registration_plate     = RJ-01, RJ-42\n| website                = {{URL|https://lsg.rajasthan.gov.in/ulbkishangarh/#/home/dptHome|Kishangarh Municipal Council}}\n| demographics1_info1    = [[Hindi]]\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[English language|English]]\n| demographics1_title3   = Regional\n| demographics1_info3    = [[Marwari language|Marwari]] ([[Rajasthani language|Rajasthani]])\n}}\n\n'''Kishangarh''' is a city and a [[Municipal Council]] located in the [[Ajmer district]] of the [[India]]n [[States and territories of India|state]] of [[Rajasthan]]. It is the historic capital of the [[Kishangarh State]], founded in 1611 AD by [[Kishan Singh of Kishangarh|Kishan Singh]] of the [[Rathore dynasty|Rathore]] clan of Rajputs.<ref>{{Cite web |title=Kishangarh {{!}} Rajasthan, Map, History, Industry, & Art {{!}} Britannica |url=https://www.britannica.com/place/Kishangarh |access-date=2025-04-30 |website=www.britannica.com |language=en}}</ref> It is served by [[Kishangarh Airport]]."
+}
+}
+}
+]
+},
+{
+"pageid": 3009063,
+"ns": 0,
+"title": "Kullu",
+"revisions": [
+{
+"revid": 1379308512,
+"parentid": 1368441061,
+"timestamp": "2026-10-09T03:54:10Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description | Town in Himachel Pradesh, India}}\n{{Other uses}}\n{{Use Indian English|date=February 2017}}\n{{Use dmy dates|date=February 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Kullu\n| native_name = \n| native_name_lang = \n| other_name = Kulu\n| nickname = \n| type = Town\n| image = {{multiple image\n| border      = infobox\n| total_width = 280\n| image_style = \n| perrow      = 1/1/1\n| image1      = Beas Valley - Palchan - Kullu 2014-05-10 2275.JPG\n| image2      = Beas River, Kullu Valley.jpg\n| image3      = Kullu Valley with River Beas - Kullu - Himachal Pradesh - 2014-05-09 2186.JPG\n}}\n| alt = \n| caption = Kullu Valley, Beas River\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.95|77.11|display=title,inline}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kullu District|Kullu]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Democratic\n| governing_body = \n| leader_title = Zonal Headquarters\n| leader_name = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 1279\n| population_total = 18536\n| population_as_of = 2011\n| population_rank = [[List of cities in Himachal Pradesh by population|11th in HP]]\n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Kullui]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 175101\n| area_code_type = Telephone code\n| area_code = 01902\n| registration_plate = '''HP-34, HP-35, HP-49, HP-58, HP-66'''\n| custom_label1_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1 = 1.17 (1000/852) [[male|♂]]/[[female|♀]]\n| website = [http://www.hpkullu.nic.in www.hpkullu.nic.in]\n| footnotes =\n}}\n\n'''Kullu''' ({{ipa|hi|kʊlːuː|lang}}) is a [[municipal council]] town that serves as the administrative headquarters of the [[Kullu district]] of the [[states and union territories of India|Indian state]] of [[Himachal Pradesh]]. It is located on the banks of the [[Beas River]] in the [[Kullu Valley]] about {{convert|10|km}} north of the airport at [[Bhuntar|Bhuntar, Kullu]]. The river, originating from Beas Kund<ref>{{Cite book|last=Jutta.|first=Mattausch|url=http://worldcat.org/oclc/964402368|title=Reise Know-How Ladakh und Zanskar|date=2016|publisher=Reise Know-How Verlag Peter Rump|isbn=978-3-8317-4694-1|oclc=964402368}}</ref>, passes a succession of hillside settlements amongst forests of deodar, with pine trees on the lower rocky ridges. Kullu Valley is located between the [[Pir Panjal Range|Pir Panjal]], Lower Himalayan and [[Great Himalayas|Great Himalayan Ranges]], located in Northern India, {{convert|497|km|mi}} away from India's capital."
+}
+}
+}
+]
+},
+{
+"pageid": 3240880,
+"ns": 0,
+"title": "Kiltan",
+"revisions": [
+{
+"revid": 1385906437,
+"parentid": 1364041004,
+"timestamp": "2026-11-15T22:23:30Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Island in India's Lakshadweep archipelago}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox islands\n| name                    = Kiltan or Kilthan\n| local_name              = KİLTON\n| nickname                = \n| image                   = Kiltan 20150107081937 mobile camera seen from chopper kiltan.jpg\n| image_size              = \n| image_caption           = Northern edge of Kiltan seen from a helicopter, showing also [[Kulikkara]]  .\n| image_alt               = \n| pushpin_map             = India3\n| map_alt                 = \n| pushpin_map_size        = \n| map_caption             = \n| coordinates             = {{coord|11.483|N|73.005|E|region:IN-LD_type:isle_dim:50000_source:GNS-enwiki|display=inline,title}}\n| etymology               = 'Keel' means the east is in [[Jeseri]] [[language]] . 'Than' indicates locating or being. So the name coming from the location of the island lying easternmost of Amindivi subgroup.\n| location                = [[Arabian Sea]]\n| archipelago             = [[Lakshadweep]]\n| waterbody               = [[Laccadive Sea]], [[Arabian Sea]] and [[Indian Ocean]]\n| total_islands           = 1\n| major_islands           = {{hlist|Kiltan}}\n| area_km2                = 1.78\n| area_footnotes          = <ref name=\"cit\">{{cite web|url=http://censusindia.gov.in/2011-prov-results/data_files/lakshadweep/data%20sheet.pdf |title=Islandwise Area and Population - 2011 Census |publisher=Government of Lakshadweep |url-status=dead |archiveurl=https://web.archive.org/web/20160722061135/http://censusindia.gov.in/2011-prov-results/data_files/lakshadweep/data%20sheet.pdf |archivedate=2016-07-22 }}</ref>\n| rank                    = 8th\n| length_km               = 3.4\n| width_km                = 0.6\n| coastline_km            = 8.1\n| elevation_m             = 2\n| highest_mount           = 44 metre(light house)\n| country                 = {{flag|India}}\n| country_admin_divisions_title = [[States and union territories of India|Territory]]\n| country_admin_divisions = [[Union territory]] of [[Lakshadweep]]\n| country_admin_divisions_title_1 = [[List of districts in India#Lakshadweep (LD)|District]]\n| country_admin_divisions_1 = [[Lakshadweep]]\n| country_admin_divisions_title_2 = [[Island group]]\n| country_admin_divisions_2 = [[Aminidivi]]\n| country_admin_divisions_title_3 = [[Tehsils of India]]\n| country_admin_divisions_3 = [[Aminidivi]]\n| country_admin_divisions_title_4 = [[Subdivisions of India]]\n| country_admin_divisions_4 = Kiltan\n| country_largest_city    = Kacherippadiyar\n| country_largest_city_population = 1500\n| population              = 4041\n| population_as_of        = 2011\n| population_footnotes    = \n| population_rank         = 8\n| population_rank_max     = \n| density_km2             = 2270\n| density_rank            = \n| density_footnotes       = \n| ethnic_groups           = [[Koyas]], [[Melacheri people|Melacheri]] and [[Mali people|Malmi]]\n| timezone1               = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| timezone1_DST           = \n| utc_offset1_DST         = \n| postal_code_type        = [[postal code|PIN]]\n| postal_code             = 682558\n| area_code_type          = Telephone code\n| area_code               = 04898\n| website                 = {{URL|http://www.lakshadweep.gov.in/}}\n| iso_code_type           = [[ISO 3166-2:IN|ISO code]]\n| iso_code                = IN-LD-08<ref>Registration Plate Numbers added to ISO Code</ref>\n| additional_info         = {{Infobox\n| child=yes\n| label2 = Literacy\n| data2 = 91.4%\n| label3 = Avg. summer temperature\n| data3 ={{convert|32.0|°C|°F}}\n| label4 = Avg. winter temperature\n| data4 ={{convert|28.0|°C|°F}}\n| label5 = [[Human sex ratio|Sex ratio]]\n| data5 =<!-- as of 2016 it is - 2061 male/1980 female -->1.041 [[male|♂]]/[[female|♀]]\n}}\n}}\n'''Kiltan''' or '''Kilthān Island''' is a [[coral]] island in the [[Amindivi]] subgroup of the Indian [[Union Territory]] of [[Lakshadweep]].\nIt is at a distance of 291&nbsp;km away from [[Kannur]], 303&nbsp;km away from [[Kozhikode]], and {{convert|394|km|abbr=on}} west of the city of [[Kochi]].\nThe nearest mainland body is [[Cannanore]] and the nearest port is [[Mangalore]]."
+}
+}
+}
+]
+},
+{
+"pageid": 3606031,
+"ns": 0,
+"title": "Kayamkulam",
+"revisions": [
+{
+"revid": 1391131664,
+"parentid": 1390062891,
+"timestamp": "2026-12-12T15:26:01Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Kerala, India}}\n{{For|the feudal state|Odanad}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name                   = Kayamkulam\n| other_name             = Onattukara, Odanadu, Onad, Kallikoilon and Chirava Svaroopam {{cn|date=April 2026}}\n| nickname               = \n| type                   = [[Municipalities of Kerala|Municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref>\n| image                  = {{multiple image\n| border        = infobox\n| total_width   = 280\n| image_style   = \n| perrow        = 1/1\n| caption_align = center\n| image1        = Azheekkal Bridge view from Harbor 2022 June.jpg\n| caption1      = Azheekal Bridge\n| image2        = Krishnapuram palace1.jpg\n| caption2      = Krishnapuram Palace\n}}\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|9.172|N|76.501|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Alappuzha district|Alappuzha]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = Kayamkulam\nMunicipality\n| leader_title1          = MLA\n| leader_name1           = [[M. Liju]]\n| leader_title2          = Chairman\n| leader_name2           = Sarath Lal Bellari\n| leader_title3          = Vice-Chairperson\n| leader_name3           = Ambika\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = 9th (Kerala Most Populous Urban agglomerations)\n| area_total_km2         = 21.79\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 68,634\n| population_as_of       = 2011\n| population_rank        = 23rd (Most populous cities in kerala)\n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 690502\n| area_code_type         = Telephone code\n| area_code              = +91-479\n| registration_plate     = KL-29\n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = [[Kollam]] (37 km), [[Alappuzha]] (45 km), [[Pathanamthitta]] (41 km)\n| custom_label2_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data2_sec1      = 1094 [[male|♂]]/[[female|♀]]\n| custom_label3_sec1     = Literacy\n| custom_data3_sec1      = 94.81% (2011 Census)\n| website                = \n| footnotes              = \n}}\n\n'''Kayamkulam''' ({{IPA|ml|kaːjɐmkuɭam, kaːjɐŋɡuɭam|IPA}}) is a [[Municipalities of Kerala|municipality]]<ref>{{Cite web| title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf | archive-date=2018-04-17}}</ref> in the [[Alappuzha district]] of [[Kerala]], [[India]].<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/kayamkulam/id/6728 |title=Kayamkulam, Alappuzha District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991005/12 |title=Kudumbashree {{!}} About City in NULM - Kayamkulam |website=www.kudumbashree.org |access-date=2026-08-07}}</ref> It is located {{convert|45|km|1|abbr=on}} south of the district headquarters in [[Alappuzha]] and about {{convert|107|km|1|abbr=on}} north of the state capital [[Thiruvananthapuram]]. As per the [[2011 Indian census]], Kayamkulam has a population of 68,634 people, and a population density of {{convert|3149|/sqkm|abbr=on}}.\n\nKayamkulam was the erstwhile capital of the Kingdom of Onattukara, and today continues to be the largest town in the [[Onattukara]] region.\n[[File:Coconut tree orchard.JPG|thumb|Coconut plantations]]"
+}
+}
+}
+]
+},
+{
+"pageid": 3708242,
+"ns": 0,
+"title": "Khamgaon",
+"revisions": [
+{
+"revid": 1376406706,
+"parentid": 1372720883,
+"timestamp": "2026-09-24T00:30:52Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=November 2024}}\n{{Infobox settlement\n| name = Khamgaon\n| nicknames = Silver City, Cotton City\n| type = City\n| image = \n| alt = \n| caption = \n| pushpin_map = India Maharashtra\n| pushpin_alt = \n| pushpin_caption = Location in Maharashtra, India\n| coordinates = {{coord|20.7116|N|76.5661|E|display=inline}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_type2 = [[Regions of India|Region]]\n| subdivision_type3 = [[List of districts in India|District]]\n| subdivision_name1 = [[File:Seal of Maharashtra.svg|23px]] [[Maharashtra]]\n| subdivision_name2 = [[Vidarbha]]\n| subdivision_name3 = [[Buldhana district]]\n| established_title = \n| founder = \n| named_for = \n| government_type = Mayor-Council\n| governing_body = Municipal Council, Khamgaon\n| leader_title1 = Mayor/Administrator\n| leader_name1 = Dr.Prashant Shelke (MUAS)\n| leader_title2 = MLA\n| leader_name2 = Aakash Fundkar\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 87\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 323\n| population_total = 364541\n| population_as_of = 2021 census\n| population_footnotes = increasing\n| population_density_km2 = auto\n| population_rank = \n| population_demonym = Khamgaonkar\n| demographics_type1 = Language\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = Postal Code\n| postal_code = 444303\n| area_code = 07263\n| area_code_type = STD Code\n| registration_plate = MH 56, earlier MH 28\n| website = {{cite web| url=http://khamgaonmc.org/ | url-access=subscription | title=Official website}}\n| footnotes = \n| demographics1_info1 = [[Marathi language|Marathi]]\n| official_name = Khamgaon\n| image_size = 270\n}}\n\n'''Khamgaon''' is a city in [[Buldhana district]],<ref name=\"EB1911\">{{cite EB1911 |wstitle=Khamgaon |volume=15 |page=770}}</ref> [[Maharashtra]], [[India]]. It is the largest city in the Buldhana district. It is well connected to all other big cities of Maharashtra and India through [[National Highway 53 (India)|National Highway 53]] and other state highways.\n\nKhamgaon is known for being one of the hottest cities in Maharashtra, with temperatures often hitting 47–48 degrees Celsius during summer. Also, the rainfall is pretty low in the region, which has led to [[water scarcity]] many times in the city over the past.\n\nKhamgaon is often called \"Silver City\" because it has a renowned silver market, with pure forms of silver products available. [[Amitabh Bachchan]] had ordered a silver statue of Ganesh from Khamgaon.<ref>{{cite news |author1=Vinita Chaturvedi |title=Big B is no big deal |url=https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/big-b-is-no-big-deal/articleshow/2348677.cms |access-date=27 April 2026 |publisher=Times of India |date=Sep 8, 2007}}</ref> Along with silver, there is a vibrant gold market and a number of goldsmiths in the city. It has previously been known as \"Cotton City\" when it was a major trade center for cotton during the [[British Raj]].<ref name=EB1911/>  The city is a major silver and cotton textile production center. After 1960, [[Maharashtra Industrial Development Corporation]] (MIDC) began acquiring land and setting up industrial estates surrounding the city, which were quickly purchased by MNC's. Major industries in Khamgaon are FMCG, manufacturing, biotechnology, pharmaceuticals, and automobiles."
+}
+}
+}
+]
+},
+{
+"pageid": 3727826,
+"ns": 0,
+"title": "Krishnanagar, Nadia",
+"revisions": [
+{
+"revid": 1385514394,
+"parentid": 1379626801,
+"timestamp": "2026-11-13T17:58:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Krishnanagar (disambiguation)}}\n{{More citations needed|date=April 2018}}<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Use Indian English|date=October 2016}}\n{{Use dmy dates|date=October 2016}}\n{{Infobox settlement\n| name = Krishnanagar\n| native_name = \n| native_name_lang = \n| other_name = Krishnagar <br/> Reui\n| type = [[City]]\n| image = {{multiple image\n| border      = infobox\n| total_width = 300\n| image_style =\n| perrow      = 2/2/2 \n| caption_align = center\n| image1      = Krishnanagar Palace.jpg\n| caption1    = Krishnanagar Palace\n| image2 = Krishnanagar Collegiate School at Krishnanagar in Nadia district 18.jpg\n| caption2    = [[Krishnagar Collegiate School]]\n| image3 =\n| caption3    = Christo Mandir\n| image4 = Krishnanagar rajbari.jpg\n| caption4    = Old Gate of the Krishnanagar Rajbari\n| image5 = Krishnanagar Government College at Krishnanagar town in Nadia district 13.jpg\n| caption5    = [[Krishnagar Government College]]\n| image6 = Krishnanagar Rajbari Interiors at Krishnanagar in Nadia District 05.jpg\n| caption6    = Krishnanagar Rajbari Thakur Dalan\n}}\n| nickname = \n| pushpin_map = India West Bengal#India3\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in West Bengal, India\n| coordinates = {{coord|23.4|N|88.5|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = {{flagicon image|Seal of West Bengal.svg}} [[West Bengal]]\n| subdivision_name2 = [[Nadia district|Nadia]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = [[Municipal Corporations in India|Municipality]]\n| governing_body = Krishnanagar Municipality\n| unit_pref = Metric\n| area_footnotes = <ref>{{cite web|title=Krishnanagar City|url=https://www.sudawb.org/wbdma_oldversion/HTM/DIS/MUNI_ULB_Krishnagar.htm}}</ref>\n| area_total_km2 = 15.96\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 14\n| population_total = 181,182\n| population_as_of = 2011\n| population_footnotes = <ref name=Census2001>{{cite web|url=http://www.censusindia.gov.in/PopulationFinder/View_Village_Population.aspx?pcaid=780702&category=VILLAGE|title=View Population| publisher=Office of the Registrar General & Census Commissioner, India|access-date=27 March 2012}}</ref>\n| population_density_km2 = auto\n| population_metro = 203,429\n| population_metro_footnotes = <ref name=2011UA />\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|ZIP code(s)]]\n| postal_code = 741101 to 741103\n| area_code = 03472\n| registration_plate = WB-51, WB-52\n| custom_label1_sec1 = [[Lok Sabha]] constituency\n| custom_data1_sec1 = [[Krishnanagar (Lok Sabha constituency)|Krishnanagar]]\n| custom_label_sec2 = [[Member of Parliament, Lok Sabha|Member of Parliament]]\n| custom_data_sec2 = [[Mahua Moitra]]\n| custom_label1_sec2 = [[Vidhan Sabha]] constituency\n| custom_data1_sec2 = [[Krishnanagar Uttar (Vidhan Sabha constituency)|Krishnanagar North]]<br>[[Krishnanagar Dakshin (Vidhan Sabha constituency)|Krishnanagar South]]\n| website = {{URL|nadia.nic.in/}}\n| footnotes = \n| demographics1_info1 = [[Bengali language|Bengali]], English\n| custom_label2_sec1 = [[Member of Legislative Assembly]]\n| custom_data2_sec1 = [[Tarak Nath Chatterjee]]<br>[[Sadhan Ghosh]]\n}}\n'''Krishnanagar''' ({{IPAc-en|ˌ|k|r|ɪ|ʃ|n|ə|ˈ|n|ʌ|g|ər}}; {{IPA|bn|kriʃnonɔgor}}) is a city and a municipality<ref name=\"EB1911\">{{cite EB1911 |wstitle=Krishnagar |volume=15 |page=927}}.</ref> in the [[Indian state]] of [[West Bengal]]. It is the headquarters of the [[Nadia district]].<ref>https://nadia.gov.in/profile/ {{Webarchive|url=https://web.archive.org/web/20230226205234/https://nadia.gov.in/profile/ |date=26 February 2023 }} Official Website of Nadia District</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3967460,
+"ns": 0,
+"title": "Koyilandy",
+"revisions": [
+{
+"revid": 1391132061,
+"parentid": 1388019661,
+"timestamp": "2026-12-12T15:28:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2018}}\n{{Use Indian English|date=September 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Koyilandy\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = KadaloorPointLight 01.jpg\n| alt                    = \n| caption                = Kadaloor Point lighthouse, Koyilandy\n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|11.439|N|75.695|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|Region]]\n| subdivision_name2      = [[North Malabar]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name3      = [[Kozhikode district|Kozhikode]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Municipality\n| governing_body         = Koyilandy Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = 20\n| area_total_km2         = 29\n| elevation_footnotes    = \n| elevation_m            = 2\n| population_total       = 71,873\n| population_as_of       = 2011\n| population_rank        = 20 th\n| population_density_km2 = \n| population_demonym     = Koyilandikaran\n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam]], [[English language|English]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 673305\n| area_code_type         = Telephone code\n| area_code              = 0496\n| registration_plate     = KL 56\n| website                = {{URL|www.quilandymunicipality.lsgkerala.gov.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-KL]]\n| footnotes              = \n| official_name          = Koyilandy\n| image_size             = \n}}\n\n'''Koyilandy''' ({{IPA|ml|kojilɐːɳɖi|IPA}};<ref name=\"Charles\" /><ref name=\"Malabar\">A Survey of Kerala History, A. Shreedhara Menon</ref><ref name=\":0\" />) is a [[Nagar Palika|municipality]] and a [[Tehsil|taluk]] in [[Kozhikode district]],<ref>{{Cite web |url=https://kozhikode.nic.in/en/public-utility/koyilandy-municipality/ |title=Koyilandy Municipality {{!}} Kozhikode District Website {{!}} India |language=en-US |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991046/12 |title=Kudumbashree {{!}} About City in NULM - Koyilandy |website=www.kudumbashree.org |access-date=2026-08-07}}</ref> [[Kerala]] on the [[Malabar Coast]]. The historical town is located right in the middle of the coast of [[Kozhikode district]], between [[Kozhikode]] and [[Kannur]], on [[National Highway 66 (India)|National Highway 66]].\n\nThe independence activist [[K. Kelappan]], popularly known as ''Kerala Gandhi'',  was born in a nearby village, [[Muchukunnu]].<ref>{{Cite web |url=http://pressacademy.org/content/kelappan-k |title=Kelappan. K &#124; Kerala Press Academy |access-date=12 November 2014 |archive-url=https://web.archive.org/web/20141112130716/http://pressacademy.org/content/kelappan-k |archive-date=12 November 2014 |url-status=dead }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 4066696,
+"ns": 0,
+"title": "Kottarakkara",
+"revisions": [
+{
+"revid": 1379297217,
+"parentid": 1376459865,
+"timestamp": "2026-10-09T02:45:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{other uses}}\n{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}\n{{Infobox settlement\n| name                   = Kottarakkara\n| native_name            = \n| native_name_lang       = ml\n| other_name             = \n| type                   = Municipal Town\n| image                  = Kottarakkara Ganapathi Temple 2022 September.jpg\n| alt                    = \n| caption                = Kottarakkara Sree Mahaganapathi Temple\n| nickname               = \n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|08\n|59|00|N|76|46|00|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_name2      = [[Kollam district|Kollam]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Council\n| governing_body         = Kottarakkara Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 17.39\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 29,788\n| population_as_of       = \n| population_footnotes   = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PINCODE]]\n| postal_code            = 691506\n| registration_plate     = KL-24\n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = [[Kollam]]\n| website                = \n| footnotes              = \n| demographics1_info1    = [[Malayalam language|Malayalam]], English\n| leader_title1          = \n[[Member of Parliament (India)|MP]]\n| leader_name1           = [[Kodikunnil Suresh]]\n| leader_title2          = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name2           = [[K. N. Balagopal|K.N.Balagopal]]\n| custom_label3_sec1     = Civic Agency\n| custom_data3_sec1      = Kottarakara Municipality\n}}\n\n'''Kottarakkara''' ([[IAST]]: Koṭṭārakkara), also transliterated as ''Kottarakara'', is a [[town]] and [[municipality]] in the [[Kollam district]] of [[Kerala]], India.<ref>{{cite web|url=http://www.censusindia.net/results/town.php?stad=A&state5=999|archive-url=https://web.archive.org/web/20040616075334/http://www.censusindia.net/results/town.php?stad=A&state5=999|archive-date=2004-06-16|title= Census of India 2011: Data from the 2011 Census, including cities, villages and towns (Provisional)|access-date=2008-11-01|publisher= Census Commission of India}}</ref><ref>{{Cite web |url=https://kollam.nic.in/en/public-utility/kottarakkara-municipality/ |title=Kottarakkara Municipality {{!}} District Kollam, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/kottarakkara/id/7762 |title=Kottarakkara, Kollam District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-07}}</ref> Kottarakkara lies {{convert|27|km}} to the east of [[Kollam]] city centre.<ref name=Town>{{Cite web| url=http://kollam.nic.in/Tou.html| title=Kollam Town| access-date=22 February 2011| publisher=Kollam District officialwebsite National Informatics Centre| archive-url=https://web.archive.org/web/20170505101027/http://www.kollam.nic.in/Tou.html| archive-date=5 May 2017| url-status=dead}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 4761761,
+"ns": 0,
+"title": "Kondotty",
+"revisions": [
+{
+"revid": 1391131960,
+"parentid": 1387707169,
+"timestamp": "2026-12-12T15:28:01Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=October 2018}}\n{{Use dmy dates|date=July 2018}}\n{{Infobox settlement\n<!-- See Template:Infobox settlement for additional fields and descriptions -->\n| name = Kondotty\n| official_name = \n| other_name = <!--Should not be added without reliable references-->\n| type = [[Municipality|Municipal Town]]\n| image = Vaidyar.JPG\n| caption = [[Maha Kavi Moyinkutty Vaidyar Smarakam]]\n| pushpin_map = India Kerala#India\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = \n| coordinates = {{coord|11.147|N|75.964|E|display=inline}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Malappuram District]]\n| government_type = [[Municipal Council]]\n| governing_body = Kondotty Municipality\n| leader_title1 = Chairperson\n| leader_name1 = U.K. Mammathissa ([[IUML]])\n| leader_title2 = Vice Chairperson\n| leader_name2 = Ayisha Bindu ([[Indian National Congress|INC]])\n| area_total_km2 = 31.06\n| area_footnotes = <ref>{{cite book |last1=Kerala |first1=Directorate of Census Operations |title=District Census Handbook, Malappuram |publisher=Directorate of Census Operations, Kerala |location=Thiruvananthapuram |page=154 |url=https://censusindia.gov.in/2011census/dchb/3205_PART_B_MALAPPURAM.pdf |access-date=15 July 2020}}</ref>\n| population_as_of = 2011\n| population_footnotes = <ref name=\"Population in Malappuram municipalities\">{{cite book |last1=Kerala |first1=Directorate of Census Operations |title=District Census Handbook, Malappuram |publisher=Directorate of Census Operations, Kerala |location=Thiruvananthapuram |page=248 |url=https://censusindia.gov.in/2011census/dchb/3205_PART_B_MALAPPURAM.pdf |access-date=14 July 2020}}</ref>\n| population_note = \n| population_total = 59256\n| population_density_km2 = 1908\n| demographics_type1 = Languages\n| demographics1_title1 = Official languages\n| demographics1_info1 = [[Malayalam]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 673638\n| area_code_type = [[Telephone numbers in India|Telephone code]]\n| area_code = 0483\n| registration_plate = KL-84\n| website = {{URL|https://kondottymunicipality.lsgkerala.gov.in/en/}}\n}}\n\n'''Kondotty''' ({{ipa|ml|koɳɖoːʈːi|lang}}) is a [[town]] and [[Municipality (India)|municipality]] in the [[Malappuram district]] in the state of [[Kerala]], India,<ref>{{Cite web |url=https://malappuram.nic.in/en/kondotty-6/ |title=Kondotty {{!}} Welcome to Malappuram {{!}} India |language=en-US |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://ps.keralapolice.gov.in/kondotty-ps/about |title=Kondotty PS |website=ps.keralapolice.gov.in |language=en |access-date=2026-08-07}}</ref> located near [[Calicut International Airport]], 24&nbsp;km from [[Malappuram]]. It is the headquarters of [[Kondotty Taluk]], which was declared as the seventh [[taluk]] in Malappuram district by chief minister [[Oommen Chandy]] on 23 December 2013, [[Real Malabar F.C]] is professional football club from Kondotty and FC Kondotty is the only [[All India Sevens Football]] club from Kondotty.<ref>{{cite web\n| url          = https://www.thehindu.com/news/national/kerala/12-new-taluks-to-be-formed-in-kerala/article4530074.ece\n| title        = 12 new taluks to be formed in Kerala\n| date         = 21 March 2013\n| work         = The Hindu\n| url-status   = live\n| url-access   = limited\n| archive-url  = https://web.archive.org/web/20171115013905/http://www.thehindu.com/news/national/kerala/12-new-taluks-to-be-formed-in-kerala/article4530074.ece\n| archive-date = 15 November 2017\n}}</ref><ref>{{cite web\n| url          = https://www.thehindu.com/news/national/kerala/cabinet-nod-for-12-new-taluks/article4718125.ece\n| title        = Cabinet nod for 12 new taluks\n| first        = Roy\n| last         = Mathew\n| date         = 15 May 2013\n| work         = The Hindu\n| url-status   = live\n| url-access   = limited\n| archive-url  = https://web.archive.org/web/20131224103018/http://www.thehindu.com/news/national/kerala/cabinet-nod-for-12-new-taluks/article4718125.ece\n| archive-date = 24 December 2013\n}}</ref>\n\n[[File:Kondotty Qubba.2.jpg|thumbnail|Kondotty Qubbah]]\n\n[[Nediyiruppu]] region of Kondotty municipality was the original headquarters of the powerful dynasty of the [[Zamorin of Calicut|Zamorins of Calicut]] (''Eradi'' dynasty), who were actually the rulers of [[Eranad]]. The royal family of Zamorins is also known as ''Nediyiruppu Swaroopam''.<ref name=\"askh\">{{cite book |last1=Sreedhara Menon |first1=A. |title=A Survey of Kerala History |year=2007 |publisher=DC Books |location=Kottayam |isbn=9788126415786 |edition=2007 |url=https://dcbookstore.com/books/a-survey-of-kerala-history}}</ref><ref>{{cite web |last1=Dr. Hari Desai |title=The Zamorins of Calicut and Vasco Da Gama |url=https://www.asian-voice.com/Opinion/Columnists/The-Zamorins-of-Calicut-and-Vasco-Da-Gama |website=asian-voice.com |access-date=18 July 2020}}</ref>\n\nKondotty is famous for the ''Kondotty Nercha'' ([[Malayalam]] for 'offering') in the [[Pazhayangadi Mosque]]. Kondotty is the birthplace of the [[Malabar Muslims|Mappila]] [[poet]], [[Moyinkutty Vaidyar]], where there is a memorial dedicated to him. He popularised ''Mappilapattu'' ([[Mappila songs]]) by his poems on secular and romantic themes.\n[[File:കരിപ്പുര്‍ വിമാനത്താവളം.jpg|thumb|[[Karipur International Airport]]]]\n[[File:Pazhayangadi Mosque-Kondotty3.jpg|thumb|[[Kondotty Assembly constituency|Pazhayangadi Mosque]]]]\n[[File:Mini Ooty.Arimbra Hills (1).jpg|thumb|[[Arimbra Hills, Malappuram|Mini Ooty Hill]]]]\n[[File:View of Arimbra mala through old rubber plantation of Late Chakeeri Kunhami Umma2.jpg|thumb|[[Oorakam Hill|Oorakam Hills]]]]\n[[File:Mini Ooty.Arimbra Hills (5).jpg|thumb|[[Cheruppadi ഹൈ|Cheruppadi Hill]]]]"
+}
+}
+}
+]
+},
+{
+"pageid": 5467371,
+"ns": 0,
+"title": "Kotkapura",
+"revisions": [
+{
+"revid": 1387707489,
+"parentid": 1376744183,
+"timestamp": "2026-11-25T04:48:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{refimprove|date=December 2021}}\n{{Infobox settlement\n| name                   = Kotkapura\n| other_name             = \n| nickname               = \n| type                   = [[City]]\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Punjab\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|30.5833|N|74.9|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Faridkot district|Faridkot]]\n| established_title      = <!-- Established -->\n| established_date       = 1661\n| founder                = Kapura\n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 17.25\n| elevation_footnotes    = \n| elevation_m            = 208\n| population_total       = 91979\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]], [[Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 151204\n| website                = \n| registration_plate     = PB-79\n}}\n'''Kotkapura''' is a historic city in [[Faridkot district]], [[Punjab, India]]. 15 km from [[Faridkot, India|Faridkot City]], 50&nbsp;km from [[Bathinda]], 40&nbsp;km from [[Moga, Punjab|Moga]] and 30&nbsp;km from [[Muktsar]] in the state of [[Punjab (India)|Punjab]], [[India]]. It is the largest city in the [[Faridkot district]] and has a large cotton market. It takes around 15 minutes by bus from [[Faridkot, Punjab|Faridkot]], 4 hours by road from [[Chandigarh]] and 2 hours from [[Ludhiana]], and 8 hours from [[New Delhi]] to reach the city. It is a central city on route to Ganganagar, Ludhiana, Bathinda, Firozpur, etc. Kotkapura takes its name from its founder, Nawab Kapur Singh, and the word 'Kot', meaning a small fort – literally the 'Fort of Kapura'.\n\nKotkapura, like many other small cities in India, is undergoing modernization. Shastri Market or Maheshwari Street established by Bansi Dhar Maheshwari (1875-1935) is one of the most populous and largest markets in Punjab. KotkKapura has also been called the 'City of White Gold' due to its cotton market, which was once the largest cotton market in Asia.\n\nThe city is known for its \"Dhodha Sweet\" and \"Atta Chicken\" both of which are exported outside India. Kotkapura was also famous for its ever-closed railway crossing gate on the Kotkapura–Muktsar highway. However, a flyover has saved the town from this notorious landmark."
+}
+}
+}
+]
+},
+{
+"pageid": 5796868,
+"ns": 0,
+"title": "Kawardha",
+"revisions": [
+{
+"revid": 1390449948,
+"parentid": 1378260045,
+"timestamp": "2026-12-09T11:33:16Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the municipality in India|the district formerly named after it|Kabirdham district}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name = Kawardha\n| official_name = \n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = {{Photomontage\n | photo1a      = 2919-pillar-of-bhiram-dev-temple-kawardha-chhattisgarh.jpg\n | photo2a      = 14th century Madwa Mahal temple 1, Kawardha, Chhattisgarh.jpg\n | photo2b      = \n | photo3a      = 11th century Bhoramdeo temple Kawardha, Chhattisgarh - 1.jpg\n | photo3b      = Maikal Hills during rainy season.jpg\n | photo4a      = \n | photo4b      = \n | photo5a      = \n | photo5b      = \n | spacing      = 1\n | color_border = black\n | color        = white\n | size         = 230\n | foot_montage = ''From top to bottom:''  [[Bhoramdeo Temple]], Madwa Mahal Temple, bhoramdeo lake, [[Maikal Hills]]\n }}\n| alt = \n| caption = \n| pushpin_map = India Chhattisgarh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Chhattisgarh, India\n| coordinates = {{coord|22|0|20.859|N|81|13|55.745|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Chhattisgarh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kabirdham]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = municipality\n| leader_title = MLA\n| leader_name = [[Vijay Sharma (politician)|Vijay Sharma]] (BJP)\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 2066\n| elevation_footnotes = \n| elevation_m = 353\n| population_total = 45451\n| population_as_of = 2012\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]], [[Chhattisgarhi language|Chhattisgarhi]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 491995\n| area_code = 7741\n| registration_plate = CG-09\n| website = {{URL|kawardha.gov.in/}}\n| footnotes = \n}}\n'''Kawardha''' is a town and a [[municipality]] in [[Kabirdham]] district in the [[India]]n [[States and territories of India|state]] of [[Chhattisgarh]]. It is the administrative headquarters of Kabirdham district. Kawardha is also known for the \"Temple of Bhoramdeo.\"\n\nThe Member of the Legislative Assembly (MLA) from Kawardha is Vijay Sharma of the [[Bharatiya Janata Party]] (BJP). The Collector of Kawardha is Gopal Verma.<ref>{{cite web |url=http://kawardha.gov.in/ |title=Home |website=kawardha.gov.in}}</ref><ref name=\":0\">{{Cite web |title=Who's Who {{!}} Kabirdham ,Government of Chhattisgarh {{!}} India |url=https://kawardha.gov.in/en/about-district/whos-who/ |access-date=2026-06-17 |language=en-US}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5796927,
+"ns": 0,
+"title": "Kekri, Rajasthan",
+"revisions": [
+{
+"revid": 1376403143,
+"parentid": 1371759494,
+"timestamp": "2026-09-24T00:08:13Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Kekri (disambiguation){{!}}Kekri}}\n{{Use Indian English|date=June 2021}}\n{{Use dmy dates|date=May 2024}}\n{{Infobox settlement\n| name                   = Kekri\n| other_name             = Kankavati Nagri\n| type                   = [[City]]\n| image                  = Ajmeri Gate, Kekri with Clock Tower in Background.jpg\n| image_upright          = yes\n| caption                = Ajmeri Gate of Kekri city\n| pushpin_map            = India Rajasthan#India\n| pushpin_label_position = right\n| pushpin_caption        = Location in Rajasthan, India\n| coordinates            = {{coord|25.97|N|75.15|E|display=inline, title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = State\n| subdivision_name1      = [[Rajasthan]]\n| subdivision_type2      = [[List of districts in India|District]]\n| subdivision_name2      = [[Kekri district|Ajmer]]\n| subdivision_type3      = Assembly constituency\n| subdivision_name3      = [[Kekri Assembly constituency|Kekri Vidhansabha]]\n| subdivision_type4      = Lok Sabha constituency\n| subdivision_name4      = [[Ajmer Lok Sabha constituency|Ajmer Lok Sabha]]\n| established_title      = Established\n| established_date       = c. 884 CE\n| established_title1     = Municipality\n| established_date1      = 1879\n| named_for              = Kankavati\n| unit_pref              = Metric\n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 347\n| population_footnotes   = <ref name='census2011'>{{cite web | url=http://www.rajcensus.gov.in/PE_DATA.html | title=Rajasthan Census 2011| location=[[Rajasthan]] | publisher=Directorate of Census Operations Rajasthan | url-status=live | archive-url=https://web.archive.org/web/20140302011255/http://www.rajcensus.gov.in/PE_DATA.html | archive-date=2014-03-02 | access-date=2014-03-29 }}</ref>\n| population_total       = 202758\n| population_as_of       = 2011\n| population_density_km2 = auto\n| population_urban       = 41890\n| population_rural       = 160868\n| demographics_type1     = Languages\n| demographics1_title1   = [[Languages of India|Spoken]]\n| demographics1_info1    = [[Dhundari language|Dhundari]], [[Marwari language|Marwari]], [[Hindi]]\n| demographics1_title2   = Official\n| demographics1_info2    = [[Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 305404\n| area_code              = 01467\n| registration_plate     = RJ-48\n| website                = \n}}\n\n'''Kekri''' ({{IPA|hi|ˈkeːkɽiː}}) is a city in the [[Ajmer]] district of the Indian state of [[Rajasthan]]. It historically formed part of the [[Ajmer-Merwara|Ajmer–Merwara]] region during British rule and developed as a municipal and administrative centre, with a municipality established in 1879.<ref name=\"gaz1\" />\n\nKekri was designated as the headquarters of the short-lived [[Kekri district]] during the 2023 administrative reorganisation of Rajasthan. The district was created by the Government of Rajasthan through a Revenue Department notification as part of the formation of 19 new districts in the state, carved out from parts of [[Ajmer district]] and [[Tonk district]].<ref>{{cite news |title=Rajasthan announces 19 new districts, 3 new divisions |url=https://www.business-standard.com/article/economy-policy/rajasthan-govt-announces-creation-of-19-new-districts-3-new-divisions-123031701493_1.html |publisher=Business Standard |date=17 March 2023 |access-date=2026-05-10}}</ref><ref>{{cite web |title=19 new districts and 3 new divisions in Rajasthan |url=https://www.drishtiias.com/state-pcs-current-affairs/19-new-districts-3-new-divisions-will-be-formed-in-rajasthan |publisher=Drishti IAS |access-date=2026-05-10}}</ref>\n\nHowever, following a subsequent administrative review and reorganisation process by the state government, the earlier district structure was altered and Kekri was reintegrated into [[Ajmer district]].<ref>{{cite news |title=Rajasthan government reverses some district reorganisation decisions |url=https://timesofindia.indiatimes.com/city/jaipur/revenue-dept-reverses-cong-era-dist-reorganisation/articleshow/116809152.cms |publisher=The Times of India |date=2024 |access-date=2026-05-10}}</ref>\n\nIn recent years, Kekri has emerged as a centre for higher and professional education, particularly in medical and allied health sciences. The presence of multiple educational institutions has contributed to its development as an emerging educational hub in the region.<ref>{{cite web |url=https://www.bhaskar.com/local/rajasthan/ajmer/kekri/news/government-model-nursing-institute-inaugurated-in-kekri-131868481.html |title=Government Model Nursing Institute inaugurated in Kekri |publisher=Dainik Bhaskar |access-date=2026-04-29}}</ref><ref name=\":1\">{{cite web\n |title=Introduction - NIELIT Kekri\n |url=https://www.nielit.gov.in/content/introduction-37\n |publisher=National Institute of Electronics and Information Technology\n |access-date=28 April 2026\n}}</ref><ref name=\":2\">{{cite web\n |title=GNM Training Institutions in Rajasthan\n |url=https://www.rncjaipur.org/nursing-school/GNM\n |publisher=Rajasthan Nursing Council\n |access-date=28 April 2026\n}}</ref><ref name=\":8\">{{cite web\n |title=AYUSH Counselling – List of Yog and Naturopathy Colleges in Rajasthan\n |url=https://www.rajugpgayushcounselling.in/storeWebFiles/153_503211.pdf\n |publisher=AYUSH Counselling Board, Government of Rajasthan\n |access-date=28 April 2026\n}}</ref><ref name=\":4\">{{cite web\n |title=Govt Agriculture College Kekri\n |url=https://hte.rajasthan.gov.in/GovernmentCollegeKekriDistKekri/10841\n |publisher=Government of Rajasthan\n |access-date=28 April 2026\n}}</ref><ref name=\":5\">{{cite web\n |title=Government Ayurvedic College Kekri\n |url=https://medicaleducation.rajasthan.gov.in/GACKekari/#/home/dptHome\n |publisher=Government of Rajasthan\n |access-date=28 April 2026\n}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5797143,
+"ns": 0,
+"title": "Khamanon",
+"revisions": [
+{
+"revid": 1376406643,
+"parentid": 1348195700,
+"timestamp": "2026-09-24T00:30:31Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name = Khamanon\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = \n| alt = \n| caption = \n| pushpin_map = India Punjab#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|30.82|N|76.35|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Fatehgarh Sahib district|Fatehgarh Sahib]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 254\n| population_total = 80,991\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = \n| registration_plate = PB-49\n| website = \n| footnotes =\n}}\n'''Khamanon''' is a town and a [[Nagar Panchayat]] in [[Fatehgarh Sahib district]] in the [[India]]n [[States and territories of India|state]] of [[Punjab (India)|Punjab]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5797243,
+"ns": 0,
+"title": "Kharar, SAS Nagar",
+"revisions": [
+{
+"revid": 1376785666,
+"parentid": 1369394829,
+"timestamp": "2026-09-26T05:32:09Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Other uses|Kharar (disambiguation)}}\n{{Use Indian English|date=September 2016}}\n{{Use dmy dates|date=September 2026}}\n{{Infobox settlement\n| name = Kharar\n| other_name = \n| nickname = \n| type = Town\n| pushpin_map = India Punjab#India\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|30.74|N|76.65|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Sahibzada Ajit Singh Nagar district]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = Education Hub of Punjab\n| government_type = Municipal Council\n| governing_body = M.C. Kharar\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 309\n| population_total = \n| population_as_of = \n| population_rank = \n| population_density_km2 = \n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Language\n| demographics1_title1 = Official\n| demographics1_info1 = <!--DO NOT ADD ANY OTHER LANGUAGES THAN PUNJABI HERE-->[[Punjabi language|Punjabi]]\n| demographics1_title2 = Native\n| demographics1_info2 = <!--DO NOT REMOVE THE LANGUAGES FROM HERE-->[[Puadhi dialect|Puadhi]],<ref>{{cite web |title=Puadhi |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |access-date=10 April 2026 |archive-date=25 September 2021 |archive-url=https://web.archive.org/web/20210925022852/https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |url-status=bot: unknown }}</ref> Hindi\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|Pincode(s)]]\n| area_code = [[Telephone numbers in India|0160]]\n| postal_code = 140301\n| registration_plate = PB-27\n| custom_label1_sec1 = Literacy\n| custom_data1_sec1 = 72%|\n| footnotes = \n}}\n\n'''Kharar''' is a town and a [[municipal council]] in [[Mohali district]] in the [[States and territories of India|state]] of [[Punjab (India)|Punjab]], India.<ref>{{Cite web |url=http://sasnagar.gov.in/pic_kharar.html |title=Welcome To SAS Nagar |website=sasnagar.gov.in |access-date=2018-07-26}}</ref><ref>{{Cite web |url=http://mckharar.in/index.html |title=Municipal Council KHARAR |website=mckharar.in |language=en |access-date=2018-07-26}}</ref><ref>{{Cite news |url=https://www.hindustantimes.com/punjab/kharar-mc-will-charge-29-colonies-for-water-sewerage-from-august-1/story-IhJlVutwG8VXELCE4DYCAI.html |title=Kharar MC will charge 29 colonies for water, sewerage from August 1 |date=2018-06-29 |work=Hindustan Times |access-date=2018-07-26 |language=en}}</ref> It is nearby [[Mohali|Mohali city]]. Kharar is located at {{Coord|30.74|N|76.65|E|}}<ref>[http://www.fallingrain.com/world/IN/23/Kharar.html Falling Rain Genomics, Inc - Kharar]</ref> and has an average elevation of 309&nbsp;metres (1,014&nbsp;feet). The area of Kharar is part of the \"[[Greater Mohali]]\" region.\n\nA 1904 Punjab States Gazetteer lists Kharar among the [[Taoni]] Rajputs' [[chhat]]s (principal villages).<ref>{{cite book |title=Punjab States Gazetteers. Volume XVII-A: Phulkian States. Patiala, Jind and Nabha (with maps) |publisher=Punjab Government Press |location=Lahore |date=1909 |language=en |url=https://archive.org/details/dli.csl.2935 |access-date=2026-02-20 |pages=65–66}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5798347,
+"ns": 0,
+"title": "Kotdwar",
+"revisions": [
+{
+"revid": 1390966362,
+"parentid": 1390896485,
+"timestamp": "2026-12-11T18:16:36Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=August 2015}}\n{{Use dmy dates|date=June 2021}}\n{{Infobox settlement\n| name = Kotdwar\n| native_name = Gateway to the [[Garhwal region]]<ref>{{Cite web |date=2026-08-17 |title=Which Place Is Known As The 'Gateway To Garhwal'? |url=https://www.jagranjosh.com/general-knowledge/which-place-is-known-as-the-gateway-to-garhwal-1820011463-1 |access-date=2026-12-11 |website=Jagran Josh |language=en}}</ref>\n| other_name = Kanva Nagri Kotdwar, Kootdwar, Kotdwar\n| type = City\n| image = Sidhbali Mandir, Kotdwara.jpg\n| caption = Sidhbali Temple, Kotdwar\n| map_caption = Kotdwar\n| pushpin_map = India Uttarakhand#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location of Kotdwar in India\n| coordinates = {{coord|29|45|0|N|78|31|48|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = State\n| subdivision_type2 = [[List of districts of Uttarakhand|District]]\n| subdivision_name1 = [[Uttarakhand]]\n| subdivision_name2 = [[Pauri Garhwal district|Pauri Garhwal]]\n| established_title = Established\n| established_date = 19th century\n| established_title1 = Founded\n| established_date1 = 1890\n| established_title2 = Municipality\n| established_date2 = 1952\n| government_type = [[Municipal Corporations in India|Municipal Corporation]]\n| governing_body = [[Kotdwar Municipal Corporation]]\n| leader_title = [[Mayor]]\n| leader_name = [[Shailendra Singh Rawat]]\n| leader_party = [[Bharatiya Janata Party|BJP]]\n| leader_title2 = [[Member of Parliament, Lok Sabha|Lok Sabha MP]]\n| leader_name2 = [[Anil Baluni]] ([[Bharatiya Janata Party|BJP]])\n| leader_title3 = [[Uttarakhand Legislative Assembly|MLA]]\n| leader_name3 = [[Ritu Khanduri Bhushan]] ([[Bharatiya Janata Party|BJP]])\n| unit_pref = Metric\n| area_total_km2 = 80\n| elevation_m = 454\n| population_total = {{formatnum:175232}}\n| population_as_of = 2011\n| population_footnotes = <ref name=\"2011Census\">{{Cite web|url=https://censusindia.gov.in/2011census/dchb/Uttarakhandpart_A.html\n|title=Census of India Website : Office of the Registrar General & Census Commissioner, India\n|website=censusindia.gov.in|access-date=29 January 2020}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi]], [[Sanskrit]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Garhwali language|Garhwali]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 246149\n| area_code = +91-1382\n| area_code_type = Telephone code\n| registration_plate = [[List_of_Regional_Transport_Office_districts_in_India#UK—Uttarakhand|UK-15]]\n| website = \n| footnotes = \n| leader_title4 = [[Municipal Commissioner (India)|Municipal Commissioner]]\n| leader_name4 = P.L. Shah, [[Indian Administrative Service|IAS]]\n| official_name = \n| nickname = ''Gateway of hills''\n| translit_lang1 = \n| translit_lang1_type = \n| motto = \n| anthem = \n| map_size = 1:10,000 or 1:25,000,  100 m or 250 m in the real world\n| named_for = The gateway to the High Hill Koot\n}}'''Kotdwar''' is a [[city]] also somewhere written as '''kotdwara'''<ref>{{Cite web |last=hindi |title=Kotdwara Pin Code - 246149, All Post Office Areas PIN Codes, Search pauri-garhwal Post Office Address |url=https://www.abplive.com/pincode/uttarakhand/pauri-garhwal/kotdwara-pincode-246149.html |access-date=2026-12-08 |website=ABP News |language=hi}}</ref>, and a [[municipal corporation]] in [[Pauri Garhwal district]] of [[Uttarakhand]], [[India]]. It is 107&nbsp;km from [[Pauri]], the district headquarters. It is the eighth-largest city in Uttarakhand. Its former name was '''Kootdwar''', which means the gateway of the high hill. It is situated in the southwestern part of the state and is one of the main entrance points in the state of Uttarakhand. Initially isolated and less known, it came into prominence when it was connected with rails in 1890 by the [[British Raj|British]]. Kotdwar is known for the Sidhbali Temple dedicated to [[Hanuman]], which is situated {{cvt|2|km}} from Kotdwar.<ref>{{Cite journal|last=Atkore|first=Vidyadhar|last2=Kuppusamy|first2=Sivakumar|date=1 May 2007|title=Length-weight relationship and relative condition factor of juvenile golden mahseer Tor putitora (Hamilton, 1822), in the tributaries of Ramganga river, Uttarakhand|url=https://www.researchgate.net/publication/275833982_Length-weight_relationship_and_relative_condition_factor_of_juvenile_golden_mahseer_Tor_putitora_Hamilton_1822_in_the_tributaries_of_Ramganga_river_Uttarakhand|journal=Journal of the Bombay Natural History Society|volume=104|pages=161–164}}</ref>\n\nEtymology\n\nKotdwar translates to Gateway to Garhwal because the town is located in the foothills of [[Pauri Garhwal district|Pauri Garhwal]] region in [[Uttarakhand]].<ref>{{Cite web |title=Kotdwar - Gateway to Garhwal {{!}} History, Attractions |url=https://www.uttarakhandi.com/kotdwar/ |access-date=2026-02-07 |website=Uttarakhandi |language=en-US}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5798405,
+"ns": 0,
+"title": "Kotkhai",
+"revisions": [
+{
+"revid": 1391557391,
+"parentid": 1376445379,
+"timestamp": "2026-12-15T00:32:00Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=July 2021}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Kotkhai\n| native_name = \n| other_name = Goer\n| nickname = \n| type = Town\n| image = Deori Khaneti Fort in Kotkhai.jpg\n| alt = \n| caption = Deori Khaneti Fort in Kotkhai with view of apple orchards behind\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.12|N|77.53|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = State\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Shimla district|Shimla]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 1881\n| population_total = 1190\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| demographics_type1 = Languages\n| demographics1_title1 = Native\n| population_footnotes = \n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 171202\n| area_code_type = \n| area_code = \n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal Pradesh|HP-99]]\n| website = \n| footnotes = \n| demographics1_info1 = [[Mahasui]] (Shimla Saraji)<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n}}\n'''Kotkhai''' is a town and a [[Nagar Panchayat]] in [[Shimla district]] in the Indian state of [[Himachal Pradesh]]. The name Kotkhai is derived from Hindi language where the name \"Kot\" means Kings Palace and \"Khai\" means trench, therefore \"Kotkhai\" means \"Kings palace situated in trench\".\nIt is a tehsil with around 40 villages under its administration. The whole tehsil is known for quality apple production. Kotkhai is also known for its fairs and traditional values, people of Kotkhai are really devotional towards Devtas where each villages believes in different forms of Devtas (also known as Dev Bhoomi)."
+}
+}
+}
+]
+},
+{
+"pageid": 5798431,
+"ns": 0,
+"title": "Kotputli",
+"revisions": [
+{
+"revid": 1390196863,
+"parentid": 1386024584,
+"timestamp": "2026-12-08T01:21:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=April 2012}}\n{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}\n{{Infobox settlement\n| name                   = Kotputli\n| other_name             = कोट\n| nickname               = \n| type                   = [[City]]\n| image                  = Kotputli Rajasthan Assembly Map.svg\n| alt                    = \n| caption                = Kotputli tehsil in [[Kotputli district|Kotputli]], [[Rajasthan]], [[India]]\n| pushpin_map            = India Rajasthan\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Rajasthan, India\n| coordinates            = {{coord|   27.705479|N|76.190969|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Rajasthan]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Kotputli-Behror district|Kotputli-Behror]]\n| subdivision_type3      = [[Tehsil]]\n| subdivision_name3      = Kotputli\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 49202\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]]\n| demographics1_title2   = Regional\n| demographics1_info2    = \n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 303108\n| area_code_type         = Telephone code\n| area_code              = 01421\n| registration_plate     = RJ 32\n| website                = \n| footnotes              = \n}}\n'''Kotputli''' is a [[city]] and [[municipal council]] in [[Kotputli-Behror district]] of [[Rajasthan]], [[India]], located between [[Jaipur|Jaipur city]] and [[New Delhi]].It is part of the [[Ahirwal]] region of Rajasthan.<ref>{{Cite web |last=Singh |first=Jagdish |date=2025-10-21 |title=Kotputli {{!}} Behror {{!}} Kotputli Behror District Overview {{!}} Vip Jila Kotputli |url=https://vipkotputli.com/kotputli-behror/ |access-date=2026-02-26 |website=Kotputli - Latest News and Updates |language=en-US}}</ref> The district headquarters is Kotputli, and also has been part of wider Matsya-Bairath cultural space.<ref>{{Cite web|url=https://www.worldstatesmen.org/India_princes_A-J.html|title=Indian Princely States before 1947 A-J|website=www.worldstatesmen.org|access-date=2020-04-21}}</ref>\nKotputli has many historic temples and schools\nSardar  School and Sardar Zanana Hospital were made by local bodies in conjunction with the Morijawala and Tijoriwala  family. Since then, numerous schools and hospitals have been built in Kotputli .<ref>{{Cite web|url=https://www.adityabirla.com/media/press-reports/excellence-no-finish-line|title=Excellence – No Finish Line|website=abg.com|language=en|access-date=2020-04-21}}</ref><ref>{{Cite web|url=https://www.birlacorporation.com/plants.html|title=Birla Corporation|website=www.birlacorporation.com|access-date=2020-04-21}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5798614,
+"ns": 0,
+"title": "Krishnarajapuram",
+"revisions": [
+{
+"revid": 1376558136,
+"parentid": 1375494830,
+"timestamp": "2026-09-24T22:59:03Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=June 2024}}\n{{Use Indian English|date=August 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Krishnarajapuram\n| other_name = K.R. Pura\n| type = Suburb\n| image = Cable-Bridge over Krishnarajapuram Railway station.jpg\n| alt = \n| caption = A straight view of the hanging bridge built on the National Highway 75, right over the Krishnarajapuram Railway station\n| nickname = \n| map_alt = \n| map_caption = Krishnarajapuram\n| pushpin_map = India Bengaluru\n| pushpin_label_position = left\n| pushpin_alt = \n| pushpin_caption = Krishnarajapura\n| coordinates = {{coord|12.995|N|77.68|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Karnataka]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Bangalore Urban district|Bengaluru Urban]]\n| subdivision_type3 = Metro\n| subdivision_name3 = Bengaluru\n| established_title = <!-- Established -->\n| established_date = \n| founder = Mummadi Krishna Raja Wodeyar\n| named_for = \n| government_type = Municipal Corporation\n| governing_body = [[Greater Bengaluru Authority]]\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 187453\n| population_as_of = 2001\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Kannada]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +05:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 560016, 560036, 560048, 560049, 560067\n| registration_plate = KA-53\n| website = \n| footnotes = \n| official_name = Krishnarajapura\n}}\n\n'''Krishnarajapura''' (also spelled as '''Krishnarajapuram''' and often abbreviated as '''K.R. Pura''' or '''K.R. Puram''') is an eastern suburb of [[Bangalore|Bengaluru]], the capital of the [[Indian state]] of [[Karnataka]]. It is one of the [[Bruhat Bengaluru Mahanagara Palike#Zones|zones]] of [[Greater Bengaluru Authority|GBA]]. It is {{cvt|15|km}} from [[Bangalore City railway station|Bengaluru City Railway Station]]. The Old Madras Road passes through this locality. A lake called 'Vengayyana Lake' is in the heart of this area. The [[Yele Mallappa Shetty Lake]] near Medahalli, situated just outside the eastern limits of K.R. Pura, is one of the largest lakes in Bengaluru.\n\nKrishnarajapura (K.R. Pura) is also the headquarters of the Bengaluru East taluk and houses certain central and state government offices. It is also a Karnataka Legislative Assembly constituency. B A Basvaraja of the [[Bharatiya Janata Party]] was elected as the Member of Legislative assembly from this constituency in the 2013 Karnataka Assembly election,<ref>{{Cite web |url=http://bangalore.citizenmatters.in/articles/view/5263-assembly-elections-result-bangalore |title=Congress wins Karnataka, but no hard grip on Bengaluru - Citizen Matters, Bangalore News |access-date=8 May 2013 |archive-date=24 June 2013 |archive-url=https://archive.today/20130624204434/http://bangalore.citizenmatters.in/articles/view/5263-assembly-elections-result-bangalore |url-status=dead }}</ref> and re-elected in 2018. The area is also a part of the Bengaluru North Lok Sabha constituency.\n\nThe area was named after [[Krishnaraja Wadiyar III]], who ruled the provincial state of Mysuru from 1799 to 1869.<ref name=\"name_origin\">{{cite news|url=https://economictimes.indiatimes.com/news/politics-and-nation/date-with-history-kr-purams-history-is-as-entangled-as-its-present-geography/articleshow/46619038.cms|access-date=7 October 2018|title=Date with History: KR Puram's history is as entangled as its present geography|newspaper=The Economic Times}}</ref>\n\nKR Pura is home to the historical Kote Temple complex, which houses the Kote Venkateshwara Swamy Temple.\n[[File:Kote_venkateshwara_swamy_kr_puram.jpg|thumb|kote venkateshwara swamy kr puram]]"
+}
+}
+}
+]
+},
+{
+"pageid": 5798791,
+"ns": 0,
+"title": "Kulithalai",
+"revisions": [
+{
+"revid": 1377870625,
+"parentid": 1376567909,
+"timestamp": "2026-10-01T17:17:51Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n| name                   = Kulithalai\n| native_name            = \n| native_name_lang       = \n| other_name             = Kulittalai\n| nickname               = \n| type                   = Town\n| image                  = Kulitalai kadambavanesvarar temple karur district tamilnadu.JPG\n| alt                    = \n| caption                = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|10.56|N|78.25|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Karur district|Karur]]\n| subdivision_type3      = [[Region]]\n| subdivision_name3      = [[Karur]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Second Grade Municipality\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 86\n| population_total       = 27910\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = \n| registration_plate     = TN-47\n| website                = \n| footnotes              = \n}}\n'''Kulithalai''' {{IPAc-en|k|ʊ|l|ɪ|ð|ɑː|l|aɪ}} ({{IPA|ta|kuɭittalaɪ|lang}}) is a  town in [[Karur district]] in the [[India]]n [[States and territories of India|state]] of [[Tamil Nadu]]. The [[recorded history]] of Kulithalai is known from [[Cheras]], followed by medieval Chola period of the 9th century and has been ruled, at different times, by the [[Medieval Cholas]], [[Later Cholas]], Later Pandyas, [[Vijayanagar Empire]] and the [[British Raj|British]].\n\nKulithalai comes under the [[Kulithalai (State Assembly Constituency)|Kulithalai assembly]] constituency which elects a member to the [[Tamil Nadu Legislative Assembly]] once every five years and it is a part of the [[Perambalur (Lok Sabha constituency)]] which elects its Member of Parliament (MP) once in five years. The town is administered by the Kulithalai municipality, which covers an area of {{convert|11.16|sqkm|sqmi|abbr=on}}. As of 2011, the town had a population of 27,910.  The town is a part of the fertile [[Cauvery Delta|Cauvery delta region]] and agriculture is the major occupation. Roadways are the major mode of transportation to Kulithalai and the town also has rail connectivity. The nearest Airport is [[Tiruchirapalli Airport]], located {{convert|40|km|mi|abbr=on}} away from the town"
+}
+}
+}
+]
+},
+{
+"pageid": 5798938,
+"ns": 0,
+"title": "Kundrathur",
+"revisions": [
+{
+"revid": 1388020588,
+"parentid": 1376813269,
+"timestamp": "2026-11-26T10:03:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Chennai, India}}\n{{More citations needed|date=August 2021}}\n{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=February 2016}}\n{{Infobox settlement\n| nickname               = Temple city\n| type                   = Town\n| image                  = Kundratur2.jpg\n| alt                    = \n| caption                = A view of the temple mandap at foot hill along with steps\n| pushpin_map            = India Chennai #Tamil Nadu #India\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Chennai, India\n| coordinates            = {{coord|12.9974|N|80.0966|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = Taluk\n| subdivision_name2      = Kundrathur\n| subdivision_type3      = District\n| subdivision_name3      = Kancheepuram\n| established_title      = <!-- Established -->\n| established_date       = \n| named_for              = \n| government_type        = \n| governing_body         = Kundrathur Municipality\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 42\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 54,986\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 600069\n| registration_plate     = '''TN-85'''\n| website                = \n| footnotes              = \n| official_name          = Kundrathur\n}}\n'''Kundrathur''' is a town located in the [[Chennai Metropolitan Area]] and the headquarters of [[Kundrathur taluk]] in [[Kanchipuram District]]. It is the birthplace of [[Sekkizhar]], a well-known poet-saint who authored the [[Periyapuranam]].\n\nGerugampakkam, Irandam Kattalai, Kolapakkam, Kolachery, Kovur, Pazhanthandalam, Periyapanicheri, Sirukalathur, Thandalam, Tharapakkam and Tirumuddivakkam village panchayats are annexed to Kundrathur Municipality\n\nThe locality is known for the [[Kundrathur Murugan Temple]], one of the most popular temples in Chennai."
+}
+}
+}
+]
+},
+{
+"pageid": 6516955,
+"ns": 0,
+"title": "Konni, Kerala",
+"revisions": [
+{
+"revid": 1391131968,
+"parentid": 1387444765,
+"timestamp": "2026-12-12T15:28:05Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2023}}\n{{Use Indian English|date=February 2023}}\n{{Infobox settlement\n| name = Konni\n| type = Town\n| map_caption = Location of Konni in Kerala\n| pushpin_map = India Kerala#India\n| pushpin_label_position = right\n| coordinates = {{coord|9|13|36.34|N|76|50|57.77|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Pathanamthitta district|Pathanamthitta]]\n| established_title = <!-- Established -->\n| established_date = \n| named_for = Konni elephant cage\n| government_type = Taluk|\n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 41.45\n| elevation_footnotes = \n| elevation_m = \n| population_total = 30,299\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref>{{cite web |url=https://dop.lsgkerala.gov.in/en/node/1036 |title=Panchayats in Pathanamthitta district |website=lsgkerala.gov.in}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam]], [[English language|English]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 689691\n| area_code_type = Telephone code\n| area_code = 0468\n| registration_plate = KL-83\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = [[Pathanamthitta]] (10&nbsp;km)\n| custom_label2_sec1 = [[Lok Sabha]] constituency\n| custom_data2_sec1 = [[Pathanamthitta (Lok Sabha constituency)|Pathanamthitta]]\n| custom_label4_sec1 = [[Literacy]]\n| custom_data4_sec1 = 94.55%\n| custom_label3_sec1 = Assembly constituency\n| custom_data3_sec1 = Konni\n| website = {{URL|http://lsgkerala.in/konnipanchayat|Official website}}\n| image = കോന്നി ആനക്കൂട്2.JPG\n| caption = Konni elephant cage\n}}\n\n'''Konni''' is major town and [[Grama Panchayat|grama panchayat]] and [[taluk]] headquarters in [[Pathanamthitta district]] of [[Kerala]], India.<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/konni/id/7391 |title=Konni, Pathanamthitta District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-07}}</ref><ref>{{Cite web |url=https://pathanamthitta.nic.in/en/tourist-place/konni-and-adavi/ |title=Konni and Adavi {{!}} Pathanamthitta District, Government of Kerala {{!}} India |language=en-US |access-date=2026-08-07}}</ref> Konni is known for its elephant cages, forests, and rubber plantations. It is also known as \"Aana koodinte Nadu\". Konni is located {{cvt|10|km|mi}} south east of district headquarters [[Pathanamthitta]] and {{cvt|34|km|mi}} away from [[Chengannur railway station]]. It is well-connected via the [[Main Eastern Highway|Muvattupuzha - Punalur state highway]].  The [[Government Medical College, Konni]] allotted to Pathanamthitta district is situated {{cvt|5|km|mi}} east of this town.<ref>{{Cite news |last=Paul |first=Divyani |date=13 March 2026 |title=Konni Medical College row: Superintendent issues memo to surgeon over notice on facilty shortcomings |url=https://medicaldialogues.in/state-news/kerala/konni-medical-college-row-superintendent-issues-memo-to-surgeon-over-notice-on-facilty-shortcomings-166425 |access-date=28 May 2026 |work=Medical Dialogues}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 13770550,
+"ns": 0,
+"title": "Khanna, Ludhiana",
+"revisions": [
+{
+"revid": 1376407532,
+"parentid": 1369304347,
+"timestamp": "2026-09-24T00:35:41Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2024}}\n{{Use Indian English|date=June 2016}}\n{{Infobox settlement\n| name = Khanna\n| other_name = \n| nickname = \n| type = City\n| image = \n| alt = \n| caption = \n| pushpin_map = India Punjab#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|30.70|N|76.22|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Ludhiana district|Ludhiana]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 32\n| elevation_footnotes = \n| elevation_m = 254\n| population_total = 128137\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 141401\n| area_code_type = Telephone code\n| area_code = 01628\n| registration_plate = PB-26\n| footnotes =\n}}\n\n'''Khanna''' is a city and a [[municipal council]] in the [[Ludhiana district]] of the Indian state of [[Punjab, India|Punjab]]. It is known for having Asia's largest [[grain trade|grain market]].<ref name=\"ti\">{{cite news|url=https://www.tribuneindia.com/2012/20120131/ldh1.htm|title=Over 75% polling in Khanna, Samrala|date=31 January 2012|work=News in English|access-date=17 July 2012|agency=[[The Tribune (Chandigarh)|The Tribune]]}}. KHANNA</ref><ref name=\"ti2\">{{cite news | url=https://www.tribuneindia.com/2012/20120117/ldh1.htm | title=khanna in need of major spruce-up | work=News in English | date=17 January 2012 | agency=The Tribune | access-date=17 July 2012}}</ref>\n\nThe city is 40 km from the city of [[Ludhiana]] on the [[Grand Trunk Road]] (National Highway 1). Its area is about 70 km<sup>2</sup>. Villages nearby include Baghaur (Aujla), Kauri, [[Payal, India|Payal]], [[Ikolahi]], Rahoun, [[Issru]], Harion Kalan, Aloona Miana, Bulepur, Bhamaddi, Rasulra, Ghutind, Bhattian, Libra, Ratan Heri, Bahumajra, Salana, Ramgarh, Salaudi Singha and Mohanpur."
+}
+}
+}
+]
+},
+{
+"pageid": 13770746,
+"ns": 0,
+"title": "Kharkhoda, Haryana",
+"revisions": [
+{
+"revid": 1376408112,
+"parentid": 1369394846,
+"timestamp": "2026-09-24T00:39:04Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|the town in [[Uttar Pradesh]]|Kharkhoda, Meerut}}\n{{Use dmy dates|date=October 2017}}\n{{Use Indian English|date=October 2017}}\n{{Infobox settlement\n| name                   = Kharkhoda\n| native_name            = \n| native_name_lang       = \n| type                   = [[City]]\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|28.876681|N|76.911561|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_name2      = [[Sonipat district|Sonipat]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = [[Pandava]]\n| named_for              = \n| government_type        = [[Municipality]]\n| governing_body         = Municipal Committee Kharkhoda\n| unit_pref              = Wards\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 25,051\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 131402\n| registration_plate     = HR 79\n| website                = {{URL|sonipat.gov.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n| demographics1_info1    = [[Haryanvi Language|Haryanvi]], [[Hindi]]\n}}\n'''Kharkhoda''' is a [[city]] and [[municipal committee]] in [[Sonipat district]] in the [[India]]n [[States and territories of India|state]] of [[Haryana]]. There is a large amount of industrial and residential development in the area.\n[[Haryana State Industrial and Infrastructure Development Corporation]] acquired 3,200 acres of land to develop Industrial Model Township (IMT). [[Western Peripheral Expressway]] (KMP) is just 1&nbsp;km and [[Delhi–Amritsar–Katra Expressway]] is 5&nbsp;km away from the city.\nOn 28 August 2022 [[Narendra Modi]] laid the foundation stone of [[Maruti Suzuki]]'s new manufacturing plant in Kharkhoda.<ref>{{Cite web|date=2018-11-04|title=सीएम खांडा गांव पर मेहरबान हुए, 50 करोड़ के आर्म्ड प्रीपरेटरी इंस्टीट्यूट सहित दी 8 सौगातें|url=https://www.bhaskar.com/harayana/sonipat/news/cm-got-approval-on-khanda-village-8-committees-including-50-million-armed-pre-operative-institute-032214-3132250.html|access-date=2021-01-11|website=Dainik Bhaskar|language=hi}}</ref><ref>{{Cite web|date=2018-11-04|title=मुख्यमंत्री मनोहर लाल खट्टर ने कहा, 'सोनीपत में बनेगा आर्म्ड फोर्सेस प्रीपेटरी इंस्टिट्यूट'|url=https://zeenews.india.com/hindi/india/delhi-haryana/chief-minister-manohar-lal-khattar-said-armed-forces-preparatory-institution-will-be-built-in-sonipat/465077|access-date=2021-01-11|website=Zee News Hindi}}</ref><ref>{{Cite web|date=2018-09-17|title=खांडा में 30 एकड़ में बनेगा देश का पहला आर्म्ड फोर्स प्रिपरेटरी इंस्टीट्यूट|url=https://www.bhaskar.com/harayana/kharkhoda/news/the-country39s-first-armed-force-preparatory-institute-will-be-built-in-30-acres-of-khanda-025149-2746877.html|access-date=2021-01-11|website=Dainik Bhaskar|language=hi}}</ref>\n\nThe Mughal emperor [[Aurangzeb]] constructed a mosque in the town, which is now destroyed. The famous Pakistani writer and researcher Syed [[Qasim Mahmood]] was born here."
+}
+}
+}
+]
+},
+{
+"pageid": 16775498,
+"ns": 0,
+"title": "Kosli",
+"revisions": [
+{
+"revid": 1390032295,
+"parentid": 1379294904,
+"timestamp": "2026-12-07T03:37:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the town in Haryana|the language of Odisha|Kosli language}}\n{{refimprove|date=November 2021}}\n{{Use dmy dates|date=October 2017}}\n{{Use Indian English|date=October 2017}}\n{{Infobox settlement\n| name                   = Kosli\n| native_name            = Koshalgarh <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| type                   = Town\n| alt                    = \n| caption                = \n| pushpin_map            = India Haryana#India\n| pushpin_label_position = Rewari\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|28.391771|N|76.4793315|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Rewari district|Rewari]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = Baba Mukteshwar Puri\n| named_for              = Maharaj Koshal\n| government_type        = Panchayat (Municipal committee)\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 23.98\n| elevation_footnotes    = \n| elevation_m            = 241\n| population_total       = 22000\n| population_as_of       = census2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi हिंदी, Ahirwate]]\n| demographics1_title2   = Spoken\n| demographics1_info2    = \n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 123302\n| registration_plate     = HR – 43\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 57:43 [[male|♂]]/[[female|♀]]\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n}}\n\n'''Kosli''' is a town and \"[[Administrative divisions of India#Sub-districts|tehsil]]\" in the [[Rewari]] district of [[Haryana]] in [[India]]. It comes in [[Ahirwal]] region. Kosli Tehsil is known as the \"Cultural Capital of Haryana\" due to its rich cultural heritage and traditional arts. Kosli is bordered by Jhajjar district to the north. It is located approximately 80 kilometers southwest of Delhi and is part of the National Capital Region."
+}
+}
+}
+]
+},
+{
+"pageid": 19387008,
+"ns": 0,
+"title": "Kunnathur, Kerala",
+"revisions": [
+{
+"revid": 1368308261,
+"parentid": 1365624255,
+"timestamp": "2026-08-08T08:24:53Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Village in Kollam District, Kerala, India}}\n{{one source|date=April 2020}}\n{{Use dmy dates|date=June 2026}}\n{{Use Indian English|date=July 2018}}\n{{Infobox constituency\n|name              = Kunnathur\n|type              = \n|constituency_link = \n|parl_name         = [[Kerala Legislative Assembly]]\n|map1              = \n|map_size          = \n|image             = \n|map_entity        = \n|map_year          = \n|caption           = Sasthamcotta Lake Kunnathur\n|map2              = \n|image2            = \n|caption2          = \n|map3              = \n|image3            = \n|caption3          = \n|map4              = \n|image4            = \n|caption4          = \n|district_label    = State\n|district          = [[Kerala]]\n|region_label      = [[District]]\n|region            = [[Kollam district|Kollam]]\n|population        = \n|electorate        = \n|towns             = {{collapsible list|bullets=yes\n | title = \n | 1 = '''Panchayaths'''<br>\n[[Sooranad North]] <br>\n[[Sooranad South]] <br>\n[[Poruvazhy]] <br>\n[[Sasthamcotta]]<br>[[Mynagappally]]<br>Kunnathur<br>[[Nediyavila, Kerala|Nediyavila]]<br>[[Kallada]]\n | 2 = '''Neighbourhood Towns'''<br>[[Sasthamcotta]]<br>[[Bharanikkavu]]<br>[[Puthoor]]<br>[[Mynagappally]]\n }}\n|future            = \n|year              = \n|abolished_label   = \n|abolished         = \n|members_label     = [[Member of the Legislative Assembly (India)|Member of the Legislative Assembly]]\n|members           = [[Ullas Kovoor]]\n|seats             = \n|elects_howmany    = \n|party_label       = [[Political party]]\n|party             = [[Revolutionary Socialist Party (India)|Revolutionary Socialist Party]]\n|local_council_label = \n|local_council     = \n|next              = \n|previous          = \n|blank1_name       = Opponent\n|blank1_info       =  Kovoor Kunjumon \n|blank2_name       = Opponent party\n|blank2_info       = [[Revolutionary Socialist Party (India)|Revolutionary Socialist (L M) Party]]\n|blank3_name       = Vote Margin\n|blank3_info       = 25314\n|blank4_name       = \n|blank4_info       = \n}}\n\n'''Kunnathur''' (''Kunnattūr,കുന്നത്തൂർ'') is a taluk in [[Kollam district]] in the Indian state of [[Kerala]].<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/kunnathoor--i-/id/8290 |title=Kunnathoor (i), Thrissur District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-08}}</ref><ref>{{Cite web |author=Express News Service |url=https://www.newindianexpress.com/elections/kerala-elections/2026/May/06/kunnathur-in-keralam-turns-udf-bastion-after-decades-long-left-dominance |title=Kunnathur in Keralam turns UDF bastion after decades-long Left dominance |date=2026-05-06 |website=The New Indian Express |language=en |access-date=2026-08-08}}</ref>\n\nThe capital of Kunnathur taluk is [[Sasthamkotta]]. The major portion of Kerala's largest [[freshwater lake]], [[Sasthamcotta Lake]], is in Kunnathur. The [[Kallada River]] flows eastward within Kunnathur near the Kokkamkave Durga Devi Temple. It is within the border of the Kollam district and borders the [[Pathanamthitta district]]. Kunnathur is the smallest taluk in Kerala. [[Ullas Kovoor]] of [[Revolutionary Socialist Party (India)|RSP]] is the present elected member from [[Kunnathur, Kerala Assembly constituency|Kunnathur assembly constituency]].<ref>{{cite web |url=https://www.elections.in/kerala/assembly-constituencies/2016-election-results.html |title=Kerala Assembly Election – 2016 |publisher=Elections.in |access-date=2020-02-20}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 21521011,
+"ns": 0,
+"title": "Kaza, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1382369371,
+"parentid": 1382369250,
+"timestamp": "2026-10-28T10:06:04Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=February 2017}}\n{{Use dmy dates|date=February 2017}}\n{{Infobox settlement\n| name = Kaza, Himachal Pradesh\n| native_name = Kaza\n| native_name_lang = \n| other_name = Karze or Karzey\n| nickname = \n| type = town\n| image = Kaza - Losar Entry point.jpg\n| alt = \n| caption = Kaza Losar Entry Gate\n| pushpin_map = India Himachal Pradesh\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|32|13|32|N|78|04|17|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Lahaul and Spiti district|Lahaul and Spiti]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 3650\n| population_total = 3231\n| population_as_of = \n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Lahuli–Spiti languages]]\n| time_zone1 = [[Indian Standard Time|PST]]\n| utc_offset1 = +5:00\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 172114\n| area_code_type = Telephone code\n| area_code = 01906 - STD code\n| registration_plate = H.P.- 41\n| custom_label1_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1 = 974 [[male|♂]]/[[female|♀]]\n| website =\n}}\n[[File:Downtown Kaza. Spiti.jpg|thumb|Downtown Kaza]]\n[[File:Kaza 28-6-04 009.jpg|thumb|Family at home with visitors, Kaza, 2004]]\n'''Kaza''', also spelled '''Kaze''', '''Karze''', '''Karzey''', is a town and the subdivisional headquarters of the remote [[Spiti Valley]] in the western [[Himalayas]] in the [[Lahaul and Spiti district]] of the northern [[India|Indian]] state of [[Himachal Pradesh]]. Spiti is a high altitude or cold desert having close similarities to the neighbouring [[Tibet]] and [[Ladakh]] regions in terms of terrain, climate and the Buddhist culture. Kaza, situated along the [[Spiti River]] at an elevation of {{cvt|3650|m}} above mean sea level, is the largest township and commercial centre of the Spiti valley."
+}
+}
+}
+]
+},
+{
+"pageid": 22466179,
+"ns": 0,
+"title": "Khadoor Sahib Lok Sabha constituency",
+"revisions": [
+{
+"revid": 1387820650,
+"parentid": 1369394733,
+"timestamp": "2026-11-25T16:33:48Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Lok Sabha constituency in Punjab}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox Indian constituency\n| type = LS\n| name = Khadoor Sahib <Br>{{Small|PB-3}}\n| map_image = {{Maplink|frame=yes|plain=y|frame-width=300|frame-height=300|frame-align=center|type=shape|from=Lok Sabha constituencies/2019/Punjab/Khadoor Sahib.map}}\n| map_caption = Interactive Map Outlining Khadoor Sahib Lok Sabha constituency\n| established = 2008\n| party = {{Party index link|Akali Dal (Waris Punjab De)}}\n| alliance = {{Party index link|Independent politician}}\n| mp = [[Amritpal Singh]]\n| preceded_by = [[Jasbir Singh Gill]]\n| latest_election_year = [[2024 Indian general election|2024]]\n| state = [[Punjab, India|Punjab]]\n| assembly_cons = [[Jandiala Assembly Constituency|Jandiala]]<br>[[Tarn Taran Assembly Constituency|Tarn Taran]]<br>[[Khemkaran South Assembly Constituency|Khem Karan]]<br>[[Patti, Punjab Assembly constituency|Patti]]<br>[[Khadoor Sahib Assembly Constituency|Khadoor Sahib]]<br>[[Baba Bakala Assembly Constituency|Baba Bakala]]<br>[[Kapurthala Assembly Constituency|Kapurthala]]<br>[[Sultanpur Lodhi Assembly Constituency|Sultanpur Lodhi]]<br>[[Zira Assembly Constituency|Zira]]\n| reservation = None\n| incumbent_image = [[File:Amritpal Singh Jallupur.jpg|139x139px]]\n}}\n\n'''Khadoor Sahib Lok Sabha constituency''' is one of the 13 [[Lok Sabha]] (parliamentary) constituencies of the [[Punjab (India)|Punjab]] state in northern [[India]]. This new constituency came into existence as a part of the implementation of the [[Electoral boundary delimitation|delimitation]] of the parliamentary and assembly constituencies in 2008.<ref>{{cite news|url=https://www.tribuneindia.com/2008/20080216/main8.htm|title=3 Parliament, 16 assembly seats get new names|author=Singh, Prabhjot|date=16 February 2008|work=[[The Tribune (Chandigarh)|The Tribune]]|access-date=2009-04-19}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 23079245,
+"ns": 0,
+"title": "Koduvally",
+"revisions": [
+{
+"revid": 1378293088,
+"parentid": 1365641103,
+"timestamp": "2026-10-03T21:13:34Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=January 2022}}\n{{Use Indian English|date=May 2018}}\n{{Infobox settlement\n| name                   = Koduvally\n| other_name             = \n| type                   = [[Town]]\n| image                  = Koduvally Bust Stand Exit.jpg\n| alt                    = \n| caption                = Koduvally bus stand exit\n| nickname               = \n| pushpin_map            = India Kerala#India\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kozhikode, Kerala, India\n| coordinates            = {{coord|11.359444|N|75.911111|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_name2      = [[Kozhikode district|Kozhikode]]\n| established_title      = <!-- Established -->\n| established_date       = 1 November 2015\n| founder                = \n| named_for              = \n| government_type        = [[Municipal governance in India|Municipal Council]]\n| governing_body         = [[Koduvally Municipality]]\n| leader_title           = Chairperson\n| leader_name            = [[Safeena Shameer (IUML)]]\n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 23.58\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 48,678\n| population_as_of       = 2011\n| population_footnotes   = {{citation needed|date=June 2022}}\n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 673572\n| registration_plate     = KL-57, KL-11\n| website                = {{URL|www.facebook.com/Koduvallymunicipality}}\n| footnotes              = \n| demographics1_info1    = [[Malayalam language|Malayalam]], English<ref>{{cite web |title=The Kerala Official Language (Legislation) Act, 1969 |url=http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|archive-url=https://web.archive.org/web/20140911111246/http://www.lawsofindia.org/pdf/kerala/1969/1969KERALA7.pdf|url-status=usurped|archive-date=11 September 2014}}</ref>\n}}\n[[File:Koduvally Main Road.jpg|thumb|Koduvally main road]]\n\n'''Koduvally''' is a major municipal town in [[Kozhikode district]] in the [[Indian state]] of [[Kerala]].<ref>{{cite news\n  |title = Koduvally in festive mode\n  |url = http://www.hindu.com/2008/12/20/stories/2008122054600300.htm\n  |archive-url = https://web.archive.org/web/20121105051149/http://www.hindu.com/2008/12/20/stories/2008122054600300.htm\n  |url-status = dead\n  |archive-date = 5 November 2012\n  |date = 20 December 2008\n  |work = [[The Hindu]]\n  |access-date = 26 July 2009\n}}</ref> It is located on the [[National Highway 766 (India)|National Highway 766]]  and is about 21&nbsp;km northeast of [[Kozhikode]] city. Koduvally is nicknamed the \"City of Gold\" for its gold trade legacy during the 18th and 19th centuries. Koduvally is one of the 140 assembly constituencies in Kerala and one of the 12 block panchayats in Kozhikode. The nearest local bodies are [[Kizhakkoth]], [[Madavoor, Kozhikode|Madavoor]], [[Kunnamangalam]], [[Omassery]], [[Mukkam]], and [[Thamarassery]].<ref>[http://offerings.nic.in/directory/adminreps/viewpansumSQL.asp?selstate=6023&parenttype=B&ptype=V&button1=Submit Village Panchayat S of Koduvally, Kozhikode, Kerala]{{Dead link|date=February 2020 |bot=InternetArchiveBot |fix-attempted=yes }}</ref> Koduvally also gives its name to the Koduvally River which flows west into the sea.<ref name=\"Pavithran2006\">{{cite book|last=Pavithran|first=MN|title=The British Commission to India: Historical Novel|url=https://books.google.com/books?id=1iae-qdzxisC&pg=PA24|access-date=5 March 2011|date=30 October 2006|publisher=Trafford Publishing|isbn=978-1-4120-5888-9|pages=24–25}}</ref>{{Self-published inline|certain=yes|date=January 2018}}"
+}
+}
+}
+]
+},
+{
+"pageid": 40978794,
+"ns": 0,
+"title": "Khliehriat",
+"revisions": [
+{
+"revid": 1384238027,
+"parentid": 1384237970,
+"timestamp": "2026-11-07T07:38:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Village in Meghalaya, India}}\n{{Use dmy dates|date=December 2018}}\n{{Use Indian English|date=December 2018}}\n\n'''Khliehriat''' is the headquarters of the [[East Jaintia Hills district]] in the Meghalaya state of [[India]]. This district' together with the [[West Jaintia Hills district]], was carved out of the Jaintia Hills district.\n\nKhliehriat and Saipung are the two community and rural development blocks of the district.\n\nKhliehriat has a government hospital and a few private clinics. The majority of the population subscribes to the Christian faith and there are many churches in Khliehriat. There are many schools, including Khliehriat Higher Secondary School. Football and bull fighting are some of the major crowd attractions.\n\nKhliehriat has a fairly cold temperature throughout the year, accompanied by heavy rains in the monsoons.<ref>{{Cite web|url=http://meghalaya.gov.in/megportal/district_details/20298|title=Meghalaya State Portal|website=meghalaya.gov.in|language=en|accessdate=25 May 2017}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 43028104,
+"ns": 0,
+"title": "Khambhalia Assembly constituency",
+"revisions": [
+{
+"revid": 1387165381,
+"parentid": 1387165235,
+"timestamp": "2026-11-22T21:34:25Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Legislative Assembly constituency in Gujarat State, India}}\n{{Use Indian English|date=February 2023}}\n{{Use dmy dates|date=July 2019}}\n{{Infobox Indian constituency\n| name         = Khambhaliya\n| mla          = Ayar Mulubhai Hardasbhai Bera\n| party        = [[Bharatiya Janata Party]]\n| latest_election_year = [[2022 Gujarat Legislative Assembly election|2022]]\n| state      = Gujarat\n| district     = [[Devbhoomi Dwarka district|Devbhoomi Dwarka]]\n| loksabha_cons = [[Jamnagar Lok Sabha constituency|Jamnagar]]\n| established = 2007\n| reservation  = None\n| electors     = {{formatnum:302785}}<ref name=election2022>{{cite web |url=https://old.eci.gov.in/files/file/14750-gujarat-general-legislative-election-2022/ |title=Gujarat General Legislative Election 2022 |publisher=Election Commission of India |access-date= 18 April 2023}}</ref>{{update after|2028|2}}\n| type=  SLA\n| constituency_no    =  81\n}}\n\n'''Khambhaliya''' is one of the 182 [[Gujarat Legislative Assembly|Legislative Assembly]] constituencies of [[Gujarat]] state in [[India]].<ref name=gjceo>{{cite web |archive-url=https://web.archive.org/web/20140125011107/http://ceo.gujarat.gov.in/download/PCAC.pdf |url=http://ceo.gujarat.gov.in/download/PCAC.pdf |archive-date=25 January 2014 |title=Parliament / Assembly constituency wise PS & Electors Detail - Draft Roll - 2014 |access-date= 1 June 2021|url-status=dead}}</ref><ref>{{Cite web|url=http://eci.nic.in/delim/Final_Publications/Gujarat/gujarat.pdf |title=Gujarat: Order No. 33: Table-A: Assembly  Constituency and Their Extent |date=12 December 2006 |website=Election Commission of India |publisher=Delimitation Commission of India |pages=2–31 |format=PDF |archive-url=https://web.archive.org/web/20160305015941/http://eci.nic.in/delim/Final_Publications/Gujarat/gujarat.pdf |archive-date=5 March 2016 |url-status=dead |access-date=12 February 2017 }}</ref> It is part of [[Devbhoomi Dwarka district|Devbhoomi Dwarka]] district."
+}
+}
+}
+]
+},
+{
+"pageid": 46912911,
+"ns": 0,
+"title": "Kumarsain",
+"revisions": [
+{
+"revid": 1390196883,
+"parentid": 1373575309,
+"timestamp": "2026-12-08T01:22:02Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Town in Himachal Pradesh, India}}\n{{Use dmy dates|date=October 2019}}\n{{Use Indian English|date=February 2020}}\n{{Infobox settlement\n| name = Kumarsain\n| native_name = \n| nickname = \n| type = Town\n| image = {{Photomontage\n  |photo1a = Kumarsain.jpg\n  |photo2a = Tanni Jubbar Lake.jpg\n  |photo2b = Christ Church in Kotgarh village.jpg\n  |photo3a = A meadow near Derthu Peak.jpg\n  |photo3b = Himalayas as seen from Kumarsain.jpg\n  |photo4a = Koteshwar Mahadev Temple Mandholi.jpg\n  |size = 250\n  |position = center\n  |spacing = 1\n  |color = white\n  |color_border = white\n  }}\n| alt = photomontage\n| caption = Clockwise from top:<br />View of Kumarsain town from a nearby village, St. Mary's Church at Kotgarh village, View of Dhauladhar mountain range from Kumarsain, Koteshwar Mahadev Temple at Mandholi village, A meadow on the way to Derthu Mata Temple, Tani Jubbar Lake\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.318145|N|77.446189  |E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Shimla district|Shimla]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 1762\n| population_total = 5461\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = 2711\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Mahasu Pahari]] (Shodochi)<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 172029\n| area_code_type = \n| area_code = \n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal Pradesh|HP-95]]\n| footnotes = \n}}\n'''Kumarsain''' ({{IPAc-en|lang|pron|k|u|m|æ|r|s|æ|ɪ|n}}; {{IPA|hi|kʊmaɾsain|lang|Kumarsain Pronunciation.wav}}), also known as '''Kumharsain''', is a town in [[Shimla District]] in the [[States and territories of India|Indian state]] of [[Himachal Pradesh]]. Formerly under the [[British Raj]], it was the capital of [[princely state]] of Kumharsain, which was one of the several states of the [[Punjab States Agency]].<ref>{{cite book |title=John Hutchison and JP Vogel, History of Punjab Hill States Lahore 1933| isbn=9788120609426 |url=https://books.google.com/books?id=3btDw4S2FmYC| last1=Hutchison | first1=John | last2=Vogel | first2=Jean Philippe | year=1994 | publisher=Asian Educational Services }}</ref> It is about 80&nbsp;km  from [[Shimla]] and famous for [[apple]] and [[cherry]] [[orchard]]s.<ref>{{cite news|url=https://www.hindustantimes.com/cities/chandigarh-news/unusually-warm-weather-takes-toll-on-cherry-crop-in-himachal-101650664291080.html|title=Apple and Cherry cultivation in Himachal Pradesh}}</ref> It is the first place in shimla district where apples were firstly grown in the kotgarh village of tehsil kumarsain.\n\nKumarsain was founded in the [[11th century]] A.D. as the capital of Kumharsain State. It was occupied by [[Nepal]] from 1803 to 1816, and by [[Presidencies and provinces of British India|British India]] from 1839 to 1840.<ref>{{Cite web |title=Indian states before 1947 K-W |url=https://www.rulers.org/indstat2.html |access-date=2019-08-25 |website=www.rulers.org}}</ref> Kumarsain lies 1&nbsp;km beside [[National Highway 5 (India)|National Highway 5]] from Bharara village, which is 20&nbsp;km from [[Narkanda]] towards [[Rampur Bushahr]]."
+}
+}
+}
+]
+},
+{
+"pageid": 55302482,
+"ns": 0,
+"title": "Kotli, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1373637844,
+"parentid": 1369304564,
+"timestamp": "2026-09-07T01:42:15Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Village in Himachal Pradesh, India}}\n{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}\n{{Infobox settlement\n| name = Kotli\n| other_name = \n| type = Town\n| image = Kotli Himachal pradesh.jpg\n| alt = \n| caption = A view from NH70 New(003)\n| image_flag = \n| flag_alt = \n| image_seal = \n| seal_alt = \n| image_shield = \n| shield_alt = \n| etymology = \n| nickname = Kotli\n| motto = \n| image_map = \n| map_alt = \n| map_caption = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.756957|N|76.872857|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = Mandi\n| subdivision_type3 = [[Subdivision (India)|Sub Division]]\n| subdivision_name3 = Kotli\n| subdivision_type4 = [[Tehsil]]\n| subdivision_name4 = Kotli\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| seat_type = \n| seat = \n| government_footnotes = \n| leader_party = \n| leader_title = \n| leader_name = \n| goverment_type = \n| governing_body = Village Panchayat\n| unit_pref = Metric\n<!-- ALL fields with measurements have automatic unit conversion -->\n<!-- for references: use<ref>tags -->| area_footnotes = \n| area_note = \n| area_water_percent = \n| area_rank = <!-- square kilometers -->\n| area_total_km2 = \n| area_land_km2 = \n| area_water_km2 = <!-- hectares -->\n| elevation_footnotes = \n| elevation_m = \n| population_as_of = 2011\n| population_total = 25860\n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Mandeali]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 175003\n| area_code_type = Telephone code\n| area_code = 01905281\n| iso_code = \n| website = <!-- {{URL|hpmandi.gov.in}} -->\n| registration_plate = HP 33AA\n| custom_label_sec1 = [[Roads in india|Major Highways]]\n| custom_data_sec1 = NH 3, MDR 57\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = Mandi\n| custom_label2_sec1 = [[Lok Sabha]] constituency\n| custom_data2_sec1 = Mandi\n| custom_label3_sec1 = [[Vidhan Sabha]] constituency\n| custom_data3_sec1 = Mandi\n| footnotes = \n}}\n\n'''Kotli Tungal''' also known as '''Kotli''' is a small town in [[Mandi district]] of [[Himachal Pradesh]], in northern India located along [[National Highway 3 (India)|National Highway 3]] which connects [[Jalandhar]]  to [[Mandi, Himachal Pradesh|Mandi]]. It is {{cvt|22|km}} from the town of [[Mandi, Himachal Pradesh|Mandi]]. Kotli is a [[Subdivision in India|sub division]] and <ref>{{Cite web|url=https://www.tribuneindia.com/news/himachal/himachal-cm-announces-sdm-office-atal-adarsh-school-at-kotli-304322|archive-url=https://web.archive.org/web/20210831040512/https://www.tribuneindia.com/news/himachal/himachal-cm-announces-sdm-office-atal-adarsh-school-at-kotli-304322|url-status=dead|archive-date=31 August 2021|title = Himachal CM announces SDM office, Atal Adarsh School at Kotli}}</ref> a [[Tehsil]] of Mandi District. Kotli and the surrounding area are also known as Tungal Valley. The center of Tungal Valley is Kotli, where The NH 3 from [[Manali, Himachal Pradesh|Manali]] to Jalandhar passes through Kotli. Tungal Valley is covered with lush green forests of [[Oak]] and [[Deodar forests|Cedar Deodar]]. Rechara Dev Temple, Mahan Dev Temple, Kali Mata Temple, Janitri Mata Temple, Nagan Mata Mandir, Jhumba Ri Jogni Mata Temple are the main temples of the area. Jhumba Dhar located at an altitude of {{cvt|2100|m}} from sea level is height peak of the area.<ref>{{cite web\n| url        = http://epaper.divyahimachal.com/1353278/Mera-Mandi/Mera-Mandi#page/1/1\n| title      = DivyaHimachal Mera Mandi epaper dated Tue, 12 Sep 17\n| website    = Epaper.divyahimachal.com\n| accessdate = 2 October 2017\n}}</ref><ref>{{cite web\n| url        = https://epaper.amarujala.com/ma/20130710/04.html?format=img\n| title      = Amar Ujala E-Paper\n| website    = Epaper.amarujala.com\n| accessdate = 2 October 2017\n}}</ref><ref>{{cite web\n| url        = https://epaper.amarujala.com/ma/20160128/05.html?format=img\n| title      = Amar Ujala E-Paper\n| website    = Epaper.amarujala.com\n| accessdate = 2 October 2017\n}}</ref> [[Mandeali]] and [[Hindi]] are spoken."
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Kavali|Kavali%2C%20Andhra%20Pradesh|Kavaratti|Kawardha|Kayamkulam|Kaza%2C%20Himachal%20Pradesh|Kazhakoottam|Kekri%2C%20Rajasthan|Keylong|Khadoor%20Sahib%20%28Lok%20Sabha%20constituency%29|Khamanon|Khambhaliya|Khamgaon|Khanna%20%28City%29|Kharagpur|Kharar%2C%20Mohali|Kharkhoda%20%28Haryana%29|Khetri|Khliehriat|Khliehriat%2C%20Meghalaya|Kiltan|Kishangarh|Kodungallur|Koduvally|Kolar%20Gold%20Fields|Kondotty|Konni%2C%20Kerala|Kosli|Kotdwar|Kothamangalam|Kotkapura|Kotkhai|Kotli%2C%20Himachal%20Pradesh|Kotputli|Kottarakkara|Kovilpatti|Kovvuru|Kovvuru%2C%20Andhra%20Pradesh|Koyilandy|Krishnanagar%2C%20Nadia|Krishnarajapuram|Kulithalai|Kullu|Kullu%20district|Kumarapalayam|Kumarapalayam%2C%20Tamil%20Nadu|Kumarsain|Kumbakonam|Kundrathur|Kunnathur%2C%20Kerala",
+"titles_asked": [
+"Kavali",
+"Kavali, Andhra Pradesh",
+"Kavaratti",
+"Kawardha",
+"Kayamkulam",
+"Kaza, Himachal Pradesh",
+"Kazhakoottam",
+"Kekri, Rajasthan",
+"Keylong",
+"Khadoor Sahib (Lok Sabha constituency)",
+"Khamanon",
+"Khambhaliya",
+"Khamgaon",
+"Khanna (City)",
+"Kharagpur",
+"Kharar, Mohali",
+"Kharkhoda (Haryana)",
+"Khetri",
+"Khliehriat",
+"Khliehriat, Meghalaya",
+"Kiltan",
+"Kishangarh",
+"Kodungallur",
+"Koduvally",
+"Kolar Gold Fields",
+"Kondotty",
+"Konni, Kerala",
+"Kosli",
+"Kotdwar",
+"Kothamangalam",
+"Kotkapura",
+"Kotkhai",
+"Kotli, Himachal Pradesh",
+"Kotputli",
+"Kottarakkara",
+"Kovilpatti",
+"Kovvuru",
+"Kovvuru, Andhra Pradesh",
+"Koyilandy",
+"Krishnanagar, Nadia",
+"Krishnarajapuram",
+"Kulithalai",
+"Kullu",
+"Kullu district",
+"Kumarapalayam",
+"Kumarapalayam, Tamil Nadu",
+"Kumarsain",
+"Kumbakonam",
+"Kundrathur",
+"Kunnathur, Kerala"
+]
+}

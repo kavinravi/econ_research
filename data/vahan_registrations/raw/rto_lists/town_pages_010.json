@@ -1,0 +1,962 @@
+{
+"batchcomplete": true,
+"query": {
+"redirects": [
+{
+"from": "Medinipur",
+"to": "Midnapore"
+},
+{
+"from": "Muktsar",
+"to": "Sri Muktsar Sahib"
+},
+{
+"from": "Meham",
+"to": "Maham"
+},
+{
+"from": "Nadaun",
+"to": "Nadaun, Himachal Pradesh"
+},
+{
+"from": "Nagari, Andhra Pradesh",
+"to": "Nagari, Chittoor district"
+}
+],
+"pages": [
+{
+"ns": 0,
+"title": "Narsipatnam, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Narasaraopet, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Nandigama, Andhra Pradesh",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Mawkyrwat, Meghalaya",
+"missing": true
+},
+{
+"ns": 0,
+"title": "Markapur, Andhra Pradesh",
+"missing": true
+},
+{
+"pageid": 19189,
+"ns": 0,
+"title": "Mumbai",
+"revisions": [
+{
+"revid": 1392033204,
+"parentid": 1391893738,
+"timestamp": "2026-12-17T09:24:07Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{short description|Capital of Maharashtra, India}}\n{{redirect|Bombay|other uses|Bombay (disambiguation)|and|Mumbai (disambiguation)}}\n{{distinguish|Bomb bay}}\n{{good article}}\n{{pp-semi-indef}}\n{{pp-move}}\n{{Use Indian English|date=June 2026}}\n{{Use dmy dates|date=June 2026}}\n{{Infobox settlement\n| name = Mumbai\n| native_name = \n| native_name_lang = \n| other_name = Bombay\n| type = [[Megacity]]\n| image_shield = Emblem of Mumbai.png\n| image = {{multiple image\n| border        = infobox\n| total_width   = 310\n| image_style   = \n| perrow        = 1/3/3/2\n| caption_align = center\n| image1        = Coastal Road, Mumbai, November 2025 (cropped).jpg\n| caption1      = [[List of tallest buildings in Mumbai|Skyline]] of [[Worli]] and the [[Coastal Road (Mumbai)|Coastal Road]]\n| image2        = Great Indian Pennunsula Railways Exhibition @CST,Mumbai - panoramio (89).jpg\n| caption2      = [[Chhatrapati Shivaji Terminus]]\n| image3        = Mumbai 03-2016 30 Gateway of India.jpg\n| caption3      = [[Gateway of India]]\n| image4        = Hotel The Taj Mahal Palace (cropped).jpg\n| caption4      = [[Taj Mahal Palace Hotel]]\n| image5        = Clock_Tower_Mumbai_University_retouched.jpg\n| caption5      = [[Rajabai Clock Tower]]\n| image6        = Ikea_mumbai_backside.jpg\n| caption6      = [[World One]]\n| image7        = Hutatma_Chowk.jpg\n| caption7      = [[Hutatma Chowk]]\n| image8        = Mumbai_Bandra-Worli_Sea_Link.jpg\n| caption8      = [[Bandra–Worli Sea Link]]\n| image9        = Marine Lines Mumbai 2021.jpg\n| caption9      = [[Marine Drive, Mumbai|Marine Drive]]\n}}\n| caption = \n| flag_size = 120px\n| nicknames = ''[[City of Dreams (disambiguation)|City of Dreams]]'', ''[[Seven Islands of Bombay|City of Seven Islands]]'',<ref>{{cite web |date=16 July 1995 |title=The Seven Islands |url=http://theory.tifr.res.in/bombay/physical/geo/7islands.html |url-status=dead |archive-url=https://web.archive.org/web/20121026175045/http://theory.tifr.res.in/bombay/physical/geo/7islands.html |archive-date=26 October 2012 |access-date=27 October 2012 |publisher=[[Tata Institute of Fundamental Research]]}}</ref> ''[[Maximum City]]'',<ref>{{cite news |title=Mumbai is truly maximum city |work=[[The Economic Times]] |url=https://economictimes.indiatimes.com/magazines/panache/mumbai-is-truly-maximum-city/articleshow/64440610.cms?from=mdr |access-date=15 April 2023 |archive-date=14 April 2023 |archive-url=https://web.archive.org/web/20230414174209/https://economictimes.indiatimes.com/magazines/panache/mumbai-is-truly-maximum-city/articleshow/64440610.cms?from=mdr |url-status=live}}</ref> ''[[The City That Never Sleeps (nickname)|The City That Never Sleeps]]''<ref>{{Cite news |title=Spice of Life: Sleepless in the city that never sleeps |work=[[Hindustan Times]] |url=https://www.hindustantimes.com/cities/chandigarh-news/mumbai-a-melting-pot-of-cultures-and-the-reality-of-life-on-the-streets-101693922872182.html |access-date=15 April 2024 |archive-date=16 April 2024 |archive-url=https://web.archive.org/web/20240416190118/https://www.hindustantimes.com/cities/chandigarh-news/mumbai-a-melting-pot-of-cultures-and-the-reality-of-life-on-the-streets-101693922872182.html |url-status=live}}</ref>\n| image_map = \n| map_alt = Mumbai is on the west coast of India, about one third of the way down to the southern tip. It is in the west side of the Maharashtra province, which covers roughly the second quarter of the west coast (counting from the north), and heads inland roughly twice as far as its coastline.\n| pushpin_map = Maharashtra #India\n| pushpin_caption = Location in Maharashtra\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_map_size = \n| pushpin_relief = yes\n| mapframe = Yes\n| coordinates = {{coord|19|04|34|N|72|52|39|E|type:city(12,500,000)_region:IN-MH|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_type2 = [[Divisions of Maharashtra|Division]]\n| subdivision_type3 = [[List of districts of Maharashtra|District]]\n| subdivision_name1 = [[Maharashtra]]\n| subdivision_name2 = [[Konkan division|Konkan]]\n| subdivision_name3 = [[Mumbai City district|Mumbai City]]<br />[[Mumbai Suburban District|Mumbai Suburban]]\n| established_title = First settled\n| established_date = {{start date and age|1507}}<ref>{{cite encyclopedia |title=Mumbai Settlement |url=https://www.britannica.com/place/Mumbai/History |url-status=live |encyclopedia=[[Britannica]] |access-date=26 December 2022 |archive-url=https://web.archive.org/web/20221226181014/https://www.britannica.com/place/Mumbai/History |archive-date=26 December 2022}}</ref>\n| named_for = [[Mumbadevi]]\n| government_type = [[Municipal Corporations in India|Municipal Corporation]]\n| governing_body = [[Brihanmumbai Municipal Corporation]]\n| leader_title = [[Mayor of Mumbai|Mayor]]\n| leader_name = [[Ritu Tawde]] ([[Bharatiya Janata Party|BJP]])<ref name=\"Mumbai New Mayor & Deputy Mayor\">{{cite news |title=BJP's Ritu Tawde named Mahayuti candidate for Mumbai mayor; Shinde Sena's Sanjay Shankar Ghadi for deputy mayor |url=https://www.hindustantimes.com/india-news/bjp-ritu-tawde-named-mayahuti-candidate-for-mumbai-mayor-shiv-sena-sanjay-shankar-ghadi-for-deputy-mayor-bmc-news-101770442519372.html |work=[[Hindustan Times]] |date=7 February 2026 |access-date=8 February 2026 |archive-date=15 March 2026 |archive-url=https://web.archive.org/web/20260315013813/https://www.hindustantimes.com/india-news/bjp-ritu-tawde-named-mayahuti-candidate-for-mumbai-mayor-shiv-sena-sanjay-shankar-ghadi-for-deputy-mayor-bmc-news-101770442519372.html |url-status=live }}</ref>\n| leader_title1 = Deputy Mayor\n| leader_name1 = Sanjay Ghadi ([[Shiv Sena (2022–present)|SHS]])<ref name=\"Mumbai New Mayor & Deputy Mayor\"/>\n| unit_pref = Metric\n| area_total_km2 = 603.4\n| area_rank = \n| area_footnotes = <ref>{{cite report|url=https://dm.mcgm.gov.in/assets/pdf/city_profile.pdf|title=City Profile of Greater Mumbai|publisher=[[Government of Maharashtra]]|page=2|year=2011|access-date=1 October 2026}}</ref>\n| area_metro_km2 = 4355\n| area_metro_sq_mi = \n| area_metro_footnotes = <ref name=\"projectsecoa1\">{{cite web |title=Mumbai metropolitan area |url=http://www.projectsecoa.eu/index.php?option=com_content&view=article&id=117&Itemid=73 |url-status=dead |archive-url=https://web.archive.org/web/20130513105912/http://www.projectsecoa.eu/index.php?option=com_content&view=article&id=117&Itemid=73 |archive-date=13 May 2013 |access-date=14 March 2013 |publisher=Solutions for Environmental Contrasts in Coastal Areas Project |language=it}}</ref>\n| elevation_footnotes = \n| elevation_m = 14\n| population_total = 12,442,373\n| population_as_of = 2011\n| population_footnotes = <ref>{{cite report |title=Provisional Population Totals, Census of India 2011; Cities having population 1 lakh and above |url=http://www.censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf |url-status=dead |archive-url=https://web.archive.org/web/20120507135928/http://www.censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf |archive-date=7 May 2012 |access-date=26 March 2012 |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>\n| population_density_km2 = auto\n| population_metro = 18,414,288 <br />20,748,395 (Extended UA)\n| population_metro_footnotes = <ref name=\"extended UA 2011\">{{cite web |title=Million plus cities in India as per Census 2011 |url=http://pibmumbai.gov.in/scripts/detail.asp?releaseId=E2011IS3 |url-status=dead |archive-url=https://web.archive.org/web/20150630112755/http://pibmumbai.gov.in/scripts/detail.asp?releaseId=E2011IS3 |archive-date=30 June 2015 |access-date=20 August 2015 |work=[[Press Information Bureau]] |location=Mumbai |publisher=National Informatics Centre}}</ref>\n| population_rank = [[List of most populous cities in India|1st]] in India<br/>[[List of Asian cities by population within city limits|5th]] in Asia\n| population_demonym = Mumbaikar, Bombayite, Mumbaiite<ref>{{cite book |first1=Neela |last1=Dabir |first2=Naina |last2=Athale |url=https://books.google.com/books?id=CNmGAwAAQBAJ&q=mumbaiites&pg=PA75 |title=From Street to Hope |date=7 June 2011 |publisher=[[Sage Publications]] |isbn=978-8-132-10765-1 |page=76}}</ref>\n| demographics_type1 = GDP\n| demographics1_title1 = [[Purchasing power parity|PPP]]\n| demographics_type2 = Languages\n| demographics1_info1 = US$400&nbsp;billion<ref>{{cite news |last=Bharucha |first=Nauzer |date=30 May 2017 |title=Nine Indian Cities in JLL's latest 'Global' 300 rankings |url=https://timesofindia.indiatimes.com/india/nine-indian-cities-in-jlls-latest-global-300-rankings/articleshow/58914609.cms |work=[[The Times of India]] |access-date=16 July 2024 |archive-date=16 July 2024 |archive-url=https://web.archive.org/web/20240716173242/https://timesofindia.indiatimes.com/india/nine-indian-cities-in-jlls-latest-global-300-rankings/articleshow/58914609.cms |url-status=live }}</ref>\n| demographics1_title2 = [[Megacity]]\n| demographics1_info2 = [[Indian rupee|₹]]{{FXConvert|IND|9133|b|year=2024|lk=on}}<ref>{{cite report |title=Economic Survey of Maharashtra 2025–26 |url=https://mls.org.in/PDF2026/budjet/ESM_25_26_Eng%20Book.pdf |publisher=[[Maharashtra Legislative Assembly]] |access-date=4 April 2026 |archive-date=14 April 2026 |archive-url=https://web.archive.org/web/20260414123313/https://mls.org.in/PDF2026/budjet/ESM_25_26_Eng%20Book.pdf |url-status=live }}</ref>\n| demographics1_title3 = [[Metropolitan area|Metro]]\n| demographics1_info3 = US$277&nbsp;billion<ref>{{cite web|title=Global Wealth GDP Nominal Distribution: Who Are The Leaders Of The Global Economy? |url=https://www.visualcapitalist.com/wp-content/uploads/2021/08/Global-Wealth-Distribution.html|work=Visual Capitalist|access-date=16 July 2024|archive-date=6 February 2024|archive-url=https://web.archive.org/web/20240206071739/http://www.visualcapitalist.com/wp-content/uploads/2021/08/Global-Wealth-Distribution.html|url-status=live}}</ref>\n| demographics2_title2 = Official\n| demographics2_info2 = [[Marathi language|Marathi]]<ref>{{cite web |url=http://www.lawsofindia.org/pdf/maharashtra/1965/1965MH5.pdf |title=The Maharashtra Official Languages Act, 1964; Amendment Act, 2015 |work=Laws of India |archive-url=https://web.archive.org/web/20171115104204/http://www.lawsofindia.org/pdf/maharashtra/1965/1965MH5.pdf |archive-date=15 November 2017 |url-status=usurped}}</ref><ref>{{cite report |url=http://www.nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |title=Report of the Commissioner for linguistic minorities: 52nd report (July 2014 to June 2015) |pages=108–109 |publisher=Commissioner for Linguistic Minorities, [[Ministry of Minority Affairs]], [[Government of India]] |access-date=16 February 2016 |archive-url=https://web.archive.org/web/20171228171523/http://www.nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |archive-date=28 December 2017}}</ref><ref>{{cite report|url=http://nclm.nic.in/shared/linkimages/NCLM50thReport.pdf |title=National Commissioner Linguistic Minorities 50th report |publisher=Commissioner for Linguistic Minorities, [[Ministry of Minority Affairs]], [[Government of India]] |page=131 |archive-url=https://web.archive.org/web/20160708012438/http://nclm.nic.in/shared/linkimages/NCLM50thReport.pdf |archive-date=8 July 2016 |access-date=15 July 2015}}</ref><ref>{{cite web |title=Evolution of the Corporation, Historical Milestones |url=http://www.mcgm.gov.in/irj/portal/anonymous/qlhismilestone?guest_user=english |url-status=dead |archive-url=https://web.archive.org/web/20150715172504/http://www.mcgm.gov.in/irj/portal/anonymous/qlhismilestone?guest_user=english |archive-date=15 July 2015 |access-date=15 July 2015 |publisher=[[Brihanmumbai Municipal Corporation]] }}</ref>\n| demographics2_title3 = Additional Official\n| demographics2_info3 = [[English language|English]]{{*}}[[Hindi]]<ref>{{cite web |title=The Maharashtra Official Languages Act, 1964 Act 5 of 1965 |url=https://prsindia.org/files/bills_acts/acts_states/maharashtra/1965/1965MH5.pdf |work=PRS |access-date=5 July 2025 |archive-date=5 July 2025 |archive-url=https://web.archive.org/web/20250705164837/https://prsindia.org/files/bills_acts/acts_states/maharashtra/1965/1965MH5.pdf |url-status=live }}</ref><ref>{{cite web |title=The Maharashtra Official Languages Act, 1964 |url=https://indiankanoon.org/doc/154716602/ |work=Indiankanoon |access-date=5 July 2025 |archive-date=5 July 2025 |archive-url=https://web.archive.org/web/20250705164836/https://indiankanoon.org/doc/154716602/ |url-status=live }}</ref><ref>{{cite web |title=Official Maharashtra Languages Act, 1964 |url=https://marathi.gov.in/wp-content/uploads/2022/05/%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%A0%E0%A5%80-%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%87%E0%A4%9A%E0%A4%BE-%E0%A4%B5%E0%A4%BE%E0%A4%AA%E0%A4%B0.pdf |publisher=[[Government of Maharashtra]] |access-date=24 April 2026 |archive-date=3 December 2024 |archive-url=https://web.archive.org/web/20241203185407/https://marathi.gov.in/wp-content/uploads/2022/05/%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%A0%E0%A5%80-%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%87%E0%A4%9A%E0%A4%BE-%E0%A4%B5%E0%A4%BE%E0%A4%AA%E0%A4%B0.pdf |url-status=live }}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PINs]]\n| postal_code = 400 001 to 400 107\n| area_code = [[Telephone numbers in India|+91-22]]\n| registration_plate = {{ubl\n|MH-01 (Mumbai South/Central\n|MH-02 (Mumbai West)\n|MH-03 (Mumbai East)\n|MH-47 (Mumbai North)\n}}<ref>{{cite web |title=Know Your RTO |url=https://mahades.maharashtra.gov.in/files/report/pdf/Know%20Your%20RTO.pdf |publisher=[[Government of Maharashtra]] |access-date=21 October 2019}}</ref><!--RTO offices in Mumbai as per Maharashtra Government RTO list. Do not make changes-->\n| custom_label1_sec1 = [[Human Development Index|HDI]]\n| custom_data1_sec1 = {{increase}} 0.841<ref>{{cite report |url=https://mahasdb.maharashtra.gov.in/docs/pdf/mhdr_2012.pdf|title=Maharashtra Human Development Report, 2012|publisher=[[Government of Maharashtra]]|access-date=2 June 2023|archive-date=4 February 2023|archive-url=https://web.archive.org/web/20230204141145/https://mahasdb.maharashtra.gov.in/docs/pdf/mhdr_2012.pdf|url-status=dead}}</ref> – <span style=color:#090>very high</span>\n| custom_label2_sec1 = Climate\n| custom_data2_sec1 = [[Tropical savanna climate]] (Aw)\n| website = {{URL|https://mumbaicity.gov.in/}}\n| footnotes =\n}}\n\n<!--============================================================================================\nPLEASE DO ''NOT'' ADD NAMES IN MARATHI, HINDI, GUJARATI, AND OTHER LANGUAGES HERE. THIS IS A DECISION TO AVOID EDIT WARS. ==================================================================================-->\n'''Mumbai''',{{efn|{{IPAc-en|m|ʊ|m|ˈ|b|aɪ}}{{respell|muum|BY}}; {{Indic Transl|mr|Mumbaī|ˈmumbəi|Mumbai Pronunciation.ogg}}}} also known as<!-- DO NOT CHANGE THIS WORDING TO WAS OR FORMERLY, PLEASE SEE THE PREVIOUS DISCUSSION WHERE IT WAS DECIDED. SUCH EDITS WILL BE REVERTED. START A DISCUSSION ON THE TALK PAGE FIRST.--> '''Bombay''',{{efn|{{IPAc-en|b|ɒ|m|ˈ|b|eɪ}} {{respell|bom<!--THIS TEMPLATE'S RESPELLINGS ARE NOT RANDOM; they follow [[Help:Pronunciation respelling key]]-->|BAY}}; its official name until 1995}} is the [[capital city]] of the [[States and union territories of India|Indian state]] of [[Maharashtra]] and the [[financial centre|financial capital]] of India. Located on the [[Konkan]] coast along the [[Western Coastal Plains|west coast]] of India, it has a deep [[natural harbour]]. As per the [[2011 Census of India]], it is the [[list of cities in India by population|most populous city proper]] in India, with a population of almost 12.5 million, while the [[Mumbai Metropolitan Region]], which is among the [[List of largest cities|most populous metropolitan areas in the world]], has a population of over 20&nbsp;million. The city forms part of the [[Mumbai City district|Mumbai City]] and [[Mumbai Suburban district]]s and is administered by the [[Brihanmumbai Municipal Corporation]], which was established in 1888.\n\nMumbai, originally an [[archipelago]] of [[Seven islands of Bombay|seven islands]], has evidence of human occupation dating back to the [[South Asian Stone Age]]. The islands were ruled by the [[Maurya]] Empire since the 3rd century BCE and were referenced by [[Ptolemy]] in his text in 150 CE. The islands were inhabited by the [[Marathi language|Marathi]]–speaking [[Koli people]], whose deity Mumbā is believed to have given the city its name. The region was later ruled by [[History of Mumbai under indigenous empires|several dynasties]] such as [[Satavahanas]], [[Western Satraps]], [[Chalukya dynasty|Chalukyas]], [[Rashtrakuta dynasty|Rashtrakutas]], and [[Shilahara dynasty|Shilaharas]], before coming under the control of the [[Delhi Sultanate]], and later the [[Gujarat Sultanate]] during the [[Middle Ages]]. In 1535, the islands were ceded to the [[Portuguese India|Portuguese]], and in 1661, transferred to the [[British Crown]] as part of [[Catherine of Braganza]]'s [[dowry]], before being leased to the [[East India Company]] in 1668.\n\nUnder [[British Raj]], Bombay was the capital of the [[Bombay Presidency]], and developed into a major trading and administrative centre. Beginning in 1782, Mumbai underwent major transformation through the [[Hornby Vellard]] project, which involved the [[Land reclamation|reclamation]] of land between the city's seven islands from the [[Arabian Sea]]. Alongside the construction of major [[Roads in India|roads]] and [[Rail transport in India|railways]], the reclamation project, completed in 1845, unified the islands and helped transform Mumbai into a major seaport on the Arabian Sea. This infrastructure expansion, combined with the 19th-century [[cotton]] boom, drove rapid economic growth and further established Mumbai as an important commercial centre. The city played a major role in the [[Indian independence movement]]. After India's independence in 1947, Bombay became the capital of [[Bombay State]] and after the [[Samyukta Maharashtra movement]], became the capital of [[Maharashtra]] in 1960.\n\nMumbai is classified as an [[Globalization and World Cities Research Network#Alpha|alpha]] [[world city]] and serves as India's financial, commercial, and entertainment capital, attracting migrants from across the country. It is often compared to [[New York City]].<ref>{{cite news|url=https://timesofindia.indiatimes.com/blogs/read-it-and-weep/new-york-and-mumbai-what-really-makes-them-twins-is-the-people/|title=New York and Mumbai: What really makes them twins is the people|author=New York and Mumbai: What really makes them twins is the people |work=[[The Times of India]]|date=4 July 2017|access-date=10 March 2024|archive-date=10 March 2024|archive-url=https://web.archive.org/web/20240310134322/https://timesofindia.indiatimes.com/blogs/read-it-and-weep/new-york-and-mumbai-what-really-makes-them-twins-is-the-people/|url-status=live}}</ref><ref>{{cite web|url=https://www.npr.org/2008/11/27/97568932/mumbai-is-indias-new-york|title=Mumbai Is India's New York|work=NPR |date=27 November 2008 |access-date=26 February 2024 |archive-date=28 February 2024|archive-url=https://web.archive.org/web/20240228131148/https://www.npr.org/2008/11/27/97568932/mumbai-is-indias-new-york |url-status=live}}</ref> In the early 2010s, the city contributed nearly five percent of India's [[Economy of India|GDP]], one-fourth of its industrial output, and one-third of its tax revenues. Being the capital of the state, it houses major government institutions including the [[Maharashtra Legislative Assembly]], and the [[Bombay High Court]]. It is home to major scientific, nuclear, and financial institutions, as well as the [[List of Indian companies headquartered in Mumbai|headquarters]] of numerous [[List of Indian companies|Indian companies]] and [[multinational corporations]]. It is also the centre of [[Bollywood]], one of the world's most prolific film industries, as well as [[Marathi cinema]]."
+}
+}
+}
+]
+},
+{
+"pageid": 501829,
+"ns": 0,
+"title": "Nagercoil",
+"revisions": [
+{
+"revid": 1388037370,
+"parentid": 1386919573,
+"timestamp": "2026-11-26T11:23:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=January 2019}}\n{{Use Indian English|date=January 2019}}\n{{Infobox settlement\n| name                   = Nagercoil\n| type                   = [[City]]\n| image                  = {{multiple image|perrow = 1/2/2|align = center|total_width=275|caption_align=center|\n| image1 = Nagercoil Clock Tower.jpg\n| image4 = Nagaraja Temple, Nagercoil.JPG\n| image3 = St. Xavier's Church, Kottar.JPG\n| image2 = Nagercoil Junction Railway Station.JPG\n}}\n| caption                = '''Clockwise from top:'''\n[[Nagercoil Clock Tower]], St. Xavier's Cathedral, [[Nagaraja Temple, Nagercoil|Nagaraja Temple]], [[Nagercoil Junction railway station]]\n| alt                    = \n| nicknames              = Granary of South Travancore, Greenest City of Tamilnadu, City of Temple Jewels, Southernmost City of India{{cn|date=February 2026}}\n| map_alt                = \n| map_caption            = Nagercoil in Tamil Nadu\n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = \n| coordinates            = {{coord|8|10|30|N|77|25|50|E|display=inline,title}}\n| subdivision_type       = [[List of sovereign states|Country]]\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Kanyakumari district|Kanyakumari]]\n| named_for              = \"Temple of the [[Nāga]]s\"\n| government_type        = [[Municipal corporation]]\n| governing_body         = [[Nagercoil Municipal Corporation]]\n| leader_title1          = Mayor\n| leader_name1           = Magesh\n| leader_title2          = Deputy Mayor\n| leader_name2           = Mary Princy\n| leader_title3          = Corporation Commissioner\n| leader_name3           = Nishant Krishna<ref>{{Cite web |title=Commissioner |url=https://nagercoilcorporation.in/commissioner/ |access-date=2024-04-25 |website=Nagercoil Corporation |language=en-US}}</ref> [[Indian Administrative Service|IAS]]\n| leader_title4          = Member of Parliament\n| leader_name4           = [[Vijay Vasanth]]\n| leader_title5          = \n| leader_name5           = \n| unit_pref              = \n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 61.36\n| elevation_footnotes    = \n| elevation_m            = 82\n| population_total       = 289,916\n| population_as_of       = 2011\n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref>{{cite web|url=https://nagercoilcorporation.in/about-nagercoil-corporation/|title=Nagercoil corporation }}</ref>\n| custom_label3_sec1     = Literacy\n| custom_data3_sec1      = 96.99%<ref>{{cite web|title=Census2011|url=http://www.census2011.co.in/census/city/490-nagercoil.html|website=Tamil Nadu Population Census data 2011|publisher=Tamil Nadu Government|access-date=2 April 2015}}</ref>\n| custom_label2_sec2     = [[Climate of India|Climate]]\n| custom_data2_sec2      = [[Tropical savanna climate|Aw]]<ref>{{Cite web|url=https://en.climate-data.org/asia/india/tamil-nadu/nagercoil-23976/|title=Nagercoil climate: Average Temperature, weather by month, Nagercoil weather averages - Climate-Data.org|website=en.climate-data.org}}</ref> {{small|([[Köppen climate classification|Köppen]])}}\n| custom_label3_sec2     = [[Precipitation (meteorology)|Precipitation]]\n| custom_data3_sec2      = {{convert|2477.7|mm|in}}\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_title2   = Deputy mayor\n| demographics1_info1    = [[Tamil language|Tamil]]\n| demographics1_info2    = \n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 629001,629002,629003,629004\n| area_code_type         = Telephone code\n| area_code              = 91-4652 & 91-4651\n| registration_plate     = TN-74 & TN-75\n| leader_title           = Member of Legislative Assembly\n| leader_name            = [[S.Austin]]\n}}\n\n'''Nagercoil''', natively spelt as '''Nāgarkovil''' ({{IPA|ta|n̪aːhɐɾkoːʋil|lang}}, \"Temple of the [[Nāga]]s\", or Nagaraja-Temple), is a [[City]] and the administrative headquarters of [[Kanyakumari District]] in [[Tamil Nadu]] state, India. Situated close to the tip of the [[Indian peninsula]], it lies on an undulating terrain between the [[Western Ghats]] and the [[Arabian Sea]].<ref name=\"test\">{{cite web|url=https://www.cleartrip.com/india/nagercoil/|title=Nagercoil Tourism, Nagercoil Travel Guide - Cleartrip|website=Cleartrip Tourism}}</ref><ref>{{Cite web|url=http://global.britannica.com/EBchecked/topic/401660/Nagercoil|title=Nagercoil}}</ref>\n\n[[File:Nagaraja_temple.JPG|thumb|Nagaraja Temple at Nagercoil]]\n\nNagercoil is a centre for a range of economic activities in the small but densely populated [[Kanyakumari District]]. Economic activities in and around the city include [[tourism]], [[Wind power|wind energy]], [[IT services]], marine fish production and exports, rubber and cloves plantations, agro-crops, floral production, manufacture of fishnets, rubber products among other activities.<ref>{{cite web|title=Kanyakumari District Statistical Handbook |url=https://cdn.s3waas.gov.in/s38fe0093bb30d6f8c31474bd0764e6ac0/uploads/2018/04/2018041097.pdf}}</ref>\n\n'Nagercoil Cloves' is a distinct quality of dried cloves in the spices market, noted for its aroma and medicinal value.<ref>{{cite book|title=Cultivation of Spices |date = 11 February 2003| publisher=Asia Pacific Business Press |isbn = 9788178330648|url=https://books.google.com/books?id=0tKiCwAAQBAJ&q=cloves+nagercoil+spices+board&pg=PT115 }}</ref> [[Cloves]], pepper and other spices are grown in estates in the [[Western Ghats]], outside the town.\n\nNagercoil is also the nearest city to the [[ISRO Propulsion Complex]], [[Mahendragiri, Tamil Nadu|Mahendragiri]]<ref>{{Cite web|url=https://frontline.thehindu.com/science-and-technology/swadeshi-success/article9731146.ece|title=Swadeshi success|website=Frontline|date=21 June 2017 }}</ref> and the [[Kudankulam Nuclear Power Plant]].<ref>{{Cite web |date=March 2011 |title=Site Evaluation Report for KKNPP Units 3 to 6 |url=https://www.npcil.nic.in/WriteReadData/userfiles/file/SER_KKNPP_3_6_21jun2012.pdf |url-status=dead |archive-url=https://web.archive.org/web/20221213222240/https://www.npcil.nic.in/WriteReadData/userfiles/file/SER_KKNPP_3_6_21jun2012.pdf |archive-date=Dec 13, 2022 |website=npcil.nic.in}}</ref>\n\nThe city, along with the district of Kanyakumari, stands at the top in many [[Human Development Index]] parameters in Tamil Nadu state, including education, per capita income, health indices, etc.<ref>{{Cite news|url=https://www.thehindu.com/news/national/tamil-nadu/kanniyakumari-tops-hdi-rankings/article18470625.ece|archive-url=https://web.archive.org/web/20200226071140/http://www.thehindu.com/news/national/tamil-nadu/kanniyakumari-tops-hdi-rankings/article18470625.ece|url-status=live|archive-date=26 February 2020|title=Kanniyakumari tops HDI rankings|first=T.|last=Ramakrishnan|newspaper=The Hindu|url-access=limited|date=17 May 2017}}</ref>\n\nThe municipality of Nagercoil was upgraded as a Municipal corporation on the eve of its 100th year as a city on 14 February 2019.<ref>{{cite news|url=https://timesofindia.indiatimes.com/city/chennai/tamil-nadus-hosur-nagercoil-to-become-corporations/articleshow/67976076.cms|title=Tamil Nadu's Hosur, Nagercoil to become corporations |website=The Times of India|date=13 February 2019 |access-date=2019-02-14 |first=Julie |last=Mariappan }}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1193692,
+"ns": 0,
+"title": "Mettur",
+"revisions": [
+{
+"revid": 1378057832,
+"parentid": 1376427139,
+"timestamp": "2026-10-02T18:41:54Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=September 2017}}\n{{Use Indian English|date=September 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Mettur\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| type                   = Town\n| image                  = Metturdamfull.jpg\n| alt                    = \n| caption                = Mettur Dam\n| nickname               = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|11.80|N|77.80|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[Region]]\n| subdivision_type3      = [[List of districts of India|District]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_name2      = [[Tamil Nadu]]\n| subdivision_name3      = [[Salem district|Salem]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 238\n| population_total       = 52813\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 636401\n| registration_plate     = TN-52,93\n| website                = \n| footnotes              = \n| demographics1_info1    = [[Tamil language|Tamil]]\n| demographics1_title2   = Other\n| demographics1_info2    = [[Tamil language|Tamil]], [[English language|English]]\n}}\n\n'''Mettur''' is an industrial and tourist town located in the [[Salem district]] in the [[States and territories of India|state]] of [[Tamil Nadu, India]]. It is best known for the [[Mettur Dam]] which is the largest dam in south India.\n\nMettur is also known for its power generation, chemical manufacturing, and aluminium production. Most of the water requirements for irrigation in Tamil Nadu is provided by the Mettur Dam. Usually the dam opens in June every year for irrigation in the [[Kaveri]] Delta. Mettur is also one of the primary sources of electricity for Tamil Nadu. The Mettur Thermal Power Station acts as a [[base load power plant]] for the [[Tamil Nadu Electricity Board]] (TNEB). As of 2011, the town had a population of 52,813.\n<!-- see [[Wikipedia:WikiProject Indian cities]] -->\n<!-- \n== Etymology ==\n== History == -->"
+}
+}
+}
+]
+},
+{
+"pageid": 1278174,
+"ns": 0,
+"title": "Mehsana",
+"revisions": [
+{
+"revid": 1376423585,
+"parentid": 1362122844,
+"timestamp": "2026-09-24T02:10:26Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|its namesake district|Mehsana district}}\n{{More citations needed|date=November 2016}}\n{{Use Indian English|date=March 2018}}\n{{Use dmy dates|date=March 2018}}\n{{Infobox settlement\n| name       = Mahesana\n| other_name = \n| nickname   = \n| type       = City\n| image      = Rajmahal Mehsana Gujarat India.jpg\n| alt        = \n| caption    = [[Rajmahal, Mehsana|Rajmahal]], a palace built in 1904 by [[Sayajirao Gaekwad III]]\n{{Photomontage|photo3a = Mehsana 01.jpg\n}}\n\n| pushpin_map            = \n| map_alt                = \n| map_caption            = \n| coordinates            = {{coord|23|36|0|N|72|24|0|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = {{flagicon image|Flag of Gujarat.svg}} [[Gujarat]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Mehsana district|Mehsana]]\n| subdivision_type3      = [[List of regions of India|Region]]\n| subdivision_name3      = [[North Gujarat]]\n| established_title      = <!-- Established -->\n| established_date       = 1319 or 1358 AD\n| founder                = Mehsaji Chavda\n| named_for              = \n| government_type        = [[Mayor–council government|Mayor–Council]]\n| governing_body         = Mehsana Municipal Corporation\n| leader_title           = [[Mayor]]\n| leader_name            = Sonalben Oza\n| leader_party           = [[Bharatiya Janata Party|BJP]]\n| leader_title3          = [[Municipal commissioner]]\n| leader_name3           = Ms Shalini Duhan (IAS)\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| elevation_footnotes    = <ref name=\"MSNNP\">{{cite web|title=Mehsana Nagarpalika, Mehsana|url=http://mehsananagarpalika.com/mehsana.html|url-status=usurped|archive-url=https://web.archive.org/web/20161104173054/http://mehsananagarpalika.com/mehsana.html|archive-date=4 November 2016|access-date=1 February 2017|website=Mehsana Nagarpalika|language=gu}}</ref>\n| elevation_ft           = 375\n| population_total       = 184991<ref name=\"2011census1\" />\n| population_as_of       = 2011\n| population_rank        = 18th (Gujarat)\n| area_total_km2         = 116.77\n| population_density_km2 = auto\n| population_metro       = 190189\n| population_metro_footnotes = <ref name=UA1Lakhandabove>{{cite web | url=http://www.censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_3_PR_UA_Citiees_1Lakh_and_Above.pdf | title=Provisional Population Totals, Census of India 2011; Urban Agglomerations/Cities having population 1 lakh and above | publisher=Office of the Registrar General & Census Commissioner, India | access-date=26 March 2012 | url-status=live | archive-url=https://web.archive.org/web/20111113152754/http://www.censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_3_PR_UA_Citiees_1Lakh_and_Above.pdf | archive-date=13 November 2011 }}</ref>\n| population_demonym     = Mehoni, Mehsani\n| population_footnotes   = <ref name=Cities1Lakhandabove>{{cite web | url=http://www.censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf | title=Provisional Population Totals, Census of India 2011; Cities having population 1 lakh and above | publisher=Office of the Registrar General & Census Commissioner, India | access-date=26 March 2012 | url-status=live | archive-url=https://web.archive.org/web/20120507135928/http://www.censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf | archive-date=7 May 2012 }}</ref>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]], [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 384001, 384002,384003\n| area_code_type         = Telephone code\n| area_code              = 91 2762\n| registration_plate     = GJ-02\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 1.12<ref name=Cities1Lakhandabove /> [[male|♂]]/[[female|♀]]\n| website                = https://mahesanacity.in/\n| footnotes              = \n| official_name          = \n| mapframe               = yes\n}}\n\n'''Mehsana''' ({{audio|Mehsana.ogg|pronunciation}}), also spelled '''Mahesana''', is a city and the headquarters of [[Mehsana district]] in the [[Indian state]] of [[Gujarat]]. Established in the 14th century, the city was under [[Gaekwad dynasty|Gaekwads]] of [[Baroda State]] from the 18th century to the independence of India in 1947. Dairy, oil and natural gas are major industries in the city."
+}
+}
+}
+]
+},
+{
+"pageid": 1329327,
+"ns": 0,
+"title": "Mohali",
+"revisions": [
+{
+"revid": 1391105331,
+"parentid": 1387084937,
+"timestamp": "2026-12-12T10:34:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=April 2026}}{{Use dmy dates|date=April 2026}}\n{{Infobox settlement\n| name = Mohali\n| native_name = {{nativename|pa|Mōhālī}}\n| official_name = Sahibzada Ajit Singh Nagar<br />{{nobold|{{nativename|pa|Sāhibzādā Ajīt Singh Nagar}}}}\n| image_flag =\n| image_seal =\n| image = {{multiple image\n| border      = infobox\n| total_width = 290\n| image_style = \n| perrow      = 1/2/2/1\n| image1      = View of Chandigarh International Airport road ,Mohali in spring season 08 (cropped).jpg\n| caption1    = View of Chandigarh International Airport road\n| image2      = \n| caption2    = Netsmartz Towers\n| image3      = AmbSahib.jpg\n| caption3    = Gurdwara Amb Sahib\n| image4      = Fateh burj Minar in chapparchiri.jpg\n| caption4    = [[Fateh Burj]]\n| image5      = Shiv Temple Phase 1 Mohali.jpg\n| caption5    = Shiv Temple\n| image6      = QuarkCity.png\n| caption6    = [[Quark (company)|Quark City]]\n| image7      = PCA Stadium, Mohali 1.jpg\n| caption7    = [[Punjab Cricket Association IS Bindra Stadium| PCA IS Stadium]]\n}}\n| nickname = Ajit Singh's City\n| image_map = MohaliMapIndia.png\n| map_caption = Map of Mohali in North India\n| map_alt = Map of Mohali in North India\n| pushpin_map = India Punjab#India\n| pushpin_label_position = right\n| mapframe = no\n| pushpin_alt = Map of Mohali in Punjab\n| pushpin_caption = Map of Mohali in Punjab\n| mapframe-area_km2 = https://www.godigit.com/explore/city-list/list-of-cities-in-punjab\n| coordinates = {{coord|30.699|N|76.693|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_name2 = [[Mohali District|Mohali]]\n| established_title = Established\n| established_date = 1 November 1975\n| founder = [[Zail Singh]]\n| named_for = [[Ajit Singh (Sikhism)|Sahibzada Ajit Singh]]\n| government_type = [[Municipality]]\n| governing_body = [[Municipal Corporation SAS Nagar (Mohali)|Municipal Corporation]]\n| leader_title1 = Mayor\n| leader_name1 = Amarjeet Singh Sidhu<ref name=\"Mayor2021\">{{cite news |title=Amarjeet Singh Sidhu elected Mohali mayor |url=https://www.hindustantimes.com/cities/chandigarh-news/amarjeet-singh-sidhu-elected-mohali-mayor-101618208016522.html |access-date=11 March 2022 |work=Hindustan Times |date=12 April 2021 |language=en}}</ref>\n| unit_pref = Metric\n<!-- ALL fields with measurements have automatic unit conversion -->\n<!-- for references: use <ref> tags -->\n| area_footnotes = 176\n| area_magnitude = <!-- <ref name=\"auto\"/> -->\n| area_total_km2 = 176\n| population_total = 176152\n| population_as_of = 2011\n| population_density_km2 = auto\n| elevation_m = 316\n| population_urban = 176152\n| population_blank1_title = [[Mohali Municipal Corporation|City]]\n| population_blank2_title = [[Metropolitan area|Metro]]\n| population_footnotes = <ref name=\"Census2011_UA\"/>\n| population_demonym = Mohali Wale, Mohalite\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|Pincode(s)]]\n| postal_code = [https://www.indiapost.gov.in/vas/pages/FindPinCode.aspx 140XXX - 160XXX]\n| area_code = [[Telephone numbers in India|+91 172]]\n| registration_plate = PB-65\n| custom_label_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data_sec1 = 0.911 males/female (City)\n| custom_label1_sec1 = Literacy\n| custom_data1_sec1 = 91.96% (City) <br /> 91.86% (Metro)\n| custom_label2_sec1 = [[Gross Domestic Product|GDP]]\n| custom_data2_sec1 = US $8.3 bn\n| custom_label3_sec1 = Nearest city\n| custom_data3_sec1 = [[Chandigarh]]\n| website = http://mcmohali.org/\n| footnotes = http://mcmohali.org/\n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| type = City\n| leader_title2 = Deputy Commissioner\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n| leader_name2 = Aashika Jain, IAS<ref>{{cite web|url=https://sasnagar.nic.in/whos-who/|title=Who's Who &#124; District S.A.S Nagar, Government of Punjab &#124; India|access-date=10 August 2020}}</ref>\n}}\n\n'''Mohali''', officially '''Sahibzada Ajit Singh Nagar''' or '''Ajitgarh''', is a [[Planned community|planned city]]<ref name=\":0\">{{cite news |title=Capt calls Mohali the state capital, invites investment |url=https://www.hindustantimes.com/chandigarh/capt-calls-mohali-the-state-capital-invites-investment/story-W3xivjdRuhfvWqPN9XxUBL.html |access-date=18 February 2021 |work=Hindustan Times |date=6 December 2019 |language=en}}</ref> in the [[Mohali district]] in [[Punjab, India|Punjab]], India, which is an administrative and a commercial hub lying south-west of [[Chandigarh]]. It is the headquarters of the Mohali district and one of the six [[Municipal corporation|Municipal Corporations]] of the State. It is officially named after [[Ajit Singh (Sikhism)|Sahibzada Ajit Singh]], the eldest son of [[Guru Gobind Singh]].  It is one of the major satellite cities of Chandigarh and is part of the [[Chandigarh Capital Region]].<ref name=\":0\" /><ref>{{Cite news |date=2013-01-04 |title=Chandigarh Capital Region included in Master Plan '31 |url=https://timesofindia.indiatimes.com/city/chandigarh/Chandigarh-Capital-Region-included-in-Master-Plan-31/articleshow/17880801.cms |access-date=2026-08-27 |work=The Times of India |issn=0971-8257}}</ref>\n\nMohali has developed rapidly as an [[Information technology]] hub of the state of Punjab, and has thus grown in importance.<ref name=\"auto\">{{cite news |title=Mohali as next big IT hub: 'Mohali among top 10 Indian cities in IT |url=https://timesofindia.indiatimes.com/city/chandigarh/mohali-among-top-10-indian-cities-in-it/articleshow/62535306.cms |access-date=18 February 2021 |work=The Times of India |date=17 January 2018 |language=en}}</ref> The [[Government of Punjab, India|Government of Punjab]] has initiated significant infrastructure and recreation projects in attempts to increase the standard of living in Mohali.<ref>{{cite web |last1=Punjabi Bureau of Investment Promotion |title=SAS NAGAR |url=http://investpunjab.gov.in/about;Key=sas |website=Invest Punjab |access-date=30 March 2021}}</ref> Roads have been built to create networks between Mohali and [[Chandigarh Airport|Chandigarh International Airport]] to boost its international connectivity.<ref>{{cite news |last1=TNN |title=Greater Mohali Area Development Authority builds 5 new roads to International Airport |url=https://timesofindia.indiatimes.com/city/chandigarh/Greater-Mohali-Area-Development-Authority-builds-5-new-roads-to-Internationa-airport/articleshow/53087734.cms |website=The Times of India |date=7 July 2016 |access-date=30 March 2021}}</ref>\n\nMohali was earlier a part of the [[Rupnagar district]] and was carved out and made a part of a separate district in 2006."
+}
+}
+}
+]
+},
+{
+"pageid": 1431110,
+"ns": 0,
+"title": "Muvattupuzha",
+"revisions": [
+{
+"revid": 1391133120,
+"parentid": 1389558386,
+"timestamp": "2026-12-12T15:37:35Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{For|the taluk|Muvattupuzha Taluk}}\n{{Use dmy dates|date=September 2026}}\n{{Use Indian English|date=July 2015}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Muvattupuzha\n| native_name = മൂവാറ്റുപുഴ\n| type = [[Municipalities of Kerala|Municipality]]<ref name=\"lsgkerala.gov.in\">{{Cite web |title=Grama Panchayaths |url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf |archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in:80/system/files/2017-10/localbodies.pdf |archive-date=2018-04-17}}</ref>\n| image = Muvattupuzha Old and New Bridges.jpg\n| alt = \n| caption = Muvattupuzha Old and New Bridges\n| pushpin_label_position = left\n| pushpin_map = India Kerala#India\n| pushpin_alt = \n| pushpin_caption = Location in [[Kerala]]##Location in India\n| coordinates = {{coord|9.99051|N|76.57891|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Ernakulam district|Ernakulam]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Second Grade Municipality\n| governing_body = \n| leader_title = Municipal Chairman\n| leader_name = P P Eldhose\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 13.18\n| elevation_footnotes = \n| elevation_m = 15\n| population_total = 30,397\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 686661(Kacherithazham), 686673(Velloorkunnam), 686662, 63, 64, 65, 66, 67, 68, 69, 70, 71 (Adivad), 72, 682316, 682308\n| area_code_type = Telephone code\n| area_code = 0485\n| registration_plate = KL-17\n| custom_label1_sec1 = Nearest city\n| custom_data1_sec1 = [[Kochi]]\n| custom_label2_sec1 = [[Human sex ratio|Sex ratio]]\n| custom_data2_sec1 = 1023 [[male|♂]]/[[female|♀]]\n| custom_label3_sec1 = [[Legislative assembly]] constituency\n| custom_data3_sec1 = [[Muvattupuzha Assembly constituency|Muvattupuzha]]\n| custom_label4_sec1 = [[Lok Sabha]] constituency\n| custom_data4_sec1 = [[Idukki (Lok Sabha constituency)|Idukki]]\n| custom_label1_sec2 = [[Climate of India|Climate]]\n| custom_data1_sec2 = [[Climatic regions of India|Tropical monsoon]] <small>([[Köppen climate classification|Köppen]])</small>\n| custom_label2_sec2 = Avg. summer temperature\n| custom_data2_sec2 = {{convert|32.5|°C|°F}}\n| custom_label3_sec2 = Avg. winter temperature\n| custom_data3_sec2 = {{convert|20|°C|°F}}\n| website = {{URL|https://muvattupuzhamunicipality.lsgkerala.gov.in/en}}\n}}\n\n[[File:Muvattupuzha River.JPG|thumb|right|300px|Muvattupuzha River]]\n[[File:Moovattupuzha (2).jpg|thumb|300px|The name Moovattupuzha written on a wall in Toronto Canada]]\n[[File:Muvattupuzha_Town_DSC02663.JPG|thumb|300px|Muvattupuzha Town (Kacherithazham)]]\n[[File:Anchal post.jpg|thumb|300px|[[Anchal Post]] with spelling Moovattupuzha]]\n[[File:Anchal post 2.jpg|thumb|300px|[[Anchal Post]] with spelling Muvattupuzha]]\n[[File:Muvattupuzha Town DSC02679.JPG|right|300px|thumb|Statue of Nehru in Nehru Park]]\n\n'''Muvattupuzha''' ({{IPA|ml|muʋɐːt̺ːupuɻɐ|}}) is a [[Municipalities of Kerala|municipality]]<ref name=\"lsgkerala.gov.in\" /> in the [[Ernakulam district]] of [[Kerala]], India.<ref>{{Cite web |url=https://ernakulam.nic.in/en/department/muvattupuzha-taluk/ |title=Muvattupuzha Taluk {{!}} Ernakulam District Website {{!}} India |language=en-US |access-date=2026-08-09}}</ref><ref>{{Cite web |author=Tripoto |url=https://www.tripoto.com/muvattupuzha |title=Muvattupuzha Travel Guide 2026: Best of Muvattupuzha Tourism |website=Tripoto |language=en |access-date=2026-08-09}}</ref> It is located {{convert|35|km|1|abbr=on}} east of the district headquarters in [[Thrikkakara]] and about {{convert|204|km|1|abbr=on}} north of the state capital [[Thiruvananthapuram]]. As per the [[2011 census of India]], Muvattupuzha has a population of 30,397 people, out of which 15,010 are males and 15,387 are females and a population density of {{convert|2306|/sqkm|abbr=on}}.\n\nMuvattupuzha is bordered by [[Kottayam district]] to the south and [[Idukki district]] to the east. The town lies at the intersection of the [[Main Central Road|MC Road]] and [[National Highway 49 (India)|National Highway 49]], approximately 28&nbsp;km (17&nbsp;mi) from the district headquarters at [[Ernakulam]]. It is situated 20&nbsp;km (12&nbsp;mi) from [[Thodupuzha]], 17&nbsp;km (11&nbsp;mi) from [[Koothattukulam]], and 5&nbsp;km (3.1&nbsp;mi) from [[Arakuzha]].<ref>{{cite news |title=Location of Muvattupuzha <!--|url= |access-date=30 July 2026-->}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1508727,
+"ns": 0,
+"title": "Nakodar",
+"revisions": [
+{
+"revid": 1376882920,
+"parentid": 1364999660,
+"timestamp": "2026-09-26T19:34:26Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=December 2023}}\n{{Use Indian English|date=December 2023}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Nakodar\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = {{multiple image\n| border      = infobox\n| total_width = 280\n| image_style = \n| perrow      = 1/2/1\n| image1      = Ustad's Tomb Nakodar, Punjab.jpg\n| image2      = Baba murad sahah.jpg\n| image3      = Dakhni Sarai in Evening.jpg\n| image4      = Nakodar Park.jpg\n}}\n| alt                    = \n| caption                = [[Tombs of Ustad-Shagird, Nakodar]], [[Dera Baba Murad Shah]], Dakhni Sarai, Nakodar Park\n| pushpin_map            = India Punjab\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|31|07|39|N|75|28|41|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Jalandhar district|Jalandhar]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = <ref name=\"census2011\"/>\n| area_rank              = \n| area_total_km2         = 12.50\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 36973\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"census2011\"/>\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 144040 <ref name=\"pincode\">{{cite web|url=https://pin-code.net/in-loc/nakoder-pin-code/15054/|title=Nakoder Pin code|publisher=pin-code.net|access-date=26 July 2021|archive-date=26 July 2021|archive-url=https://web.archive.org/web/20210726090745/https://pin-code.net/in-loc/nakoder-pin-code/15054/|url-status=live}}</ref>\n| registration_plate     = PB-33\n| website                = {{URL|jalandhar.nic.in/html/cities_towns_nakodar.htm}}\n| footnotes              = \n}}\n'''Nakodar''' is a town and a [[municipal council]] in [[Jalandhar district]] in the [[Indian state]] of [[Punjab (India)|Punjab]].\n\nThe city is almost 365&nbsp;km from [[Delhi]], 25&nbsp;km from [[Jalandhar]], 49&nbsp;km from [[Ludhiana]], and about 101&nbsp;km from [[Amritsar]]. Surrounding villages include [[Chak Mughlani]], Maheru, Allowal, [[Mehatpur]] ([[Haripur, Punjab|Haripur]]) (Bhullar) [[Nawan Pind Jattan]], [[Heran]], [[Bir Pind]], (Aulakh), [[Shankar, Jalandhar|Shankar]], [[Nur Pur Chatha]], [[Sarinh, Jalandhar|Sarih]], Malri, [[Khanpur Dhadda]], Uggi, and Malhian Kalan.\n\nThe town is well paved and currently forms a Tehsil of District [[Jalandhar]]. Outside the town, there are two large tombs dating from the times of Emperor Jahangir, later one of them is said to be the burial place of the adviser of Emperor [[Shah Jahan]], but it is not known who stand buried in the earlier tomb."
+}
+}
+}
+]
+},
+{
+"pageid": 1596673,
+"ns": 0,
+"title": "Marthandam",
+"revisions": [
+{
+"revid": 1376675539,
+"parentid": 1376438321,
+"timestamp": "2026-09-25T16:18:27Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=April 2022}}\n{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n | name                     = Marthandam\n | other_name               = \n | native_name_lang         = \n | type          = Municipality \n | map_alt                  = \n | map_caption              = \n | pushpin_map              = India Tamil Nadu\n | pushpin_label_position   = right\n | pushpin_alt          = \n | pushpin_caption      = \n | coordinates              = {{coord|8.3076|N|77.221785|E|display=inline,title}}\n | subdivision_type         = Country\n | subdivision_name         = India\n | subdivision_type1        = [[States and territories of India|State]]\n | subdivision_type2        = [[List of districts of India|District]]\n | subdivision_name1        = [[Tamil Nadu]]\n | subdivision_name2        = [[Kanyakumari district|Kanyakumari]]\n | established_title        = Marthandam\n | established_date         = \n | founder                  = \n | named_for                = \n | government_type          = [[democracy|democratic]]\n | governing_body           = [[municipality]]\n | unit_pref                = Metric\n | area_footnotes           = \n | area_total_km2           = \n | area_rank                = \n | elevation_footnotes      = \n | elevation_m              = \n | population_total         = \n | population_as_of         = \n | population_footnotes     = \n | population_density_km2   = auto\n | population_rank          = \n | population_demonym       = \n | demographics_type1       = Languages\n | demographics1_title1     = Official\n | demographics1_info1      = [[Tamil language|Tamil]]\n | demographics1_title2     = Minority\n | demographics1_info2      = [[Malayalam]]\n | time_zone1                = [[Indian Standard Time|IST]]\n | utc_offset1              = +5:30\n | postal_code_type         = [[Postal Index Number|PIN]]\n | postal_code              = 629165\n | area_code                = 04651\n | area_code_type           = Telephone code\n | registration_plate       = '''TN-75'''\n | custom_label1_sec1         = Nearby Cities\n | custom_data1_sec1         = [[Nagercoil]] & [[Trivandrum]]\n | website                  = \n | footnotes                = \n | custom_label2_sec1         = [[Lok Sabha]] constituency\n | custom_data2_sec1         = [[Kanyakumari]]\n | custom_label3_sec1         = [[Tamil Nadu Legislative Assembly]] constituency\n | custom_data3_sec1         = [[Vilavancode]]\n | custom_label4_sec1         = Literacy\n | custom_data4_sec1         = 96.3%\n}}\n\n'''Marthandam'''  is a major trade centre in [[Kuzhithurai]] municipality across State Highway in the [[Kanyakumari district]] of [[Tamil Nadu]], India. Marthandam comes under the kuzhithurai Municipality, also known as Thoduvetty (another name for the Marthandam market region), it was a portion of Kanyakumari district which was added to the state of [[Tamil Nadu]] on 1 November 1956.\n\nMarthandam is the second-largest town in the district. It derived its name from the founder and ruler of [[Travancore]], [[Anizham Thirunal Marthanda Varma]]. Marthandam is famous for honey, cashew nut processing, rubber and hand-embroidered motifs. The area is among the most fertile lands of Tamil Nadu, with substantial vegetation and a river adjoining. It is also a major trade centre due to its location bordering Kerala.\n\nMarthandam Honey, a distinctive and natural product from the [[Kanyakumari district|Kanyakumari District]] in Tamil Nadu, received the Geographical Indication (GI) tag in 2023. Registered under GI Application No. 800, it holds the distinction of being the GI product of India. Known for its purity, unique flavor, and medicinal properties, Marthandam Honey reflects the rich biodiversity and traditional beekeeping practices of the region.<ref>{{Cite web |last=admin |date=2023-12-06 |title=GI Tagged Marthandam Honey |url=https://thepeopleexpress.com/gi-tagged-marthandam-honey/ |access-date=2025-06-08 |website=The People Express |language=en}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1656855,
+"ns": 0,
+"title": "Morinda",
+"revisions": [
+{
+"revid": 1332722789,
+"parentid": 1332692515,
+"timestamp": "2026-01-13T13:31:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Genus of flowering plants}}\n{{Other uses}}\n{{Distinguish|Moringa (genus){{!}}''Moringa''}}\n{{Automatic taxobox\n|image = P Morc D5915.JPG\n|image_caption = ''[[Morinda citrifolia]]''\n|image2 = Gentianales - Morinda yucatanensis - 3.jpg\n|image2_caption = ''[[Morinda yucatanensis]]''\n|display_parents = 2\n|taxon = Morinda\n|authority = [[Carl Linnaeus|L.]]<ref name=\"POWO\">{{cite web |url=https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:34941-1 |title=''Morinda'' L. |website=Plants of the World Online |publisher=Board of Trustees of the Royal Botanic Gardens, Kew |year=2026 |access-date=13 January 2026}}</ref>\n|subdivision_ranks = Species\n|subdivision = See text\n|synonyms = *''Appunettia'' {{small|R.D.Good}}\n*''Belicea'' {{small|Lundell}}\n*''Rojoc'' {{small|Adans.}}\n*''Sarcopygme'' {{small|Setch. & Christoph.}}\n|synonyms_ref = {{R|POWO}}\n}}\n\n'''''Morinda''''' is a genus of [[flowering plant]]s in the [[Rubia|madder]] family, [[Rubiaceae]]. The generic name is derived from the [[Latin]] words ''morus'' 'mulberry', referring to the appearance of the fruits, and ''indica'', meaning 'of India'.<ref>{{cite book |url=https://books.google.com/books?id=kaN-hLL-3qEC |first=Umberto |last=Quattrocchi |title=CRC World Dictionary of Plant Names |volume=III: M-Q |year=2000 |publisher=CRC Press |isbn=978-0-8493-2677-6 |page=1730}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 1698715,
+"ns": 0,
+"title": "Nahan",
+"revisions": [
+{
+"revid": 1380612555,
+"parentid": 1376563396,
+"timestamp": "2026-10-16T20:50:57Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Himachal Pradesh, India}}\n{{Other uses}}\n{{more citations needed|date=April 2024}}\n{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Nahan\n| native_name = \n| native_name_lang = \n| other_name = \n| type = Town\n| image = {{Photomontage |photo1a=Nahan panaroma.jpg |photo2b=Fort of Nahan.JPG |photo2a=Banethi forest rest house ,Sirmaur ,Nahan ,Himachal Pardesh 01.jpg |photo3a=Rani Tal, Nahan, Himachal Pradesh.jpg |size=300\n|position=center\n|spacing=2\n|color=#FFFFFF\n|border=1\n|color_border = white\n}}\n| alt = \n| caption = <div style=\"background:#CEE0F2;\"> '''From top, left to right:<br />''' Nahan town panoramic view, Banethi Forest Rest House, Nahan Fort, Pakka Tank Pond </div>\n| nickname = \n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|30.55|N|77.3|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_name2 = [[Sirmaur district|Sirmaur]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Municipal corporation\n| governing_body = Nahan Municipal Corporation\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 932\n| population_total = 28899\n| population_as_of = 2011\n| population_footnotes = <ref name=\"NAH\">{{cite web|url=http://www.census2011.co.in/data/town/800131-nahan.html|publisher=Census2011|title=Nahan Population Census 2011|access-date =2 June 2016}}</ref>\n| population_density_km2 = auto\n| population_rank = [[List of cities in Himachal Pradesh by population|5 in HP]]\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 173001 <ref name=\"pincode\">{{cite web|url=https://pin-code.net/in-loc/nahan-pin-code/32057/|title=Nahan Pin code|publisher=pin-code.net|access-date=25 July 2021}}</ref>\n| registration_plate = HP-18, HP-71\n| website = \n| footnotes = \n| custom_label_sec1 = [[Köppen climate classification|Climate]]\n| custom_data_sec1 = [[Mediterranean climate#Hot-summer Mediterranean climate|Csa]]\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Sirmauri]]<ref>{{cite web |title=Sirmauri language |url=https://www.omniglot.com/writing/sirmauri.htm}}</ref>\n| official_name = \n}}\n\n'''Nahan''' is a town located in the [[Sirmaur district]] of the [[Indian state]] of [[Himachal Pradesh]]. It serves as the administrative headquarters of Sirmaur district. It was formerly the capital of the [[princely state]] of [[Sirmur State|Sirmur]], during the [[British Raj]] in [[Colonial India]]. Nahan is also known as the \"Town of Ponds\"."
+}
+}
+}
+]
+},
+{
+"pageid": 1702763,
+"ns": 0,
+"title": "Motihari",
+"revisions": [
+{
+"revid": 1390731675,
+"parentid": 1387725056,
+"timestamp": "2026-12-10T18:06:01Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Multiple issues|{{original research|date=January 2017}}\n{{Over-quotation|date=March 2025}}}}\n{{Use Indian English|date=June 2026}}\n{{Use dmy dates|date=June 2026}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Motihari\n| native_name = ''Mōtīhārī''\n| native_name_lang = iso\n| other_name = \n| type = [[City]]\n| image = {{Photomontage\n| photo1a  = Motihari station, India, ca. 1906 (IMP-CSCNWW33-OS14-6).jpg\n| photo2a  = ARERAJ INSCRIPTIONS.jpg\n| photo2b  = Kesariya-0.jpg\n| photo4a  = \n| size     = 280\n| spacing  = 1\n| position = centre\n| border   = 0\n| color    = white\n}}\n| alt = \n| caption = \n| nickname = Lake city\n| pushpin_map = India Bihar#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Bihar, India##Location in India\n| coordinates = {{coord|26|39|00|N|84|55|00|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type3 = [[List of districts of India|District]]\n| subdivision_type5 = Ward(s)\n| subdivision_name1 = {{flagicon image|Bihar Government Banner.png}} [[Bihar]]\n| subdivision_name3 = [[East Champaran district|East Champaran]]\n| subdivision_name5 = 46\n| established_title = <!-- Established -->\n| established_date = 1866\n| leader_name = Pramod Kumar ([[Bharatiya Janata Party|BJP]])<ref>{{cite news |title=Motihari Election Result 2020 Live Updates: Pramod Kumar of BJP Wins |url=https://www.news18.com/news/india/motihari-election-result-2020-live-updates-motihari-winner-loser-leading-trailing-mla-margin-3061589.html |access-date=2 January 2021 |work=News18 |date=10 November 2020 |language=en}}</ref>\n| named_for = 'Champak’ and ‘Aranya’.\n| government_type = [[Municipal corporation (India)|Municipal corporation]]\n| governing_body = Motihari Municipal Corporation<ref>{{cite web |title=Motihari Municipal Corporation|url=https://eastchamparan.nic.in/public-utility/motihari-municipal-council/ |website=eastchamparan.nic.in |access-date=31 December 2020}}</ref>\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = 236.97\n| area_rank = 04\n| elevation_footnotes = \n| elevation_m = 62\n| population_total = 426158\n| population_as_of = 2011\n| population_footnotes = <ref name=\"Census2011Gov\"/>\n| population_density_km2 = auto\n| population_rank = \n| population_demonym = Motiharivashi, Champaran vashi\n| demographics_type1 = [[Language]]\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]<ref name=\"langoff\">{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=23 March 2019|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2 = Additional&nbsp;official\n| demographics1_info2 = [[Urdu]]<ref name=\"langoff\"/>\n| demographics1_title3 = Regional\n| demographics1_info3 = [[Bhojpuri language|Bhojpuri]]<ref>{{cite web |title=Bhojpuri |url=https://www.ethnologue.com/language/bho |website=Ethnologue |access-date=8 September 2020 |language=en}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 845401,<ref>{{cite web|url=https://pincodeinfo.online/Bihar/Purbi_Champaran/Motihari|title=Motihari Pin Code|website=www.pincodeinfo.online}}</ref> 845435, 845437\n| area_code = 06252\n| area_code_type = Telephone code\n| iso_code = [[ISO 3166-2:IN|IN-BR]]\n| registration_plate = BR-05\n| custom_label1_sec1 = [[Lok Sabha]] constituency\n| custom_data1_sec1 = [[Purvi Champaran (Lok Sabha constituency)|Purvi Champaran]]\n| website = {{URL|eastchamparan.bih.nic.in/}}\n| footnotes = \n| unemployment_rate = \n| custom_label2_sec1 = [[Vidhan Sabha]] constituency\n| custom_data2_sec1 = [[Motihari (Vidhan Sabha constituency)|Motihari]]\n| leader_title = MLA\n| extinct_title = Garld of pearl\n| government_footnotes = \n| seat_type = Municipality\n| leader_name1 = Preeti Kumari\n| leader_title1 = Mayor\n| seat = \n| anthem =\n}}\n\n'''Motihari'''{{Efn|[[ISO 15919|ISO]]: ''Mōtīhārī''}} is a city and headquarters of [[East Champaran district]] in the Indian [[States and territories of India|state]] of [[Bihar]]. It is located 80 kilometres west of [[Muzaffarpur]] and 152 kilometres northwest of the state capital [[Patna]]. Mahatma Gandhi started his famous Satyagraha movement from here."
+}
+}
+}
+]
+},
+{
+"pageid": 1758137,
+"ns": 0,
+"title": "Modasa",
+"revisions": [
+{
+"revid": 1389409610,
+"parentid": 1376776039,
+"timestamp": "2026-12-03T14:44:15Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Multiple issues|\n{{citation style|date=July 2014}}\n{{more footnotes needed|date=July 2014}}\n}}\n{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name                   = Modasa\n| native_name            = Modasa\n| native_name_lang       = \n| other_name             = \n| nickname               = Modasa\n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Gujarat#India3\n| pushpin_label_position = North-right On Gujarat\n| pushpin_alt            = \n| pushpin_caption        = Location in Gujarat, India\n| coordinates            = {{coord|23.47|N|73.3|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Gujarat]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Aravalli district|Aravalli]]\n| subdivision_type3      = [[List of regions of India|Region]]\n| subdivision_name3      = [[North Gujarat]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n\n| \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 83\n| elevation_footnotes    = \n| elevation_m            = 197\n| population_total       = 97,000\n| population_as_of       = 2026\n| population_rank        = \n| population_density_km2 = 1,168.67\n| population_demonym     = \n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=540542|publisher=censusindia.gov.in|access-date=10 May 2015}}</ref>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Gujarati language|Gujarati]], [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 383315\n| area_code_type         = Telephone code\n| area_code              = 091-2774-\n| registration_plate     = GJ-31\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 923 female per 1000 male [[male|♂]]/[[female|♀]]\n| website                = {{URL|sabarkanthadp.gujarat.gov.in/sabarkantha/taluka/modasa/index.htm|gujarat.gov.in}}\n| footnotes              = \n}}\n\n'''Modasa''' is a city and a [[municipality]] in [[Aravalli district]] in the [[India]]n [[States and territories of India|state]] of [[Gujarat]].\n\nThe city became the headquarters of the new [[Aravalli district]], carved out from [[Sabarkantha]], on 15 August 2013.<ref>{{Cite news|url=http://articles.timesofindia.indiatimes.com/2012-09-18/ahmedabad/33924939_1_sadbhavana-tribal-areas-ambaji|archive-url=https://web.archive.org/web/20120921020952/http://articles.timesofindia.indiatimes.com/2012-09-18/ahmedabad/33924939_1_sadbhavana-tribal-areas-ambaji|url-status=dead|archive-date=21 September 2012|title=Modi's poll knife carves out Aravali|date=18 September 2012|work=[[The Times of India]]|access-date=1 October 2012}}</ref><ref name=\"db\">{{cite news | url=http://daily.bhaskar.com/article/GUJ-AHD-seven-new-districts-to-be-formed-in-gujarat-4158081-NOR.html | archive-url=https://web.archive.org/web/20130927123407/http://daily.bhaskar.com/article/GUJ-AHD-seven-new-districts-to-be-formed-in-gujarat-4158081-NOR.html | url-status=dead | archive-date=27 September 2013 | title=Seven new districts to be formed in Gujarat | work=Daily Bhaskar | date=24 January 2013 | agency=DNA | access-date=9 February 2013 | location=[[Ahmedabad]]}}</ref>\n\nIt is an economic centre for agricultural exports, at both the provincial and national levels.  As a centre for the surrounding villages, Modasa acts as a transportation hub for both residents and tourists, and has two large hospitals. The city also provides a nucleus of doctors for the people of northern [[Gujarat]] and some migrants of southern [[Rajasthan]]. Modasa is emerging as an education center for the area, with new pharmacy and engineering colleges and CBSE school supplementing the more traditional educational faculties. The city now has colleges of law, science, education, arts, commerce, and pharmacy, as well as business administration to [[MBA]], [[Bachelor of Business Administration|BBA]] and [[Bachelor of Computer Science|BCA]] levels.\nModasa's nagarpalika expand their boarded from 13.47sq km to 83sq km with urban core"
+}
+}
+}
+]
+},
+{
+"pageid": 1917159,
+"ns": 0,
+"title": "Midnapore",
+"revisions": [
+{
+"revid": 1389764793,
+"parentid": 1389764764,
+"timestamp": "2026-12-05T14:53:29Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the municipality in West Bengal, India}}\n{{Use Indian English|date=October 2016}}\n{{Use dmy dates|date=December 2019}}\n{{Infobox settlement\n| name               = Midnapore\n| other_name         = Medinipur\n| type    = [[City]]\n| image      = Midnapore-Gate.jpg\n| alt          = Midnapore.jpg\n| caption      = Midnapore Gate\n| pushpin_map        = India West Bengal#India3\n| pushpin_label_position = \n| pushpin_alt    = \n| pushpin_caption = Location in West Bengal, India\n| coordinates        = {{coord|22.424|N|87.319|E|display=inline,title}}\n| subdivision_type   = Country\n| subdivision_name   = {{flag|India}}\n| subdivision_type1  = [[States and territories of India|State]]\n| subdivision_name1  ={{flagicon image|Seal of West Bengal.svg}}[[West Bengal]]\n| subdivision_type2  = [[List of districts of India|District]]\n| subdivision_name2  = [[Paschim Medinipur district|Paschim Medinipur]]\n| established_title  = <!-- Established -->\n| established_date   = \n| founder            = \n| named_for          = \n| government_type    = [[Municipal Corporations in India|Municipality]]\n| governing_body     = Midnapore Municipality\n| leader_title1      = Chairman\n| leader_name1       = Soumen Khann\n| leader_title       = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name        = [[Sankar Kumar Guchhait|Dr Sankar Kumar Gucchait]] ([[Bharatiya Janata Party|BJP]])\n| leader_title2      = [[Member of Parliament|MP]]\n| leader_name2       = [[June Malia]] ([[All India Trinamool Congress|TMC]])\n| unit_pref          = Metric\n| area_footnotes     = <ref name='Midnapore City'>{{cite web|title=Midnapore City|url=http://midnaporemunicipality.com/mun_history.php?page=1|access-date=24 November 2020|archive-date=23 April 2023|archive-url=https://web.archive.org/web/20230423040033/http://midnaporemunicipality.com/mun_history.php?page=1|url-status=live}}</ref>\n| area_rank          = \n| area_total_km2     = 18.65\n| area_urban_km2     = 57\n| elevation_footnotes = \n| elevation_m        = \n| population_total   = 169127\n| population_as_of   = 2011\n| population_rank    = [[List of most populous cities in India|270th]] in [[India]]\n| population_density_km2 = auto\n| population_demonym = Midnaporean\n| population_footnotes = <ref name=\"Midnapore City\" />\n| demographics_type1 = Languages*\n| demographics1_title1 = Official\n| demographics1_info1 = [[Bengali language|Bengali]], [[English language|English]]\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +5:30\n| postal_code_type   = [[Postal Index Number|PIN]]\n| postal_code        = 721 101 and 721 102\n| area_code_type     = Telephone code\n| area_code          = 91-3222\n| registration_plate = WB 33 - WB 36\n| custom_label1_sec1   = [[Lok Sabha]] constituency\n| custom_data1_sec1   = [[Medinipur Assembly constituency]]\n| custom_label2_sec1   = [[Vidhan Sabha]] constituency\n| custom_data2_sec1   = [[Medinipur (Vidhan Sabha constituency)|Medinipur]]\n| custom_label3_sec1   = [[Human sex ratio|Sex ratio]]\n| custom_data3_sec1   = 992 females/1000 males [[male|♂]]/[[female|♀]]\n| website            = {{URL|midnaporemunicipality.com/}}\n| footnotes          = \n| official_name      = \n}}\n\n'''Midnapore''' ({{IPA|bn|med̪inipuɾ}}), is a city known for its history in the Indian state of [[West Bengal]]. It is the headquarters of the [[Paschim Medinipur district]]. It is situated on the banks of the [[Kangsabati River]] (variously known as ''Kasai'' and ''Cossye''). The [[Urban Agglomeration]] of Midnapore consists of the city proper, Mohanpur, Keranichati and Khayerullachak. Midnapore and its neighbouring city of Kharagpur constitute the central core of the Midnapore Kharagpur Development Authority metro area, spread across 576 square kilometres."
+}
+}
+}
+]
+},
+{
+"pageid": 2009389,
+"ns": 0,
+"title": "Minicoy",
+"revisions": [
+{
+"revid": 1391434853,
+"parentid": 1389496007,
+"timestamp": "2026-12-14T06:58:33Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Island in Lakshadweep, India}}\n{{more citations needed|date=July 2021}}\n{{Use Indian English|date=April 2016}}\n{{Use dmy dates|date=July 2022}}\n\n{{Infobox islands\n| name                    = Minicoy\n| nickname                = \n| image                   = File:Minicoy Island, Lakshadweep.jpg\n| image_size              = \n| image_caption           = \n| image_alt               = \n| pushpin_map             = India3#India Lakshadweep\n| map_alt                 = \n| pushpin_map_size        = \n| map_caption             = \n| coordinates             = \n| etymology               = \n| location                = [[Arabian Sea]]\n| archipelago             = [[Maldives]]\n| waterbody               = [[Indian Ocean]]\n| area_km2                = 4.801\n| area_footnotes          = <ref name=\"cit\">{{cite web|url=http://censusindia.gov.in/2011-prov-results/data_files/lakshadweep/data%20sheet.pdf |title=Islandwise Area and Population – 2011 Census |publisher=Government of Lakshadweep |url-status=dead |archive-url=https://web.archive.org/web/20160722061135/http://censusindia.gov.in/2011-prov-results/data_files/lakshadweep/data%20sheet.pdf |archive-date=22 July 2016 }}</ref>\n| rank                    = \n| length_km               = \n| width_km                = \n| coastline_km            = \n| elevation_m             = 2\n| highest_mount           = \n| country                 = {{flag|India}}\n| country_admin_divisions_title = [[States and union territories of India|Territory]]\n| country_admin_divisions = [[Union territory]] of [[Lakshadweep]]\n| country_admin_divisions_title_1 = [[List of districts in India#Lakshadweep (LD)|District]]\n| country_admin_divisions_1 = [[Lakshadweep]]\n| country_admin_divisions_title_2 = [[Island group]]\n| country_admin_divisions_2 = Minicoy Islands\n| country_admin_divisions_title_3 = [[Tehsils of India]]\n| country_admin_divisions_3 = Minicoy Tehsil\n| country_admin_divisions_title_4 = [[Subdivisions of India]]\n| country_admin_divisions_4 = Minicoy Ward\n| country_largest_city    = Minicoy Bada\n| country_largest_city_population = 9000\n| population              = 10,700\n| population_as_of        = 2014\n| population_footnotes    = \n| population_rank         = \n| population_rank_max     = \n| density_km2             = 2229\n| density_rank            = \n| density_footnotes       = \n| ethnic_groups           = [[Maldivians]], [[Malayali]]\n| timezone1               = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| timezone1_DST           = \n| utc_offset1_DST         = \n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 682559\n| area_code_type          = Telephone code\n| area_code               = 04892\n| website                 = {{URL|http://www.lakshadweep.gov.in/}}\n| iso_code_type           = [[ISO 3166-2:IN|ISO code]]\n| iso_code                = IN-LD-09<ref>Registration Plate Numbers added to ISO Code</ref>\n| additional_info         = {{Infobox\n| child=yes\n| label2 = Literacy\n| data2 = 84.4%\n| label3 = Avg. summer temperature\n| data3 ={{convert|32.0|°C|°F}}\n| label4 = Avg. winter temperature\n| data4 ={{convert|28.0|°C|°F}}\n| label5 = [[Human sex ratio|Sex ratio]]\n| data5 =As of 2009 it is – 2433 male/2116 female ([[male|♂]]/[[female|♀]])\n}}\n}}\n\n'''Minicoy''', locally known as '''Maliku''', is an island in [[Lakshadweep]], India. Along with [[Viringili]], it is on Maliku atoll, the southernmost [[atoll]] of Lakshadweep archipelago. Administratively, it is a [[census town]] in the Indian [[States and territories of India|union territory]] of Lakshadweep. The island is situated 398&nbsp;km southwest of Kochi and 425&nbsp;km west of [[Thiruvananthapuram]], the capital city of [[Kerala]]."
+}
+}
+}
+]
+},
+{
+"pageid": 2099938,
+"ns": 0,
+"title": "Mavelikkara",
+"revisions": [
+{
+"revid": 1391133038,
+"parentid": 1388172257,
+"timestamp": "2026-12-12T15:36:43Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Town in Kerala, India}}\n{{more citations needed|date=August 2022}}\n\n{{Use British English|date=October 2011}}\n{{Use dmy dates|date=July 2020}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name = Mavelikara\n| other_name = \n| nickname = \n| type = [[Municipalities of Kerala|Municipality]]<ref name=\"auto\">{{Cite web | title=Grama Panchayaths | url=https://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-url=https://web.archive.org/web/20180417130137/http://lsgkerala.gov.in/system/files/2017-10/localbodies.pdf | archive-date=17 April 2018 | access-date=21 May 2024 | url-status=dead }}</ref>\n| image = Mavelikara Buddha.jpg\n| alt = \n| caption = \n| pushpin_map = India Kerala#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Kerala, India\n| coordinates = {{coord|9.267|N|76.55|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flagu|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Alappuzha district|Alappuzha]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = [[Mahabali]]\n| government_type = [[Tehsil|Taluk]]\n| governing_body = Municipal Council\n| unit_pref = Metric\n| leader_title1 = MLA\n| leader_name1 = M S Arun Kumar\n| area_footnotes = \n| area_rank = \n| area_total_km2 = 12.65\n| elevation_footnotes = \n| elevation_m = \n| population_total = 26,421\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = <ref>{{Cite web|url=https://www.citypopulation.de/en/india/kerala/|title = Kerala (India): Districts, Cities and Towns - Population Statistics, Charts and Map}}</ref>\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], English\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 690101\n| area_code_type = Telephone code\n| area_code = +91-479\n| registration_plate = [[List of RTO districts in India#KL.E2.80.94Kerala|KL]]-31\n| custom_label1_sec1 = Nearest cities\n| custom_data1_sec1 = [[Pathanamthitta]] (33&nbsp;km), [[Alappuzha]] (43&nbsp;km)  [[Kottayam]] (44&nbsp;km), , [[Kollam]] (46&nbsp;km)\n| custom_label2_sec1 = Literacy\n| custom_data2_sec1 = 92.3%\n| website = {{URL|https://mavelikaramunicipality.lsgkerala.gov.in}}\n| footnotes = \n| official_name = \n| MP = \n| leader_name = [[Kodikunnil Suresh]]\n| leader_title = MP\n}}\n\n'''Mavelikkara''' ({{IPA|ml|ma:ʋe:lik:aɾa|IPA}}) is a [[Municipalities of Kerala|municipality]]<ref name=\"auto\"/> in [[Alappuzha district]] of [[Kerala]], India.<ref>{{Cite web |url=https://www.keralatourism.org/routes-locations/mavelikkara/id/19050 |title=Mavelikkara, Alappuzha District, Kerala, India |website=Kerala Tourism |language=en |access-date=2026-08-08}}</ref><ref>{{Cite web |url=https://www.kudumbashree.org/sub-district/991006/12 |title=Kudumbashree {{!}} About City in NULM - Mavelikkara |website=www.kudumbashree.org |access-date=2026-08-08}}</ref> \nMavelikara is situated approximately 43&nbsp;km south of [[Alappuzha]], the district headquarters, and about 121&nbsp;km north of [[Thiruvananthapuram]], the state capital. It lies roughly 33&nbsp;km west of [[Pathanamthitta]], another district headquarters in proximity. Mavelikara is also equidistant from the district headquarters of [[Alappuzha]], [[Kottayam]], and [[Kollam]]. As per the [[2011 Indian census]], Mavelikkara has a population of 26,421 people, and a population density of {{convert|2088|/sqkm|abbr=on}}.<ref>{{Cite web |date=2026-05-04 |title=Mavelikara (sc) (Kerala) Assembly Election Result 2026: M.S. Arun Kumar of CPI(M) Wins |url=https://indianexpress.com/elections/mavelikara-election-result-live-updates-kerala-assembly-election-results-winner-10669228/ |access-date=2026-09-26 |website=The Indian Express |language=en}}</ref>\n\nMavelikkara was the erstwhile capital of the feudal kingdom of [[Odanad]] and is today a primary economic and cultural hub of the [[Odanad|Onattukara]] region.<ref>{{Cite web |title=Just a moment… |url=https://theprint.in/india/brittas-urges-scindia-to-retain-mavelikkara-postal-division-review-kerala-restructuring/3019431/?amp |access-date=2026-09-26 |website=theprint.in}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 2631336,
+"ns": 0,
+"title": "Meenambakkam",
+"revisions": [
+{
+"revid": 1376422344,
+"parentid": 1371952596,
+"timestamp": "2026-09-24T02:04:45Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Neighborhood of Chennai, India}}\n{{Use dmy dates|date=August 2018}}\n{{Use Indian English|date=August 2018}}\n{{more citations needed|date=April 2017}}\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->{{Infobox settlement\n| name = Meenambakkam, Chennai\n| image = \n| alt = \n| nickname = \n| map_alt = \n| pushpin_map = India Chennai#Tamil Nadu#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Meenambakkam, Tamil Nadu\n| coordinates = {{coord|12.987500|N|80.175300|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_type3 = [[Metropolitan area|Metro]]\n| subdivision_name1 = [[Tamil Nadu]]\n| subdivision_name2 = [[Chennai district]]\n| subdivision_name3 = [[Chennai]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 41\n| population_total = 24,334\n| population_as_of = 2016\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 600027\n| registration_plate = '''TN-22'''\n| website = www.chennaicorporation.gov.in\n| footnotes = \n| image_ = \n| map_ = \n| demographics1_info1 = [[Tamil language|Tamil]]\n}}\n'''Meenambakkam''' is a southern neighbourhood of [[Chennai]] in the [[Indian state]] of [[Tamil Nadu]]. It is home to [[Chennai International Airport]], the [[Airports Authority of India]] regional office, and the DGQA Complex. It was under the reign of the [[Pallava dynasty|Pallava kingdom]]. The name Meenambakkam signifies that it is a settlement near the coast. Pakkam means a settlement near to the coast. Meenambakkam was cherished with lakes, ponds and borderlines the [[Adyar river]]. This makes it a rich source of fishes. Hence the name Meenambakkam was coined."
+}
+}
+}
+]
+},
+{
+"pageid": 2702198,
+"ns": 0,
+"title": "Nalagarh",
+"revisions": [
+{
+"revid": 1376883012,
+"parentid": 1353336133,
+"timestamp": "2026-09-26T19:35:01Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{original research|date=November 2019}}\n{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Nalagarh\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name = \n| nickname = \n| type = Town\n| image = {{Photomontage |photo1a=View of city from the Palace Nalagarh Princely State,India.jpg |photo2b=Palace of Nalagarh Princely State,Himachal Pradesh,India 01.jpg |size=250\n|position=center\n|spacing=2\n|color=#FFFFFF\n|border=1\n|color_border = white\n}}\n| alt = \n| caption = <div style=\"background:#CEE0F2;\"> '''From top to bottom:<br />'''View of Nalagarh town from uphill, Nalagarh Fort</div>\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.05|N|76.72|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[District]]\n| subdivision_name2 = [[Solan]]\n| establis2ed_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 10708\n| population_as_of = 2011\n| population_rank = [[List of cities in Himachal Pradesh by population|15 in HP]]\n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Native\n| demographics1_info2 = {{hlist|[[Baghliani dialect|Baghliani]]|[[Hinduri language|Hinduri]]|[[Puadhi dialect|Puadhi]]}}\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->174101\n| postal_code = \n| registration_plate = [[List of RTO districts in India#HP.E2.80.94Himachal Pradesh|HP]] HP-12\n| website = \n| footnotes =\n}}\n'''Nalagarh''' is a town and a [[municipal committee]], near the city of [[Solan]] in [[Solan district]] in the [[Indian state]] of [[Himachal Pradesh]]. It is part of the BBN ([[Baddi]]-[[Barotiwala]]-[[Nalagarh]]) industrial area. Nalagarh is a gateway to Himachal Pradesh in North India, {{cvt|92|km}} from [[Shimla]], {{Convert|81|km|mi}} from [[Solan|Solan city]], {{cvt|318|km}} from [[New Delhi]] and {{cvt|49|km}} from [[Chandigarh]].\n\n{{princely states topics}}"
+}
+}
+}
+]
+},
+{
+"pageid": 2949087,
+"ns": 0,
+"title": "Nabha",
+"revisions": [
+{
+"revid": 1377779522,
+"parentid": 1348195617,
+"timestamp": "2026-10-01T02:33:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City in Patiala (Punjab), India}}\n{{More citations needed|date=November 2019}}\n{{EngvarB|date=October 2013}}\n{{Use dmy dates|date=January 2025}}\n{{Infobox settlement\n| name = Nabha\n| native_name = \n| native_name_lang = Punjabi\nHindi\n| other_name = \n| type = City\n| image = Hira Mahal, Nabha.jpg\n| alt = \n| caption = Hira Mahal of Nabha\n| nickname = \n| pushpin_map = India Punjab\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Punjab, India\n| coordinates = {{coord|30.37|N|76.15|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flagu|India}}\n| subdivision_type1 = State\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_name2 = [[Patiala district|Patiala]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = Sardar Armaan Singh\n| named_for = \n| government_type = Democratic\n| governing_body = Municipal Council Nabha\n| leader_title1 = [[Member of the Legislative Assembly (India)]]\n| leader_name1 = Gurdev Singh (Dev Maan)\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 246\n| population_total = 95,000\n| population_as_of = 2023\n| population_density_km2 = auto\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 147201\n| area_code = 91-(0)1765\n| area_code_type = Telephone code\n| registration_plate = PB-34\n| website = \n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n}}\n'''Nabha''' is a city and [[municipal council]] in the [[Patiala district]] in the south-west of the Indian state of [[Punjab, India|Punjab]]. It was the capital of the former [[Nabha State]]. Nabha is also a sub-division city which comes under Patiala district.<ref name=\"EB1911\">{{cite EB1911|wstitle=Nabha|volume=19|page=147}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3052006,
+"ns": 0,
+"title": "Mattancherry",
+"revisions": [
+{
+"revid": 1390044917,
+"parentid": 1388857400,
+"timestamp": "2026-12-07T05:25:07Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Place in Kochi, Kerala, India}}\n{{Use dmy dates|date=July 2026}}\n{{Use Indian English|date=July 2015}}\n{{Infobox settlement\n| name                   = Mattancherry\n| native_name            = Cochim de Cima\n| native_name_lang       = [[Cochin Portuguese Creole]]\n| other_name             = \n| nickname               = \n| type                   = [[Municipal corporation (India)#Wards Committee (Legislature)|Ward]]\n| image                  = {{multiple image\n| border      = infobox\n| total_width = 320\n| image_style = \n| perrow      = 1/1/1\n| image1      = Jew Street Mattancherry, Fort Kochi, Ernakulam, Kerala, India IMG 20190526 150112.jpg\n| image2      = Clock Tower Jewish Synagogue, Fort Kochi.jpg\n| image3      = Mattancherry Palace DSC 0909.JPG\n}}\n| alt                    = \n| caption                = 1. Jew Street, Mattancherry 2. [[Paradesi Synagogue]] 3.[[Mattancherry Palace|Dutch Palace]]\n| pushpin_map            = India Kerala\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Kerala, India\n| coordinates            = {{coord|9|57|45|N|76|15|15|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Kerala]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Ernakulam district|Ernakulam]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 10144\n| population_as_of       = \n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Malayalam language|Malayalam]], English\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 682002\n| registration_plate     = KL-43\n| custom_label1_sec1     = Nearest city\n| custom_data1_sec1      = \n| website                = \n| footnotes              = \n}}\n\n'''Mattancherry'''<ref>{{Cite web |url=https://www.keralatourism.org/kochi/mattancherry-kochi.php |title=Mattancherry, Ernakulam, Kerala, India |website=Kerala Tourism - Kochi |language=en |access-date=2026-08-10}}</ref><ref>{{Cite web |url=https://watermetro.co.in/ |title=Kochi Water Metro {{!}} Mattancherry |website=Kochi Water Metro |language=en |access-date=2026-08-10}}</ref> ({{IPA|ml|mɐʈːaːɲd͡ʒeːɾi|lang}}; <small>[[Cochin Portuguese Creole]]:</small> ''Cochim de Cima'' {{IPAc-pt|'|c|o|ch|im|-|d|e|-|'|c|i|m|a|lang=pt}}) is a historic [[Ward (electoral subdivision)|ward]] of [[Kochi]], [[Kerala]]. It is about 9&nbsp;km south-west of the city centre. Mattancherry is home to many sites of historical and cultural significance, including the [[Paradesi Synagogue]], which was the centre of life in the Jewish Quarter. In addition to the [[Cochin Jews]] and [[Paradesi Jews]], Mattancherry is home to [[Gaud Saraswat Brahmin|Konkanis]] and [[Ethnic groups in Kerala#Gujaratis|Gujaratis]]. Gujarati Street in Mattancherry is regarded as a cultural landmark for Keralite Gujaratis.<ref>{{cite web | url=https://www.keralatourism.org/kochi/konkani-community-kochi.php | title=Konkanis, Mattancherry, Migrant Communities, Ernakulam, Kerala, India }}</ref><ref>{{Cite web | title=The Hindu : It's Dandiya time again | url=http://www.hinduonnet.com/thehindu/mp/2002/10/07/stories/2002100700380200.htm | archive-url=https://web.archive.org/web/20080323152659/http://www.hinduonnet.com/thehindu/mp/2002/10/07/stories/2002100700380200.htm | archive-date=2008-03-23 | access-date=2025-06-30}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 3148876,
+"ns": 0,
+"title": "Melur",
+"revisions": [
+{
+"revid": 1384812656,
+"parentid": 1384812531,
+"timestamp": "2026-11-10T04:18:58Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{other places}}\n{{Use dmy dates|date=July 2018}}\n{{Use Indian English|date=July 2018}}\n{{Infobox settlement\n| name                            = Melur\n| other_name                      = Mela Nadu or Naduvi Nadu\n| type                 = Town\n| image                   = File:Madurai Melur.jpg\n| alt                       = \n| caption                   = Traditional village house in Melur\n| pushpin_map                     = India Tamil Nadu\n| pushpin_label_position          = right\n| pushpin_alt                 = \n| pushpin_caption             = Location in Tamil Nadu, India\n| coordinates                     = {{coord|10.05|N|78.33|E|display=inline,title}}\n| subdivision_type                = Country\n| subdivision_name                = {{flag|India}}\n| subdivision_type1               = [[States and territories of India|State]]\n| subdivision_type2               = [[List of districts of India|District]]\n| subdivision_name1               = [[Tamil Nadu]]\n| subdivision_name2               = [[Madurai district|Madurai]]\n| established_title               = <!-- Established -->\n| established_date                = \n| founder                         = \n| named_for                       = \n| government_type                 = Second Grade Municipality\n| governing_body                  = Melur Municipality\n| leader_title                    = Panchayat\n| leader_name                     = MELUR\n| unit_pref                       = Metric\n| area_footnotes                  = \n| area_total_km2                  = 1.9\n| area_rank                       = \n| elevation_footnotes             = \n| elevation_m                     = 149\n| population_total                = 40017\n| population_as_of                = 2011\n| population_footnotes            = \n| population_density_km2          = auto\n| population_rank                 = \n| population_demonym              = \n| demographics_type1              = Tamil\n| demographics1_title1            = Official\n| time_zone1                       = [[Indian Standard Time|IST]]\n| utc_offset1                     = +5:30\n| postal_code_type                = <!-- [[625108]] -->\n| postal_code                     = \n| registration_plate              = TN-59\n| footnotes                       = \n| demographics1_info1             = [[Tamil language|Tamil]]\n| official_name                   = \n}}\n'''Melur''' is a town in [[Madurai district]] in the [[States and territories of India|Indian state]] of Tamil Nadu. As of 2011, the town had a population of 40,017.{{cn|date=November 2026}}\n\nIt has an average elevation of {{convert|149|m}}.{{cn|date=November 2026}}"
+}
+}
+}
+]
+},
+{
+"pageid": 3479810,
+"ns": 0,
+"title": "Naina Devi",
+"revisions": [
+{
+"revid": 1380634095,
+"parentid": 1380634091,
+"timestamp": "2026-10-16T23:53:56Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the temple in Himachal Pradesh|the temple in Nainital|:hi:नैना देवी मंदिर, नैनीताल}}\n\n{{about||the Hindustani classical singer|Naina Devi (singer)|the serpent goddess Naini Devi|Naiṇī Devī}}\n{{More citations needed|date=April 2026}}\n{{Use dmy dates|date=February 2017}}\n{{Use Indian English|date=February 2017}}\n{{Infobox settlement\n| name = Mata Naina Devi\n| other_name = \n| nickname = \n| type = [[Town]]\n| image = Naina Devi Temple, Himachal.jpg\n| alt = \n| caption = Naina Devi Temple\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.3060277|N|76.5363944|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Bilaspur district, Himachal Pradesh|Bilaspur]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 1204\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi language|Hindi]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Bilaspuri]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = \n| registration_plate = \n| website = \n| footnotes =\n}}\n'''Mata Naina Devi''' is a town and a [[municipal council]] in [[Bilaspur District, Himachal Pradesh|Bilaspur district]] in the [[India]]n [[States and territories of India|state]] of [[Himachal Pradesh]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5182636,
+"ns": 0,
+"title": "Nangal",
+"revisions": [
+{
+"revid": 1375293810,
+"parentid": 1351148709,
+"timestamp": "2026-09-16T23:53:19Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{other places}}\n{{Use dmy dates|date=March 2018}}\n{{Use Indian English|date=March 2018}}\n{{Infobox settlement\n| name                     = Nangal\n| native_name_lang         = Hindi\n| other_name               = Industrial Town of Punjab\n| nickname                 = NPTI\n| type          = [[Town]]\n| image            = Bhakra Dam Aug 15 2008.JPG\n| alt                = \n| caption            = [[Bhakra Dam]] in Bhakra, [[Bilaspur district, Himachal Pradesh|Bilaspur district]], [[India]]\n| pushpin_map              = India Punjab#India\n| pushpin_label_position   = right\n| pushpin_alt          = \n| pushpin_caption      = Location in Punjab, India\n| coordinates              = {{coord|31.385|N|76.375|E|display=inline,title}}\n| subdivision_type         = [[Country]]\n| subdivision_name         = {{flag|India}}\n| subdivision_type1        = [[States and territories of India|State]]\n| subdivision_name1        = [[Punjab, India|Punjab]]\n| subdivision_type2        = [[List of districts of India|District]]\n| subdivision_name2        = [[Rupnagar district|Rupnagar]]\n| established_title        = <!-- Established -->\n| established_date         = Dec 2009\n| founder                  = MOP Govt of India\n| named_for                = \n| government_type          = MOP\n| governing_body           = \n| unit_pref                = Metric\n| area_footnotes           = \n| area_rank                = \n| area_total_km2           = \n| elevation_footnotes      = \n| elevation_m              = 326\n| population_total         = 48000\n| population_as_of         = 2011\n| population_rank          = \n| population_density_km2   = auto\n| population_demonym       = \n| population_footnotes     = \n| demographics_type1       = Languages\n| demographics1_title1     = Official\n| demographics1_info1      = [[Punjabi language|Punjabi]], [[Hindi]]\n| time_zone1                = [[Indian Standard Time|IST]]\n| utc_offset1              = +5:30\n| postal_code_type         = [[Postal Index Number|PIN]]\n| postal_code              = 140124, 140125, 140126\n| registration_plate       = \n}}\n'''Nangal''' is a town, near city of Rupnagar in [[Rupnagar district]] in Punjab, India.\n\nIt sits at the foot of the [[Shiwalik Hills]] where it was established after plans for a dam required the movement of previously established villages. Residential areas include Modern Avenue, Shivalik Avenue, Naya Nangal Township, BBMB Township and  Nangal Basti area (Railway Road). Industrial areas include Focal Point, NFL Factory, PACL. Naya Nangal is planned town with parks like Madhuvan Park, Captain Amol Kalia Park and stadium like NFL Stadium. Naya Nangal also has Well established Recreational clubs, like Golf club, Naya Nangal NFL club Sector 4, Anand Bhawan Club, Swimming club, Race tracks and cycling tracks."
+}
+}
+}
+]
+},
+{
+"pageid": 5800205,
+"ns": 0,
+"title": "Maham",
+"revisions": [
+{
+"revid": 1376443104,
+"parentid": 1374644149,
+"timestamp": "2026-09-24T04:44:42Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Redirect|Meham|places in Iran|Meham, Iran (disambiguation){{!}}Meham, Iran}}\n{{Original research|date=September 2019}}{{Use dmy dates|date=October 2017}}\n{{Use Indian English|date=October 2017}}\n{{Infobox settlement\n| name                   = Meham\n| other_name             = Meham\n| nickname               = \n| type                   = Town, small city\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|28.98|N|76.3|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Rohtak district|Rohtak]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 236.73\n| elevation_footnotes    = \n| elevation_m            = 214\n| population_total       = 82858\n| population_as_of       = 2020\n| population_rank        = \n| population_density_km2 = 350\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi language|Hindi]], Regional [[Haryanvi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 124112\n| registration_plate     = HR 15\n| website                = {{URL|haryana.gov.in}}\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n}}\n\n'''Meham''', also spelled '''Maham''', is a small city in [[Rohtak district]] of the [[India]]n [[States and territories of India|state]] of [[Haryana]]. It is one of the two sub-divisions in Rohtak district. As a [[tehsil]], it is further divided into two community development blocks, Maham and Lakhan-Majra."
+}
+}
+}
+]
+},
+{
+"pageid": 5801653,
+"ns": 0,
+"title": "Mathabhanga",
+"revisions": [
+{
+"revid": 1374539360,
+"parentid": 1357391698,
+"timestamp": "2026-09-12T17:53:06Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=December 2014}}\n{{Use dmy dates|date=September 2019}}\n{{Infobox settlement\n| name                   = Mathabhanga\n| native_name            = \n| native_name_lang       = \n| other_name             = \n| nickname               = \n| type                   = City\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India West Bengal#India3#Asia\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = Location in West Bengal, India\n| coordinates            = {{coord|26.33|N|89.22|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[West Bengal]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Cooch Behar district|Cooch Behar]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipal Corporations in India|Municipality]]\n| governing_body         = Mathabhanga Municipality\n| unit_pref              = Metric\n| area_footnotes         = <ref>{{cite web|title=Mathabhanga City|url=https://www.sudawb.org/wbdma_oldversion/HTM/DIS/MUNI_ULB_Mathabhanga.htm|website=www.sudawb.org|access-date=26 November 2020}}</ref>\n| area_rank              = \n| area_total_km2         = 3.71\n| elevation_footnotes    = \n| elevation_m            = 50\n| population_total       = 23890\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Bengali language|Bengali]]<ref name=\"wblangoff\">{{cite web|title=Fact and Figures|url=https://wb.gov.in/portal/web/guest/facts-and-figures;jsessionid=JzdD9RHb7aMY5esZPtcsIVLy|website=www.wb.gov.in|access-date=12 March 2019}}</ref><ref>{{cite web|title=52nd Report of the Commissioner for Linguistic Minorities in India|url=http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|website=nclm.nic.in|publisher=[[Ministry of Minority Affairs]]|access-date=12 March 2019|page=85|url-status=dead|archive-url=https://web.archive.org/web/20170525141614/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf|archive-date=25 May 2017}}</ref>\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[English language|English]]<ref name=\"wblangoff\"/>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 736146\n| area_code_type         = Telephone code\n| area_code              = 03583\n| registration_plate     = \n| custom_label1_sec1     = [[Lok Sabha]] constituency\n| custom_data1_sec1      = [[Cooch Behar (Lok Sabha constituency)|Cooch Behar (SC)]]\n| custom_label2_sec1     = [[Vidhan Sabha]] constituency\n| custom_data2_sec1      = [[Mathabhanga (Vidhan Sabha constituency)|Mathabhanga (SC)]]\n| website                = {{URL|coochbehar.nic.in}}\n| footnotes              = \n}}\n\n'''Mathabhanga''' ({{IPA|bn|matʰabʱaŋa}}), is a city along [[Jaldhaka River]] and a municipality in [[Cooch Behar district]] in the [[India]]n [[States and territories of India|state]] of [[West Bengal]]. It is the headquarters of the [[Mathabhanga subdivision]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5802040,
+"ns": 0,
+"title": "Mettupalayam, Coimbatore",
+"revisions": [
+{
+"revid": 1376427129,
+"parentid": 1374626938,
+"timestamp": "2026-09-24T02:28:14Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=December 2014}}\n{{Use dmy dates|date=May 2026}}\n{{Infobox settlement\n| name                   = Mettupalayam\n| other_name             = \n| type                   = Town\n| image                  = Metupalayam TN.jpg\n| alt                    = \n| caption                = Mettupalayam Town seen from Ooty hills\n| nickname               = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|11|18|20|N|76|56|06|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[Region]]\n| subdivision_type3      = [[City]]\n| subdivision_type4      = \n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_name2      = [[Mettupalayam taluk|Mettupalayam]]\n| subdivision_name3      = [[Coimbatore]]\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = \n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 325\n| population_total       = 66595\n| population_as_of       = 2011\n| population_footnotes   = \n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info5    = \n| demographics2_info1    = \n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 641301\n| area_code              = 91-4254\n| area_code_type         = Telephone code\n| registration_plate     = '''TN-40'''\n| website                = \n| footnotes              = \n| demographics1_info1    = [[Tamil language|Tamil]]\n}}\n\n'''Mettupalayam''' is a town in the [[Coimbatore District]] of the [[India]]n [[States and territories of India|state]] of [[Tamil Nadu]]. It is the second largest town in the Coimbatore district after [[Pollachi]]. It is located to the north of [[Coimbatore]] city on the way to [[Ooty]], in the foothills of [[Nilgiri hills]]. As of 2011, the town had a population of 69,213. [[Mettupalayam railway station]] is the starting point of [[Nilgiri Mountain Railway]] and it operates the only [[rack railway]] in India connecting [[Ooty]] and Mettupalayam. It is a suburban area of Coimbatore City.<ref>{{Cite web |title=Ooty toy train: All you need to know about the classy trip through enchating hills |url=https://www.onmanorama.com/travel/outside-kerala/2022/01/06/ooty-heritage-train-booking-stops-details.html |access-date=2023-01-24 |website=www.onmanorama.com}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5802109,
+"ns": 0,
+"title": "Mira-Bhayandar",
+"revisions": [
+{
+"revid": 1380760527,
+"parentid": 1376771908,
+"timestamp": "2026-10-17T18:23:38Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=July 2017}}\n{{Use Indian English|date=June 2016}}\n{{Infobox settlement\n| name                   = Mira-Bhayandar\n| type                   = City<br/>[[Mumbai Metropolitan Region]]\n| image                  = {{multiple image\n| border      = infobox\n| total_width = 300\n| image_style = \n| perrow      = 1/2/2\n| image1      = Mira Road Skyline.jpg\n| image2      = Tower blocks in Mira Road.jpg\n}}\n| alt                    = \n| caption                = High-rise residential apartments in [[Mira Road]]\n| pushpin_map            = India Mumbai#India Maharashtra#India3\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Maharashtra, India\n| coordinates            = {{coord|19.29|N|72.85|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Maharashtra]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Thane district|Thane]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipal Corporation]]\n| governing_body         = [[Mira-Bhayandar Municipal Corporation]]\n| leader_title           = [[Mayor]]\n| leader_name            = Dimple Mehta ([[Bharatiya Janata Party|BJP]])\n| leader_title2          = [[Deputy Mayor]]\n| leader_name2           = Dhruvkishor Pati ([[Bharatiya Janata Party|BJP]])\n| leader_title3          = [[Municipal Commissioner]]\n| leader_name3           = Radhabinod Aribam Sharma, [[Indian Administrative Service|IAS]]<ref>{{Cite web | title=Mira Bhaindar Municipal Corporation | url=https://mbmc.gov.in/en/mbmc/commissioner/ | archive-url=https://web.archive.org/web/20250123112343/https://www.mbmc.gov.in/en/mbmc/commissioner | access-date=2025-07-11 | archive-date=2025-01-23}}</ref>\n| leader_title4          = [[Police Commissioner]]\n| leader_name4           = [[Madhukar Pande]], [[Indian Police Service|IPS]]<ref>{{Cite web | title=मुख पृष्ठ  {{!}} मिरा-भाईंदर, वसई-विरार पोलीस | url=http://www.mbvv.mahapolice.gov.in/ | archive-url=https://web.archive.org/web/20210208125558/http://mbvv.mahapolice.gov.in/ | access-date=2025-07-11 | archive-date=2021-02-08}}</ref>\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 79.4\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 809378\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Language\n| demographics1_title1   = Official\n| demographics1_info1    = [[Marathi language|Marathi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 401107- For [[Mira Road]] & 401101- For [[Bhayandar]](W) & 401105- For [[Bhayandar]](E)\n| area_code_type         = Telephone code\n| area_code              = 022\n| registration_plate     = MH-58\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 1.22:1 [[male|♂]]/[[female|♀]]\n| website                = {{URL|www.mbmc.gov.in}}\n| footnotes              = \n}}\n\n'''Mira-Bhayandar''' is a city and [[Municipal corporation (India)|municipal corporation]] in [[Thane district]] in the state of [[Maharashtra]], [[India]] located in the northern part of [[Salsette Island]] before the [[Vasai Creek]], and shares a border with North Mumbai. Mira-Bhayandar is administered by [[Mira-Bhayandar Municipal Corporation]] (MBMC), with a population at the 2011 Census of 809,378. Mira-Bhayandar is a part of [[Mumbai Metropolitan Region]] (MMR) and Mira-Bhayander, Vasai-Virar (MBVV) Police Commissionerate.\n\nAs of April 2026, Mira-Bhayandar got its first metro opened. This is the first Metro line in Thane District. The Phase 1 of [[Mumbai Metro Line 9]] has been opened from Dahisar (E) to Kashigaon. This phase consists of 4 stations spanning 4.7 km. The stations opened in this phase are:\n\n# [[Kashigaon metro station]]\n# [[Miragaon metro station]] [Interchange with Approved Metro Line 10]\n# [[Pandurang Wadi metro station]]\n# [[Dahisar East metro station]] [Interchange with Metro Line 2A]"
+}
+}
+}
+]
+},
+{
+"pageid": 5802343,
+"ns": 0,
+"title": "Moonak",
+"revisions": [
+{
+"revid": 1378099234,
+"parentid": 1351308919,
+"timestamp": "2026-10-02T23:43:49Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{for|places in Iran|Munak, Khuzestan}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{more citations needed|date=March 2024}}\n{{Infobox settlement\n| name = Moonak\n| native_name = \n| native_name_lang = \n| type = Town\n| image = \n| alt = \n| nickname = \n| pushpin_map = India Punjab\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Sangrur District, Punjab, India\n| coordinates = {{coord|29.82316|N|75.89755|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = City Council\n| governing_body = Nagar Palika\n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 241\n| population_total = 18141\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 148033\n| registration_plate = PB-64\n| website = \n| footnotes = \n| demographics1_info1 = [[Punjabi language|Punjabi]]\n| demographics1_title2 = Native\n| demographics1_info2 = [[Puadhi dialect|Puadhi]]<ref>{{cite news |last1=Chaba |first1=Anju Agnihotri |date=25 September 2021 |title=Punjab: Rich in culture but politically neglected, Puadh region now hopes it will finally get its due |url=https://indianexpress.com/article/cities/jalandhar/rich-in-culture-but-politically-neglected-puadh-region-now-hopes-it-will-finally-get-its-due-7533184/ |work=The Indian Express |access-date=10 April 2026}}</ref>\n}}\n'''Moonak''' is a town and a [[nagar panchayat]] in [[Sangrur district]] in the [[India]]n [[States and territories of India|state]] of [[Punjab (India)|Punjab]]. Moonak is situated near the Punjab-[[Haryana]] border. The nearest towns of Haryana are [[Jakhal Mandi]] and [[Tohana]]. The nearest commercial airport, at Chandigarh, is 150&nbsp;km away. The majority of people are engaged in [[farming]] and [[agricultural]] activities."
+}
+}
+}
+]
+},
+{
+"pageid": 5802606,
+"ns": 0,
+"title": "Mukerian",
+"revisions": [
+{
+"revid": 1376863050,
+"parentid": 1376186428,
+"timestamp": "2026-09-26T17:40:29Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=October 2020}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{Infobox settlement\n| name        = Mukerian\n| native_name = \n\n| native_name_lang       = Punjabi\n| other_name             = \n| type                   = City\n| image                  = \n| caption                = \n| nickname               = The City of Gardens\n| pushpin_map            = India Punjab\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|31.95|N|75.62|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_name2      = [[Hoshiarpur district|Hoshiarpur]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = Democratic\n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_total_km2         = 25\n| area_rank              = \n| elevation_footnotes    = \n| elevation_m            = 257\n| population_total       = 129,841\n| population_as_of       = 2011\n| population_footnotes   = <ref name=\"2011 census data\">{{cite web|title=Census of India Search details |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=31471|publisher=censusindia.gov.in|accessdate=10 May 2015}}</ref>\n| population_density_km2 = auto\n| population_rank        = \n| population_demonym     = \n| demographics1_title1   = Official\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 144211\n| area_code              = +01883\n| area_code_type         = Telephone code\n| registration_plate     = PB54\n| website                = \n| footnotes              = \n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| official_name          = \n}}\n[[File:Mukerian railway station.jpg|thumb|]]\n[[File:Gurudwara Qila Atalgarh Mukerian.jpg|thumb|]]\n'''Mukerian''' is a city and [[Municipal council (India)|Municipal council]] of [[Hoshiarpur district|Hoshiarpur]] district in [[Punjab (India)|Punjab]], India.  Mukerian is located on National Highway 44 and state highway 15 about {{convert|450|km}} north of New Delhi. It is a district headquarters situated on Jalandhar-jammu railway \nline and is connected by road with [[Jalandhar]], [[Hoshiarpur]], [[Talwara]], [[Gurdaspur]] and [[Pathankot]]. [[National Highway 44 (India)|National Highway-44]] also passes through here."
+}
+}
+}
+]
+},
+{
+"pageid": 5802634,
+"ns": 0,
+"title": "Sri Muktsar Sahib",
+"revisions": [
+{
+"revid": 1388172643,
+"parentid": 1387718997,
+"timestamp": "2026-11-26T22:18:21Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{About|the city|the namesake district|Sri Muktsar Sahib district}}\n{{Use dmy dates|date=March 2022}}\n{{Use Indian English|date=July 2013}}\n{{Infobox settlement\n| name = Sri Muktsar Sahib\n| native_name = {{nativename|pa|Srī Muktsar Sāhib}}\n| native_name_lang = pa\n| type = City\n| official_name = Sri Muktsar Sahib\n| other_name = Muktsar\n| etymology = \n| nickname = Muktsar\n| motto = \n| image = {{Photomontage\n| photo1a = Gurudwara Tooti Gandi Sahib, Sri Muktsar Sahib.jpg\n| size = 260\n}}\n| image_size = \n| caption = Gurdwara Tutti Gandi Sahib, Sri Muktsar Sahib\n| image_flag = \n| image_seal = \n| image_map = \n| map_caption = \n| pushpin_map = India Punjab#India\n| pushpin_caption = Location of Sri Muktsar Sahib in Punjab\n| pushpin_label = Sri Muktsar Sahib\n| coordinates = {{coord|30|28|31.231|N|74|30|53.636|E|display=inline,title}}\n| coordinates_footnotes = \n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and union territories of India|State]]\n| subdivision_name1 = [[Punjab, India|Punjab]]\n| subdivision_type2 = [[District]]\n| subdivision_name2 = [[Sri Muktsar Sahib district|Sri Muktsar Sahib]]\n| established_title = Settled\n| established_date = \n| established_title2 = [[Municipal council|Incorporated]]\n| established_date2 = \n| established_title3 = \n| established_date3 = \n| named_for = \n| government_type = \n| governing_body = Municipal council of Sri Muktsar Sahib\n| leader_title = \n| leader_name = \n| leader_title1 = \n| leader_name1 = \n| leader_title2 = \n| leader_name2 = \n| unit_pref = US\n| area_magnitude = \n| area_total_sq_mi = 12.66\n| area_total_km2 = 32.80\n| area_land_sq_mi = \n| area_land_km2 = \n| area_water_sq_mi = \n| area_water_km2 = \n| area_water_percent = \n| area_urban_sq_mi = \n| area_urban_km2 = \n| area_metro_sq_mi = \n| area_metro_km2 = \n| area_footnotes = \n| elevation_ft = 648.52\n| elevation_m = 197.67\n| elevation_footnotes = \n| elevation_max_footnotes = \n| elevation_min_footnotes = \n| elevation_max_m = \n| elevation_max_ft = \n| elevation_min_m = \n| elevation_min_ft = \n| population_total = 117,085\n| population_as_of = [[2011 census of India|'''2011''']]\n| population_est = \n| pop_est_as_of = \n| population_rank = 14th largest city in Punjab\n| population_note = \n| population_footnotes = \n| population_Urban = \n| population_metro = \n| population_density_sq_mi = \n| population_density_km2 = \n| population_demonym = Muktsari\n| demographics_type1 = \n| time_zone = [[Indian Standard Time]]\n| utc_offset = +5:30\n| time_zone_DST = \n| utc_offset_DST = \n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 152026\n| area_code_type = Landline telephone area code\n| area_code = 01633\n| registration_plate = PB-30\n| website = {{URL|muktsar.nic.in}}\n| footnotes = \n}}\n'''Sri Muktsar Sahib''' ({{IPAc-en|ʃ|r|iː|_|ˈ|m|ʊ|k|t|s|ər|_|ˈ|s|aː|h|ɪ|b}} {{respell|shree|_|MUUKT|sər|_|SAH|hib}}), often referred to as simply '''Muktsar''', is a historical city and district headquarters in [[Punjab, India|Punjab]], [[India]]. The [[2011 census of India]] put the total population of Sri Muktsar Sahib [[municipality]] at 117,085,<ref name=1lakh>{{cite web|title=Cities having population 1 lakh and above, Census 2011|url=http://censusindia.gov.in/2011-prov-results/paper2/data_files/India2/Table_2_PR_Cities_1Lakh_and_Above.pdf}}</ref> making it the 14th largest city of Punjab, in terms of population. The second Guru of the Sikhs, [[Guru Angad]] (Nanak II) was born in the village Matte-di-Sarai (Sarainaga) in the same district.<ref>{{Cite web|url=https://sgpc.net/ten-guru-sahibs/guru-angad-sahib/|title=Sri Guru Angad Dev Ji – Shiromani Gurdwara Parbandhak Committee|website=sgpc.net|accessdate=20 August 2024}}</ref> Earlier the city was called Khidrana/Khidrane di dhab, the city was named Muktsar after the [[Battle of Muktsar]] in 1705 and the district headquarters in 1995.  The government officially changed the name of the city to Sri Muktsar Sahib in 2012,<ref name=namechange>{{cite news|title=Govt approves change in names of 25 towns|url=http://timesofindia.indiatimes.com/india/Govt-approves-change-in-names-of-25-towns/articleshow/11859587.cms|access-date=5 July 2015|agency=PTI|publisher=Bennett, Coleman & Co. Ltd.|date=12 February 2012}}</ref> though the city is still primarily referred to by its unofficial name – Muktsar."
+}
+}
+}
+]
+},
+{
+"pageid": 5802925,
+"ns": 0,
+"title": "Musiri",
+"revisions": [
+{
+"revid": 1377003728,
+"parentid": 1376873227,
+"timestamp": "2026-09-27T11:10:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2019}}\n{{Use Indian English|date=February 2019}}\n{{About|a Town}}{{Distinguish|Mussoorie|Missouri}}{{Infobox settlement\n| name                   = Musiri\n| type                   = [[Town]]\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Tamil Nadu\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Tamil Nadu, India\n| coordinates            = {{coord|10.93|N|78.45|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Tamil Nadu]]\n| subdivision_type2      = [[Region]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 82\n| population_total       = 27941\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Tamil language|Tamil]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 621211\n| registration_plate     = TN-48 (formerly TN-47)\n| footnotes              = \n| area_code              = 04326\n}}\n'''Musiri''' is a [[town|Municipality]] and major town in the [[Tiruchirappalli district]] .And fastest growing town in Tamil Nadu It has an average elevation of 155&nbsp;metres (269&nbsp;feet).\n<!-- see [[Wikipedia:WikiProject Indian cities]] -->"
+}
+}
+}
+]
+},
+{
+"pageid": 5803097,
+"ns": 0,
+"title": "Nadaun, Himachal Pradesh",
+"revisions": [
+{
+"revid": 1371192474,
+"parentid": 1348495594,
+"timestamp": "2026-08-25T03:23:40Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{More citations needed|date=August 2023}}\n{{Use Indian English|date=February 2017}}\n{{Use dmy dates|date=February 2017}}\n{{Infobox settlement\n| name = Nadaun\n| other_name = नादौन\n| nickname = \n| type = Town\n| image = Mehta.jpg\n| alt = \n| caption = View of sunset as [[Beas River]] flowing through Nadaun\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|31.78|N|76.35|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Hamirpur District, Himachal Pradesh|Hamirpur]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = Raja Sansar Chand\n| named_for = \n| government_type = [[Municipal Council]]\n| governing_body = Municipal Council Nadaun\n| unit_pref = Metric\n| area_footnotes = \n| area_rank = 33\n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 508\n| population_total = 7700\n| population_as_of = Approx by 2024\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| leader_title2 = [[Member of Parliament]] (MP)\n| demographics1_title2 = Native\n| demographics1_info2 = [[Kangri language|Kangri]]\n| leader_name2 = [[Anurag Thakur]], [[Bharatiya Janata Party|BJP]]\n| leader_title1 = [[Member Of Legislative Assembly]] (MLA)\n| leader_name1 = [[Sukhvinder Singh Sukhu]], [[Indian National Congress|INC]]\n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Hindi]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = [[177033]]\n| registration_plate = [[HP-55]]\n| website = [https://npnadaun.in]\n| footnotes = \n}}\n'''Nadaun''' is a historical town and a [[Nagar Parishad]] in the [[Hamirpur district, Himachal Pradesh|Hamirpur district]] of [[Himachal Pradesh]], India. Previously a part of the [[princely state]] of [[Kangra State|Kangra]], it was granted as a [[jagir]] to [[Jodhbir Chand]] by [[Ranjit Singh]].<ref>{{Cite book |last=Brentnall |first=Mark |url=https://www.google.com/books/edition/The_Princely_and_Noble_Families_of_the_F/ayYbAvECXQwC |title=The Princely and Noble Families of the Former Indian Empire: Himachal Pradesh |date=2004 |publisher=Indus Publishing |isbn=978-81-7387-163-4 |pages=325 |language=en}}</ref><ref>{{Cite web |last=Archives |first=Royal |date=2025-04-20 |title=Nadaun (Jagir) |url=https://oroyalarchives.com/nadaun/ |access-date=2025-04-20 |website=Royal Archives |language=en-US}}</ref> Nadaun is presently an independent small town located on NH 3 and NH 303 in the [[Sivalik Hills|Sivalik range]] foothills. It is situated on the banks of the [[Beas]].\n\nNadaun has boundaries with districts [[Kangra district|Kangra]] and [[Una district|Una]].\n\n[[Bulleh Shah]] mentions Nadaun as the ''City of Innocent''. He is said to have written the famous saying, ''\"Aaye Nadaun, Jaaye Kaun\"'' (meaning \"who comes to Nadaun would never want to go back\"). In his famous poem ''Bulla Ki Janna Mein Kaun'', he mentions Nadaun as ''\"Na mein rehnda vich Nadaun\".''{{Citation needed|date=June 2021}}"
+}
+}
+}
+]
+},
+{
+"pageid": 5803148,
+"ns": 0,
+"title": "Nagamangala",
+"revisions": [
+{
+"revid": 1376880273,
+"parentid": 1366337087,
+"timestamp": "2026-09-26T19:22:11Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=February 2019}}\n{{Use Indian English|date=February 2019}}\n{{Infobox settlement\n| name                   = Nagamangala\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = Rotary School, Nagamangala.jpg\n| alt                    = \n| caption                = Rotary School, Nagamangala\n| pushpin_map            = \n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Karnataka, India\n| coordinates            = {{coord|12.82|N|76.76|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = {{flagicon image|Seal of Karnataka.svg|Emblem of Karnataka}} [[Karnataka]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Mandya district|Mandya]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 10.43\n| area_rural_km2         = 1035.26\n| elevation_footnotes    = \n| elevation_m            = 772\n| population_total       = 24059\n| population_rural       = 170121 <ref>{{Cite web|url=https://censusindia.gov.in/nada/index.php/catalog/625/download/2148/DH_2011_2919_PART_B_DCHB_MANDYA.pdf|access-date= 3 August 2023|title=Census Data Handbook 2011}}</ref>\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Kannada]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->\n| postal_code            = 571432\n| registration_plate     = KA-54\n| website                = {{ URL | www.nagamangalatown.mrc.gov.in }}\n| footnotes              = \n}}\n[[File:Old Post Office Road, Nagamangala.jpg|thumb|Old Post Office Road, Nagamangala]]\n'''Nāgamangala''' is a [[Nagar panchayat|PuraSabhe]] (town panchayat) and a taluk in [[Mandya district]], in the [[India]]n [[States and territories of India|state]] of [[Karnataka]].\n\nNāgamangala lies on the junction between [[National Highway 150A (India)|NH-150A]] and [[State Highway 85 (Karnataka)|SH-85]]. It is 43&nbsp;km from its district headquarter Mandya, 70&nbsp;km from [[Mysuru]], 115&nbsp;km from [[Bengaluru]], 261&nbsp;km from [[Mangaluru]] and 425&nbsp;km from [[Hubballi]]. The nearest railway station is B. G. Nagar at 17&nbsp;km. Nearest airport is [[Kempegowda International Airport]] at 140&nbsp;km."
+}
+}
+}
+]
+},
+{
+"pageid": 5803299,
+"ns": 0,
+"title": "Nagrota Bagwan",
+"revisions": [
+{
+"revid": 1377423037,
+"parentid": 1376881237,
+"timestamp": "2026-09-29T08:42:31Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use Indian English|date=February 2017}}\n{{Use dmy dates|date=May 2025}}\n{{Infobox settlement\n| name = Nagrota Bagwan\n| native_name = \n| native_name_lang = \n| other_name = \n| nickname = \n| type = town\n| image = \n| alt = \n| caption = Nagrota – palampur road view\n| pushpin_map = India Himachal Pradesh#India\n| pushpin_label_position = \n| pushpin_alt = \n| pushpin_caption = Location in Himachal Pradesh, India\n| coordinates = {{coord|32.108|N|76.378|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Himachal Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kangra district|Kangra]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = 870\n| population_as_of = 2011\n| population_rank = 27\n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = Hindi\n| demographics1_title2 = Native\n| demographics1_info2 = [[Kangri language|Kangri]]<ref>{{cite web| website=Literary Herald |title=Language and dialect of Himachal Pradesh |url=https://tlhjournal.com/uploads/products/35.shradha-shandil-article.pdf?utm_}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = <!-- [[Postal Index Number|PIN]] -->\n| postal_code = 176047\n| registration_plate = HP 94\n| website = \n| footnotes = \n| official_name = \n| image_flag = \n| population_total = 5900\n}}\n'''Nagrota Bagwan''' is a town and a [[municipal council]] in [[Kangra district]] in the [[Indian state]] of [[Himachal Pradesh]]. It is in the Kangra valley in the [[Dhauladhar]] Mountain Range."
+}
+}
+}
+]
+},
+{
+"pageid": 5803728,
+"ns": 0,
+"title": "Naraingarh",
+"revisions": [
+{
+"revid": 1380036152,
+"parentid": 1379958892,
+"timestamp": "2026-10-13T11:34:10Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=May 2019}}\n{{Use dmy dates|date=February 2024}}\n{{Use Indian English|date=February 2024}}\n{{Infobox settlement\n| name                   = Naraingarh\n| native_name            = \n| native_name_lang       = \n| other_name             = Narayangarh\n| nickname               = \n| type                   = Town\n| image                  = Mc-park-naraingarh.jpg\n| alt                    = \n| caption                = Mc-park-naraingarh\n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|30|28|35|N|77|07|40|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Ambala district|Ambala]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = Raja Lakshmi Narain King of Sirmaur\n| named_for              = Raja Lakshmi Narain of Sirmaur State\n| government_type        = \n| governing_body         = Municipal Corporation\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = 481\n| elevation_footnotes    = \n| elevation_m            = \n| population_total       = 28,832\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = Naraiangarhiye\n| population_footnotes   = <ref name=\"Census2011Gov\"/>\n| demographics_type1     = Languages<ref name=nclmanurep2010>{{cite web |url = http://www.nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |title = Report of the Commissioner for linguistic minorities: 52nd report (July 2014 to June 2015) |pages = 85–86 |publisher = Commissioner for Linguistic Minorities, Ministry of Minority Affairs, Government of India |access-date = 24 March 2019 |df = dmy-all |archive-url = https://web.archive.org/web/20161115133948/http://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf |archive-date = 15 November 2016 |url-status = dead }}</ref><ref name=\"punjabiofficial\">{{cite web |url=https://www.hindustantimes.com/india/haryana-grants-second-language-status-to-punjabi/story-MTUeEQDE4fRCbEyPkAm63N.html |title=Haryana grants second language status to Punjabi |work=[[Hindustan Times]] |author=IANS |date=28 January 2010 |access-date=24 March 2019|author-link=Indo-Asian News Service }}</ref>\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi]]\n| demographics1_title2   = Additional&nbsp;official\n| demographics1_info2    = [[English language|English]], [[Punjabi language|Punjabi]]\n| demographics1_title3   = Regional\n| demographics1_info3    = [[Haryanvi language|Haryanvi]]<ref>{{cite web |title=Haryanvi |url=https://www.ethnologue.com/language/bgc |website=Ethnologue |access-date=8 February 2020 |language=en}}</ref>\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 134203\n| area_code_type         = Telephone code\n| area_code              = 91 1734\n| registration_plate     = [[List of RTO districts in India#HR.E2.80.94Haryana|HR]]-04\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 890\n| website                = {{URL|https://haryana.gov.in/}}\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| footnotes              = \n}}\n'''Naraingarh''' (also: '''Narayangarh''') is a town, [[municipal committee]] and [[Naraingarh (Vidhan Sabha constituency)|assembly constituency]] in the [[Ambala district]] of the [[India]]n [[States and territories of India|state]] of [[Haryana]], located on the border with the Indian state of [[Himachal Pradesh]]. Due to its geographical location, Naraingarh plays an important role in local tourism, being located 39&nbsp;km from [[Ambala]], the district headquarter, 52&nbsp;km (32 miles) of [[Chandigarh]], the state capital, 144&nbsp;km (89 miles) of [[Shimla]], and 230&nbsp;km (142 miles) of [[New Delhi]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5803752,
+"ns": 0,
+"title": "Narasaraopet",
+"revisions": [
+{
+"revid": 1388145457,
+"parentid": 1376919085,
+"timestamp": "2026-11-26T20:12:47Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=November 2018}}\n{{Use Indian English|date=November 2018}}\n{{Infobox settlement\n| name                   = Narasaraopeta\n| other_name             = \n| nickname               = \n| type                   = [[List of districts of Andhra Pradesh|District Headquarter]]<br>[[List of urban local bodies in Andhra Pradesh|Municipal Town]]\n| image                  = Narasaraopet Town areal view at Mallamma center.jpg\n| alt                    = Aerial view of Narasaraopet\n| caption                = \n| pushpin_map            = India Andhra Pradesh#India#Asia#World\n| pushpin_label_position = \n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|16.235965|N|80.049798|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Palnadu district|Palnadu]]\n| established_title      = \n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = <ref name=\"profile\">{{cite web|title=Basic Information of Municipality|url=http://cdma.ap.gov.in/NARASARAOPET/Basic_information_Municipality.html|website=Municipal Administration & Urban Development Department|publisher=Government of Andhra Pradesh|access-date=20 June 2015|archive-url=https://web.archive.org/web/20141017213400/http://cdma.ap.gov.in/NARASARAOPET/Basic_information_Municipality.html|archive-date=17 October 2014|url-status=dead}}</ref>\n| area_rank              = \n| area_total_km2         = 7.65\n| elevation_footnotes    = \n| elevation_m            = 55\n| population_total       = 116250\n| population_as_of       = 2011\n| population_rank        = [[List of most populous cities in India|288th in India]] and\n[[List of cities in Andhra Pradesh#List of cities|28th in Andhra Pradesh]]\n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = <ref name=\"population\">{{cite web |title=Statistical Abstract of Andhra Pradesh, 2015 |url=https://desap.cgg.gov.in/jsp/website/gallery/Statistical%20Abstract%202015.pdf |website=Directorate of Economics & Statistics |publisher=Government of Andhra Pradesh |access-date=26 April 2019 |pages=43 |archive-url=https://web.archive.org/web/20190714020914/https://desap.cgg.gov.in/jsp/website/gallery/Statistical%20Abstract%202015.pdf |archive-date=14 July 2019 |url-status=dead }}</ref>\n| population_metro       = \n| population_metro_footnotes = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Telugu language|Telugu]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 522601, 522602\n| area_code_type         = Telephone code\n| area_code              = +91–8647\n| registration_plate     = AP-07\n| website                = {{URL|http://narasaraopet.cdma.ap.gov.in/en}}\n| footnotes              = \n}}\n'''Narasaraopeta''' is a town and district headquarters of [[Palnadu district|Palnadu District]] of the Indian state of [[Andhra Pradesh]]. The town is a [[municipality]] and mandal headquarters of [[Narasaraopet mandal]] and Headquarters of [[Narasaraopet revenue division]]. The town also is the seat of the court of Additional District Judge.<ref>{{cite web|title=Guntur District Mandals|url=http://censusindia.gov.in/2011census/maps/atlas/28part32.pdf |publisher=Census of India|access-date=19 January 2015|pages=76,109}}</ref><ref>{{cite web|title=District Census Handbook – Guntur |url=http://www.censusindia.gov.in/2011census/dchb/2817_PART_B_DCHB_GUNTUR.pdf|website=Census of India|access-date=18 January 2015|page=14,46}}</ref> [[Kotappakonda]] ([[Nallamala Forest|Nallamala Forest region]]) in Narasaraopeta is famous for Kotappakonda Tirunalla and is considered a holy place. The town is also referred as the 'Gateway of Palnadu'. The main offices of [[Nagarjuna Sagar Dam|Nagarjuna Sagar]] Jawahar Canal (N.S. Right Canal) Operation & Maintenance Lingamguntla Circle known as NSJC O&M Circle, Lingamguntla<ref>{{Cite web|title=NAGARJUNASAGAR DAM|url=https://irrigationap.cgg.gov.in/wrd/static/approjects/Nagarjuna.html|access-date=2020-10-28|website=irrigationap.cgg.gov.in|archive-date=16 April 2024|archive-url=https://web.archive.org/web/20240416064910/https://irrigationap.cgg.gov.in/wrd/static/approjects/Nagarjuna.html|url-status=dead}}</ref> are located in this town."
+}
+}
+}
+]
+},
+{
+"pageid": 5803871,
+"ns": 0,
+"title": "Narnaul",
+"revisions": [
+{
+"revid": 1378808956,
+"parentid": 1375573421,
+"timestamp": "2026-10-06T06:22:34Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=January 2018}}\n{{Use Indian English|date=January 2018}}\n{{Infobox settlement\n| name                   = Narnaul\n| native_name            = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang       = Unsourced\n| type                   = [[City]]\n| image                  = File:Jal Mahal of Narnaul,Haryana, India..JPG\n| alt                    = Jal Mahal of Narnaul, Mahendragarh district, Haryana, India\n| caption                = Jal Mahal of Narnaul, Haryana\n| image_flag             = \n| motto                  = \n| image_map              = \n| map_alt                = \n| map_caption            = Location of Narnaul in Mahendragarh district, Haryana, India\n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = left\n| pushpin_alt            = \n| pushpin_caption        = \n| coordinates            = {{coord|28|02|40|N|76|06|20|E|display=inline,title}}\n| coor_pinpoint          = \n| coordinates_footnotes  = \n| subdivision_type       = [[Country]]\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and union territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[District]]\n| subdivision_name2      = [[Mahendragarh district|Mahendragarh]]\n| subdivision_type3      = \n| subdivision_name3      = \n| established_title      = \n| established_date       = \n| founder                = \n| seat_type              = \n| seat                   = Government of Haryana\n| government_footnotes   = \n| leader_party           = \n| leader_title           = \n| leader_name            = \n| unit_pref              = Metric\n<!-- ALL fields with measurements have automatic unit conversion -->\n<!-- for references: use <ref> tags -->\n| area_footnotes         = \n| area_urban_footnotes   = <!-- <ref> </re> -->\n| area_rural_footnotes   = <!-- <ref> </re> -->\n| area_metro_footnotes   = <!-- <ref> </re> -->\n| area_magnitude         = <!-- <ref> </re> -->\n| area_note              = \n| area_water_percent     = \n| area_rank              = \n| area_blank1_title      = \n| area_blank2_title      = <!-- square kilometers -->\n| area_total_km2         = \n| area_land_km2          = \n| area_water_km2         = \n| area_urban_km2         = \n| area_rural_km2         = \n| area_metro_km2         = \n| area_blank1_km2        = \n| area_blank2_km2        = <!-- hectares -->\n| area_total_ha          = \n| area_land_ha           = \n| area_water_ha          = \n| area_urban_ha          = \n| area_rural_ha          = \n| area_metro_ha          = \n| area_blank1_ha         = \n| area_blank2_ha         = \n| length_km              = \n| width_km               = \n| dimensions_footnotes   = \n| elevation_footnotes    = \n| elevation_m            = 318\n| population_footnotes   = \n| population_total       = 1,45,897\n| population_as_of       = 2011\n| population_density_km2 = \n| population_note        = \n| time_zone1             = IST\n| utc_offset1            = +05:30\n| time_zone1_DST         = \n| utc_offset1_DST        = \n| postal_code_type       = Postal code of India\n| postal_code            = 123001\n| area_code_type         = \n| area_code              = 01282\n| iso_code               = [[ISO 3166-2:IN|IN-HR]]\n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Hindi]], [[Haryanvi language|Haryanvi]]<ref>{{cite web |title=Haryanvi |url=https://www.ethnologue.com/language/bgc |website=Ethnologue |access-date=8 February 2020 |language=en}}</ref> & [[English language|English]]\n registration_plate = HR-35 xxxx ([[Commercial vehicle|for non-commercial vehicles]]) <br /> HR-66 xxxx ([[Commercial vehicle|for commercial vehicles]])\n| custom_label1_sec1     = [[Human sex ratio|Sex ratio]]\n| custom_data1_sec1      = 901 [[male|♂]]/[[female|♀]]\n| custom_label1_sec2     = [[Climate of India|Climate]]\n| custom_data1_sec2      = [[Climatic regions of India|Cw]] {{small|([[Köppen climate classification|Köppen]])}}\n| custom_label2_sec2     = [[Precipitation (meteorology)|Precipitation]]\n| custom_data2_sec2      = {{convert|570|mm|in}}\n| custom_label3_sec2     = Avg. summer temperature\n| custom_data3_sec2      = {{convert|38|°C|°F}}\n| custom_label4_sec2     = Avg. winter temperature\n| custom_data4_sec2      = {{convert|04|°C|°F}}\n| website                = {{URL|https://mahendragarh.gov.in}}\n| footnotes              = \n| official_name          = \n}}\n\n'''Narnaul''' is a city, a [[Municipal Council]], and location of headquarters of the [[Mahendragarh district]] in the [[India]]n [[States and territories of India|state]] of [[Haryana]]. It is located in the [[National Capital Region of India]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5803884,
+"ns": 0,
+"title": "Narnaund",
+"revisions": [
+{
+"revid": 1376919717,
+"parentid": 1350328182,
+"timestamp": "2026-09-27T00:26:46Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=January 2018}}\n{{Use Indian English|date=January 2018}}\n{{Infobox settlement\n| name = Narnaund\n| other_name = \n| type = city\n| image = \n| alt = \n| caption = \n| nickname = \n| pushpin_map = India Haryana#India3\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Haryana, India\n| coordinates = {{coord|29.22|N|76.15|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = [[India]]\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name1 = [[Haryana]]\n| subdivision_name2 = [[Hansi district|Hansi]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_total_km2 = \n| area_rank = \n| elevation_footnotes = \n| elevation_m = 208\n| population_total = 17242\n| population_as_of = 2011\n| population_footnotes = \n| population_density_km2 = auto\n| population_rank = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 125039\n| registration_plate = HR\n| website = {{URL|haryana.gov.in}}\n| footnotes = \n| demographics1_info1 = [[Hindi language|Hindi]]\n}}\n'''Narnaund''' is an emerging city on Hansi–Chandigarh highway, a [[municipal committee]] and [[Narnaund (Vidhan Sabha constituency)]], in [[Hansi district]] in the [[India]]n [[States and territories of India|state]] of [[Haryana]].  The city Hansi is approximately 22&nbsp;km away and another city Jind is 25&nbsp;km. Narnaund is famous for its 'Main Bazar' as people from adjacent villages used to go there for purchases. The market has now developed to outer regions of the city also. Narnaund has famous Devraj-Mandir where people flock in large numbers on [[Ekadashi]]."
+}
+}
+}
+]
+},
+{
+"pageid": 5803924,
+"ns": 0,
+"title": "Narsipatnam",
+"revisions": [
+{
+"revid": 1391959053,
+"parentid": 1376919981,
+"timestamp": "2026-12-17T00:38:41Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|City  in Andhra Pradesh, India}}\n{{Original research|date=January 2024}}\n{{Use dmy dates|date=October 2018}}\n{{Use Indian English|date=October 2018}}\n{{Infobox settlement\n| name                   = Narsipatnam\n| native_name            = \n| native_name_lang       = te\n| other_name             = \n| nickname               = \n| type                   = Town\n| image                  = Narsipatnam Road Railway station nameboard.jpg\n| alt                    = \n| caption                = Narsipatnam Road railway station\n| pushpin_map            = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Andhra Pradesh, India\n| coordinates            = {{coord|17.665|N|82.614|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = India\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Andhra Pradesh]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Anakapalle district|Anakapalle]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = [[Municipalities in India|Municipality]]\n| governing_body         = [[Narsipatnam Municipality]]<br/>[[Anakapalle Metropolitan Region Development Authority|VMRDA]]\n| unit_pref              = Metric\n| area_footnotes         = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|access-date=29 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016}}</ref>\n| area_rank              = \n| area_total_km2         = 42.00\n| elevation_footnotes    = \n| elevation_m            = 58\n| population_total       = 33757\n| population_as_of       = 2011\n| population_rank\nPopulation 2018  94088 = \n| population_density_km2  = auto\n| population_demonym      = \n| population_footnotes    = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=604773|publisher=The Registrar General & Census Commissioner, India|access-date=1 September 2014}}</ref>\n| demographics_type1      = Languages\n| demographics1_title1    = Official\n| demographics1_info1     = [[Telugu language|Telugu]]\n| time_zone1              = [[Indian Standard Time|IST]]\n| utc_offset1             = +5:30\n| postal_code_type        = [[Postal Index Number|PIN]]\n| postal_code             = 531116\n| area_code_type          = [[Telephone numbers in India|Telephone code]]\n| area_code               = \n| registration_plate_type = [[Vehicle registration plates of India|Vehicle Registration]]\n| registration_plate      = [[List of RTO districts in India|AP31 (Former)]]<br /> AP39 (from 30 January 2019)<ref>{{cite news |title=New 'AP 39' code to register vehicles in Andhra Pradesh launched |url=http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |access-date=9 June 2019 |work=The New Indian Express |date=31 January 2019 |location=Vijayawada |archive-date=28 July 2019 |archive-url=https://web.archive.org/web/20190728113337/http://www.newindianexpress.com/cities/vijayawada/2019/jan/31/new-ap-39-code-to-register-vehicles-in-state-launched-1932417.html |url-status=dead }}</ref>\n| website                 = \n| footnotes               = \n| official_name           = \n| leader_title            = [[Member of the Legislative Assembly (India)|MLA]]\n| leader_name             = Chintakayala ayyanna patrudu\n}}\n\n'''Narsipatnam''' is a town in [[Anakapalli district|Anakapalle district]] of the [[States and union territories of India|Indian state]] of Andhra Pradesh. It was upgraded from  a [[gram panchayat]] into [[municipality]] in 2012.<ref>{{Cite web|url=https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-09-26/Narsipatnam-still-a-panchayat/255847|title=Narsipatnam still a 'panchayat'|last=Object|first=object|date=2016-09-26|website=www.thehansindia.com|access-date=2019-06-12}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 5803929,
+"ns": 0,
+"title": "Narwana",
+"revisions": [
+{
+"revid": 1376920072,
+"parentid": 1361860666,
+"timestamp": "2026-09-27T00:28:38Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{more citations needed|date=January 2012}}\n{{Use dmy dates|date=December 2017}}\n{{Use Indian English|date=December 2017}}\n\n<!-- See [[Wikipedia:WikiProject Indian cities]] for details -->\n{{Infobox settlement\n| name                   = Narwana\n| other_name             = \n| nickname               = \n| type                   = [[Town]]\n| image                  = Skyline from Narwana Railway Station.jpg\n| alt                    = \n| caption                = A view of Narwana railway station (Jind district, Haryana)\n| pushpin_map            = India Haryana#India3\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Haryana, India\n| coordinates            = {{coord|29.616667|N|76.1116667|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Haryana]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Jind district|Jind]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = \n| named_for              = \n| government_type        = \n| governing_body         = \n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 225.16\n| population_total       = 62,090\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Spoken\n| demographics1_info1    = [[Haryanvi language|Haryanvi]] and [[Hindi language|Hindi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 126116\n| area_code_type         = Telephone code\n| area_code              = 01684\n| registration_plate     = HR-32\n| website                = \n| footnotes              = \n| official_name          = Narwana\n}}\n\n<ref>{{Cite web |title=Narwana – Haryana Tourism |url=https://haryanatourism.gov.in/places_of_interest/narwana/ |access-date=2026-02-21 |language=en-US}}</ref>'''Narwana''' is a [[town]] and a [[municipal council]], just 36 km from [[Jind|Jind city]] in [[Jind district]] in the [[States and union territories of India|Indian state]] of [[Haryana]]."
+}
+}
+}
+]
+},
+{
+"pageid": 7515436,
+"ns": 0,
+"title": "Nagari, Chittoor district",
+"revisions": [
+{
+"revid": 1388037298,
+"parentid": 1384086104,
+"timestamp": "2026-11-26T11:23:27Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Multiple issues|\n{{More citations needed|date=August 2010}}\n{{original research|date=August 2017}}\n}}\n{{Use dmy dates|date=February 2019}}\n{{Use Indian English|date=February 2019}}\n{{Infobox settlement\n| name = Nagari\n| native_name = <!-- Please do not add any Indic script in this infobox, per WP:INDICSCRIPT policy. -->\n| native_name_lang = \n| other_name = \n| type = [[Town]]\n| image = Sai Baba Mandir Nagari.jpg\n| alt = Sri Shirdi Sai Divyadhamam Temple in Nagari\n| caption = Sri Shirdi Sai Divyadhamam Temple in Nagari.\n| nickname = \n| pushpin_map = India Andhra Pradesh\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates = {{coord|13.3214|N|79.5856|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = India\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Andhra Pradesh]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Chittoor district|Chittoor]]\n| subdivision_type3 = [[List of mandals in Andhra Pradesh|Mandal]]\n| subdivision_name3 = Nagari\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = \n| government_type = Legislative assembly of [[Andhra Pradesh]]\n| governing_body = Nagari Municipality,[[Tirupati Urban Development Authority]](TUDA)\n| leader_title = [[Member of Legislative Assembly (India)|MLA]]\n| leader_name = [[Gali Bhanuprakash Naidu]]\n| unit_pref = Metric\n| area_footnotes = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|access-date=29 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016}}</ref>\n| area_total_km2 = 35.45\n| area_rank = \n| elevation_footnotes = \n| elevation_m = 115\n| population_footnotes = <ref name=population>{{cite web|title=Census 2011|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=629644|publisher=The Registrar General & Census Commissioner, India|access-date=1 September 2014}}</ref>\n| population_total = 62253\n| population_as_of = 2011\n| population_rank = \n| population_density_km2 = auto\n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Telugu language|Telugu]]\n| demographics1_title2 = Regional\n| demographics1_info2 = [[Telugu language|Telugu]],[[Tamil language|Tamil]]<ref name=\"language\">{{Cite web |title=Table C-16 Population by Mother Tongue: Andhra Pradesh |url=https://censusindia.gov.in/nada/index.php/catalog/10193/download/13305/DDW-C16-STMT-MDDS-2800.XLSX |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]]\n| postal_code = 517590\n| area_code_type = Telephone code\n| area_code = 91-8577\n| registration_plate = AP-03, AP-39 (New)\n| website = {{URL|cdma.ap.gov.in/Nagari/|Nagari Municipality}}\n| footnotes = \n}}\n'''Nagari''' is a town in [[Chittoor district]] of the Indian state of [[Andhra Pradesh]].<ref name=\"na ref1\">{{cite news |title=Suspend 5 MPTC members for 'ignoring' party whip: Roja |url=https://www.thehindu.com/news/national/andhra-pradesh/suspend-5-mptc-members-for-ignoring-party-whip-roja/article36687270.ece |archive-url=https://web.archive.org/web/20210926194848/https://www.thehindu.com/news/national/andhra-pradesh/suspend-5-mptc-members-for-ignoring-party-whip-roja/article36687270.ece |url-status=live |archive-date=26 September 2021 |access-date=17 October 2021 |publisher=thehindu.com |url-access=limited |date=27 September 2021}}</ref> It is the mandal headquarters of [[Nagari mandal]] in [[Chittoor revenue division, Andhra Pradesh|Nagari revenue division]].<ref>{{cite web |title=Chittoor District Mandals |url=http://censusindia.gov.in/2011census/maps/atlas/28part32.pdf|publisher=Census of India |access-date=19 June 2015|pages=482, 516}}</ref><ref name=census>{{cite web|title=District Census Handbook - Chittoor |url=http://www.censusindia.gov.in/2011census/dchb/2823_PART_B_DCHB_CHITTOOR.pdf|website=Census of India|access-date=20 January 2016|pages=22–23}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 9086976,
+"ns": 0,
+"title": "Nandigama",
+"revisions": [
+{
+"revid": 1375287165,
+"parentid": 1374012311,
+"timestamp": "2026-09-16T23:06:51Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{other uses|Nandigama (disambiguation)}}\n{{Use dmy dates|date=January 2019}}\n{{Use Indian English|date=January 2019}}\n{{Infobox settlement\n| name               = Nandigama\n| native_name        = \n| native_name_lang   = te\n| other_name         = \n| type    = Town\n| nickname           = \n| pushpin_map        = India Andhra Pradesh#India\n| pushpin_label_position = right\n| pushpin_alt    = \n| pushpin_caption = Location in Andhra Pradesh, India\n| coordinates        = {{coord|16.7763|N|80.2853|E|display=inline,title}}\n| subdivision_type   = Country\n| subdivision_name   = {{flag|India}}\n| subdivision_type1  = [[States and union territories of India|State]]\n| subdivision_type2  = [[List of regions of India|Region]]\n| subdivision_type3  = [[List of districts of India|District]]\n| subdivision_name1  = [[Andhra Pradesh]]\n| subdivision_name2  = [[Coastal Andhra]]\n| subdivision_name3  = [[NTR District|NTR]]\n| established_title  = <!-- Established -->\n| established_date   = \n| founder            = \n| named_for          = \n| government_footnotes = <ref name=civicbody>{{cite web|title=Municipalities, Municipal Corporations & UDAs|url=http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|website=Directorate of Town and Country Planning|publisher=Government of Andhra Pradesh|access-date=29 January 2016|archive-url=https://web.archive.org/web/20160128175528/http://dtcp.ap.gov.in:9090/webdtcp/Municipalities%20List-110.pdf|archive-date=28 January 2016}}</ref>\n| government_type    = [[Municipality]]\n| governing_body     = \n| leader_party       = \n| leader_title       = [[Municipality#Administration|Chairman]]\n| leader_name        = Tummala Srinivas Babu\n| unit_pref          = Metric\n| area_footnotes     = <ref name=census>{{cite web|title=District Census Handbook - Krishna|url=http://www.censusindia.gov.in/2011census/dchb/2816_PART_B_DCHB_KRISHNA.pdf|website=Census of India|access-date=16 February 2016|page=16,214}}</ref>\n| area_total_km2     = 21.07\n| area_rank          = \n| elevation_footnotes = \n| elevation_m        = 21\n| population_total   = 44359\n| population_as_of   = 2011\n| population_footnotes = <ref name=population>{{cite web|title=Census 2011 |url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=626803|publisher=The Registrar General & Census Commissioner, India|access-date=26 July 2014}}</ref>\n| population_density_km2 = auto\n| population_rank    = \n| population_demonym = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| time_zone1          = [[Indian Standard Time|IST]]\n| utc_offset1        = +5:30\n| postal_code_type   = [[Postal Index Number|PIN]]\n| postal_code        = 521 185\n| area_code          = +91–8678\n| area_code_type     = Telephone code\n| registration_plate = AP–16\n| website            = \n| footnotes          = \n| demographics1_info1 = [[Telugu language|T]]\n| custom_label2_sec1   = [[Vidhan Sabha]] constituency\n| custom_data2_sec1   = Nandigama\n| mapframe          = yes\n| mapframe-zoom     = 13\n| map_caption        = Interactive map\n}}\n\n'''Nandigama''' is a town in [[NTR district]] of the [[India]]n state of [[Andhra Pradesh]]. It is a [[Municipality]] and also the headquarters of [[Nandigama mandal]] in [[Nandigama revenue division]].<ref name=\"census\" /><ref>{{cite web|title=Krishna District Mandals |url=http://www.censusindia.gov.in/2011census/maps/atlas/28part31.pdf|publisher=Census of India |access-date=17 July 2015|pages=476, 523}}</ref>"
+}
+}
+}
+]
+},
+{
+"pageid": 11494187,
+"ns": 0,
+"title": "Maur Mandi",
+"revisions": [
+{
+"revid": 1376418390,
+"parentid": 1338036025,
+"timestamp": "2026-09-24T01:42:35Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n{{more citations needed|date=October 2014}}\n{{Infobox settlement\n| name                   = Maur Mandi\n| native_name            = \n| native_name_lang       = मौड़ मंडी\n| other_name             = Maur\n| nickname               = \n| type                   = Town\n| image                  = \n| alt                    = \n| caption                = \n| pushpin_map            = India Punjab\n| pushpin_label_position = right\n| pushpin_alt            = \n| pushpin_caption        = Location in Punjab, India\n| coordinates            = {{coord|30.08|N|75.25|E|display=inline,title}}\n| subdivision_type       = Country\n| subdivision_name       = {{flag|India}}\n| subdivision_type1      = [[States and territories of India|State]]\n| subdivision_name1      = [[Punjab, India|Punjab]]\n| subdivision_type2      = [[List of districts of India|District]]\n| subdivision_name2      = [[Bathinda district|Bathinda]]\n| established_title      = <!-- Established -->\n| established_date       = \n| founder                = Maan singh\n| named_for              = \n| government_type        = Democracy\n| unit_pref              = Metric\n| area_footnotes         = \n| area_rank              = \n| area_total_km2         = \n| elevation_footnotes    = \n| elevation_m            = 212\n| population_total       = 31,849\n| population_as_of       = 2011\n| population_rank        = \n| population_density_km2 = auto\n| population_demonym     = \n| population_footnotes   = \n| demographics_type1     = Languages\n| demographics1_title1   = Official\n| demographics1_info1    = [[Punjabi language|Punjabi]]\n| time_zone1             = [[Indian Standard Time|IST]]\n| utc_offset1            = +5:30\n| postal_code_type       = [[Postal Index Number|PIN]]\n| postal_code            = 151509\n| registration_plate     = PB 80\n| website                = \n| footnotes              = \n}}\n'''Maur''' is a sub-town of [[Bathinda]] [[City]] and a [[municipal council]] in [[Bathinda district]] in the [[India]]n [[States and territories of India|state]] of [[Punjab (India)|Punjab]].It has a class II Municipal committee, located on the [[Bathinda]]- [[Delhi]] railway line, and the [[Bathinda]]-[[Mohali]] (Ajitgarh) state highway (no. 12-A). This State Highway has now been upgraded to National Highway [[National Highway 148B (India)|NH 148B]] ([[Bathinda]]-[[Kotputli]], [[Jaipur]] National Highway). Maur Mandi is about 35&nbsp;km from [[Bathinda]] city."
+}
+}
+}
+]
+},
+{
+"pageid": 20674350,
+"ns": 0,
+"title": "Nanmanda",
+"revisions": [
+{
+"revid": 1383888911,
+"parentid": 1381639209,
+"timestamp": "2026-11-05T10:40:59Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Village in Kozhikode, Kerala, India}}\n{{Use dmy dates|date=December 2018}}\n{{Use Indian English|date=December 2018}}\n{{Infobox settlement\n| name = (Nanminda)\n| native_name = നന്മണ്ട\n| native_name_lang = ml\n| nickname = Good brain (നല്ല+മണ്ട) = നന്മണ്ട\n| type = village\n| image = File:Chembadicha ambalam (Nanjundeswara temple), Nanminda.jpg\n| alt = \n| caption = Chembadicha ambalam (Nanjundeswara temple), Nanminda.\n| pushpin_map = India Kerala\n| pushpin_label_position = right\n| pushpin_alt = \n| pushpin_caption = Location in Balussery, Kozhikode, Kerala, India\n| coordinates = {{coord|11|25|20|N|75|49|55|E|display=inline,title}}\n| subdivision_type = Country\n| subdivision_name = {{flag|India}}\n| subdivision_type1 = [[States and territories of India|State]]\n| subdivision_name1 = [[Kerala]]\n| subdivision_type2 = [[List of districts of India|District]]\n| subdivision_name2 = [[Kozhikode district|Kozhikode]]\n| established_title = <!-- Established -->\n| established_date = \n| founder = \n| named_for = Kshetra stalam (ക്ഷേത്രസ്ഥലം)\n| government_type = \n| governing_body = \n| unit_pref = Metric\n| area_footnotes = \n| area_rank = \n| area_total_km2 = \n| elevation_footnotes = \n| elevation_m = \n| population_total = 27316\n| population_as_of = 2011\n| population_rank = Normal\n| population_density_km2 = auto\n| population_demonym = \n| population_footnotes = \n| demographics_type1 = Languages\n| demographics1_title1 = Official\n| demographics1_info1 = [[Malayalam language|Malayalam]], [[English& Hindi language|English & Malayalam]]\n| time_zone1 = [[Indian Standard Time|IST]]\n| utc_offset1 = +5:30\n| postal_code_type = [[Postal Index Number|PIN]] 673 613 Sub Post Office.\n| postal_code = 6xxxxx\n| registration_plate = KL-76\n| website = \n| footnotes =\n}}\n\n'''Nanminda''' is a village in the [[Kozhikode district]] of [[Kerala]], India. located 2.8&nbsp;km from [[Balussery]] town, placing it in the outskirts of the town.<ref name=\"censusindia\">{{cite web|url=http://www.censusindia.gov.in/Census_Data_2001/Village_Directory/Population_data/Population_5000_and_Above.aspx|title=Census of India : Villages with population 5000 & above|publisher=Registrar General & Census Commissioner, India|accessdate=2008-12-10}}</ref> Nanminda is also written as \"Nanmanda\"."
+}
+}
+}
+]
+},
+{
+"pageid": 40978470,
+"ns": 0,
+"title": "Mawkyrwat",
+"revisions": [
+{
+"revid": 1349655855,
+"parentid": 1252798899,
+"timestamp": "2026-04-18T09:34:32Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{Short description|Village in Meghalaya, India}}\n{{Unreferenced|date=April 2026}}\n{{Use dmy dates|date=April 2018}}\n{{Use Indian English|date=April 2018}}\n'''Mawkyrwat''' is the headquarters of [[South West Khasi Hills district]] of [[Meghalaya]] state in India. It is situated at a distance of 75 km from the capital city of [[Shillong]].\n\n[[Nonglang]] is located nearby.\n\n[[File:P_20170518_153253.jpg|alt=A river in Mawkyrwat |center|250x250px|A river in Mawkyrwat ]]"
+}
+}
+}
+]
+},
+{
+"pageid": 47099950,
+"ns": 0,
+"title": "Nagari",
+"revisions": [
+{
+"revid": 1241037803,
+"parentid": 1241037396,
+"timestamp": "2024-08-18T23:41:05Z",
+"slots": {
+"main": {
+"contentmodel": "wikitext",
+"contentformat": "text/x-wiki",
+"content": "{{wiktionary|nagari}}\n'''Nagari''' may refer to:\n{{TOC right}}"
+}
+}
+}
+]
+}
+]
+},
+"source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2&titles=Markapur%2C%20Andhra%20Pradesh|Marthandam|Mathabhanga|Mattancherry|Maur%20Mandi|Mavelikkara|Mawkyrwat|Mawkyrwat%2C%20Meghalaya|Medinipur|Meenambakkam|Meham|Mehsana|Melur|Mettupalayam%2C%20Coimbatore|Mettur|Minicoy|Mira-Bhayandar|Modasa|Mohali|Moonak|Morinda|Motihari|Mukerian|Muktsar|Mumbai|Musiri|Muvattupuzha|Nabha|Nadaun|Nagamangala|Nagari|Nagari%2C%20Andhra%20Pradesh|Nagercoil|Nagrota%20Bagwan|Nahan|Naina%20Devi|Nakodar|Nalagarh|Nandigama|Nandigama%2C%20Andhra%20Pradesh|Nangal|Nanmanda|Naraingarh|Narasaraopet|Narasaraopet%2C%20Andhra%20Pradesh|Narnaul|Narnaund|Narsipatnam|Narsipatnam%2C%20Andhra%20Pradesh|Narwana",
+"titles_asked": [
+"Markapur, Andhra Pradesh",
+"Marthandam",
+"Mathabhanga",
+"Mattancherry",
+"Maur Mandi",
+"Mavelikkara",
+"Mawkyrwat",
+"Mawkyrwat, Meghalaya",
+"Medinipur",
+"Meenambakkam",
+"Meham",
+"Mehsana",
+"Melur",
+"Mettupalayam, Coimbatore",
+"Mettur",
+"Minicoy",
+"Mira-Bhayandar",
+"Modasa",
+"Mohali",
+"Moonak",
+"Morinda",
+"Motihari",
+"Mukerian",
+"Muktsar",
+"Mumbai",
+"Musiri",
+"Muvattupuzha",
+"Nabha",
+"Nadaun",
+"Nagamangala",
+"Nagari",
+"Nagari, Andhra Pradesh",
+"Nagercoil",
+"Nagrota Bagwan",
+"Nahan",
+"Naina Devi",
+"Nakodar",
+"Nalagarh",
+"Nandigama",
+"Nandigama, Andhra Pradesh",
+"Nangal",
+"Nanmanda",
+"Naraingarh",
+"Narasaraopet",
+"Narasaraopet, Andhra Pradesh",
+"Narnaul",
+"Narnaund",
+"Narsipatnam",
+"Narsipatnam, Andhra Pradesh",
+"Narwana"
+]
+}
