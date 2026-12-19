@@ -1,0 +1,17 @@
+year,n_train,n_test,rmse_baseline,rmse_with_x,coef_log_vehicles,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography,coef_log_two_wheelers
+2024,378,113,0.0670593,0.0669747,0.0172382,,,,0.126101,log_count,log_vehicles,0,state,
+2025,491,127,0.0601348,0.0606666,0.0170964,,,,-0.884416,log_count,log_vehicles,0,state,
+2026,618,66,0.0438561,0.0438771,0.0150331,,,,-0.0479098,log_count,log_vehicles,0,state,
+pooled,,306,0.0598023,0.0599933,,19,33,0.48685,-0.319327,log_count,log_vehicles,0,state,
+2024,345,117,0.0881118,0.0877523,-0.0446923,,,,0.407971,log_count,log_vehicles,1,state,
+2025,462,123,0.0567483,0.0570326,-0.0421607,,,,-0.501088,log_count,log_vehicles,1,state,
+2026,585,99,0.0484542,0.0516249,-0.0324059,,,,-6.54367,log_count,log_vehicles,1,state,
+pooled,,339,0.067332,0.0679425,,14,33,0.48685,-0.906745,log_count,log_vehicles,1,state,
+2024,378,113,0.0670593,0.0680319,,,,,-1.45032,log_count,log_two_wheelers,0,state,0.0265498
+2025,491,127,0.0601348,0.0607513,,,,,-1.02525,log_count,log_two_wheelers,0,state,0.0174912
+2026,618,66,0.0438561,0.04413,,,,,-0.624515,log_count,log_two_wheelers,0,state,0.0163165
+pooled,,306,0.0598023,0.0605059,,20,33,0.296206,-1.17654,log_count,log_two_wheelers,0,state,
+2024,345,117,0.0881118,0.0871214,,,,,1.12405,log_count,log_two_wheelers,1,state,-0.0381225
+2025,462,123,0.0567483,0.0556999,,,,,1.84734,log_count,log_two_wheelers,1,state,-0.040681
+2026,585,99,0.0484542,0.0516909,,,,,-6.67995,log_count,log_two_wheelers,1,state,-0.0354271
+pooled,,339,0.067332,0.0672725,,15,33,0.728332,0.0883813,log_count,log_two_wheelers,1,state,

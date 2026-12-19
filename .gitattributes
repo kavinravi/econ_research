@@ -13,3 +13,4 @@ data/boundaries/raw/*.shp filter=lfs diff=lfs merge=lfs -text
 data/covid19_cases/raw/districts.csv filter=lfs diff=lfs merge=lfs -text
 data/nfhs5_districts/raw/*.xlsx filter=lfs diff=lfs merge=lfs -text
 data/niti_mpi/raw/*.pdf filter=lfs diff=lfs merge=lfs -text
+data/vahan_registrations/raw/*.parquet filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,37 @@
+state,in_source,first_month,last_month,months,months_class_total_differs_over_5pct,registrations_total_2025
+andaman and nicobar islands,True,202101,202608,68,0,9666
+andhra pradesh,True,202101,202608,68,0,930136
+arunachal pradesh,True,202101,202608,68,1,40163
+assam,True,202101,202608,68,0,595468
+bihar,True,202101,202608,68,0,1505986
+chandigarh,True,202101,202608,68,0,50465
+chhattisgarh,True,202101,202608,68,3,735733
+dadra and nagar haveli and daman and diu,True,202101,202608,68,0,27168
+delhi,True,202101,202608,68,0,811340
+goa,True,202101,202608,68,2,86274
+gujarat,True,202101,202608,68,0,2090060
+haryana,True,202101,202608,68,8,1068563
+himachal pradesh,True,202101,202608,68,6,130197
+jammu and kashmir,True,202101,202608,68,0,190113
+jharkhand,True,202101,202608,68,0,677530
+karnataka,True,202101,202608,68,0,1907249
+kerala,True,202101,202608,68,0,864804
+ladakh,False,,,,,
+lakshadweep,True,202101,202608,68,3,820
+madhya pradesh,True,202101,202608,68,0,1690574
+maharashtra,True,202101,202608,68,0,3287577
+manipur,True,202101,202608,68,12,35764
+meghalaya,True,202101,202608,68,0,43658
+mizoram,True,202101,202608,68,5,30809
+nagaland,True,202101,202608,68,0,27052
+odisha,False,,,,,
+puducherry,True,202101,202608,68,1,73806
+punjab,True,202101,202608,68,1,789258
+rajasthan,True,202101,202608,68,0,1625735
+sikkim,True,202101,202608,68,26,10624
+tamil nadu,True,202101,202608,68,0,2108007
+telangana,False,,,,,
+tripura,True,202101,202608,68,0,55569
+uttar pradesh,True,202101,202608,68,0,4074129
+uttarakhand,True,202101,202608,68,0,293081
+west bengal,True,202101,202608,68,0,1279686
