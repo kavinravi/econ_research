@@ -1,0 +1,111 @@
+year,festival,holiday,community,date,quarter,run_up_days,source_file,page
+2017,holi,Holi,hindu,2017-03-13,1,14,dopt_holidays_2017.pdf,4
+2017,good_friday,Good Friday,christian,2017-04-14,2,14,dopt_holidays_2017.pdf,4
+2017,easter,Easter Sunday (Good Friday plus two days),christian,2017-04-16,2,14,dopt_holidays_2017.pdf,4
+2017,eid_al_fitr,Id-ul-Fitr,muslim,2017-06-26,2,30,dopt_holidays_2017.pdf,4
+2017,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2017-09-02,3,14,dopt_holidays_2017.pdf,4
+2017,dussehra,Dussehra,hindu,2017-09-30,3,14,dopt_holidays_2017.pdf,4
+2017,muharram,Muharram,muslim,2017-10-01,4,14,dopt_holidays_2017.pdf,4
+2017,diwali,Diwali (Deepavali),hindu,2017-10-19,4,30,dopt_holidays_2017.pdf,4
+2017,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2017-11-04,4,14,dopt_holidays_2017.pdf,4
+2017,milad_un_nabi,Milad-un-Nabi,muslim,2017-12-02,4,14,dopt_holidays_2017.pdf,4
+2017,christmas,Christmas Day,christian,2017-12-25,4,14,dopt_holidays_2017.pdf,4
+2018,holi,Holi,hindu,2018-03-02,1,14,dopt_holidays_2018.pdf,4
+2018,good_friday,Good Friday,christian,2018-03-30,1,14,dopt_holidays_2018.pdf,4
+2018,easter,Easter Sunday (Good Friday plus two days),christian,2018-04-01,2,14,dopt_holidays_2018.pdf,4
+2018,eid_al_fitr,Id-ul-Fitr,muslim,2018-06-16,2,30,dopt_holidays_2018.pdf,4
+2018,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2018-08-22,3,14,dopt_holidays_2018.pdf,4
+2018,muharram,Muharram,muslim,2018-09-21,3,14,dopt_holidays_2018.pdf,4
+2018,dussehra,Dussehra,hindu,2018-10-19,4,14,dopt_holidays_2018.pdf,4
+2018,diwali,Diwali (Deepavali),hindu,2018-11-07,4,30,dopt_holidays_2018.pdf,4
+2018,milad_un_nabi,Milad-un-Nabi,muslim,2018-11-21,4,14,dopt_holidays_2018.pdf,4
+2018,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2018-11-23,4,14,dopt_holidays_2018.pdf,4
+2018,christmas,Christmas Day,christian,2018-12-25,4,14,dopt_holidays_2018.pdf,4
+2019,holi,Holi,hindu,2019-03-21,1,14,dopt_holidays_2019.pdf,4
+2019,good_friday,Good Friday,christian,2019-04-19,2,14,dopt_holidays_2019.pdf,4
+2019,easter,Easter Sunday (Good Friday plus two days),christian,2019-04-21,2,14,dopt_holidays_2019.pdf,4
+2019,eid_al_fitr,Id-ul-Fitr,muslim,2019-06-05,2,30,dopt_holidays_2019.pdf,4
+2019,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2019-08-12,3,14,dopt_holidays_2019.pdf,4
+2019,muharram,Muharram,muslim,2019-09-10,3,14,dopt_holidays_2019.pdf,4
+2019,dussehra,Dussehra,hindu,2019-10-08,4,14,dopt_holidays_2019.pdf,4
+2019,diwali,Diwali (Deepavali),hindu,2019-10-27,4,30,dopt_holidays_2019.pdf,4
+2019,milad_un_nabi,Milad-un-Nabi,muslim,2019-11-10,4,14,dopt_holidays_2019.pdf,4
+2019,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2019-11-12,4,14,dopt_holidays_2019.pdf,4
+2019,christmas,Christmas Day,christian,2019-12-25,4,14,dopt_holidays_2019.pdf,4
+2020,holi,Holi,hindu,2020-03-10,1,14,dopt_holidays_2020.pdf,4
+2020,good_friday,Good Friday,christian,2020-04-10,2,14,dopt_holidays_2020.pdf,4
+2020,easter,Easter Sunday (Good Friday plus two days),christian,2020-04-12,2,14,dopt_holidays_2020.pdf,4
+2020,eid_al_fitr,Id-ul-Fitr,muslim,2020-05-25,2,30,dopt_holidays_2020.pdf,4
+2020,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2020-08-01,3,14,dopt_holidays_2020.pdf,4
+2020,muharram,Muharram,muslim,2020-08-30,3,14,dopt_holidays_2020.pdf,4
+2020,dussehra,Dussehra,hindu,2020-10-25,4,14,dopt_holidays_2020.pdf,4
+2020,milad_un_nabi,Milad-un-Nabi,muslim,2020-10-30,4,14,dopt_holidays_2020.pdf,4
+2020,diwali,Diwali (Deepavali),hindu,2020-11-14,4,30,dopt_holidays_2020.pdf,4
+2020,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2020-11-30,4,14,dopt_holidays_2020.pdf,4
+2020,christmas,Christmas Day,christian,2020-12-25,4,14,dopt_holidays_2020.pdf,4
+2021,holi,Holi,hindu,2021-03-29,1,14,dopt_holidays_2021.pdf,4
+2021,good_friday,Good Friday,christian,2021-04-02,2,14,dopt_holidays_2021.pdf,4
+2021,easter,Easter Sunday (Good Friday plus two days),christian,2021-04-04,2,14,dopt_holidays_2021.pdf,4
+2021,eid_al_fitr,Id-ul-Fitr,muslim,2021-05-14,2,30,dopt_holidays_2021.pdf,4
+2021,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2021-07-21,3,14,dopt_holidays_2021.pdf,4
+2021,muharram,Muharram,muslim,2021-08-19,3,14,dopt_holidays_2021.pdf,4
+2021,dussehra,Dussehra,hindu,2021-10-15,4,14,dopt_holidays_2021.pdf,4
+2021,milad_un_nabi,Milad-un-Nabi,muslim,2021-10-19,4,14,dopt_holidays_2021.pdf,4
+2021,diwali,Diwali (Deepavali),hindu,2021-11-04,4,30,dopt_holidays_2021.pdf,4
+2021,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2021-11-19,4,14,dopt_holidays_2021.pdf,4
+2021,christmas,Christmas Day,christian,2021-12-25,4,14,dopt_holidays_2021.pdf,4
+2022,holi,Holi,hindu,2022-03-18,1,14,dopt_holidays_2022.pdf,4
+2022,good_friday,Good Friday,christian,2022-04-15,2,14,dopt_holidays_2022.pdf,4
+2022,easter,Easter Sunday (Good Friday plus two days),christian,2022-04-17,2,14,dopt_holidays_2022.pdf,4
+2022,eid_al_fitr,Id-ul-Fitr,muslim,2022-05-03,2,30,dopt_holidays_2022.pdf,4
+2022,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2022-07-10,3,14,dopt_holidays_2022.pdf,4
+2022,muharram,Muharram,muslim,2022-08-09,3,14,dopt_holidays_2022.pdf,4
+2022,dussehra,Dussehra,hindu,2022-10-05,4,14,dopt_holidays_2022.pdf,4
+2022,milad_un_nabi,Milad-un-Nabi,muslim,2022-10-09,4,14,dopt_holidays_2022.pdf,4
+2022,diwali,Diwali (Deepavali),hindu,2022-10-24,4,30,dopt_holidays_2022.pdf,4
+2022,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2022-11-08,4,14,dopt_holidays_2022.pdf,4
+2022,christmas,Christmas Day,christian,2022-12-25,4,14,dopt_holidays_2022.pdf,4
+2023,holi,Holi,hindu,2023-03-08,1,14,dopt_holidays_2023.pdf,4
+2023,good_friday,Good Friday,christian,2023-04-07,2,14,dopt_holidays_2023.pdf,4
+2023,easter,Easter Sunday (Good Friday plus two days),christian,2023-04-09,2,14,dopt_holidays_2023.pdf,4
+2023,eid_al_fitr,Id-ul-Fitr,muslim,2023-04-22,2,30,dopt_holidays_2023.pdf,4
+2023,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2023-06-29,2,14,dopt_holidays_2023.pdf,4
+2023,muharram,Muharram,muslim,2023-07-29,3,14,dopt_holidays_2023.pdf,4
+2023,milad_un_nabi,Milad-un-Nabi,muslim,2023-09-28,3,14,dopt_holidays_2023.pdf,4
+2023,dussehra,Dussehra,hindu,2023-10-24,4,14,dopt_holidays_2023.pdf,4
+2023,diwali,Diwali (Deepavali),hindu,2023-11-12,4,30,dopt_holidays_2023.pdf,4
+2023,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2023-11-27,4,14,dopt_holidays_2023.pdf,4
+2023,christmas,Christmas Day,christian,2023-12-25,4,14,dopt_holidays_2023.pdf,4
+2024,holi,Holi,hindu,2024-03-25,1,14,dopt_holidays_2024.pdf,4
+2024,good_friday,Good Friday,christian,2024-03-29,1,14,dopt_holidays_2024.pdf,4
+2024,easter,Easter Sunday (Good Friday plus two days),christian,2024-03-31,1,14,dopt_holidays_2024.pdf,4
+2024,eid_al_fitr,Id-ul-Fitr,muslim,2024-04-11,2,30,dopt_holidays_2024.pdf,4
+2024,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2024-06-17,2,14,dopt_holidays_2024.pdf,4
+2024,muharram,Muharram,muslim,2024-07-17,3,14,dopt_holidays_2024.pdf,4
+2024,milad_un_nabi,Milad-un-Nabi,muslim,2024-09-16,3,14,dopt_holidays_2024.pdf,4
+2024,dussehra,Dussehra,hindu,2024-10-12,4,14,dopt_holidays_2024.pdf,4
+2024,diwali,Diwali (Deepavali),hindu,2024-10-31,4,30,dopt_holidays_2024.pdf,4
+2024,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2024-11-15,4,14,dopt_holidays_2024.pdf,4
+2024,christmas,Christmas Day,christian,2024-12-25,4,14,dopt_holidays_2024.pdf,4
+2025,holi,Holi,hindu,2025-03-14,1,14,dopt_holidays_2025.pdf,4
+2025,eid_al_fitr,Id-ul-Fitr,muslim,2025-03-31,1,30,dopt_holidays_2025.pdf,4
+2025,good_friday,Good Friday,christian,2025-04-18,2,14,dopt_holidays_2025.pdf,4
+2025,easter,Easter Sunday (Good Friday plus two days),christian,2025-04-20,2,14,dopt_holidays_2025.pdf,4
+2025,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2025-06-07,2,14,dopt_holidays_2025.pdf,4
+2025,muharram,Muharram,muslim,2025-07-06,3,14,dopt_holidays_2025.pdf,4
+2025,milad_un_nabi,Milad-un-Nabi,muslim,2025-09-05,3,14,dopt_holidays_2025.pdf,4
+2025,dussehra,Dussehra,hindu,2025-10-02,4,14,dopt_holidays_2025.pdf,4
+2025,diwali,Diwali (Deepavali),hindu,2025-10-20,4,30,dopt_holidays_2025.pdf,4
+2025,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2025-11-05,4,14,dopt_holidays_2025.pdf,4
+2025,christmas,Christmas Day,christian,2025-12-25,4,14,dopt_holidays_2025.pdf,4
+2026,holi,Holi,hindu,2026-03-04,1,14,dopt_holidays_2026.pdf,4
+2026,eid_al_fitr,Id-ul-Fitr,muslim,2026-03-21,1,30,dopt_holidays_2026.pdf,4
+2026,good_friday,Good Friday,christian,2026-04-03,2,14,dopt_holidays_2026.pdf,4
+2026,easter,Easter Sunday (Good Friday plus two days),christian,2026-04-05,2,14,dopt_holidays_2026.pdf,4
+2026,eid_al_adha,Id-ul-Zuha (Bakrid),muslim,2026-05-27,2,14,dopt_holidays_2026.pdf,4
+2026,muharram,Muharram,muslim,2026-06-26,2,14,dopt_holidays_2026.pdf,4
+2026,milad_un_nabi,Milad-un-Nabi,muslim,2026-08-26,3,14,dopt_holidays_2026.pdf,4
+2026,dussehra,Dussehra,hindu,2026-10-20,4,14,dopt_holidays_2026.pdf,4
+2026,diwali,Diwali (Deepavali),hindu,2026-11-08,4,30,dopt_holidays_2026.pdf,4
+2026,guru_nanak_birthday,Guru Nanak's Birthday,sikh,2026-11-24,4,14,dopt_holidays_2026.pdf,4
+2026,christmas,Christmas Day,christian,2026-12-25,4,14,dopt_holidays_2026.pdf,4

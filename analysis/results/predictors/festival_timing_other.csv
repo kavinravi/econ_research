@@ -1,0 +1,9 @@
+model,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+alone,log_count,Muslim share x Muharram run-up,-0.0267313,0.0140846,-0.0553245,0.00186185,0.0659793,1.33625e-05,18878,609,36,0.103221
+alone,log_count,Muslim share x Milad-un-Nabi run-up,-0.0021874,0.0173753,-0.0374612,0.0330864,0.900538,9.485e-08,18878,609,36,0.906781
+alone,log_count,Hindu share x Dussehra run-up,-0.161374,0.105983,-0.376532,0.053783,0.136834,0.00272474,18878,609,36,0.122224
+alone,log_count,Hindu share x Diwali run-up,-0.296612,0.193973,-0.690398,0.0971731,0.135217,0.00117208,18878,609,36,0.169034
+alone,log_value,Muslim share x Muharram run-up,-0.0513921,0.0101997,-0.0720986,-0.0306857,1.42769e-05,7.40262e-05,18878,609,36,
+alone,log_value,Muslim share x Milad-un-Nabi run-up,-0.0165703,0.0117218,-0.0403669,0.00722627,0.166304,8.15805e-06,18878,609,36,
+alone,log_value,Hindu share x Dussehra run-up,-0.151064,0.105188,-0.364606,0.0624792,0.159844,0.00357866,18878,609,36,
+alone,log_value,Hindu share x Diwali run-up,-0.292965,0.203229,-0.705541,0.119611,0.158317,0.00171378,18878,609,36,

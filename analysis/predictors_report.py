@@ -5,6 +5,7 @@ cannot drift from the estimates. Run after the test_*.py scripts:
 python analysis/predictors_report.py
 """
 
+import re
 from pathlib import Path
 
 import matplotlib
@@ -49,6 +50,11 @@ BIG = ParagraphStyle("big", parent=BODY, fontName="Body-Bold", fontSize=17, lead
 TILE = ParagraphStyle("tile", parent=BODY, fontSize=7.9, leading=10.6, textColor=MUTED, spaceAfter=0)
 
 
+def minus(text):
+    """A true minus sign before a number, wherever a format string left a hyphen."""
+    return re.sub(r"(?<=[\s(])-(?=\d)", "−", str(text))
+
+
 def p(value):
     return "&lt;0.001" if value < 0.001 else f"{value:.3f}" if value < 0.0995 else f"{value:.2f}"
 
@@ -68,7 +74,7 @@ def plain(x, digits=1):
 
 
 def table(rows, widths, tint=()):
-    body = [[Paragraph(str(cell), CELL_HEAD if i == 0 else CELL) for cell in row] for i, row in enumerate(rows)]
+    body = [[Paragraph(minus(cell), CELL_HEAD if i == 0 else CELL) for cell in row] for i, row in enumerate(rows)]
     t = Table(body, colWidths=[w * inch for w in widths], hAlign="LEFT", repeatRows=1)
     style = [("LINEBELOW", (0, 0), (-1, 0), 0.8, colors.HexColor(INK)), ("LINEBELOW", (0, 1), (-1, -1), 0.4, colors.HexColor(RULE)),
              ("VALIGN", (0, 0), (-1, -1), "TOP"), ("TOPPADDING", (0, 0), (-1, -1), 3.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 3.2),
@@ -87,7 +93,7 @@ def figure(name, caption):
 
 def box(title, paragraphs, color=BLUE, background=TINT):
     """A tinted panel: the plain-language reading of a chart or a result."""
-    cells = [[Paragraph(title, ParagraphStyle("h", parent=BOX_HEAD, textColor=colors.HexColor(color)))]] + [[Paragraph(text, BOX)] for text in paragraphs]
+    cells = [[Paragraph(title, ParagraphStyle("h", parent=BOX_HEAD, textColor=colors.HexColor(color)))]] + [[Paragraph(minus(text), BOX)] for text in paragraphs]
     t = Table(cells, colWidths=[WIDTH])
     t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor(background)), ("LINEBEFORE", (0, 0), (0, -1), 2.2, colors.HexColor(color)),
                            ("TOPPADDING", (0, 0), (-1, -1), 1.5), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.5), ("TOPPADDING", (0, 0), (-1, 0), 7),
@@ -113,12 +119,12 @@ def section(number, title, verdict):
 
 
 def tech(text):
-    return Paragraph("<b>Technical detail.</b> " + text, TECH)
+    return Paragraph("<b>Technical detail.</b> " + minus(text), TECH)
 
 
 def build():
     figs.main()
-    B, bullet = lambda text: Paragraph(text, BODY), lambda text: Paragraph(text, BULLET, bulletText="•")
+    B, bullet = lambda text: Paragraph(minus(text), BODY), lambda text: Paragraph(minus(text), BULLET, bulletText="•")
 
     # ---- numbers ----
     mob = read("google_mobility_checks_pooled").set_index(["sample", "outcome"])
@@ -162,6 +168,9 @@ def build():
     dev_r = read("ookla_speedtest_robustness").set_index(["measure", "sample"])
     dev_hold = read("ookla_speedtest_holdout").query("year == 'pooled'").set_index(["regressors", "shift"])
     census = read("census2011_districts_fit").set_index("outcome")
+    fest = read("festival_timing_tests").query("model == 'alone'").set_index(["term", "outcome"])
+    eid = fest.loc[("Muslim share x Id-ul-Fitr run-up", "log_count")]
+    false_eid = read("festival_timing_placebo").query("term == 'Muslim share x Id-ul-Fitr run-up' and placebo.str.startswith('calendar')").estimate
     summary = read("summary").set_index("idea")
     offices = pd.read_csv(DATA / "vahan_registrations" / "office_district.csv")
     offices_placed = int(offices.pulse_district.notna().sum())
@@ -479,7 +488,7 @@ def build():
 
         # ------------------------------------------------------------------ back pages
         *section("BACK PAGES", "Tested, with little or no result",
-                 "Fourteen other ideas were tested the same way. They are listed here so that nobody spends time on them again without a new angle."),
+                 "Fifteen other ideas were tested the same way. They are listed here so that nobody spends time on them again without a new angle."),
         table([["Idea", "Compared", "What we found"],
                ["Rural wages", "595 districts, quarterly", f"No link. Districts where farm labourers' daily wages grew faster did not see faster payment growth ({summary.loc['farm_wages'].estimate:.2f}, p = {p(summary.loc['farm_wages'].p_wild)})."],
                ["Public-works employment (MGNREGA)", "740 districts, yearly", f"No reliable link with days worked (p = {p(summary.loc['public_works'].p_wild)}). Districts where more households sought work saw slightly slower payment growth, but next year's figure shows the same: a shared trend."],
@@ -494,11 +503,14 @@ def build():
                ["Night-time lights", "608 districts, yearly", "Related only in 2020–21. Brightness explains where payments are high, not how they change."],
                ["COVID-19 cases", "districts, 2020–21", "Small and of mixed sign. Foot traffic carries the pandemic's effect far better."],
                ["Household surveys (poverty, women's internet use)", "720 districts, one snapshot", "Explain under half of what the 2011 census does (next page); changes between survey rounds predict nothing."],
+               ["Festival timing (Id-ul-Fitr, Id-ul-Zuha, Easter)", "609 district areas, quarterly",
+                f"No lift. When the month before Id-ul-Fitr moved from April–June into January–March, districts with more Muslims did not gain transactions ({eid.estimate:.3f}, the wrong sign). "
+                f"Nor is it a real dip: made-up calendars give {false_eid.min():.2f} to {false_eid.max():.2f}. Nothing for Id-ul-Zuha or for Easter in Christian districts."],
                ["Mobile internet speed", "734 districts, quarterly", f"No link overall ({speed.estimate:.3f}, p = {p(speed.p_wild)}). During the 5G rollout, districts that sped up first gained under 2% (Lead 5)."]],
               [1.75, 1.35, 3.8]),
         Spacer(1, 8),
         B("<b>Not run, or blocked.</b> Formal-sector payroll counts: the provident-fund site refuses automated downloads and we did not work around it. "
-          "Farm income support (PM-KISAN) and festival timing by religious make-up: data collection was interrupted by usage limits and is half-built. "
+          "Farm income support (PM-KISAN): not started. "
           "Airport passenger traffic: not collected; the automated download was stopped by a permission check and awaits a decision. The national labour-force survey is downloaded but untested."),
         PageBreak(),
 

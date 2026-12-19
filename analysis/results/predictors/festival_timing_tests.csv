@@ -1,0 +1,25 @@
+model,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+alone,log_count,Muslim share x Id-ul-Fitr run-up,-0.039405,0.0106299,-0.0609848,-0.0178252,0.000721966,1.93501e-05,18878,609,36,0.0020004
+three together,log_count,Muslim share x Id-ul-Fitr run-up,-0.0392385,0.012071,-0.0637439,-0.0147332,0.00254774,1.83216e-05,18878,609,36,0.0208042
+alone,log_count,Muslim share x Id-ul-Zuha run-up,0.00619306,0.0266142,-0.0478366,0.0602227,0.817351,8.32017e-07,18878,609,36,0.79816
+three together,log_count,Muslim share x Id-ul-Zuha run-up,-4.82714e-05,0.0275272,-0.0559314,0.0558348,0.998611,4.82696e-11,18878,609,36,0.9984
+alone,log_count,Christian share x Easter run-up,-0.0162834,0.01947,-0.0558096,0.0232427,0.408641,1.71727e-05,18878,609,36,0.476495
+three together,log_count,Christian share x Easter run-up,-0.0161995,0.0194921,-0.0557705,0.0233716,0.411563,1.69958e-05,18878,609,36,0.478696
+alone,log_value,Muslim share x Id-ul-Fitr run-up,-0.0143516,0.0166852,-0.0482243,0.0195212,0.395567,3.84702e-06,18878,609,36,0.442689
+three together,log_value,Muslim share x Id-ul-Fitr run-up,-0.00895073,0.0144216,-0.0382282,0.0203268,0.538854,1.42904e-06,18878,609,36,
+alone,log_value,Muslim share x Id-ul-Zuha run-up,0.0192375,0.0178315,-0.0169623,0.0554372,0.288034,1.20327e-05,18878,609,36,0.309862
+three together,log_value,Muslim share x Id-ul-Zuha run-up,0.0179493,0.0169159,-0.0163917,0.0522903,0.295914,1.00039e-05,18878,609,36,
+alone,log_value,Christian share x Easter run-up,-0.0334925,0.0212504,-0.0766332,0.00964824,0.124004,0.00010889,18878,609,36,0.379476
+three together,log_value,Christian share x Easter run-up,-0.0335007,0.0212495,-0.0766395,0.00963819,0.123899,0.00010894,18878,609,36,
+alone,log_count_per_user,Muslim share x Id-ul-Fitr run-up,-0.0460366,0.0101466,-0.0666353,-0.0254379,6.43721e-05,2.87909e-05,18878,609,36,
+three together,log_count_per_user,Muslim share x Id-ul-Fitr run-up,-0.0472654,0.0107314,-0.0690514,-0.0254795,9.54862e-05,2.89799e-05,18878,609,36,
+alone,log_count_per_user,Muslim share x Id-ul-Zuha run-up,0.00238607,0.0256789,-0.0497449,0.0545171,0.926497,1.34635e-07,18878,609,36,
+three together,log_count_per_user,Muslim share x Id-ul-Zuha run-up,-0.00513493,0.0263638,-0.0586562,0.0483864,0.846697,5.95441e-07,18878,609,36,
+alone,log_count_per_user,Christian share x Easter run-up,-0.0189857,0.0199593,-0.0595053,0.0215339,0.348016,2.54489e-05,18878,609,36,
+three together,log_count_per_user,Christian share x Easter run-up,-0.0188768,0.019989,-0.0594567,0.021703,0.351459,2.51577e-05,18878,609,36,
+alone,log_users,Muslim share x Id-ul-Fitr run-up,0.0066316,0.00314964,0.0002375,0.0130257,0.0424924,1.83884e-05,18879,609,36,
+three together,log_users,Muslim share x Id-ul-Fitr run-up,0.00803599,0.00385024,0.000219586,0.0158524,0.0442239,2.57835e-05,18879,609,36,
+alone,log_users,Muslim share x Id-ul-Zuha run-up,0.00380699,0.00208394,-0.000423641,0.00803762,0.0762654,1.0549e-05,18879,609,36,
+three together,log_users,Muslim share x Id-ul-Zuha run-up,0.00509129,0.00266099,-0.000310794,0.0104934,0.0639163,1.80165e-05,18879,609,36,
+alone,log_users,Christian share x Easter run-up,0.00200366,0.00447538,-0.00708185,0.0110892,0.657124,8.74051e-06,18879,609,36,
+three together,log_users,Christian share x Easter run-up,0.00197877,0.00448145,-0.00711905,0.0110766,0.661533,8.5247e-06,18879,609,36,

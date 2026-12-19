@@ -1,0 +1,15 @@
+sample,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,loo_min,loo_max,loo_most_influential
+all areas,log_count,d_muslim_eid_al_fitr,-0.039405,0.0106299,-0.0609848,-0.0178252,0.000721966,1.93501e-05,18878,609,36,0.0020004,,,
+"without Jammu and Kashmir, Ladakh and Manipur",log_count,d_muslim_eid_al_fitr,-0.0438151,0.0149985,-0.074366,-0.0132641,0.00634366,2.28535e-05,17948,579,33,,,,
+areas at least 5% Muslim,log_count,d_muslim_eid_al_fitr,-0.0429706,0.010462,-0.064308,-0.0216332,0.000270853,3.14607e-05,11687,377,32,,,,
+"without Kerala, West Bengal and Assam",log_count,d_muslim_eid_al_fitr,-0.0387819,0.0123164,-0.0638696,-0.0136943,0.0035394,1.40794e-05,17049,550,33,,,,
+area and all-India quarter effects only,log_count,d_muslim_eid_al_fitr,0.0179627,0.0207942,-0.0242518,0.0601772,0.393562,3.00573e-06,18878,609,36,0.689338,,,
+"levels, with each area's own seasons",log_count,muslim_eid_al_fitr,-0.0538773,0.0151086,-0.0845494,-0.0232052,0.00107276,0.000112568,21314,2436,36,0.024805,,,
+leave one state out,log_count,,,,,,,,,,,,-0.045375,-0.0336003,assam
+all areas,log_value,d_muslim_eid_al_fitr,-0.0143516,0.0166852,-0.0482243,0.0195212,0.395567,3.84702e-06,18878,609,36,0.442689,,,
+"without Jammu and Kashmir, Ladakh and Manipur",log_value,d_muslim_eid_al_fitr,-0.0311281,0.0115285,-0.0546109,-0.00764522,0.0109844,1.74495e-05,17948,579,33,,,,
+areas at least 5% Muslim,log_value,d_muslim_eid_al_fitr,-0.0151996,0.0195775,-0.0551281,0.0247289,0.443407,6.87422e-06,11687,377,32,,,,
+"without Kerala, West Bengal and Assam",log_value,d_muslim_eid_al_fitr,-0.00695547,0.02151,-0.05077,0.0368591,0.748527,6.6937e-07,17049,550,33,,,,
+area and all-India quarter effects only,log_value,d_muslim_eid_al_fitr,0.0406524,0.0252029,-0.0105123,0.091817,0.115726,2.59653e-05,18878,609,36,0.545309,,,
+"levels, with each area's own seasons",log_value,muslim_eid_al_fitr,-0.0146569,0.0168796,-0.0489242,0.0196105,0.391135,1.02602e-05,21314,2436,36,0.417884,,,
+leave one state out,log_value,,,,,,,,,,,,-0.0335202,-0.00906391,jammu and kashmir
