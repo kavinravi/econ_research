@@ -1,0 +1,7 @@
+sample,outcome,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,loo_min,loo_max,loo_most_influential
+within state and quarter,log_count,-0.00645235,0.0191002,-0.0461733,0.0332686,0.738855,3.15297e-05,10390,595,22,0.741548,,,
+without 2020 and 2021,log_count,0.00166206,0.057067,-0.117015,0.120339,0.97704,1.2711e-06,6770,586,22,0.978396,,,
+leave one state out,log_count,,,,,,,,,,,-0.0386641,0.0297688,telangana
+within state and quarter,log_value,0.00933727,0.0126037,-0.0168735,0.035548,0.466995,0.000131439,10390,595,22,0.490698,,,
+without 2020 and 2021,log_value,0.0252365,0.0479205,-0.0744196,0.124893,0.603968,0.000548461,6770,586,22,0.64893,,,
+leave one state out,log_value,,,,,,,,,,,-0.0031485,0.056764,telangana
