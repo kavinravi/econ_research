@@ -1,0 +1,7 @@
+check,change,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,areas,p_wild
+"top 20%, without Kerala",quarter on quarter,dy,dx,0.171362,0.0602623,0.0474912,0.295233,0.00857348,0.195453,2322,502,27,126,
+"top 20%, without Kerala, Goa and Himachal Pradesh",quarter on quarter,dy,dx,0.108016,0.0521597,0.000363544,0.215668,0.0492905,0.0893573,2113,464,25,115,
+top fifth of each state's areas,quarter on quarter,dy,dx,0.0893376,0.0373753,0.0126498,0.166025,0.0240765,0.0564641,2928,531,28,155,
+the rest of each state's areas,quarter on quarter,dy,dx,0.028163,0.00873307,0.0103277,0.0459983,0.00303727,0.0118943,10307,589,31,556,
+"rise in the elasticity per log point of visitor dependence, all areas",quarter on quarter,dy,gradient,0.0499955,0.00795223,0.0338517,0.0661394,3.23924e-07,0.0796293,13430,678,36,722,0.00560112
+"rise in the elasticity per log point of visitor dependence, all areas",year on year,dy4,gradient,0.0198462,0.00554329,0.0085927,0.0310997,0.00103103,0.00527109,13383,675,36,722,0.00140028

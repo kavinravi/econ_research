@@ -1,0 +1,5 @@
+sites,years,site_years,hosts,elasticity,correlation,placebo_low,placebo_high,p_permutation
+four series with registered or ticketed counts,all years,30,5,-0.0135409,-0.0510082,-0.111802,0.113787,0.8155
+four series with registered or ticketed counts,2023 onward,17,5,0.275536,0.502373,-0.266628,0.291207,0.058
+with three less reliable series added,all years,40,8,-0.0414572,-0.185512,-0.087853,0.0901442,0.4015
+with three less reliable series added,2023 onward,22,7,0.284476,0.527215,-0.262855,0.258974,0.0305

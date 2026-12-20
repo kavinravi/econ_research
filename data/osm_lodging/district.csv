@@ -1,0 +1,786 @@
+state,district,polygon_name,districts_sharing_polygon,area_km2,lodging,hotels
+andaman and nicobar islands,nicobar district,Nicobars,1.0,1645.0,0,0
+andaman and nicobar islands,north and middle andaman district,North  & Middle Andaman,1.0,3394.4,26,18
+andaman and nicobar islands,south andaman district,South Andaman,1.0,2415.1,139,84
+andhra pradesh,alluri sitharama raju district,Visakhapatnam,3.0,11396.2,185,104
+andhra pradesh,anakapalli district,Visakhapatnam,3.0,11396.2,185,104
+andhra pradesh,ananthapuramu district,Anantapur,2.0,19338.7,69,13
+andhra pradesh,annamayya district,Chittoor,3.0,15232.6,107,71
+andhra pradesh,bapatla district,Prakasam,3.0,17798.5,41,18
+andhra pradesh,chittoor district,Chittoor,3.0,15232.6,107,71
+andhra pradesh,dr br ambedkar konaseema district,East Godavari,4.0,10686.1,84,33
+andhra pradesh,east godavari district,East Godavari,4.0,10686.1,84,33
+andhra pradesh,eluru district,West Godavari,2.0,7894.2,59,30
+andhra pradesh,guntur district,Guntur,2.0,11566.0,174,55
+andhra pradesh,kakinada district,East Godavari,4.0,10686.1,84,33
+andhra pradesh,krishna district,Krishna,2.0,8665.7,203,127
+andhra pradesh,kurnool district,Kurnool,2.0,17854.7,61,30
+andhra pradesh,markapuram district,Prakasam,3.0,17798.5,41,18
+andhra pradesh,nandyal district,Kurnool,2.0,17854.7,61,30
+andhra pradesh,ntr district,Krishna,2.0,8665.7,203,127
+andhra pradesh,palnadu district,Guntur,2.0,11566.0,174,55
+andhra pradesh,parvathipuram manyam district,Vizianagaram,2.0,6177.3,38,23
+andhra pradesh,polavaram district,East Godavari,4.0,10686.1,84,33
+andhra pradesh,prakasam district,Prakasam,3.0,17798.5,41,18
+andhra pradesh,sri potti sriramulu nellore district,Sri Potti Sriramulu Nellore,1.0,13280.0,29,20
+andhra pradesh,sri sathyasai district,Anantapur,2.0,19338.7,69,13
+andhra pradesh,srikakulam district,Srikakulam,1.0,5928.5,27,9
+andhra pradesh,tirupati district,Chittoor,3.0,15232.6,107,71
+andhra pradesh,visakhapatnam district,Visakhapatnam,3.0,11396.2,185,104
+andhra pradesh,vizianagaram district,Vizianagaram,2.0,6177.3,38,23
+andhra pradesh,west godavari district,West Godavari,2.0,7894.2,59,30
+andhra pradesh,ysr kadapa district,Kadapa(YSR),1.0,15070.8,16,3
+arunachal pradesh,anjaw district,Anjaw,1.0,6030.8,0,0
+arunachal pradesh,bichom district,West Kameng,2.0,5091.7,34,17
+arunachal pradesh,changlang district,Changlang,1.0,4864.0,8,4
+arunachal pradesh,dibang valley district,Dibang Valley,1.0,9534.8,13,10
+arunachal pradesh,east kameng district,East Kameng,1.0,4466.8,2,1
+arunachal pradesh,east siang district,East Siang,1.0,2388.5,8,4
+arunachal pradesh,itanagar capital complex district,Papum Pare,2.0,3425.6,19,15
+arunachal pradesh,kamle district,Kamle,1.0,1437.2,0,0
+arunachal pradesh,keyi panyor district,Lower Subansiri,2.0,1358.4,5,2
+arunachal pradesh,kra daadi district,Kra Daadi,1.0,1997.8,0,0
+arunachal pradesh,kurung kumey district,Kurung Kumey,1.0,4572.5,0,0
+arunachal pradesh,lepa rada district,Leparada,1.0,823.3,2,2
+arunachal pradesh,lohit district,Lohit,1.0,2806.9,1,0
+arunachal pradesh,longding district,Longding,1.0,849.6,0,0
+arunachal pradesh,lower dibang valley district,Lower Dibang Valley,1.0,3581.9,4,2
+arunachal pradesh,lower siang district,Lower Siang,1.0,1415.2,0,0
+arunachal pradesh,lower subansiri district,Lower Subansiri,2.0,1358.4,5,2
+arunachal pradesh,namsai district,Namsai,1.0,1280.3,5,3
+arunachal pradesh,pakke kessang district,Pakke Kessang,1.0,2124.5,0,0
+arunachal pradesh,papum pare district,Papum Pare,2.0,3425.6,19,15
+arunachal pradesh,shi yomi district,Shi Yomi,1.0,3525.8,6,1
+arunachal pradesh,siang district,Siang,1.0,1331.3,1,1
+arunachal pradesh,tawang district,Tawang,1.0,2316.8,9,6
+arunachal pradesh,tirap district,Tirap,1.0,1201.5,3,1
+arunachal pradesh,upper siang district,Upper Siang,1.0,6941.0,2,1
+arunachal pradesh,upper subansiri district,Upper Subansiri,1.0,6244.6,1,1
+arunachal pradesh,west kameng district,West Kameng,2.0,5091.7,34,17
+arunachal pradesh,west siang district,West Siang,1.0,2256.0,6,5
+assam,bajali district,Barpeta,2.0,2352.9,3,3
+assam,baksa district,Baksa,2.0,2398.5,13,10
+assam,barpeta district,Barpeta,2.0,2352.9,3,3
+assam,biswanath district,Biswanath,1.0,1796.1,0,0
+assam,bongaigaon district,Bongaigaon,1.0,1098.6,0,0
+assam,cachar district,Cachar,1.0,3806.4,8,8
+assam,charaideo district,Charaideo,1.0,1051.7,0,0
+assam,chirang district,Chirang,1.0,1586.4,1,1
+assam,darrang district,Darrang,1.0,1644.2,0,0
+assam,dhemaji district,Dhemaji,1.0,2641.1,3,0
+assam,dhubri district,Dhubri,1.0,1790.4,3,3
+assam,dibrugarh district,Dibrugarh,1.0,3348.6,23,7
+assam,dima hasao district,Dima Hasao,1.0,4914.6,16,14
+assam,goalpara district,Goalpara,1.0,1975.9,9,0
+assam,golaghat district,Golaghat,1.0,3193.4,31,16
+assam,hailakandi district,Hailakandi,1.0,1293.0,0,0
+assam,hojai district,Hojai,1.0,1456.4,1,1
+assam,jorhat district,Jorhat,1.0,1898.6,44,13
+assam,kamrup district,Kamrup,1.0,2941.6,3,2
+assam,kamrup metropolitan district,Kamrup Metropolitan,1.0,1131.9,228,159
+assam,karbi anglong district,Karbi Anglong East,1.0,7304.4,15,5
+assam,kokrajhar district,Kokrajhar,1.0,3091.4,4,1
+assam,lakhimpur district,Lakhimpur,1.0,2861.9,9,3
+assam,majuli district,Majuli,1.0,1251.1,13,8
+assam,morigaon district,Morigaon,1.0,1508.5,2,2
+assam,nagaon district,Nagaon,1.0,2511.4,6,5
+assam,nalbari district,Nalbari,1.0,1054.6,6,2
+assam,sivasagar district,Sivasagar,1.0,1527.1,9,6
+assam,sonitpur district,Sonitpur,1.0,3482.5,27,10
+assam,south salmara mankachar district,South Salmara-Mankachar,1.0,718.6,0,0
+assam,sribhumi district,Karimganj,1.0,1851.8,1,1
+assam,tamulpur district,Baksa,2.0,2398.5,13,10
+assam,tinsukia district,Tinsukia,1.0,3904.6,13,10
+assam,udalguri district,Udalguri,1.0,2056.1,0,0
+assam,west karbi anglong district,Karbi Anglong West,1.0,3107.3,0,0
+bihar,araria district,Araria,1.0,2779.9,2,2
+bihar,arwal district,Arwal,1.0,612.5,0,0
+bihar,aurangabad district,Aurangabad,1.0,3485.8,2,2
+bihar,banka district,Banka,1.0,3093.8,0,0
+bihar,begusarai district,Begusarai,1.0,2076.2,5,2
+bihar,bhagalpur district,Bhagalpur,1.0,2589.9,17,4
+bihar,bhojpur district,Bhojpur,1.0,2618.1,0,0
+bihar,buxar district,Buxar,1.0,1572.4,1,1
+bihar,darbhanga district,Darbhanga,1.0,2477.7,4,2
+bihar,gaya district,Gaya,1.0,5010.4,149,51
+bihar,gopalganj district,Gopalganj,1.0,2016.1,1,1
+bihar,jamui district,Jamui,1.0,3038.9,0,0
+bihar,jehanabad district,Jehanabad,1.0,846.2,3,2
+bihar,kaimur district,Kaimur (Bhabua),1.0,3310.5,3,3
+bihar,katihar district,Katihar,1.0,3046.7,4,0
+bihar,khagaria district,Khagaria,1.0,1503.7,1,1
+bihar,kishanganj district,Kishanganj,1.0,1963.0,8,1
+bihar,lakhisarai district,Lakhisarai,1.0,1167.7,1,0
+bihar,madhepura district,Madhepura,1.0,2078.0,7,4
+bihar,madhubani district,Madhubani,1.0,3505.7,1,1
+bihar,munger district,Munger,1.0,1449.0,4,0
+bihar,muzaffarpur district,Muzaffarpur,1.0,3139.3,4,3
+bihar,nalanda district,Nalanda,1.0,2125.5,6,0
+bihar,nawada district,Nawada,1.0,2498.6,0,0
+bihar,pashchim champaran district,Pashchim Champaran,1.0,5213.9,4,3
+bihar,patna district,Patna,1.0,3318.5,83,41
+bihar,purbi champaran district,Purba Champaran,1.0,4208.6,31,20
+bihar,purnea district,Purnia,1.0,3170.5,6,2
+bihar,rohtas district,Rohtas,1.0,3893.7,17,14
+bihar,saharsa district,Saharsa,1.0,1594.6,1,1
+bihar,samastipur district,Samastipur,1.0,2705.2,3,2
+bihar,saran district,Saran,1.0,2569.0,9,9
+bihar,sheikhpura district,Sheikhpura,1.0,521.4,0,0
+bihar,sheohar district,Sheohar,1.0,461.8,0,0
+bihar,sitamarhi district,Sitamarhi,1.0,2119.9,1,0
+bihar,siwan district,Siwan,1.0,1956.0,10,2
+bihar,supaul district,Supaul,1.0,2428.6,1,1
+bihar,vaishali district,Vaishali,1.0,2052.6,4,4
+chandigarh,chandigarh district,Chandigarh,1.0,114.3,82,41
+chhattisgarh,balod district,Balod,1.0,3425.4,1,1
+chhattisgarh,balodabazar bhatapara district,Baloda Bazar,1.0,3980.1,2,2
+chhattisgarh,balrampur ramanujganj district,Balrampur,1.0,7698.5,3,2
+chhattisgarh,bastar district,Bastar,1.0,5217.2,11,11
+chhattisgarh,bemetara district,Bemetra,1.0,2624.4,0,0
+chhattisgarh,bijapur district,Bijapur,1.0,9166.6,0,0
+chhattisgarh,bilaspur district,Bilaspur,1.0,4259.6,19,6
+chhattisgarh,dantewada district,Dakshin Bastar Dantewada,1.0,2872.4,2,1
+chhattisgarh,dhamtari district,Dhamtari,1.0,4063.2,0,0
+chhattisgarh,durg district,Durg,1.0,2280.3,7,4
+chhattisgarh,gariaband district,Gariaband,1.0,4884.0,1,0
+chhattisgarh,gaurela pendra marwahi district,Gaurella Pendra Marwahi,1.0,1988.1,0,0
+chhattisgarh,janjgir champa district,Janjgir-Champa,2.0,4540.1,11,0
+chhattisgarh,jashpur district,Jashpur,1.0,5817.7,0,0
+chhattisgarh,kabirdham district,Kabeerdham,1.0,4238.9,1,1
+chhattisgarh,khairagarh chhuikhadan gandai district,Rajnandgaon,3.0,8078.9,6,4
+chhattisgarh,kondagaon district,Kondagaon,1.0,5191.7,3,0
+chhattisgarh,korba district,Korba,1.0,6619.0,0,0
+chhattisgarh,korea district,Koriya,2.0,6632.4,0,0
+chhattisgarh,mahasamund district,Mahasamund,1.0,4665.1,0,0
+chhattisgarh,manendragarh chirmiri bharatpur district,Koriya,2.0,6632.4,0,0
+chhattisgarh,mohla manpur ambagarh chouki district,Rajnandgaon,3.0,8078.9,6,4
+chhattisgarh,mungeli district,Mungeli,1.0,2554.8,0,0
+chhattisgarh,narayanpur district,Narayanpur,1.0,3840.8,0,0
+chhattisgarh,north bastar kanker district,Uttar Bastar Kanker,1.0,7227.4,2,0
+chhattisgarh,raigarh district,Raigarh,2.0,7036.2,5,4
+chhattisgarh,raipur district,Raipur,1.0,2883.8,33,12
+chhattisgarh,rajnandgaon district,Rajnandgaon,3.0,8078.9,6,4
+chhattisgarh,sakti district,Janjgir-Champa,2.0,4540.1,11,0
+chhattisgarh,sarangarh bilaigarh district,Raigarh,2.0,7036.2,5,4
+chhattisgarh,sukma district,Sukma,1.0,5671.7,1,0
+chhattisgarh,surajpur district,Surajpur,1.0,3160.6,0,0
+chhattisgarh,surguja district,Surguja,1.0,4897.2,3,1
+dadra and nagar haveli and daman and diu,dadra and nagar haveli district,Dadra & Nagar Haveli,1.0,487.9,4,4
+dadra and nagar haveli and daman and diu,daman district,Daman,1.0,93.1,2,2
+dadra and nagar haveli and daman and diu,diu district,Diu,1.0,49.4,19,13
+delhi,central district,Central,1.0,75.5,242,173
+delhi,east district,East,1.0,66.3,25,17
+delhi,new delhi district,New Delhi,1.0,171.2,150,92
+delhi,north district,North ,1.0,289.6,163,21
+delhi,north east district,North East,1.0,38.8,0,0
+delhi,north west district,North West,1.0,159.1,15,4
+delhi,shahdara district,Shahdara,1.0,26.5,6,2
+delhi,south district,South,1.0,151.5,93,41
+delhi,south east district,South East,1.0,105.7,106,79
+delhi,south west district,South West,1.0,269.5,45,15
+delhi,west district,West,1.0,133.9,23,13
+goa,kushavati district,South Goa,2.0,1937.3,485,247
+goa,north goa district,North Goa,1.0,1719.8,1179,486
+goa,south goa district,South Goa,2.0,1937.3,485,247
+gujarat,ahmedabad district,Ahmadabad,1.0,7272.3,140,58
+gujarat,amreli district,Amreli,1.0,7378.0,1,1
+gujarat,anand district,Anand,1.0,2816.5,12,6
+gujarat,aravalli district,Aravali,1.0,3271.7,0,0
+gujarat,banaskantha district,Banas Kantha,2.0,10674.3,7,3
+gujarat,bharuch district,Bharuch,1.0,5332.0,8,8
+gujarat,bhavnagar district,Bhavnagar,1.0,6774.0,37,30
+gujarat,botad district,Batod,1.0,2634.5,1,1
+gujarat,chhotaudepur district,Chhota Udaipur,1.0,3473.8,0,0
+gujarat,dahod district,Dohad,1.0,3647.9,0,0
+gujarat,dangs district,The Dangs,1.0,1729.8,26,14
+gujarat,devbhumi dwarka district,Devbhumi Dwarka,1.0,4319.1,351,287
+gujarat,gandhinagar district,Gandhinagar,1.0,2127.5,71,26
+gujarat,gir somnath district,Gir Somnath,1.0,3782.1,27,19
+gujarat,jamnagar district,Jamnagar,1.0,6385.2,26,10
+gujarat,junagadh district,Junagadh,1.0,5074.6,25,16
+gujarat,kachchh district,Kachchh,1.0,42737.9,39,24
+gujarat,kheda district,Kheda,1.0,3404.3,5,4
+gujarat,mahesana district,Mahesana,1.0,4398.2,97,69
+gujarat,mahisagar district,Mahisagar,1.0,2508.0,0,0
+gujarat,morbi district,Morbi,1.0,4845.2,8,8
+gujarat,narmada district,Narmada,1.0,2823.6,3,3
+gujarat,navsari district,Navsari,1.0,2204.3,2,2
+gujarat,panchmahals district,Panch Mahals,1.0,3328.8,3,2
+gujarat,patan district,Patan,1.0,5601.4,6,5
+gujarat,porbandar district,Porbandar,1.0,2300.8,26,5
+gujarat,rajkot district,Rajkot,1.0,7654.6,40,20
+gujarat,sabarkantha district,Sabar Kantha,1.0,4169.1,12,7
+gujarat,surat district,Surat,1.0,4357.1,35,15
+gujarat,surendranagar district,Surendranagar,1.0,9225.5,19,17
+gujarat,tapi district,Tapi,1.0,3222.3,1,0
+gujarat,vadodara district,Vadodara,1.0,4173.0,26,16
+gujarat,valsad district,Valsad,1.0,2946.1,17,6
+gujarat,vav tharad district,Banas Kantha,2.0,10674.3,7,3
+haryana,ambala district,Ambala,1.0,1460.7,17,13
+haryana,bhiwani district,Bhiwani,2.0,4640.1,8,3
+haryana,charkhi dadri district,Bhiwani,2.0,4640.1,8,3
+haryana,faridabad district,Faridabad,1.0,742.7,18,9
+haryana,fatehabad district,Fatehabad,1.0,2421.3,10,1
+haryana,gurugram district,Gurgaon,1.0,1241.8,132,86
+haryana,hansi district,Hisar,2.0,4177.3,9,4
+haryana,hisar district,Hisar,2.0,4177.3,9,4
+haryana,jhajjar district,Jhajjar,1.0,1910.3,1,1
+haryana,jind district,Jind,1.0,2767.0,9,3
+haryana,kaithal district,Kaithal,1.0,2287.3,1,1
+haryana,karnal district,Karnal,1.0,2491.9,4,3
+haryana,kurukshetra district,Kurukshetra,1.0,1668.1,15,8
+haryana,mahendragarh district,Mahendragarh,1.0,1943.5,27,24
+haryana,nuh district,Mewat,1.0,1541.6,0,0
+haryana,palwal district,Palwal,1.0,1346.9,3,3
+haryana,panchkula district,Panchkula,1.0,915.8,13,9
+haryana,panipat district,Panipat,1.0,1261.3,3,3
+haryana,rewari district,Rewari,1.0,1530.9,2,2
+haryana,rohtak district,Rohtak,1.0,1751.4,5,5
+haryana,sirsa district,Sirsa,1.0,4262.6,3,1
+haryana,sonipat district,Sonipat,1.0,2105.1,6,5
+haryana,yamunanagar district,Yamunanagar,1.0,1723.4,1,1
+himachal pradesh,bilaspur district,Bilaspur,1.0,1169.3,10,9
+himachal pradesh,chamba district,Chamba,1.0,6494.2,38,10
+himachal pradesh,hamirpur district,Hamirpur,1.0,1124.5,9,3
+himachal pradesh,kangra district,Kangra,1.0,5712.9,373,159
+himachal pradesh,kinnaur district,Kinnaur,1.0,6487.4,48,23
+himachal pradesh,kullu district,Kullu,1.0,5514.7,390,150
+himachal pradesh,lahaul and spiti district,Lahul & Spiti,1.0,13837.3,170,26
+himachal pradesh,mandi district,Mandi,1.0,3956.6,85,42
+himachal pradesh,shimla district,Shimla,1.0,5171.2,132,95
+himachal pradesh,sirmaur district,Sirmaur,1.0,2838.2,11,6
+himachal pradesh,solan district,Solan,1.0,1939.3,27,17
+himachal pradesh,una district,Una,1.0,1542.3,8,8
+jammu and kashmir,anantnag district,Anantnag,1.0,2745.2,10,3
+jammu and kashmir,bandipore district,Bandipore,1.0,2982.0,1,0
+jammu and kashmir,baramulla district,Baramula,1.0,1957.4,31,30
+jammu and kashmir,budgam district,Badgam,1.0,1130.8,3,1
+jammu and kashmir,doda district,Doda,1.0,2359.9,5,2
+jammu and kashmir,ganderbal district,Ganderbal,1.0,1448.3,16,10
+jammu and kashmir,jammu district,Jammu,1.0,2098.2,18,11
+jammu and kashmir,kathua district,Kathua,1.0,2717.3,4,1
+jammu and kashmir,kishtwar district,Kishtwar,1.0,7915.8,1,0
+jammu and kashmir,kulgam district,Kulgam,1.0,1201.3,1,0
+jammu and kashmir,kupwara district,Kupwara,1.0,2834.4,1,0
+jammu and kashmir,poonch district,Punch,1.0,1988.1,0,0
+jammu and kashmir,pulwama district,Pulwama,1.0,828.1,14,0
+jammu and kashmir,rajouri district,Rajouri,1.0,2501.6,1,0
+jammu and kashmir,ramban district,Ramban,1.0,1021.0,2,2
+jammu and kashmir,reasi district,Reasi,1.0,2094.5,7,4
+jammu and kashmir,samba district,Samba,1.0,832.9,1,1
+jammu and kashmir,shopian district,Shupiyan,1.0,452.8,0,0
+jammu and kashmir,srinagar district,Srinagar,1.0,512.8,235,159
+jammu and kashmir,udhampur district,Udhampur,1.0,2361.9,5,4
+jharkhand,bokaro district,Bokaro,1.0,2882.4,3,2
+jharkhand,chatra district,Chatra,1.0,3815.5,0,0
+jharkhand,deoghar district,Deoghar,1.0,2334.5,3,2
+jharkhand,dhanbad district,Dhanbad,1.0,2134.2,23,10
+jharkhand,dumka district,Dumka,1.0,3773.6,3,3
+jharkhand,east singhbhum district,Purbi Singhbhum,1.0,3578.5,30,13
+jharkhand,garhwa district,Garhwa,1.0,4125.2,0,0
+jharkhand,giridih district,Giridih,1.0,5148.4,1,0
+jharkhand,godda district,Godda,1.0,2307.7,1,0
+jharkhand,gumla district,Gumla,1.0,5072.5,0,0
+jharkhand,hazaribag district,Hazaribagh,1.0,4119.2,4,0
+jharkhand,jamtara district,Jamtara,1.0,1960.3,0,0
+jharkhand,khunti district,Khunti,1.0,2623.6,1,0
+jharkhand,koderma district,Kodarma,1.0,1792.8,2,1
+jharkhand,latehar district,Latehar,1.0,4118.2,0,0
+jharkhand,lohardaga district,Lohardaga,1.0,1857.1,0,0
+jharkhand,pakur district,Pakur,1.0,1818.7,0,0
+jharkhand,palamu district,Palamu,1.0,4449.5,0,0
+jharkhand,ramgarh district,Ramgarh,1.0,1276.9,5,1
+jharkhand,ranchi district,Ranchi,1.0,5113.8,112,33
+jharkhand,sahibganj district,Sahibganj,1.0,2126.8,2,2
+jharkhand,seraikela kharsawan district,Saraikela-Kharsawan,1.0,2651.9,4,0
+jharkhand,simdega district,Simdega,1.0,3738.6,2,2
+jharkhand,west singhbhum district,Pashchimi Singhbhum,1.0,7230.8,0,0
+karnataka,bagalkote district,Bagalkot,1.0,6690.1,38,20
+karnataka,ballari district,Bellary,2.0,8395.9,108,49
+karnataka,belagavi district,Belgaum,1.0,13439.6,50,37
+karnataka,bengaluru rural district,Bangalore Rural,1.0,2353.3,54,25
+karnataka,bengaluru south district,Ramanagara,1.0,3518.7,13,7
+karnataka,bengaluru urban district,Bangalore,1.0,2054.4,1209,582
+karnataka,bidar district,Bidar,1.0,5456.2,21,21
+karnataka,chamarajanagar district,Chamarajanagar,1.0,5770.2,17,11
+karnataka,chikkaballapur district,Chikkaballapura,1.0,4218.9,13,8
+karnataka,chikkamagaluru district,Chikmagalur,1.0,6937.3,60,22
+karnataka,chitradurga district,Chitradurga,1.0,8480.1,9,7
+karnataka,dakshina kannada district,Dakshina Kannada,1.0,5243.4,178,108
+karnataka,davanagere district,Davanagere,1.0,5968.8,46,24
+karnataka,dharwad district,Dharwad,1.0,4240.1,95,38
+karnataka,gadag district,Gadag,1.0,4654.4,9,6
+karnataka,hassan district,Hassan,1.0,6808.2,68,33
+karnataka,haveri district,Haveri,1.0,4827.1,5,3
+karnataka,kalaburagi district,Gulbarga,1.0,11004.6,39,21
+karnataka,kodagu district,Kodagu,1.0,4146.1,144,36
+karnataka,kolar district,Kolar,1.0,4118.1,9,5
+karnataka,koppal district,Koppal,1.0,5668.3,31,14
+karnataka,mandya district,Mandya,1.0,4922.8,47,24
+karnataka,mysuru district,Mysore,1.0,6453.7,167,92
+karnataka,raichur district,Raichur,1.0,8478.2,11,6
+karnataka,shivamogga district,Shimoga,1.0,8475.8,32,19
+karnataka,tumakuru district,Tumkur,1.0,10657.9,22,13
+karnataka,udupi district,Udupi,1.0,3596.1,142,57
+karnataka,uttara kannada district,Uttara Kannada,1.0,10406.3,239,110
+karnataka,vijayanagara district,Bellary,2.0,8395.9,108,49
+karnataka,vijayapura district,Bijapur,1.0,10439.1,33,18
+karnataka,yadgiri district,Yadgir,1.0,5295.8,19,3
+kerala,alappuzha district,Alappuzha,1.0,1439.6,391,223
+kerala,ernakulam district,Ernakulam,1.0,3084.2,1348,707
+kerala,idukki district,Idukki,1.0,4374.8,597,314
+kerala,kannur district,Kannur,1.0,2983.6,290,171
+kerala,kasargod district,Kasaragod,1.0,2013.5,230,125
+kerala,kollam district,Kollam,1.0,2516.9,445,266
+kerala,kottayam district,Kottayam,1.0,2209.2,651,337
+kerala,kozhikode district,Kozhikode,1.0,2379.7,336,163
+kerala,malappuram district,Malappuram,1.0,3565.2,410,243
+kerala,palakkad district,Palakkad,1.0,4519.3,366,217
+kerala,pathanamthitta district,Pathanamthitta,1.0,2663.0,311,146
+kerala,thiruvananthapuram district,Thiruvananthapuram,1.0,2232.0,1028,453
+kerala,thrissur district,Thrissur,1.0,3056.1,768,436
+kerala,wayanad district,Wayanad,1.0,2035.3,213,106
+ladakh,kargil district,Kargil,1.0,14791.8,75,23
+ladakh,leh ladakh district,Leh(Ladakh),1.0,80334.3,573,154
+lakshadweep,lakshadweep district,Lakshadweep,1.0,210.8,6,4
+madhya pradesh,agar malwa district,Agar,1.0,2761.9,0,0
+madhya pradesh,alirajpur district,Alirajpur,1.0,3327.8,0,0
+madhya pradesh,anuppur district,Anuppur,1.0,3893.9,4,2
+madhya pradesh,ashoknagar district,Ashoknagar,1.0,4739.7,2,0
+madhya pradesh,balaghat district,Balaghat,1.0,9350.4,37,36
+madhya pradesh,barwani district,Barwani,1.0,5412.6,4,2
+madhya pradesh,betul district,Betul,1.0,10042.1,2,2
+madhya pradesh,bhind district,Bhind,1.0,4481.5,1,0
+madhya pradesh,bhopal district,Bhopal,1.0,2772.9,94,49
+madhya pradesh,burhanpur district,Burhanpur,1.0,3064.2,5,5
+madhya pradesh,chhatarpur district,Chhatarpur,1.0,8767.0,36,30
+madhya pradesh,chhindwara district,Chhindwara,2.0,11833.0,10,8
+madhya pradesh,damoh district,Damoh,1.0,7362.8,1,1
+madhya pradesh,datia district,Datia,1.0,2519.2,2,2
+madhya pradesh,dewas district,Dewas,1.0,7026.0,4,0
+madhya pradesh,dhar district,Dhar,1.0,8174.0,8,5
+madhya pradesh,dindori district,Dindori,1.0,5678.0,0,0
+madhya pradesh,guna district,Guna,1.0,6367.5,1,1
+madhya pradesh,gwalior district,Gwalior,1.0,4569.8,33,24
+madhya pradesh,harda district,Harda,1.0,3369.1,2,1
+madhya pradesh,indore district,Indore,1.0,3896.3,84,43
+madhya pradesh,jabalpur district,Jabalpur,1.0,5101.9,17,6
+madhya pradesh,jhabua district,Jhabua,1.0,3479.8,0,0
+madhya pradesh,katni district,Katni,1.0,5034.0,0,0
+madhya pradesh,khandwa district,Khandwa (East Nimar),1.0,7568.3,4,2
+madhya pradesh,khargone district,Khargone (West Nimar),1.0,8026.3,7,3
+madhya pradesh,maihar district,Satna,2.0,7571.8,7,5
+madhya pradesh,mandla district,Mandla,1.0,7324.4,17,15
+madhya pradesh,mandsaur district,Mandsaur,1.0,5535.8,3,0
+madhya pradesh,mauganj district,Rewa,2.0,6347.9,19,15
+madhya pradesh,morena district,Morena,1.0,5073.6,0,0
+madhya pradesh,narmadapuram district,Hoshangabad,1.0,6699.5,37,30
+madhya pradesh,narsinghpur district,Narsimhapur,1.0,5142.5,0,0
+madhya pradesh,neemuch district,Neemuch,1.0,4349.6,5,2
+madhya pradesh,niwari district,Niwari,1.0,1298.3,23,18
+madhya pradesh,pandhurna district,Chhindwara,2.0,11833.0,10,8
+madhya pradesh,panna district,Panna,1.0,7054.1,0,0
+madhya pradesh,raisen district,Raisen,1.0,8508.0,3,3
+madhya pradesh,rajgarh district,Rajgarh,1.0,6205.9,0,0
+madhya pradesh,ratlam district,Ratlam,1.0,4871.0,6,3
+madhya pradesh,rewa district,Rewa,2.0,6347.9,19,15
+madhya pradesh,sagar district,Sagar,1.0,10293.2,130,28
+madhya pradesh,satna district,Satna,2.0,7571.8,7,5
+madhya pradesh,sehore district,Sehore,1.0,6574.3,27,1
+madhya pradesh,seoni district,Seoni,1.0,8666.3,26,22
+madhya pradesh,shahdol district,Shahdol,1.0,5833.3,3,2
+madhya pradesh,shajapur district,Shajapur,1.0,3458.0,0,0
+madhya pradesh,sheopur district,Sheopur,1.0,6694.3,1,1
+madhya pradesh,shivpuri district,Shivpuri,1.0,10532.8,3,3
+madhya pradesh,sidhi district,Sidhi,1.0,4557.3,0,0
+madhya pradesh,singrauli district,Singrauli,1.0,5990.3,2,0
+madhya pradesh,tikamgarh district,Tikamgarh,1.0,3710.3,0,0
+madhya pradesh,ujjain district,Ujjain,1.0,6163.5,16,13
+madhya pradesh,umaria district,Umaria,1.0,4580.5,19,18
+madhya pradesh,vidisha district,Vidisha,1.0,7316.1,1,1
+maharashtra,ahilyanagar district,Ahmadnagar,1.0,17102.2,72,47
+maharashtra,akola district,Akola,1.0,5422.1,22,11
+maharashtra,amravati district,Amravati,1.0,12244.6,61,35
+maharashtra,beed district,Bid,1.0,10599.0,3,2
+maharashtra,bhandara district,Bhandara,1.0,4190.5,16,6
+maharashtra,buldhana district,Buldana,1.0,9774.7,12,5
+maharashtra,chandrapur district,Chandrapur,1.0,11336.6,24,6
+maharashtra,chhatrapati sambhaji nagar district,Aurangabad,1.0,10274.0,94,53
+maharashtra,dharashiv district,Osmanabad,1.0,7591.3,5,4
+maharashtra,dhule district,Dhule,1.0,7197.3,8,2
+maharashtra,gadchiroli district,Gadchiroli,1.0,14484.4,11,1
+maharashtra,gondia district,Gondiya,1.0,5163.9,4,4
+maharashtra,hingoli district,Hingoli,1.0,4688.7,0,0
+maharashtra,jalgaon district,Jalgaon,1.0,11726.5,12,3
+maharashtra,jalna district,Jalna,1.0,7741.5,7,2
+maharashtra,kolhapur district,Kolhapur,1.0,7698.6,43,29
+maharashtra,latur district,Latur,1.0,7258.3,38,26
+maharashtra,mumbai district,Mumbai,1.0,88.1,148,114
+maharashtra,mumbai suburban district,Mumbai Suburban,1.0,423.6,301,188
+maharashtra,nagpur district,Nagpur,1.0,9950.6,86,41
+maharashtra,nanded district,Nanded,1.0,10625.9,23,16
+maharashtra,nandurbar district,Nandurbar,1.0,5916.9,2,2
+maharashtra,nashik district,Nashik,1.0,15596.2,88,61
+maharashtra,palghar district,Palghar,1.0,5355.2,49,29
+maharashtra,parbhani district,Parbhani,1.0,6408.0,0,0
+maharashtra,pune district,Pune,1.0,15700.1,596,335
+maharashtra,raigad district,Raigarh,1.0,6988.2,99,57
+maharashtra,ratnagiri district,Ratnagiri,1.0,8381.0,90,69
+maharashtra,sangli district,Sangli,1.0,8501.4,14,10
+maharashtra,satara district,Satara,1.0,10629.4,55,46
+maharashtra,sindhudurg district,Sindhudurg,1.0,5155.1,44,33
+maharashtra,solapur district,Solapur,1.0,14916.1,15,11
+maharashtra,thane district,Thane,1.0,4165.5,120,74
+maharashtra,wardha district,Wardha,1.0,6326.2,21,6
+maharashtra,washim district,Washim,1.0,5173.5,0,0
+maharashtra,yavatmal district,Yavatmal,1.0,13566.0,14,10
+manipur,bishnupur district,Bishnupur,1.0,435.2,8,4
+manipur,chandel district,Chandel,1.0,2130.0,0,0
+manipur,churachandpur district,Churachandpur,1.0,2541.2,2,1
+manipur,imphal east district,Imphal East,1.0,380.2,9,7
+manipur,imphal west district,Imphal West,1.0,504.9,7,3
+manipur,jiribam district,Jiribam,1.0,146.2,5,5
+manipur,kakching district,Kakching,1.0,274.6,0,0
+manipur,kamjong district,Kamjong,1.0,2372.8,0,0
+manipur,kangpokpi district,Kangpokpi,1.0,1822.9,1,1
+manipur,noney district,Noney,1.0,1099.7,0,0
+manipur,pherzawl district,Pherzawl,1.0,2338.7,0,0
+manipur,senapati district,Senapati,1.0,1746.9,0,0
+manipur,tamenglong district,Tamenglong,1.0,2943.8,3,2
+manipur,tengnoupal district,Tengnoupal,1.0,1201.6,7,6
+manipur,thoubal district,Thoubal,1.0,369.3,0,0
+manipur,ukhrul district,Ukhrul,1.0,2246.9,2,1
+meghalaya,east garo hills district,East Garo Hills,1.0,1764.2,0,0
+meghalaya,east jaintia hills district,East Jaintia Hills,1.0,2077.4,8,7
+meghalaya,east khasi hills district,East Khasi Hills,1.0,2760.1,124,48
+meghalaya,eastern west khasi hills district,West Khasi Hills,2.0,3835.6,2,1
+meghalaya,north garo hills district,North Garo Hills,1.0,1049.9,0,0
+meghalaya,ri bhoi district,Ribhoi,1.0,2455.2,7,3
+meghalaya,south garo hills district,South Garo Hills,1.0,1957.7,3,0
+meghalaya,south west garo hills district,South West Garo Hills,1.0,586.0,1,0
+meghalaya,south west khasi hills district,South West Khasi Hills,1.0,1345.6,0,0
+meghalaya,west garo hills district,West Garo Hills,1.0,2883.5,2,1
+meghalaya,west jaintia hills district,West Jaintia Hills,1.0,1729.3,10,5
+meghalaya,west khasi hills district,West Khasi Hills,2.0,3835.6,2,1
+mizoram,aizawl district,Aizawl,1.0,2620.9,16,13
+mizoram,champhai district,Champhai,1.0,1529.8,3,3
+mizoram,hnahthial district,Hnahthial,1.0,846.5,0,0
+mizoram,khawzawl district,Khawzawl,1.0,1092.5,1,1
+mizoram,kolasib district,Kolasib,1.0,1697.0,3,3
+mizoram,lawngtlai district,Lawngtlai,1.0,2451.0,3,0
+mizoram,lunglei district,Lunglei,1.0,3569.3,0,0
+mizoram,mamit district,Mamit,1.0,2899.6,1,1
+mizoram,saitual district,Saitual,1.0,1365.2,1,1
+mizoram,serchhip district,Serchhip,1.0,1375.4,0,0
+mizoram,siaha district,Saiha,1.0,1521.7,0,0
+nagaland,chumoukedima district,Dimapur,3.0,823.7,12,10
+nagaland,dimapur district,Dimapur,3.0,823.7,12,10
+nagaland,kiphire district,Kiphire,1.0,1146.1,0,0
+nagaland,kohima district,Kohima,2.0,1451.2,35,18
+nagaland,longleng district,Longleng,1.0,510.4,0,0
+nagaland,meluri district,Phek,2.0,1895.5,1,0
+nagaland,mokokchung district,Mokokchung,1.0,1625.6,15,3
+nagaland,mon district,Mon,1.0,2169.6,6,1
+nagaland,niuland district,Dimapur,3.0,823.7,12,10
+nagaland,noklak district,Tuensang,3.0,2259.9,0,0
+nagaland,peren district,Peren,1.0,1794.4,0,0
+nagaland,phek district,Phek,2.0,1895.5,1,0
+nagaland,shamator district,Tuensang,3.0,2259.9,0,0
+nagaland,tseminyu district,Kohima,2.0,1451.2,35,18
+nagaland,tuensang district,Tuensang,3.0,2259.9,0,0
+nagaland,wokha district,Wokha,1.0,1503.0,1,0
+nagaland,zunheboto district,Zunheboto,1.0,1618.3,0,0
+odisha,angul district,Anugul,1.0,6457.9,3,2
+odisha,balangir district,Balangir,1.0,6587.9,2,2
+odisha,balasore district,Baleshwar,1.0,3678.3,27,20
+odisha,bargarh district,Bargarh,1.0,5805.1,0,0
+odisha,bhadrak district,Bhadrak,1.0,2466.1,4,3
+odisha,boudh district,Baudh,1.0,3125.0,0,0
+odisha,cuttack district,Cuttack,1.0,3756.4,7,3
+odisha,deogarh district,Debagarh,1.0,3009.3,0,0
+odisha,dhenkanal district,Dhenkanal,1.0,4397.6,2,1
+odisha,gajapati district,Gajapati,1.0,4084.3,5,2
+odisha,ganjam district,Ganjam,1.0,8432.1,16,5
+odisha,jagatsinghpur district,Jagatsinghapur,1.0,1742.7,14,6
+odisha,jajpur district,Jajapur,1.0,2960.3,5,5
+odisha,jharsuguda district,Jharsuguda,1.0,2116.8,9,2
+odisha,kalahandi district,Kalahandi,1.0,7921.2,2,2
+odisha,kandhamal district,Kandhamal,1.0,8111.6,2,2
+odisha,kendrapara district,Kendrapara,1.0,2449.9,1,1
+odisha,kendujhar district,Kendujhar,1.0,8320.3,0,0
+odisha,khordha district,Khordha,1.0,2826.1,111,66
+odisha,koraput district,Koraput,1.0,8485.2,8,5
+odisha,malkangiri district,Malkangiri,1.0,5836.8,0,0
+odisha,mayurbhanj district,Mayurbhanj,1.0,10473.9,7,2
+odisha,nabarangpur district,Nabarangapur,1.0,5413.8,3,2
+odisha,nayagarh district,Nayagarh,1.0,3958.0,0,0
+odisha,nuapada district,Nuapada,1.0,3870.0,1,1
+odisha,puri district,Puri,1.0,3538.5,97,78
+odisha,rayagada district,Rayagada,1.0,7387.9,8,5
+odisha,sambalpur district,Sambalpur,1.0,6550.9,13,5
+odisha,subarnapur district,Subarnapur,1.0,2357.0,0,0
+odisha,sundargarh district,Sundargarh,1.0,9744.1,16,4
+puducherry,karaikal district,Karaikal,1.0,80.3,4,2
+puducherry,mahe district,Mahe,1.0,9.0,6,3
+puducherry,puducherry district,Puducherry,1.0,384.6,194,104
+puducherry,yanam district,Yanam,1.0,58.8,0,0
+punjab,amritsar district,Amritsar,1.0,2691.2,97,70
+punjab,barnala district,Barnala,1.0,1406.5,4,2
+punjab,bathinda district,Bathinda,1.0,3372.9,20,13
+punjab,faridkot district,Faridkot,1.0,1467.0,3,1
+punjab,fatehgarh sahib district,Fatehgarh Sahib,1.0,1147.4,9,0
+punjab,fazilka district,Fazilka,1.0,3261.3,9,3
+punjab,ferozepur district,Firozpur,1.0,2044.3,3,2
+punjab,gurdaspur district,Gurdaspur,1.0,2617.7,11,2
+punjab,hoshiarpur district,Hoshiarpur,1.0,3379.4,6,3
+punjab,jalandhar district,Jalandhar,1.0,2605.1,9,8
+punjab,kapurthala district,Kapurthala,1.0,1659.9,264,4
+punjab,ludhiana district,Ludhiana,1.0,3702.4,67,39
+punjab,malerkotla district,Sangrur,2.0,3590.5,20,3
+punjab,mansa district,Mansa,1.0,2213.7,2,0
+punjab,moga district,Moga,1.0,2242.0,7,2
+punjab,pathankot district,Pathankot,1.0,1000.6,16,12
+punjab,patiala district,Patiala,1.0,3344.2,36,21
+punjab,rupnagar district,Rupnagar,1.0,1369.3,6,4
+punjab,sangrur district,Sangrur,2.0,3590.5,20,3
+punjab,sas nagar district,Sahibzada Ajit Singh Nagar,1.0,1101.5,68,29
+punjab,shaheed bhagat singh nagar district,Shahid Bhagat Singh Nagar,1.0,1278.9,2,1
+punjab,sri muktsar sahib district,Muktsar,1.0,2638.2,1,1
+punjab,tarn taran district,Tarn Taran,1.0,2426.1,0,0
+rajasthan,ajmer district,Ajmer,2.0,8491.4,132,57
+rajasthan,alwar district,Alwar,3.0,8316.0,16,15
+rajasthan,balotra district,Barmer,2.0,28486.9,11,5
+rajasthan,banswara district,Banswara,1.0,4525.4,5,5
+rajasthan,baran district,Baran,1.0,6605.8,1,1
+rajasthan,barmer district,Barmer,2.0,28486.9,11,5
+rajasthan,beawar district,Ajmer,2.0,8491.4,132,57
+rajasthan,bharatpur district,Bharatpur,2.0,5081.2,13,9
+rajasthan,bhilwara district,Bhilwara,1.0,10491.1,7,5
+rajasthan,bikaner district,Bikaner,1.0,30153.4,40,24
+rajasthan,bundi district,Bundi,1.0,5828.1,19,14
+rajasthan,chittorgarh district,Chittaurgarh,1.0,7610.0,20,13
+rajasthan,churu district,Churu,1.0,14011.6,8,1
+rajasthan,dausa district,Dausa,1.0,3554.8,12,10
+rajasthan,deedwana kuchaman district,Nagaur,2.0,17710.4,12,9
+rajasthan,deeg district,Bharatpur,2.0,5081.2,13,9
+rajasthan,dholpur district,Dhaulpur,1.0,3031.1,5,2
+rajasthan,dungarpur district,Dungarpur,1.0,3793.1,3,2
+rajasthan,hanumangarh district,Hanumangarh,1.0,9992.5,9,4
+rajasthan,jaipur district,Jaipur,1.0,11307.6,305,195
+rajasthan,jaisalmer district,Jaisalmer,1.0,38543.7,162,114
+rajasthan,jalore district,Jalor,1.0,10758.8,5,4
+rajasthan,jhalawar district,Jhalawar,1.0,6269.9,2,0
+rajasthan,jhunjhunu district,Jhunjhunun,1.0,5906.4,38,26
+rajasthan,jodhpur district,Jodhpur,2.0,22902.6,200,71
+rajasthan,karauli district,Karauli,1.0,4874.9,17,9
+rajasthan,khairthal tijara district,Alwar,3.0,8316.0,16,15
+rajasthan,kota district,Kota,1.0,5286.5,35,17
+rajasthan,kotputli behror district,Alwar,3.0,8316.0,16,15
+rajasthan,nagaur district,Nagaur,2.0,17710.4,12,9
+rajasthan,pali district,Pali,1.0,12379.2,32,26
+rajasthan,phalodi district,Jodhpur,2.0,22902.6,200,71
+rajasthan,pratapgarh district,Pratapgarh,1.0,4309.0,0,0
+rajasthan,rajsamand district,Rajsamand,1.0,4712.5,22,14
+rajasthan,salumber district,Udaipur,2.0,12054.8,252,154
+rajasthan,sawai madhopur district,Sawai Madhopur,1.0,5024.6,68,56
+rajasthan,sikar district,Sikar,1.0,7691.8,148,51
+rajasthan,sirohi district,Sirohi,1.0,5160.1,36,28
+rajasthan,sri ganganagar district,Ganganagar,1.0,10660.0,8,4
+rajasthan,tonk district,Tonk,1.0,7259.8,4,3
+rajasthan,udaipur district,Udaipur,2.0,12054.8,252,154
+sikkim,gangtok district,East District,2.0,944.3,44,36
+sikkim,gyalshing district,West District,2.0,1235.7,53,32
+sikkim,mangan district,North District,1.0,4277.3,22,19
+sikkim,namchi district,South District,1.0,700.9,21,12
+sikkim,pakyong district,East District,2.0,944.3,44,36
+sikkim,soreng district,West District,2.0,1235.7,53,32
+tamil nadu,ariyalur district,Ariyalur,1.0,1975.4,1,1
+tamil nadu,chengalpattu district,Chengalputtu,1.0,1748.5,44,28
+tamil nadu,chennai district,Chennai,1.0,176.3,326,205
+tamil nadu,coimbatore district,Coimbatore,1.0,4712.8,244,113
+tamil nadu,cuddalore district,Cuddalore,1.0,3704.3,32,18
+tamil nadu,dharmapuri district,Dharmapuri,1.0,4656.3,16,9
+tamil nadu,dindigul district,Dindigul,1.0,6094.3,97,63
+tamil nadu,erode district,Erode,1.0,5775.2,42,20
+tamil nadu,kallakurichi district,Kallakurichi,1.0,3246.3,4,2
+tamil nadu,kancheepuram district,Kancheepuram,1.0,2731.8,262,93
+tamil nadu,kanniyakumari district,Kanniyakumari,1.0,1732.0,115,61
+tamil nadu,karur district,Karur,1.0,2908.9,31,28
+tamil nadu,krishnagiri district,Krishnagiri,1.0,5027.2,23,17
+tamil nadu,madurai district,Madurai,1.0,3714.5,125,83
+tamil nadu,mayiladuthurai district,Mayiladuthurai,1.0,1174.3,16,13
+tamil nadu,nagapattinam district,Nagapattinam,1.0,1407.0,20,9
+tamil nadu,namakkal district,Namakkal,1.0,3422.8,35,11
+tamil nadu,perambalur district,Perambalur,1.0,1737.7,0,0
+tamil nadu,pudukkottai district,Pudukkottai,1.0,4694.5,18,15
+tamil nadu,ramanathapuram district,Ramanathapuram,1.0,4078.9,22,15
+tamil nadu,ranipet district,Ranipet,1.0,1986.9,14,8
+tamil nadu,salem district,Salem,1.0,5250.7,54,33
+tamil nadu,sivaganga district,Sivaganga,1.0,4280.9,28,15
+tamil nadu,tenkasi district,Tenkasi,1.0,2880.8,8,6
+tamil nadu,thanjavur district,Thanjavur,1.0,3442.5,79,50
+tamil nadu,the nilgiris district,The Nilgiris,1.0,2474.1,196,145
+tamil nadu,theni district,Theni,1.0,2864.8,6,3
+tamil nadu,thoothukudi district,Thoothukkudi,1.0,4769.4,18,11
+tamil nadu,tiruchirappalli district,Tiruchirappalli,1.0,4525.0,85,46
+tamil nadu,tirunelveli district,Tirunelveli,1.0,3790.5,27,11
+tamil nadu,tirupathur district,Tirupathur,1.0,1947.8,14,7
+tamil nadu,tiruppur district,Tiruppur,1.0,5199.9,16,14
+tamil nadu,tiruvallur district,Thiruvallur,1.0,3392.1,37,8
+tamil nadu,tiruvannamalai district,Tiruvannamalai,1.0,6190.3,44,24
+tamil nadu,tiruvarur district,Thiruvarur,1.0,2285.8,2,2
+tamil nadu,vellore district,Vellore,1.0,2154.8,28,17
+tamil nadu,viluppuram district,Viluppuram,1.0,3992.4,83,27
+tamil nadu,virudhunagar district,Virudhunagar,1.0,4291.9,25,19
+telangana,adilabad district,Adilabad,1.0,4083.1,0,0
+telangana,bhadradri kothagudem district,Bhadradri,1.0,10986.3,16,10
+telangana,hanumakonda district,Warangal (U),1.0,1014.5,60,39
+telangana,hyderabad district,Hydrabad,1.0,281.7,346,145
+telangana,jagtial district,Jagtial,1.0,2822.8,3,0
+telangana,jangaon district,Jangaon,1.0,2406.5,24,11
+telangana,jayashankar bhupalpally district,Jayashankar,1.0,2882.0,0,0
+telangana,jogulamba gadwal district,Jogulamba,1.0,2527.5,3,3
+telangana,kamareddy district,Kamareddy,1.0,3602.3,12,3
+telangana,karimnagar district,Karimnagar,1.0,2131.8,9,5
+telangana,khammam district,Khammam,1.0,4680.7,23,12
+telangana,kumuram bheem asifabad district,Komaram Bheem,1.0,4501.1,2,2
+telangana,mahabubabad district,Mahabubabad,1.0,3595.9,0,0
+telangana,mahabubnagar district,Mahabubnagar,1.0,2849.7,20,8
+telangana,mancherial district,Mancherial,1.0,3766.6,8,5
+telangana,medak district,Medak,1.0,2817.2,4,0
+telangana,medchal malkajgiri district,Medchal,1.0,1066.5,139,35
+telangana,mulugu district,Mulugu,1.0,3027.8,2,2
+telangana,nagarkurnool district,Nagarkurnool,1.0,6195.3,1,1
+telangana,nalgonda district,Nalgonda,1.0,7203.5,13,6
+telangana,narayanpet district,Narayanpet,1.0,2301.6,1,0
+telangana,nirmal district,Nirmal,1.0,3735.4,7,6
+telangana,nizamabad district,Nizamabad,1.0,4323.5,10,3
+telangana,peddapalli district,Peddapalli,1.0,2330.6,5,5
+telangana,rajanna sircilla district,Rajanna Sircilla,1.0,1817.8,1,1
+telangana,rangareddy district,Rangareddy,1.0,5090.6,231,93
+telangana,sangareddy district,Sangareddy,1.0,4403.5,32,4
+telangana,siddipet district,Siddipet,1.0,3732.1,13,6
+telangana,suryapet district,Suryapet,1.0,3484.9,9,7
+telangana,vikarabad district,Vikarabad,1.0,3621.2,15,5
+telangana,wanaparthy district,Wanaparthy,1.0,2272.1,1,1
+telangana,warangal district,Warangal (R),1.0,2043.7,3,1
+telangana,yadadri bhuvanagiri district,Yadadri Bhongiri,1.0,3440.6,7,2
+tripura,dhalai district,Dhalai,1.0,2166.7,0,0
+tripura,gomati district,Gomati,1.0,1618.2,0,0
+tripura,khowai district,Khowai,1.0,1046.7,0,0
+tripura,north tripura district,North Tripura,1.0,1356.4,1,0
+tripura,sepahijala district,Sipahijula,1.0,1071.6,1,1
+tripura,south tripura district,South Tripura,1.0,1471.4,0,0
+tripura,unakoti district,Unokoti,1.0,657.4,1,0
+tripura,west tripura district,West Tripura,1.0,941.5,17,15
+uttar pradesh,agra district,Agra,1.0,4038.9,165,109
+uttar pradesh,aligarh district,Aligarh,1.0,3519.8,14,5
+uttar pradesh,ambedkar nagar district,Ambedkar Nagar,1.0,2340.2,1,1
+uttar pradesh,amethi district,Amethi,1.0,2625.8,3,0
+uttar pradesh,amroha district,Jyotiba Phule Nagar,1.0,2281.3,1,0
+uttar pradesh,auraiya district,Auraiya,1.0,2009.8,0,0
+uttar pradesh,ayodhya district,Faizabad,1.0,2675.1,7,7
+uttar pradesh,azamgarh district,Azamgarh,1.0,4379.4,1,0
+uttar pradesh,bagpat district,Baghpat,1.0,1348.2,0,0
+uttar pradesh,bahraich district,Bahraich,1.0,4889.8,1,1
+uttar pradesh,ballia district,Ballia,1.0,3014.9,3,3
+uttar pradesh,balrampur district,Balrampur,1.0,3241.2,2,2
+uttar pradesh,banda district,Banda,1.0,4562.1,4,4
+uttar pradesh,barabanki district,Bara Banki,1.0,3863.0,0,0
+uttar pradesh,bareilly district,Bareilly,1.0,3824.9,9,5
+uttar pradesh,basti district,Basti,1.0,2744.3,7,6
+uttar pradesh,bhadohi district,Sant Ravidas Nagar (Bhadohi),1.0,1010.1,2,1
+uttar pradesh,bijnor district,Bijnor,1.0,4386.3,22,5
+uttar pradesh,budaun district,Budaun,1.0,4242.0,0,0
+uttar pradesh,bulandshahr district,Bulandshahr,1.0,3797.5,0,0
+uttar pradesh,chandauli district,Chandauli,1.0,2537.7,3,3
+uttar pradesh,chitrakoot district,Chitrakoot,1.0,3115.4,3,0
+uttar pradesh,deoria district,Deoria,1.0,2560.3,1,0
+uttar pradesh,etah district,Etah,1.0,2466.3,1,1
+uttar pradesh,etawah district,Etawah,1.0,2393.3,2,2
+uttar pradesh,farrukhabad district,Farrukhabad,1.0,2185.3,1,1
+uttar pradesh,fatehpur district,Fatehpur,1.0,4182.9,4,2
+uttar pradesh,firozabad district,Firozabad,1.0,2403.3,2,2
+uttar pradesh,gautambuddha nagar district,Gautam Buddha Nagar,1.0,1189.6,93,16
+uttar pradesh,ghaziabad district,Ghaziabad,1.0,960.7,25,12
+uttar pradesh,ghazipur district,Ghazipur,1.0,3388.4,3,1
+uttar pradesh,gonda district,Gonda,1.0,4041.4,1,1
+uttar pradesh,gorakhpur district,Gorakhpur,1.0,3368.0,26,10
+uttar pradesh,hamirpur district,Hamirpur,1.0,4139.4,2,0
+uttar pradesh,hapur district,Hapur,1.0,1066.9,1,0
+uttar pradesh,hardoi district,Hardoi,1.0,6014.5,1,0
+uttar pradesh,hathras district,Mahamaya Nagar,1.0,1771.9,0,0
+uttar pradesh,jalaun district,Jalaun,1.0,4516.6,3,2
+uttar pradesh,jaunpur district,Jaunpur,1.0,4039.5,2,2
+uttar pradesh,jhansi district,Jhansi,1.0,5112.7,27,10
+uttar pradesh,kannauj district,Kannauj,1.0,2081.9,1,1
+uttar pradesh,kanpur dehat district,Kanpur Dehat,1.0,3196.8,1,0
+uttar pradesh,kanpur nagar district,Kanpur Nagar,1.0,2904.6,30,18
+uttar pradesh,kasganj district,Kanshiram Nagar,1.0,2019.3,0,0
+uttar pradesh,kaushambi district,Kaushambi,1.0,1805.9,10,8
+uttar pradesh,kushinagar district,Kushinagar,1.0,2889.4,12,10
+uttar pradesh,lakhimpur kheri district,Kheri,1.0,7709.0,4,1
+uttar pradesh,lalitpur district,Lalitpur,1.0,5063.6,1,1
+uttar pradesh,lucknow district,Lucknow,1.0,2543.6,105,67
+uttar pradesh,maharajganj district,Mahrajganj,1.0,2915.3,7,3
+uttar pradesh,mahoba district,Mahoba,1.0,3064.9,0,0
+uttar pradesh,mainpuri district,Mainpuri,1.0,2638.1,1,1
+uttar pradesh,mathura district,Mathura,1.0,3362.0,44,32
+uttar pradesh,mau district,Mau,1.0,1574.2,1,0
+uttar pradesh,meerut district,Meerut,1.0,2621.1,26,19
+uttar pradesh,mirzapur district,Mirzapur,1.0,4451.8,16,16
+uttar pradesh,moradabad district,Moradabad,1.0,2333.9,3,3
+uttar pradesh,muzaffarnagar district,Muzaffarnagar,1.0,2742.1,4,4
+uttar pradesh,pilibhit district,Pilibhit,1.0,3778.6,1,0
+uttar pradesh,pratapgarh district,Pratapgarh,1.0,3718.1,1,1
+uttar pradesh,prayagraj district,Allahabad,1.0,5474.8,61,28
+uttar pradesh,raebareli district,Rae Bareli,1.0,3957.4,4,4
+uttar pradesh,rampur district,Rampur,1.0,2496.4,6,5
+uttar pradesh,saharanpur district,Saharanpur,1.0,3742.5,5,3
+uttar pradesh,sambhal district,Sambhal,1.0,2463.8,0,0
+uttar pradesh,sant kabir nagar district,Sant Kabir Nagar,1.0,1746.9,0,0
+uttar pradesh,shahjahanpur district,Shahjahanpur,1.0,4484.5,2,1
+uttar pradesh,shamli district,Samli,1.0,1337.9,0,0
+uttar pradesh,shravasti district,Shrawasti,1.0,1950.5,2,2
+uttar pradesh,siddharthnagar district,Siddharthnagar,1.0,2921.2,4,4
+uttar pradesh,sitapur district,Sitapur,1.0,5788.4,2,2
+uttar pradesh,sonbhadra district,Sonbhadra,1.0,6893.7,7,7
+uttar pradesh,sultanpur district,Sultanpur,1.0,2464.5,9,4
+uttar pradesh,unnao district,Unnao,1.0,4603.7,1,1
+uttar pradesh,varanasi district,Varanasi,1.0,1548.4,286,117
+uttarakhand,almora district,Almora,1.0,3118.8,29,12
+uttarakhand,bageshwar district,Bageshwar,1.0,2275.7,17,9
+uttarakhand,chamoli district,Chamoli,1.0,7880.2,44,26
+uttarakhand,champawat district,Champawat,1.0,1740.8,9,7
+uttarakhand,dehradun district,Dehradun,1.0,3094.9,140,82
+uttarakhand,haridwar district,Hardwar,1.0,2305.5,44,36
+uttarakhand,nainital district,Nainital,1.0,4038.1,102,63
+uttarakhand,pauri garhwal district,Garhwal,1.0,5295.7,35,12
+uttarakhand,pithoragarh district,Pithoragarh,1.0,7167.6,10,3
+uttarakhand,rudraprayag district,Rudraprayag,1.0,1938.3,28,24
+uttarakhand,tehri garhwal district,Tehri Garhwal,1.0,3922.4,150,83
+uttarakhand,udham singh nagar district,Udham Singh Nagar,1.0,2548.6,20,16
+uttarakhand,uttarkashi district,Uttarkashi,1.0,7961.4,38,12
+west bengal,alipurduar district,Alipurduar,1.0,2806.2,28,23
+west bengal,bankura district,Bankura,1.0,6963.9,12,9
+west bengal,birbhum district,Birbhum,1.0,4559.4,12,11
+west bengal,cooch behar district,Koch Bihar,1.0,3288.5,11,3
+west bengal,dakshin dinajpur district,Dakshin Dinajpur,1.0,2181.3,4,1
+west bengal,darjeeling district,Darjiling,1.0,2082.5,226,168
+west bengal,hooghly district,Hugli,1.0,3153.8,9,2
+west bengal,howrah district,Haora,1.0,1451.8,30,3
+west bengal,jalpaiguri district,Jalpaiguri,1.0,3407.5,85,60
+west bengal,jhargram district,Jhargram,1.0,3097.5,0,0
+west bengal,kalimpong district,Kalimpong,1.0,1109.9,28,12
+west bengal,kolkata district,Kolkata,1.0,91.7,138,91
+west bengal,malda district,Maldah,1.0,3569.4,3,3
+west bengal,murshidabad district,Murshidabad,1.0,5543.0,12,5
+west bengal,nadia district,Nadia,1.0,3828.4,41,6
+west bengal,north twenty four parganas district,North Twenty Four Parganas,1.0,3946.4,77,21
+west bengal,paschim bardhaman district,Paschim Barddhaman,1.0,1637.9,32,5
+west bengal,paschim medinipur district,Paschim Medinipur,1.0,6283.7,37,2
+west bengal,purba bardhaman district,Barddhaman,1.0,5396.4,16,10
+west bengal,purba medinipur district,Purba Medinipur,1.0,4206.9,209,196
+west bengal,purulia district,Puruliya,1.0,6256.0,11,7
+west bengal,south twenty four parganas district,South Twenty Four Parganas,1.0,9621.3,59,26
+west bengal,uttar dinajpur district,Uttar Dinajpur,1.0,3128.3,23,16

@@ -1,0 +1,8 @@
+# Kerala Tourism's site reserves all rights (no reproduction without written permission) and the Uttarakhand and
+# Tamil Nadu publications state no licence, so the downloads and the tables built from them stay out of the
+# repository. sources_rows.csv lists each address and hash; analysis/fetch_tourism_arrivals.py and
+# analysis/prepare_tourism_arrivals.py rebuild everything here.
+raw/
+*.csv
+!sources_rows.csv
+!.gitignore

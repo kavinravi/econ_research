@@ -1,0 +1,20 @@
+event,state,district,year,quarter,attendance,attendance_basis,attendance_per_resident,lift,quiet_years,sd_quiet_years,after
+Kumbh Mela 2019 (Ardh Kumbh),uttar pradesh,prayagraj district,2019,1,2.295e+08,official claim,38.543,0.0837474,6,0.0688188,0.0738827
+Haridwar Kumbh Mela 2021,uttarakhand,haridwar district,2021,2,9.15873e+06,official claim,4.84481,0.0178217,8,0.108159,0.025577
+Maha Kumbh 2025,uttar pradesh,prayagraj district,2025,1,6.6e+08,official claim,110.843,0.16289,6,0.0688188,-0.0642656
+Medaram Sammakka Saralamma Jatara 2020,telangana,mulugu district,2020,1,1.5e+07,press estimate,4.27037,0.200691,4,0.0308217,0.0343419
+Medaram Sammakka Saralamma Jatara 2022,telangana,mulugu district,2022,1,1.35e+07,official claim,3.84333,0.100428,4,0.0308217,-0.129644
+Medaram Sammakka Saralamma Jatara 2024,telangana,mulugu district,2024,1,1.45e+07,official claim,4.12802,0.145145,4,0.0308217,-0.137232
+Medaram Sammakka Saralamma Jatara 2026,telangana,mulugu district,2026,1,1.5e+07,official claim,4.27037,0.15058,4,0.0308217,-0.15649
+Thamirabarani (Tamiraparani) Maha Pushkaram 2018,tamil nadu,tirunelveli district,2018,4,1.45e+06,press estimate,0.471203,-0.152685,7,0.0176386,-0.0656389
+Thamirabarani (Tamiraparani) Maha Pushkaram 2018,tamil nadu,thoothukudi district,2018,4,,,,0.100639,7,0.0344623,-0.0179794
+Brahmaputra Pushkaram 2019,assam,kamrup metropolitan district,2019,4,,,,-0.0554221,7,0.119637,-0.0664757
+Tungabhadra Pushkaralu 2020,andhra pradesh,kurnool district,2020,4,150000,press estimate,0.0370054,-0.0044877,7,0.0473482,-0.0284443
+Tungabhadra Pushkaralu 2020,telangana,jogulamba gadwal district,2020,4,,,,-0.09815,7,0.0826762,-0.0834337
+Pranahita Pushkaralu 2022,telangana,mancherial district,2022,2,600000,press estimate,0.218879,-0.0151842,8,0.0423158,-0.0276705
+Pranahita Pushkaralu 2022,telangana,kumuram bheem asifabad district,2022,2,,,,-0.0670637,8,0.133161,0.0357152
+Pranahita Pushkaralu 2022,telangana,jayashankar bhupalpally district,2022,2,,,,-0.0729487,7,0.0566084,0.000541889
+Pranahita Pushkaralu 2022,maharashtra,gadchiroli district,2022,2,,,,-0.0504626,8,0.0713153,0.0184849
+Ganga Pushkaralu 2023,uttar pradesh,varanasi district,2023,2,,,,0.105649,8,0.185534,-0.184627
+Saraswati Pushkaralu 2025,telangana,jayashankar bhupalpally district,2025,2,2.3e+06,official claim,0.609067,-0.0233276,7,0.0566084,0.00110482
+"Ajmer Urs (814th), Dec 2025",rajasthan,ajmer district,2025,4,1e+06,press estimate,0.387139,0.0149306,7,0.0311941,-0.0311363

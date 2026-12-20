@@ -1,0 +1,2 @@
+source_file,retrieved,source_url,snapshot_form,bytes,sha256
+osm_lodging/raw/india_lodging_overpass.json,2026-12-19,https://overpass-api.de/api/interpreter,"Overpass API reply (JSON) to the query in analysis/fetch_osm_lodging.py",12260329,72c2698c44ee82d33a0f897b0a0f8335da739e4a6738f585bf7c03ed2f33068e

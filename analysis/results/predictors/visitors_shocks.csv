@@ -1,0 +1,7 @@
+shock,state,year,quarter,districts,slope_on_log_dependence,correlation,surprise_most_dependent_fifth,surprise_rest,placebo_low,placebo_high,p_placebo,note
+"attack on tourists at Pahalgam, 22 April 2025",jammu and kashmir,2025,2,20,-0.0574547,-0.611656,-0.059612,0.014903,,,,
+"floods and road closures, July-August 2023",himachal pradesh,2023,3,12,-0.0228491,-0.575024,-0.120299,0.0240597,,,,
+"Teesta flood, 4 October 2023",sikkim,2023,4,4,-0.152635,-0.823045,-0.204356,0.0681187,,,,
+"Wayanad landslide, 30 July 2024",kerala,2024,3,14,-0.0227926,-0.598967,-0.0134656,0.00224426,,,,
+"Joshimath subsidence, January 2023",uttarakhand,2023,1,13,0.00190815,0.0438563,0.0394539,-0.00717343,,,,
+"all five, pooled within state",,,,63,-0.0311883,,,,-0.019517,0.0291209,0.0125,"placebo: each shock moved to another year, 2000 draws"

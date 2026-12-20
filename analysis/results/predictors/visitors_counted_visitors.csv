@@ -1,0 +1,41 @@
+site,district,year,visitors,change_in_log_visitors,change_in_log_transactions_against_state,sites,primary
+Mata Vaishno Devi,reasi district,2019,7.94e+06,-0.0783362,0.45058,with three less reliable series added,True
+Mata Vaishno Devi,reasi district,2020,1.72e+06,-1.52959,-0.105712,with three less reliable series added,True
+Mata Vaishno Devi,reasi district,2021,5.588e+06,1.1783,0.194782,with three less reliable series added,True
+Mata Vaishno Devi,reasi district,2022,9.125e+06,0.490396,0.106377,with three less reliable series added,True
+Mata Vaishno Devi,reasi district,2023,9.522e+06,0.042587,0.035871,with three less reliable series added,True
+Mata Vaishno Devi,reasi district,2024,9.483e+06,-0.00410419,-0.0516591,with three less reliable series added,True
+Mata Vaishno Devi,reasi district,2025,6.97881e+06,-0.306623,-0.107935,with three less reliable series added,True
+Amarnath Yatra,anantnag district,2019,342000,0.182301,-0.208871,with three less reliable series added,True
+Amarnath Yatra,anantnag district,2023,445338,0.198936,-0.0094185,with three less reliable series added,True
+Amarnath Yatra,anantnag district,2024,512000,0.139491,0.0129007,with three less reliable series added,True
+Amarnath Yatra,anantnag district,2025,414000,-0.212459,0.0422118,with three less reliable series added,True
+Amarnath Yatra,anantnag district,2026,480000,0.14792,0.0059578,with three less reliable series added,True
+Amarnath Yatra,ganderbal district,2019,342000,0.182301,-0.489176,with three less reliable series added,True
+Amarnath Yatra,ganderbal district,2023,445338,0.198936,-0.011335,with three less reliable series added,True
+Amarnath Yatra,ganderbal district,2024,512000,0.139491,-0.0633728,with three less reliable series added,True
+Amarnath Yatra,ganderbal district,2025,414000,-0.212459,-0.0273648,with three less reliable series added,True
+Amarnath Yatra,ganderbal district,2026,480000,0.14792,-0.00650296,with three less reliable series added,True
+Kedarnath,rudraprayag district,2019,1.00002e+06,0.311667,0.113975,with three less reliable series added,True
+Kedarnath,rudraprayag district,2020,134881,-2.00338,0.289873,with three less reliable series added,True
+Kedarnath,rudraprayag district,2021,242712,0.587483,-0.340845,with three less reliable series added,True
+Kedarnath,rudraprayag district,2022,1.56e+06,1.86057,0.263163,with three less reliable series added,True
+Kedarnath,rudraprayag district,2023,1.96102e+06,0.228781,0.243617,with three less reliable series added,True
+Kedarnath,rudraprayag district,2024,1.65208e+06,-0.171435,-0.197788,with three less reliable series added,True
+Kedarnath,rudraprayag district,2025,1.768e+06,0.0678163,0.0115066,with three less reliable series added,True
+Kedarnath,rudraprayag district,2026,1.92e+06,0.0824762,0.0321956,with three less reliable series added,True
+Statue of Unity,narmada district,2020,1.281e+06,-0.76214,0.407189,with three less reliable series added,True
+Statue of Unity,narmada district,2021,3.434e+06,0.986085,0.0198215,with three less reliable series added,True
+Statue of Unity,narmada district,2022,4.6e+06,0.292331,-0.0505444,with three less reliable series added,True
+Statue of Unity,narmada district,2023,5e+06,0.0833816,-0.049425,with three less reliable series added,True
+Statue of Unity,narmada district,2024,5.825e+06,0.152721,-0.0324612,with three less reliable series added,True
+Ayodhya (all tourist visits),ayodhya district,2022,2.39e+07,0.417458,0.0575254,with three less reliable series added,False
+Ayodhya (all tourist visits),ayodhya district,2023,5.75e+07,0.877906,0.0226032,with three less reliable series added,False
+Ayodhya (all tourist visits),ayodhya district,2024,1.644e+08,1.05052,0.0914247,with three less reliable series added,False
+Badrinath,chamoli district,2019,1.24499e+06,0.172198,0.145232,with three less reliable series added,False
+Badrinath,chamoli district,2020,155055,-2.08311,0.3038,with three less reliable series added,False
+Badrinath,chamoli district,2021,199409,0.251578,-0.264066,with three less reliable series added,False
+Badrinath,chamoli district,2022,1.76358e+06,2.17974,-0.0410304,with three less reliable series added,False
+Sabarimala,pathanamthitta district,2023,5.00641e+06,0.125485,0.0701139,with three less reliable series added,False
+Sabarimala,pathanamthitta district,2024,5.3e+06,0.0569873,0.056413,with three less reliable series added,False
+Sabarimala,pathanamthitta district,2025,5.1e+06,-0.0384663,0.00537242,with three less reliable series added,False
