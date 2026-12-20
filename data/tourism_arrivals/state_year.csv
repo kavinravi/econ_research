@@ -1,0 +1,25 @@
+state,year,domestic_visits,foreign_visits,publisher,source_file,note
+Kerala,2017,14673520,1091870,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2018,15604661,1096407,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2019,18384233,1189771,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2020,4988972,340755,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2021,7537617,60487,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2022,18867414,345549,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2023,21871641,649057,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2024,22246989,738374,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Kerala,2025,25058366,821999,"Department of Tourism, Kerala",tourism_arrivals/raw/kerala_2025.pdf,trend table of the 2025 summary
+Tamil Nadu,2017,345061140,4860455,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Tamil Nadu,2018,385909376,6073345,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Tamil Nadu,2019,494864957,6866209,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Tamil Nadu,2020,140651241,1228323,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Tamil Nadu,2021,115336719,57622,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Tamil Nadu,2022,218584846,407139,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Tamil Nadu,2023,286011515,1174899,"Commissioner of Tourism, Tamil Nadu (via Statistical Hand Book 2022-23)",tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,table 40.2
+Uttarakhand,2017,34581097,142102,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2018,36697678,154526,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2019,39066776,158964,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2020,7836002,38763,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2021,20002705,15410,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2022,53916849,64489,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2023,59488189,148412,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"
+Uttarakhand,2024,59373869,176408,Uttarakhand Tourism Development Board,tourism_arrivals/raw/uttarakhand_2024.pdf,"printed Total row, which is the sum of the 28 major tourist destinations"

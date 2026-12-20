@@ -1,6 +1,6 @@
 # Tourist arrivals by district (state tourism publications)
 
-Retrieved 2026-12-19 and 2026-12-20. Only three states could be collected; the Ministry of Tourism state table and the ASI monument table were **not** obtained (see *Not obtained*). Only this README and `sources_rows.csv` are in the repository; the downloads and tables are rebuilt locally (see *Sources and terms*).
+Retrieved 2026-12-19 and 2026-12-20. Only three states could be collected; the Ministry of Tourism state table and the ASI monument table were **not** obtained (see *Not obtained*). The tables are in the repository, so `test_visitors.py` runs from a clone. The original PDFs (`raw/`) are not: `fetch_tourism_arrivals.py` downloads them again and `sources_rows.csv` lists each address and hash (see *Sources and terms*). Rebuilding from the downloads on 20 December 2026 gave byte-identical tables.
 
 ## Files
 
@@ -29,7 +29,7 @@ No state gave district-by-month figures after 2019.
 
 ## Sources and terms
 
-- **Kerala.** Department of Tourism, Government of Kerala, *Kerala Tourism Statistics*, listed at <https://www.keralatourism.org/touriststatistics/>. The 2017, 2018 and 2019 editions are full books with district-by-month tables; from 2020 the department posts a five- to seven-page summary with one district table for the year. District totals for 2017–2019 are read from the ten-year tables of the 2019 book. **Terms:** the site's copyright page says "All rights reserved. No part of this website may be reproduced ... without the written permission of the publisher and copyright owner" (Text © Department of Tourism, Government of Kerala). Ask before redistributing the PDFs.
+- **Kerala.** Department of Tourism, Government of Kerala, *Kerala Tourism Statistics*, listed at <https://www.keralatourism.org/touriststatistics/>. The 2017, 2018 and 2019 editions are full books with district-by-month tables; from 2020 the department posts a five- to seven-page summary with one district table for the year. District totals for 2017–2019 are read from the ten-year tables of the 2019 book. **Terms:** the site's copyright page says "All rights reserved. No part of this website may be reproduced ... without the written permission of the publisher and copyright owner" (Text © Department of Tourism, Government of Kerala). The PDFs are therefore not copied here; ask the department before redistributing them. The tables in this folder are counts compiled from them, kept so that the results can be rebuilt: credit the department as the source.
 - **Uttarakhand.** Uttarakhand Tourism Development Board, *Tourist Statistics of Major Tourist Destinations*, three PDFs under <https://uttarakhandtourism.gov.in/> (2000–2020, 2021–2023, 2024). Open download. No licence statement is printed in the PDFs, and the site's copyright page could not be read (it is drawn by script).
 - **Tamil Nadu.** Department of Economics and Statistics, *Statistical Hand Book of Tamil Nadu*, chapter 40 Tourism, editions 2020-21 and 2022-23, under <https://des.tn.gov.in/>; the tables cite the Commissioner of Tourism, Chennai. Open download. Licence not checked: the site's policy page timed out.
 

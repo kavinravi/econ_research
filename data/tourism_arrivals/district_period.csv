@@ -1,0 +1,930 @@
+state,source_place,place_kind,pulse_district,year,month,domestic_visits,foreign_visits,source_file,note
+Kerala,Alappuzha,district,alappuzha district,2017,,433456,75037,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Alappuzha,district,alappuzha district,2017,1,,13989,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,2,,14400,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,3,,9597,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,4,,6216,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,5,,2133,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,6,,621,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,7,,2694,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,8,,2865,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,9,,1329,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,10,,3239,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,11,,7466,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2017,12,,10488,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Alappuzha,district,alappuzha district,2018,,511490,95522,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Alappuzha,district,alappuzha district,2018,1,56108,20509,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,2,41957,17821,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,3,34377,12645,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,4,46190,6428,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,5,61820,2693,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,6,33699,674,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,7,35083,3131,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,8,25953,2736,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,9,26146,1298,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,10,37846,4603,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,11,41389,9259,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2018,12,70922,13725,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,,677958,116228,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Alappuzha,district,alappuzha district,2019,1,66554,21899,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,2,56324,21883,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,3,57684,15734,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,4,58171,7493,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,5,73729,3248,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,6,42684,2163,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,7,42767,4242,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,8,45570,4776,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,9,45562,4070,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,10,57947,7179,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,11,57984,11103,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2019,12,72982,12438,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Alappuzha,district,alappuzha district,2020,,207507,46629,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Alappuzha,district,alappuzha district,2021,,353921,777,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Alappuzha,district,alappuzha district,2022,,770916,11469,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Alappuzha,district,alappuzha district,2023,,744352,31403,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Alappuzha,district,alappuzha district,2024,,705993,46470,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Alappuzha,district,alappuzha district,2025,,864288,68630,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Ernakulam,district,ernakulam district,2017,,3285088,453973,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Ernakulam,district,ernakulam district,2017,1,,67766,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,2,,55031,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,3,,47540,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,4,,33651,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,5,,20173,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,6,,19368,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,7,,33408,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,8,,28129,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,9,,20465,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,10,,35612,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,11,,41843,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2017,12,,50987,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Ernakulam,district,ernakulam district,2018,,3446889,488175,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Ernakulam,district,ernakulam district,2018,1,320925,70838,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,2,279912,65787,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,3,287085,55898,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,4,289212,34103,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,5,306955,20149,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,6,230121,18244,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,7,243998,35973,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,8,207750,26019,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,9,218594,20976,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,10,323567,35625,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,11,331032,44479,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2018,12,407738,60084,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,,4060134,522232,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Ernakulam,district,ernakulam district,2019,1,358646,65027,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,2,321136,56380,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,3,316309,48439,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,4,330799,38273,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,5,363206,24965,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,6,289550,23820,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,7,300365,39623,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,8,284933,38863,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,9,315054,33047,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,10,362093,40902,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,11,380934,49076,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2019,12,437109,63817,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Ernakulam,district,ernakulam district,2020,,1103200,134952,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Ernakulam,district,ernakulam district,2021,,1587882,46821,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Ernakulam,district,ernakulam district,2022,,4048679,186290,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Ernakulam,district,ernakulam district,2023,,4487930,279904,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Ernakulam,district,ernakulam district,2024,,4329536,268614,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Ernakulam,district,ernakulam district,2025,,4429891,276096,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Idukki,district,idukki district,2017,,1090086,42285,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Idukki,district,idukki district,2017,1,,4895,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,2,,2977,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,3,,1506,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,4,,3961,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,5,,2216,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,6,,1322,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,7,,4582,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,8,,7527,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,9,,4153,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,10,,1904,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,11,,3710,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2017,12,,3532,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Idukki,district,idukki district,2018,,1257403,44833,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Idukki,district,idukki district,2018,1,90268,5323,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,2,83394,5537,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,3,74390,4230,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,4,143911,4086,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,5,156509,2257,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,6,82990,1921,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,7,93115,3180,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,8,49707,3146,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,9,82011,2307,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,10,106025,2744,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,11,121121,4797,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2018,12,173962,5305,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,,1820216,75206,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Idukki,district,idukki district,2019,1,133914,8270,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,2,101374,9389,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,3,108650,6407,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,4,186571,6514,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,5,208777,2905,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,6,119554,2990,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,7,118664,6515,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,8,92912,5448,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,9,139541,3685,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,10,181258,6116,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,11,186560,8350,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2019,12,242441,8617,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Idukki,district,idukki district,2020,,503938,20163,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Idukki,district,idukki district,2021,,949574,591,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Idukki,district,idukki district,2022,,2656730,27005,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Idukki,district,idukki district,2023,,3633584,103644,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Idukki,district,idukki district,2024,,3830186,136883,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Idukki,district,idukki district,2025,,4679800,159339,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Kannur,district,kannur district,2017,,695655,5123,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kannur,district,kannur district,2017,1,,698,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,2,,465,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,3,,262,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,4,,124,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,5,,97,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,6,,33,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,7,,97,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,8,,257,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,9,,111,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,10,,237,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,11,,1365,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2017,12,,1377,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kannur,district,kannur district,2018,,768038,5763,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kannur,district,kannur district,2018,1,64439,1106,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,2,57765,1040,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,3,62185,619,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,4,78133,215,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,5,82601,66,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,6,56013,83,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,7,56914,140,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,8,49743,193,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,9,64193,100,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,10,59783,285,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,11,65621,686,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2018,12,70648,1230,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,,934572,6852,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kannur,district,kannur district,2019,1,71839,1037,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,2,69067,1267,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,3,69341,663,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,4,84713,329,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,5,100167,199,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,6,73740,181,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,7,74033,317,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,8,66368,288,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,9,78577,263,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,10,78193,509,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,11,80903,746,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2019,12,87631,1053,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kannur,district,kannur district,2020,,246400,2754,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Kannur,district,kannur district,2021,,346406,81,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Kannur,district,kannur district,2022,,811461,1290,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Kannur,district,kannur district,2023,,854838,2431,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Kannur,district,kannur district,2024,,857686,2649,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Kannur,district,kannur district,2025,,1018129,4021,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Kasaragod,district,kasargod district,2017,,263459,1115,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kasaragod,district,kasargod district,2017,1,,231,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,2,,120,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,3,,81,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,4,,48,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,5,,33,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,6,,12,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,7,,108,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,8,,15,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,9,,36,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,10,,172,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,11,,84,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2017,12,,175,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kasaragod,district,kasargod district,2018,,276599,4122,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kasaragod,district,kasargod district,2018,1,25313,584,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,2,22032,528,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,3,26555,854,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,4,26235,236,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,5,27446,67,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,6,22071,50,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,7,21211,197,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,8,16214,54,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,9,20257,63,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,10,22044,207,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,11,22049,570,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2018,12,25172,712,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,,307243,7269,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kasaragod,district,kasargod district,2019,1,21951,1161,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,2,23359,1008,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,3,22835,628,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,4,28804,397,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,5,30955,183,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,6,26725,199,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,7,23649,203,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,8,22347,251,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,9,24156,127,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,10,25670,918,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,11,26773,960,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2019,12,30019,1234,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kasaragod,district,kasargod district,2020,,76007,2184,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Kasaragod,district,kasargod district,2021,,125688,146,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Kasaragod,district,kasargod district,2022,,291062,458,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Kasaragod,district,kasargod district,2023,,292975,2291,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Kasaragod,district,kasargod district,2024,,284865,3775,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Kasaragod,district,kasargod district,2025,,313609,4396,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Kollam,district,kollam district,2017,,381829,6227,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kollam,district,kollam district,2017,1,,910,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,2,,771,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,3,,653,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,4,,426,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,5,,94,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,6,,87,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,7,,192,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,8,,342,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,9,,161,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,10,,301,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,11,,1042,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2017,12,,1248,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kollam,district,kollam district,2018,,400222,9086,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kollam,district,kollam district,2018,1,37998,1426,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,2,35651,1425,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,3,33921,961,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,4,35684,623,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,5,36135,307,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,6,28733,273,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,7,32389,499,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,8,28276,657,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,9,31357,244,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,10,27108,413,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,11,35432,966,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2018,12,37538,1292,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,,481928,12961,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kollam,district,kollam district,2019,1,41842,2630,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,2,32852,1863,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,3,34733,1509,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,4,30657,602,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,5,34235,384,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,6,30389,289,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,7,40642,606,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,8,42049,813,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,9,45716,561,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,10,48025,1068,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,11,48430,1141,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2019,12,52358,1495,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kollam,district,kollam district,2020,,137228,5141,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Kollam,district,kollam district,2021,,209102,77,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Kollam,district,kollam district,2022,,420097,1283,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Kollam,district,kollam district,2023,,442231,4713,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Kollam,district,kollam district,2024,,488167,9048,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Kollam,district,kollam district,2025,,538956,11416,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Kottayam,district,kottayam district,2017,,468593,32350,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kottayam,district,kottayam district,2017,1,,4452,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,2,,4309,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,3,,2316,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,4,,1204,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,5,,470,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,6,,759,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,7,,2010,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,8,,2321,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,9,,893,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,10,,2212,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,11,,3401,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2017,12,,8003,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kottayam,district,kottayam district,2018,,524821,43287,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kottayam,district,kottayam district,2018,1,53513,5697,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,2,44148,6182,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,3,40028,4085,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,4,43723,2547,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,5,52872,1472,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,6,42673,1259,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,7,40841,2653,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,8,35019,1896,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,9,35030,877,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,10,38004,3350,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,11,44566,5040,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2018,12,54404,8229,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,,597424,58178,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kottayam,district,kottayam district,2019,1,53670,9770,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,2,44065,10192,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,3,40743,5595,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,4,47972,3426,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,5,58269,2649,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,6,49077,1527,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,7,48591,2779,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,8,44121,2475,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,9,46094,2225,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,10,47736,3782,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,11,51894,5632,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2019,12,65192,8126,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kottayam,district,kottayam district,2020,,139038,20072,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Kottayam,district,kottayam district,2021,,158922,365,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Kottayam,district,kottayam district,2022,,440759,9682,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Kottayam,district,kottayam district,2023,,508899,28458,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Kottayam,district,kottayam district,2024,,609752,49318,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Kottayam,district,kottayam district,2025,,704822,67154,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Kozhikode,district,kozhikode district,2017,,932345,13106,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kozhikode,district,kozhikode district,2017,1,,1051,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,2,,1058,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,3,,879,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,4,,710,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,5,,540,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,6,,315,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,7,,1343,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,8,,1592,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,9,,1379,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,10,,1267,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,11,,1530,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2017,12,,1442,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Kozhikode,district,kozhikode district,2018,,1052783,18388,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kozhikode,district,kozhikode district,2018,1,97405,1915,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,2,90650,1517,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,3,88133,1115,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,4,92840,1901,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,5,87633,897,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,6,60232,281,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,7,90232,1719,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,8,82130,1472,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,9,90140,1323,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,10,83703,1653,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,11,87853,3013,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2018,12,101832,1582,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,,1305220,22515,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Kozhikode,district,kozhikode district,2019,1,110905,2400,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,2,105983,2035,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,3,103907,2736,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,4,116173,2124,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,5,109669,1035,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,6,98038,1170,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,7,121236,2061,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,8,105589,1733,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,9,109284,1391,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,10,103502,1784,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,11,102339,2097,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2019,12,118595,1949,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Kozhikode,district,kozhikode district,2020,,380559,5262,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Kozhikode,district,kozhikode district,2021,,567374,2074,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Kozhikode,district,kozhikode district,2022,,1209088,10623,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Kozhikode,district,kozhikode district,2023,,1324835,14710,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Kozhikode,district,kozhikode district,2024,,1334089,14224,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Kozhikode,district,kozhikode district,2025,,1469253,20104,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Malappuram,district,malappuram district,2017,,520832,18451,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Malappuram,district,malappuram district,2017,1,,1751,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,2,,1544,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,3,,1271,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,4,,1201,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,5,,762,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,6,,898,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,7,,2254,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,8,,2175,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,9,,827,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,10,,1815,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,11,,1867,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2017,12,,2086,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Malappuram,district,malappuram district,2018,,565914,17610,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Malappuram,district,malappuram district,2018,1,48801,1947,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,2,45094,2040,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,3,43394,1650,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,4,53598,1609,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,5,47174,580,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,6,32859,748,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,7,48966,2378,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,8,44042,1765,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,9,51481,789,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,10,49329,1240,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,11,48175,1276,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2018,12,53001,1588,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,,665335,25697,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Malappuram,district,malappuram district,2019,1,50501,1259,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,2,45537,1188,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,3,49856,1817,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,4,58726,1955,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,5,58667,1142,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,6,52619,1859,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,7,62971,3753,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,8,58274,2816,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,9,57049,2217,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,10,56191,2366,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,11,54818,2565,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2019,12,60126,2760,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Malappuram,district,malappuram district,2020,,197629,4100,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Malappuram,district,malappuram district,2021,,342685,553,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Malappuram,district,malappuram district,2022,,676582,6224,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Malappuram,district,malappuram district,2023,,775754,10398,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Malappuram,district,malappuram district,2024,,823026,11449,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Malappuram,district,malappuram district,2025,,933288,12215,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Palakkad,district,palakkad district,2017,,474180,1711,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Palakkad,district,palakkad district,2017,1,,225,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,2,,277,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,3,,178,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,4,,130,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,5,,59,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,6,,47,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,7,,90,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,8,,124,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,9,,70,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,10,,101,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,11,,203,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2017,12,,207,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Palakkad,district,palakkad district,2018,,509883,1967,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Palakkad,district,palakkad district,2018,1,44610,310,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,2,38730,330,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,3,40752,229,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,4,48662,105,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,5,49172,99,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,6,42483,89,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,7,40624,151,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,8,36390,64,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,9,40584,87,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,10,41814,116,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,11,40767,189,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2018,12,45295,198,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,,560906,2147,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Palakkad,district,palakkad district,2019,1,48045,287,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,2,42161,383,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,3,40829,173,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,4,46648,139,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,5,50984,86,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,6,45541,136,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,7,45643,152,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,8,46365,147,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,9,49104,109,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,10,44594,144,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,11,48577,205,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2019,12,52415,186,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Palakkad,district,palakkad district,2020,,152152,742,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Palakkad,district,palakkad district,2021,,200801,41,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Palakkad,district,palakkad district,2022,,474452,659,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Palakkad,district,palakkad district,2023,,555593,1069,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Palakkad,district,palakkad district,2024,,613025,1459,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Palakkad,district,palakkad district,2025,,691851,1776,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,,164494,2003,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,1,,338,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,2,,175,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,3,,122,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,4,,107,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,5,,127,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,6,,64,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,7,,139,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,8,,158,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,9,,59,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,10,,137,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,11,,317,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2017,12,,260,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,,192813,1953,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,1,18731,329,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,2,15831,178,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,3,15927,190,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,4,16808,178,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,5,18319,157,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,6,14083,99,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,7,15263,121,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,8,14658,122,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,9,14358,71,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,10,14763,84,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,11,16700,192,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2018,12,17372,232,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,,207863,2042,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,1,18018,405,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,2,14110,175,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,3,13563,158,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,4,17987,147,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,5,20926,133,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,6,14810,97,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,7,18103,141,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,8,17090,186,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,9,16900,60,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,10,17412,127,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,11,18783,193,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2019,12,20161,220,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Pathanamthitta,district,pathanamthitta district,2020,,48960,659,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Pathanamthitta,district,pathanamthitta district,2021,,95840,72,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Pathanamthitta,district,pathanamthitta district,2022,,369103,506,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Pathanamthitta,district,pathanamthitta district,2023,,431878,941,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Pathanamthitta,district,pathanamthitta district,2024,,386300,735,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Pathanamthitta,district,pathanamthitta district,2025,,450227,798,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,,2505333,420719,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,1,,51400,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,2,,51008,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,3,,40595,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,4,,33654,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,5,,21601,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,6,,19895,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,7,,24157,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,8,,26542,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,9,,24278,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,10,,31646,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,11,,42517,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2017,12,,53426,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,,2712387,342761,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,1,251140,54091,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,2,213771,46386,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,3,228320,36070,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,4,235208,31925,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,5,264706,15723,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,6,205709,12350,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,7,218340,16819,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,8,202385,20708,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,9,198557,15659,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,10,211638,21406,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,11,225214,26464,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2018,12,257399,45160,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,,3038167,310451,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,1,242866,42561,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,2,227741,38741,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,3,209854,27485,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,4,244203,23689,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,5,295669,11942,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,6,236143,10134,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,7,242294,14826,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,8,233632,14642,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,9,242263,13864,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,10,256843,27232,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,11,277451,35947,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2019,12,329208,49388,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2020,,861130,90550,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2021,,1235570,8262,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2022,,3058858,81916,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2023,,3589932,148462,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2024,,3921054,171095,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Thiruvananthapuram,district,thiruvananthapuram district,2025,,4375846,166429,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Thrissur,district,thrissur district,2017,,2642546,10775,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Thrissur,district,thrissur district,2017,1,,1262,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,2,,1106,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,3,,1163,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,4,,805,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,5,,558,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,6,,452,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,7,,983,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,8,,1087,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,9,,606,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,10,,869,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,11,,938,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2017,12,,946,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Thrissur,district,thrissur district,2018,,2497278,11333,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Thrissur,district,thrissur district,2018,1,228826,1707,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,2,192735,1087,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,3,185772,825,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,4,258403,878,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,5,281820,574,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,6,186008,488,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,7,184170,1240,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,8,159597,803,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,9,189381,641,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,10,201197,863,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,11,215909,1157,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2018,12,213460,1070,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,,2583557,15691,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Thrissur,district,thrissur district,2019,1,203717,1817,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,2,179051,1520,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,3,195720,1304,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,4,242694,1005,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,5,274656,773,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,6,180929,871,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,7,205033,1779,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,8,200185,1166,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,9,216094,835,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,10,210502,1285,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,11,225636,1531,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2019,12,249340,1805,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Thrissur,district,thrissur district,2020,,587599,3416,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Thrissur,district,thrissur district,2021,,659981,463,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Thrissur,district,thrissur district,2022,,2130420,6177,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Thrissur,district,thrissur district,2023,,2478573,16204,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Thrissur,district,thrissur district,2024,,2775175,18700,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Thrissur,district,thrissur district,2025,,3114696,24201,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Kerala,Wayanad,district,wayanad district,2017,,815624,8995,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Wayanad,district,wayanad district,2017,1,,1840,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,2,,1848,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,3,,978,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,4,,396,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,5,,210,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,6,,167,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,7,,495,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,8,,602,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,9,,333,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,10,,445,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,11,,745,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2017,12,,936,tourism_arrivals/raw/kerala_2017.pdf,district by month table printed for foreign tourists only
+Kerala,Wayanad,district,wayanad district,2018,,888141,11607,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Wayanad,district,wayanad district,2018,1,84406,2198,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,2,65108,2145,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,3,67612,1340,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,4,101945,659,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,5,121170,386,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,6,46564,187,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,7,55848,667,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,8,43713,486,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,9,57356,334,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,10,64207,674,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,11,68977,1183,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2018,12,111235,1348,tourism_arrivals/raw/kerala_2018.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,,1143710,12302,tourism_arrivals/raw/kerala_2019.pdf,ten-year district tables of the 2019 book
+Kerala,Wayanad,district,wayanad district,2019,1,93083,2065,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,2,72905,2000,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,3,75228,1209,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,4,119139,600,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,5,139077,308,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,6,81697,239,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,7,86517,1037,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,8,61740,606,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,9,82943,488,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,10,104127,793,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,11,91808,1302,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2019,12,135446,1655,tourism_arrivals/raw/kerala_2019.pdf,district by month tables
+Kerala,Wayanad,district,wayanad district,2020,,347625,4131,tourism_arrivals/raw/kerala_2020.pdf,district table of the yearly summary
+Kerala,Wayanad,district,wayanad district,2021,,703871,164,tourism_arrivals/raw/kerala_2021.pdf,district table of the yearly summary
+Kerala,Wayanad,district,wayanad district,2022,,1509207,1967,tourism_arrivals/raw/kerala_2022.pdf,district table of the yearly summary
+Kerala,Wayanad,district,wayanad district,2023,,1750267,4429,tourism_arrivals/raw/kerala_2023.pdf,district table of the yearly summary
+Kerala,Wayanad,district,wayanad district,2024,,1288135,3955,tourism_arrivals/raw/kerala_2024.pdf,district table of the yearly summary
+Kerala,Wayanad,district,wayanad district,2025,,1473710,5424,tourism_arrivals/raw/kerala_2025.pdf,district table of the yearly summary
+Tamil Nadu,Ariyalur,district,ariyalur district,2020,,201515,522,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Ariyalur,district,ariyalur district,2022,,231416,1505,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Chengal pattu,district,chengalpattu district,2020,,7781266,96532,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Chengalpattu,district,chengalpattu district,2022,,7376285,42231,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Chennai,district,chennai district,2020,,10999343,631937,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Chennai,district,chennai district,2022,,14818855,145099,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Coimbatore,district,coimbatore district,2020,,5901175,3776,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Coimbatore,district,coimbatore district,2022,,13666295,1718,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Cuddalore,district,cuddalore district,2020,,7773541,2504,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Cuddalore,district,cuddalore district,2022,,1733487,53,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Dharmapuri,district,dharmapuri district,2020,,3153178,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Dharmapuri,district,dharmapuri district,2022,,4165467,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Dindigul,district,dindigul district,2020,,8083175,74595,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Dindigul,district,dindigul district,2022,,10781568,35,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Erode,district,erode district,2020,,1818689,47,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Erode,district,erode district,2022,,7259096,320,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Kallakurichi,district,kallakurichi district,2020,,3393344,503,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Kallakurichi,district,kallakurichi district,2022,,276997,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Kancheepuram,district,kancheepuram district,2020,,8161980,8841,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Kancheepuram,district,kancheepuram district,2022,,1261048,3011,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Kanniyakumari,district,kanniyakumari district,2020,,6968202,28478,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Kanniyakumari,district,kanniyakumari district,2022,,16629482,2502,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Karur,district,karur district,2020,,500567,325,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Karur,district,karur district,2022,,1383243,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Krishnagiri,district,krishnagiri district,2020,,1429532,3290,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Krishnagiri,district,krishnagiri district,2022,,2033528,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Madurai,district,madurai district,2020,,13877565,81020,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Madurai,district,madurai district,2022,,15839414,16637,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Mayiladuthurai,district,mayiladuthurai district,2022,,683668,585,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Nagapattinam,district,nagapattinam district,2020,,1960555,945,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Nagapattinam,district,nagapattinam district,2022,,694940,1562,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Namakkal,district,namakkal district,2020,,445292,184,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Namakkal,district,namakkal district,2022,,1473160,100,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Nilgiris,district,the nilgiris district,2020,,2928794,2125,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Perambalur,district,perambalur district,2020,,432310,85,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Perambalur,district,perambalur district,2022,,356010,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Pudukkottai,district,pudukkottai district,2020,,198487,203,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Pudukkottai,district,pudukkottai district,2022,,2021792,227,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Ramanathapuram,district,ramanathapuram district,2020,,3014555,1985,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Ramanathapuram,district,ramanathapuram district,2022,,18335979,293,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Ranipet,district,ranipet district,2020,,627085,525,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Ranipet,district,ranipet district,2022,,1337098,7,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Salem,district,salem district,2020,,3979474,184,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Salem,district,salem district,2022,,8945430,13,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Sivagangai,district,sivaganga district,2020,,2710951,6798,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Sivagangai,district,sivaganga district,2022,,881903,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tenkasi,district,tenkasi district,2020,,721719,66,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tenkasi,district,tenkasi district,2022,,1175188,82,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thanjavur,district,thanjavur district,2020,,6253134,75017,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thanjavur,district,thanjavur district,2022,,6254107,30028,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,The Nilgiris,district,the nilgiris district,2022,,11668218,666,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Theni,district,theni district,2020,,761176,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Theni,district,theni district,2022,,3763132,24,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thirunelveli,district,tirunelveli district,2022,,1387605,200,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thiruvallur,district,tiruvallur district,2020,,2583687,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thiruvallur,district,tiruvallur district,2022,,9744541,1413,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thiruvarur,district,tiruvarur district,2020,,1441506,14413,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thiruvarur,district,tiruvarur district,2022,,6116361,534,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thoothukkudi,district,thoothukudi district,2020,,5298065,1533,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Thoothukudi,district,thoothukudi district,2022,,8886946,536,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tiruchirappalli,district,tiruchirappalli district,2020,,11453705,107232,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tirunelveli,district,tirunelveli district,2020,,3168425,106,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tirupathur,district,tirupathur district,2020,,73129,51,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tirupathur,district,tirupathur district,2022,,982440,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tiruppur,district,tiruppur district,2020,,1243695,334,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tiruppur,district,tiruppur district,2022,,2515793,57,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tiruvannamalai,district,tiruvannamalai district,2020,,3204057,41360,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Tiruvannamalai,district,tiruvannamalai district,2022,,9804571,1221,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Trichirappalli,district,tiruchirappalli district,2022,,20365852,76541,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Vellore,district,vellore district,2020,,809678,41027,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Vellore,district,vellore district,2022,,624594,79390,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Villupuram,district,viluppuram district,2020,,5436285,1780,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Viluppuram,district,viluppuram district,2022,,1823070,549,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Virudhunagar,district,virudhunagar district,2020,,1862405,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2023-05.pdf,Statistical Hand Book table 40.3
+Tamil Nadu,Virudhunagar,district,virudhunagar district,2022,,1286267,0,tourism_arrivals/raw/tamilnadu_des_handbook_tourism_2025-07.pdf,Statistical Hand Book table 40.3
+Uttarakhand,Almora,destination,almora district,2017,,108178,4524,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2018,,114198,4144,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2019,,123416,5258,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2020,,18499,702,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2021,,38027,171,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2022,,147195,1606,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2023,,235571,3040,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Almora district
+Uttarakhand,Almora,destination,almora district,2024,,419510,2782,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Almora district
+Uttarakhand,Auli,destination,chamoli district,2017,,85019,115,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2018,,151560,242,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2019,,284489,409,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2020,,190070,28,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2021,,127487,1,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2022,,412674,78,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2023,,181353,328,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Auli,destination,chamoli district,2024,,141674,553,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2017,,920078,388,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2018,,1046987,1064,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2019,,1244100,893,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2020,,155009,46,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2021,,199406,3,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2022,,1763384,194,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2023,,1779930,499,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Badrinath,destination,chamoli district,2024,,1772571,1693,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Chamoli district
+Uttarakhand,Champawat,destination,champawat district,2017,,148812,259,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2018,,188703,213,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2019,,210522,191,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2020,,47259,51,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2021,,15704,7,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2022,,36334,208,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2023,,227129,223,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Champawat district
+Uttarakhand,Champawat,destination,champawat district,2024,,258807,452,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Champawat district
+Uttarakhand,Corbett National Park,destination,nainital district,2017,,248526,5972,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2018,,255218,6062,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2019,,275521,7760,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2020,,165461,2617,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2021,,287324,6813,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2022,,349746,3537,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2023,,328372,4721,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Corbett National Park,destination,nainital district,2024,,351771,10120,tourism_arrivals/raw/uttarakhand_2024.pdf,"lies in Nainital district; park also extends into Pauri Garhwal and Almora; assigned to Nainital, where the Ramnagar entrance is"
+Uttarakhand,Dehradun,destination,dehradun district,2017,,2118533,27956,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2018,,2453998,30291,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2019,,2875467,29836,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2020,,592079,1388,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2021,,2866107,1675,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2022,,5816212,13447,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2023,,6113424,26262,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Dehradun,destination,dehradun district,2024,,6461583,30457,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Dehradun district
+Uttarakhand,Gangotri,destination,uttarkashi district,2017,,408275,463,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2018,,447239,599,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2019,,529880,454,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2020,,23736,38,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2021,,33771,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2022,,781903,58,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2023,,712749,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,Gangotri,destination,uttarkashi district,2024,,540190,0,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Uttarkashi district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2017,,232901,3141,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2018,,245228,0,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2019,,255320,0,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2020,,19231,153,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2021,,10163,53,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2022,,121985,65,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2023,,173833,2306,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,"Gopeshwar (Nandprayag, Mundoli, Tharali)",destination,chamoli district,2024,,174268,192,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Chamoli district
+Uttarakhand,Haridwar,destination,haridwar district,2017,,20985975,23123,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2018,,21555000,22583,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2019,,21749425,20807,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2020,,4016250,5581,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2021,,12717825,616,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2022,,34252800,6607,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2023,,37050845,20657,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Haridwar district
+Uttarakhand,Haridwar,destination,haridwar district,2024,,34912520,24204,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Haridwar district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2017,,213279,122,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2018,,158817,286,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2019,,239910,223,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2020,,8290,0,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2021,,19909,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2022,,190198,86,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2023,,164501,45,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Hemkund Sahib,destination,chamoli district,2024,,185797,175,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2017,,236798,346,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2018,,435537,516,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2019,,488638,882,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2020,,193760,69,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2021,,167369,12,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2022,,704011,118,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2023,,514340,1033,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,"Joshimath (Govindghat, Ghangharia)",destination,chamoli district,2024,,154700,725,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Chamoli district
+Uttarakhand,Kathgodam,destination,nainital district,2017,,150793,409,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2018,,151528,437,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2019,,152552,413,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2020,,37397,143,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2021,,107932,177,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2022,,215076,467,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2023,,172741,355,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Nainital district
+Uttarakhand,Kathgodam,destination,nainital district,2024,,160387,962,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Nainital district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2017,,77650,376,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2018,,87217,1024,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2019,,104841,519,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2020,,11861,10,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2021,,45807,8,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2022,,81952,154,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2023,,81935,628,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Bageshwar district
+Uttarakhand,Kausani & Bageshwar,destination,bageshwar district,2024,,108670,579,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Bageshwar district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2017,,470517,718,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2018,,730387,1604,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2019,,998956,1065,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2020,,135287,62,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2021,,242985,27,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2022,,1563280,968,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2023,,1957609,1254,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Rudraprayag district
+Uttarakhand,Kedarnath,destination,rudraprayag district,2024,,1652076,1505,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Rudraprayag district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2017,,350111,12786,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2018,,415769,11537,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2019,,441159,11307,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2020,,175178,6179,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2021,,108362,638,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2022,,270907,4445,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2023,,342156,21817,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,"Kotdwar (Swargashram, Chilla)",destination,pauri garhwal district,2024,,395619,21149,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Pauri Garhwal district
+Uttarakhand,Mussoorie,destination,dehradun district,2017,,2794108,1865,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2018,,2870475,1550,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2019,,3022774,1065,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2020,,1016090,247,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2021,,1229528,280,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2022,,1171786,1275,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2023,,1469663,2250,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Mussoorie,destination,dehradun district,2024,,2131543,3083,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Dehradun district
+Uttarakhand,Nainital,destination,nainital district,2017,,910323,8329,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2018,,924316,9341,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2019,,924341,9565,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2020,,212981,2768,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2021,,325626,633,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2022,,525656,4020,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2023,,776526,7971,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Nainital district
+Uttarakhand,Nainital,destination,nainital district,2024,,1014602,9537,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Nainital district
+Uttarakhand,Pauri,destination,pauri garhwal district,2017,,73484,1100,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2018,,77823,1238,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2019,,79186,866,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2020,,27108,56,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2021,,7350,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2022,,12443,25,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2023,,13735,29,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pauri,destination,pauri garhwal district,2024,,16074,15,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Pauri Garhwal district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2017,,243123,565,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2018,,153729,656,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2019,,208897,754,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2020,,46179,153,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2021,,53433,73,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2022,,116997,217,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2023,,126989,408,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pithoragarh district
+Uttarakhand,Pithoragarh,destination,pithoragarh district,2024,,192422,584,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Pithoragarh district
+Uttarakhand,Ranikhet,destination,almora district,2017,,145233,1514,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2018,,148212,1683,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2019,,150664,1920,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2020,,20109,97,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2021,,54265,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2022,,80074,52,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2023,,125167,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Almora district
+Uttarakhand,Ranikhet,destination,almora district,2024,,125620,625,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Almora district
+Uttarakhand,Rishikesh,destination,dehradun district,2017,,673226,4815,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2018,,656074,6044,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2019,,855798,8088,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2020,,170598,1120,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2021,,291230,1576,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2022,,756264,1817,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2023,,1038891,3993,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Dehradun district
+Uttarakhand,Rishikesh,destination,dehradun district,2024,,964036,4857,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Dehradun district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2017,,484339,865,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2018,,273700,1847,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2019,,334612,496,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2020,,78007,215,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2021,,46479,36,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2022,,343423,130,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2023,,401618,351,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Rudraprayag district
+Uttarakhand,Rudraprayag (without Kedarnath),destination,rudraprayag district,2024,,491127,361,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Rudraprayag district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2017,,196805,256,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2018,,203912,276,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2019,,196188,234,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2020,,78140,35,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2021,,209555,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2022,,456368,56,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2023,,599598,111,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Pauri Garhwal district
+Uttarakhand,Srinagar,destination,pauri garhwal district,2024,,632931,111,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Pauri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2017,,1425732,37092,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2018,,2071142,46289,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2019,,2296693,51348,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2020,,225660,16445,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2021,,490512,2300,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2022,,2723603,22709,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2023,,3713970,47177,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Tehri Garhwal district
+Uttarakhand,Tehri,destination,tehri garhwal district,2024,,5007953,58855,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Tehri Garhwal district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2017,,139140,1654,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2018,,152022,1853,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2019,,161182,1958,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2020,,99466,366,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2021,,182262,156,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2022,,227515,856,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2023,,249689,1220,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Udham Singh Nagar district
+Uttarakhand,Udham Singh Nagar,destination,udham singh nagar district,2024,,279758,1399,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Udham Singh Nagar district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2017,,335122,2304,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2018,,320796,2001,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2019,,380230,1710,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2020,,63674,173,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2021,,80593,140,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2022,,153009,980,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2023,,362106,1333,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,"Uttarkashi (Harshil, Gangnani etc.)",destination,uttarkashi district,2024,,293487,1103,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Uttarkashi district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2017,,13285,569,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2018,,14128,664,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2019,,16904,520,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2020,,906,10,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2021,,10383,15,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2022,,20550,280,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2023,,12831,401,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Chamoli district
+Uttarakhand,Valley of Flowers,destination,chamoli district,2024,,19106,330,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Chamoli district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2017,,391732,476,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2018,,393963,482,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2019,,465111,423,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2020,,7717,11,tourism_arrivals/raw/uttarakhand_2000_2020.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2021,,33311,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2022,,621504,34,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2023,,560918,0,tourism_arrivals/raw/uttarakhand_2021_2023.pdf,lies in Uttarkashi district
+Uttarakhand,Yamunotri,destination,uttarkashi district,2024,,515067,0,tourism_arrivals/raw/uttarakhand_2024.pdf,lies in Uttarkashi district

@@ -1,0 +1,72 @@
+state,source_district,pulse_district,method,score
+kerala,Alappuzha,alappuzha district,exact,1.0
+kerala,Ernakulam,ernakulam district,exact,1.0
+kerala,Idukki,idukki district,exact,1.0
+kerala,Kannur,kannur district,exact,1.0
+kerala,Kasaragod,kasargod district,alias,1.0
+kerala,Kollam,kollam district,exact,1.0
+kerala,Kottayam,kottayam district,exact,1.0
+kerala,Kozhikode,kozhikode district,exact,1.0
+kerala,Malappuram,malappuram district,exact,1.0
+kerala,Palakkad,palakkad district,exact,1.0
+kerala,Pathanamthitta,pathanamthitta district,exact,1.0
+kerala,Thiruvananthapuram,thiruvananthapuram district,exact,1.0
+kerala,Thrissur,thrissur district,exact,1.0
+kerala,Wayanad,wayanad district,exact,1.0
+tamil nadu,Ariyalur,ariyalur district,exact,1.0
+tamil nadu,Chengal pattu,chengalpattu district,alias,1.0
+tamil nadu,Chengalpattu,chengalpattu district,exact,1.0
+tamil nadu,Chennai,chennai district,exact,1.0
+tamil nadu,Coimbatore,coimbatore district,exact,1.0
+tamil nadu,Cuddalore,cuddalore district,exact,1.0
+tamil nadu,Dharmapuri,dharmapuri district,exact,1.0
+tamil nadu,Dindigul,dindigul district,exact,1.0
+tamil nadu,Erode,erode district,exact,1.0
+tamil nadu,Kallakurichi,kallakurichi district,exact,1.0
+tamil nadu,Kancheepuram,kancheepuram district,exact,1.0
+tamil nadu,Kanniyakumari,kanniyakumari district,exact,1.0
+tamil nadu,Karur,karur district,exact,1.0
+tamil nadu,Krishnagiri,krishnagiri district,exact,1.0
+tamil nadu,Madurai,madurai district,exact,1.0
+tamil nadu,Mayiladuthurai,mayiladuthurai district,exact,1.0
+tamil nadu,Nagapattinam,nagapattinam district,exact,1.0
+tamil nadu,Namakkal,namakkal district,exact,1.0
+tamil nadu,Nilgiris,the nilgiris district,alias,1.0
+tamil nadu,Perambalur,perambalur district,exact,1.0
+tamil nadu,Pudukkottai,pudukkottai district,exact,1.0
+tamil nadu,Ramanathapuram,ramanathapuram district,exact,1.0
+tamil nadu,Ranipet,ranipet district,exact,1.0
+tamil nadu,Salem,salem district,exact,1.0
+tamil nadu,Sivagangai,sivaganga district,alias,1.0
+tamil nadu,Tenkasi,tenkasi district,exact,1.0
+tamil nadu,Thanjavur,thanjavur district,exact,1.0
+tamil nadu,The Nilgiris,the nilgiris district,exact,1.0
+tamil nadu,Theni,theni district,exact,1.0
+tamil nadu,Thirunelveli,tirunelveli district,alias,1.0
+tamil nadu,Thiruvallur,tiruvallur district,alias,1.0
+tamil nadu,Thiruvarur,tiruvarur district,alias,1.0
+tamil nadu,Thoothukkudi,thoothukudi district,alias,1.0
+tamil nadu,Thoothukudi,thoothukudi district,exact,1.0
+tamil nadu,Tiruchirappalli,tiruchirappalli district,exact,1.0
+tamil nadu,Tirunelveli,tirunelveli district,exact,1.0
+tamil nadu,Tirupathur,tirupathur district,exact,1.0
+tamil nadu,Tiruppur,tiruppur district,exact,1.0
+tamil nadu,Tiruvannamalai,tiruvannamalai district,exact,1.0
+tamil nadu,Trichirappalli,tiruchirappalli district,alias,1.0
+tamil nadu,Vellore,vellore district,exact,1.0
+tamil nadu,Villupuram,viluppuram district,alias,1.0
+tamil nadu,Viluppuram,viluppuram district,exact,1.0
+tamil nadu,Virudhunagar,virudhunagar district,exact,1.0
+uttarakhand,Almora,almora district,exact,1.0
+uttarakhand,Bageshwar,bageshwar district,exact,1.0
+uttarakhand,Chamoli,chamoli district,exact,1.0
+uttarakhand,Champawat,champawat district,exact,1.0
+uttarakhand,Dehradun,dehradun district,exact,1.0
+uttarakhand,Haridwar,haridwar district,exact,1.0
+uttarakhand,Nainital,nainital district,exact,1.0
+uttarakhand,Pauri Garhwal,pauri garhwal district,exact,1.0
+uttarakhand,Pithoragarh,pithoragarh district,exact,1.0
+uttarakhand,Rudraprayag,rudraprayag district,exact,1.0
+uttarakhand,Tehri Garhwal,tehri garhwal district,exact,1.0
+uttarakhand,Udham Singh Nagar,udham singh nagar district,exact,1.0
+uttarakhand,Uttarkashi,uttarkashi district,exact,1.0

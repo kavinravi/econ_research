@@ -1,8 +1,4 @@
-# IHMCL's site reserves all rights and states no open licence, so its reports and the tables built from them stay
-# out of the repository, as do the copies of the highway authority's plaza list and of OpenStreetMap used to place
-# plazas. sources_rows.csv lists each address and hash; analysis/fetch_fastag_tolls.py and
-# analysis/prepare_fastag_tolls.py rebuild everything here.
+# The original report files and map downloads (raw/, about 70 MB) are not kept in the repository:
+# analysis/fetch_fastag_tolls.py downloads them again, and sources_rows.csv lists each address and hash.
+# Every table built from them is here, so the tests and the report run from a clone.
 raw/
-*.csv
-!sources_rows.csv
-!.gitignore

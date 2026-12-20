@@ -1,0 +1,60 @@
+year,month,source_file,rows,rows_unread,transactions,amount,rows_classes_not_adding_to_total_count,rows_classes_not_adding_to_total_amount,total_printed_in_report,other_file,other_rows,other_rows_unread,other_transactions,plazas,plazas_new,plazas_gone,plaza_list_changes_sharply,share_of_transactions_located
+2022,1,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Jan 2022 ETC Data.pdf,729,0,196748168,31518410716.0,0,0,none printed,,,,,729,,,False,0.8838
+2022,2,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Feb 2022 ETC Data.pdf,736,0,204897319,31523183919.0,0,0,none printed,,,,,736,8.0,1.0,False,0.8822
+2022,3,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Mar 2022 ETC Data.pdf,783,0,227466307,35578181739.0,0,0,none printed,,,,,742,7.0,1.0,False,0.8798
+2022,4,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Apr 2022 ETC Data.pdf,759,0,223295900,36785198978.0,0,0,none printed,,,,,759,17.0,0.0,False,0.8717
+2022,5,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:May 2022 ETC Data.pdf,772,0,237685918,37797366443.0,0,0,none printed,,,,,772,13.0,0.0,False,0.8678
+2022,6,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Jun 2022 ETC Data.pdf,780,0,230763056,37061831829.0,0,0,none printed,,,,,780,8.0,0.0,False,0.8664
+2022,7,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:July 2022 ETC Data.pdf,784,0,219702772,35912876135.0,0,0,none printed,,,,,784,4.0,0.0,False,0.8594
+2022,8,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Aug 2022 ETC Data.pdf,806,0,224775933,36562921378.0,0,0,none printed,,,,,806,23.0,1.0,True,0.8562
+2022,9,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Sep 2022 ETC Data.pdf,806,0,214215367,36622928813.0,0,0,none printed,,,,,806,0.0,0.0,False,0.8553
+2022,10,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Oct 2022 ETC Data.pdf,815,0,233359104,38095456353.0,0,0,none printed,,,,,815,12.0,3.0,False,0.8546
+2022,11,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Nov 2022 ETC Data.pdf,820,0,234736600,39696946977.0,0,0,none printed,,,,,820,7.0,2.0,False,0.8494
+2022,12,fastag_tolls/raw/plaza/vcwisemonthlyetcfastagreportandannualpass-2022.zip:Dec 2022 ETC Data.pdf,823,0,252687667,41947382236.0,0,0,none printed,,,,,823,4.0,1.0,False,0.848
+2023,1,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Jan 2023.pdf,829,0,245936646,40774646296.0,0,0,none printed,,,,,829,14.0,8.0,False,0.846
+2023,2,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Feb 2023.pdf,845,0,235791469,39644307360.0,0,0,none printed,,,,,845,17.0,1.0,False,0.8427
+2023,3,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Mar 2023.pdf,853,0,249623831,42858358652.0,0,0,none printed,,,,,853,9.0,1.0,False,0.8405
+2023,4,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Apr 2023.pdf,862,0,248225336,43413580832.0,0,0,none printed,,,,,862,10.0,1.0,False,0.8382
+2023,5,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:May 2023.pdf,865,0,273042953,45764468333.0,0,0,none printed,,,,,865,4.0,1.0,False,0.8354
+2023,6,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Jun 2023.pdf,871,0,257397095,43768113095.0,0,0,none printed,,,,,871,6.0,0.0,False,0.8315
+2023,7,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Jul 2023.pdf,874,0,238495358,41791040572.0,0,0,none printed,,,,,874,5.0,2.0,False,0.8319
+2023,8,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Aug 2023.pdf,991,0,247562731,43149854481.0,0,0,none printed,,,,,881,10.0,3.0,False,0.8307
+2023,9,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Sept 2023.pdf,907,0,241975337,42745378999.0,0,0,none printed,,,,,907,27.0,1.0,True,0.829
+2023,10,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Oct 2023.pdf,911,0,259882141,46478199367.0,0,0,none printed,,,,,911,4.0,0.0,False,0.8277
+2023,11,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Nov 2023.pdf,907,0,260768429,44254865649.0,0,0,none printed,,,,,907,8.0,12.0,False,0.8276
+2023,12,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe-2.zip:Dec 2023.pdf,913,0,279554471,48515070664.0,0,0,none printed,,,,,910,4.0,1.0,False,0.825
+2024,1,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Jan 2024.pdf,968,0,267765640,46265246541.0,0,0,none printed,,,,,932,23.0,1.0,False,0.8229
+2024,2,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Feb 2024.pdf,976,0,260179875,46273237805.0,0,0,none printed,,,,,940,9.0,1.0,False,0.817
+2024,3,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Mar 2024.pdf,950,0,274841857,49656544085.0,0,0,none printed,,,,,950,17.0,7.0,False,0.813
+2024,4,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Apr 2024.pdf,969,0,267713535,46718642290.0,0,0,none printed,,,,,957,7.0,0.0,False,0.8074
+2024,5,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:May 2024.pdf,972,0,280838549,49182399731.0,0,0,none printed,,,,,949,0.0,8.0,False,0.8138
+2024,6,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Jun 2024.pdf,996,0,268993204,47962462759.0,0,0,none printed,,,,,962,15.0,2.0,False,0.8098
+2024,7,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Jul 2024.pdf,992,0,257483681,46071180831.0,0,0,none printed,,,,,970,11.0,3.0,False,0.8076
+2024,8,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Aug 2024.pdf,1002,0,261573354,46240549957.0,0,0,none printed,,,,,978,8.0,0.0,False,0.8068
+2024,9,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Sept 2024.pdf,1018,0,252651379,46372445845.0,0,0,none printed,,,,,986,10.0,2.0,False,0.808
+2024,10,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Oct 2024.pdf,1016,0,274331761,50367874103.0,0,0,none printed,,,,,993,13.0,6.0,False,0.8047
+2024,11,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Nov 2024.pdf,1029,0,284777121,49878837254.0,0,0,none printed,,,,,1008,18.0,3.0,False,0.8002
+2024,12,fastag_tolls/raw/plaza/reuploadthevcwisemonthlyetcfastagreportonihmclwe.zip:Dec 2024.pdf,1053,0,300368942,54412432217.0,0,0,none printed,,,,,1027,19.0,0.0,False,0.7968
+2025,1,fastag_tolls/raw/plaza/Jan-2025.pdf,1056,0,298812946,54053607879.0,0,0,none printed,,,,,1035,9.0,1.0,False,0.7933
+2025,2,fastag_tolls/raw/plaza/Feb-2025.pdf,1061,0,302710843,53499213336.0,0,0,none printed,,,,,1047,12.0,0.0,False,0.7884
+2025,3,fastag_tolls/raw/plaza/Mar-2025.pdf,1069,0,298214546,55661370171.0,0,0,none printed,,,,,1052,8.0,3.0,False,0.7857
+2025,4,fastag_tolls/raw/plaza/Apr-2025.pdf,1074,0,300223051,55633591504.0,0,0,none printed,,,,,1063,11.0,0.0,False,0.7839
+2025,5,fastag_tolls/raw/plaza/May-2025.pdf,1122,0,317224825,57893920840.0,0,0,none printed,,,,,1074,11.0,0.0,False,0.7836
+2025,6,fastag_tolls/raw/plaza/Jun-2025.pdf,1085,0,302452718,55358151371.0,0,0,none printed,,,,,1079,7.0,2.0,False,0.7798
+2025,7,fastag_tolls/raw/plaza/Jul-2025.pdf,1109,0,286592118,53906966074.0,0,0,none printed,,,,,1094,16.0,1.0,False,0.7779
+2025,8,fastag_tolls/raw/plaza/Aug-2025-ETC-Data.pdf,1171,0,295081349,53480743122.0,0,0,none printed,,,,,1111,20.0,3.0,False,0.7746
+2025,9,fastag_tolls/raw/plaza/Sept-2025-ETC-Data.pdf,1162,0,285093391,52440884086.0,0,0,none printed,,,,,1124,21.0,8.0,False,0.771
+2025,10,fastag_tolls/raw/plaza/Oct-2025-ETC-Data.pdf,1125,0,320762320,54253229502.0,0,0,none printed,,,,,1122,7.0,9.0,False,0.7707
+2025,11,fastag_tolls/raw/plaza/Nov-2025.pdf,1130,0,332556072,57226576801.0,0,0,none printed,,,,,1127,6.0,1.0,False,0.7683
+2025,12,fastag_tolls/raw/plaza/Dec-2025.pdf,1137,0,350513851,60006323433.0,0,0,none printed,,,,,1132,8.0,3.0,False,0.7705
+2026,1,fastag_tolls/raw/plaza/Jan-2026.pdf,1157,0,349675595,59004601375.0,0,0,none printed,,,,,1157,26.0,1.0,False,0.7667
+2026,2,fastag_tolls/raw/plaza/Feb-2026.pdf,1185,0,326849631,56244870243.0,0,0,none printed,,,,,1166,11.0,2.0,False,0.7652
+2026,3,fastag_tolls/raw/plaza/Mar-2026.pdf,1160,0,340709557,58431291098.0,0,0,none printed,,,,,1154,8.0,20.0,False,0.7656
+2026,4,fastag_tolls/raw/plaza/Apr-2026_2.xlsx,1196,0,341916710,57203465658.0,0,0,none printed,fastag_tolls/raw/plaza/Apr-2026.pdf,1196.0,0.0,341916710.0,1181,29.0,2.0,False,0.7638
+2026,5,fastag_tolls/raw/plaza/May-2026_2.xlsx,1223,0,361192416,59125125477.0,0,0,none printed,fastag_tolls/raw/plaza/May-2026.pdf,1223.0,0.0,361192416.0,1191,23.0,13.0,True,0.7612
+2026,6,fastag_tolls/raw/plaza/June-2026_2.xlsx,1220,0,349873314,58118062238.0,0,0,none printed,fastag_tolls/raw/plaza/June-2026.pdf,1220.0,0.0,349873314.0,1205,16.0,2.0,False,0.7547
+2026,7,fastag_tolls/raw/plaza/Jul-2026_2.xlsx,1235,0,332933670,57312436458.0,0,0,none printed,fastag_tolls/raw/plaza/Jul-2026-1.pdf,1235.0,0.0,332933670.0,1221,18.0,2.0,False,0.753
+2026,8,fastag_tolls/raw/plaza/Aug-2026_2.xlsx,1247,0,337147012,56671263540.0,0,0,none printed,fastag_tolls/raw/plaza/Aug-2026.pdf,1247.0,0.0,337147012.0,1234,16.0,3.0,False,0.7513
+2026,9,fastag_tolls/raw/plaza/VC-wise-ETC-Data-Sept-2026_2.xlsx,1260,0,336637126,57032070732.0,0,0,none printed,fastag_tolls/raw/plaza/VC-wise-ETC-Data-Sept-2026.pdf,1260.0,0.0,336637126.0,1260,40.0,14.0,True,0.7439
+2026,10,fastag_tolls/raw/plaza/VC-wise-ETC-Data-Oct-2026_3.xlsx,1274,0,366695294,62437304810.5,0,0,none printed,fastag_tolls/raw/plaza/VC-wise-ETC-Data-Oct-2026.pdf,0.0,1274.0,0.0,1274,15.0,1.0,False,0.7413
+2026,11,fastag_tolls/raw/plaza/VC_wise_etc_data_nov-26.xlsx,1279,0,377425636,58556120064.0,0,0,none printed,fastag_tolls/raw/plaza/VC_wise_etc_data_nov-26.pdf,1279.0,0.0,377425636.0,1279,10.0,5.0,False,0.7382
