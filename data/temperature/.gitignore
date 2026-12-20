@@ -1,0 +1,7 @@
+# IMD's site says its data should not be reproduced without permission, so the grids and the district
+# tables built from them stay out of the repository. sources_rows.csv lists each address and hash;
+# analysis/fetch_temperature.py and analysis/prepare_temperature.py rebuild everything here.
+raw/
+*.csv
+!sources_rows.csv
+!.gitignore
