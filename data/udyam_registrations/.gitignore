@@ -1,0 +1,6 @@
+# The Udyam dashboard states no open licence and the Ministry's metadata note calls its figures "view only", so
+# its captures and the snapshot table built from them stay out of the repository. The parliamentary replies in
+# raw/docs are public records and are kept.
+raw/live/
+raw/wayback/
+state_snapshots.csv

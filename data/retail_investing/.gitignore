@@ -1,0 +1,7 @@
+# AMFI's terms of use restrict storing and republishing its site content, so the downloads and the tables built
+# from them stay out of the repository. sources_rows.csv lists each address and hash;
+# analysis/fetch_retail_investing.py and analysis/prepare_retail_investing.py rebuild everything here.
+raw/
+*.csv
+!sources_rows.csv
+!.gitignore

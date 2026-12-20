@@ -1,0 +1,13 @@
+test,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,k,compared_within,outcome_capped_at,series
+all years,log_count,log_assets,-0.0162989,0.0304425,-0.0781005,0.0455028,0.595761,0.0001298,1087,36,36,0.632126,4,quarter,,all mutual-fund assets
+a quarter earlier,log_count,log_assets,0.0230577,0.0318471,-0.0415952,0.0877107,0.473869,0.000264595,1051,36,36,,4,quarter,,all mutual-fund assets
+a year later,log_count,log_assets,-0.0635345,0.0253785,-0.115056,-0.0120134,0.0171132,0.00195493,947,36,36,,4,quarter,,all mutual-fund assets
+through 2022,log_count,log_assets,0.0151599,0.0580871,-0.102887,0.133207,0.795677,7.91491e-05,560,35,35,,4,quarter,,all mutual-fund assets
+2023 to 2024,log_count,log_assets,-0.177475,0.167952,-0.518793,0.163844,0.298098,0.0172613,280,35,35,,4,quarter,,all mutual-fund assets
+2025 onward,log_count,log_assets,-0.0211901,0.0401709,-0.102741,0.0603611,0.601175,0.00209193,247,36,36,0.632927,4,quarter,,all mutual-fund assets
+all years,log_count,log_equity,0.0367951,0.0478696,-0.0603852,0.133975,0.447255,0.000286469,1051,36,36,0.594719,4,quarter,,equity funds
+a quarter earlier,log_count,log_equity,0.0877485,0.0582556,-0.0305166,0.206014,0.140972,0.00166873,1051,36,36,,4,quarter,,equity funds
+a year later,log_count,log_equity,-0.314477,0.0623733,-0.441101,-0.187852,1.41371e-05,0.0207012,911,36,36,,4,quarter,,equity funds
+through 2022,log_count,log_equity,-0.226009,0.232383,-0.698268,0.246249,0.337634,0.00234003,560,35,35,,4,quarter,,equity funds
+2023 to 2024,log_count,log_equity,0.525378,0.150306,0.219921,0.830836,0.00133773,0.0539713,280,35,35,,4,quarter,,equity funds
+2025 onward,log_count,log_equity,0.0525185,0.0502566,-0.0495078,0.154545,0.303183,0.00987574,211,36,36,0.421484,4,quarter,,equity funds
