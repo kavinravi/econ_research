@@ -1,0 +1,6 @@
+check,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,note
+"2024 to 2026, as estimated",dy,rural_q3,-0.144787,0.0185763,-0.182499,-0.107075,3.7189e-09,0.0458295,6699,609,36,
+each state left out in turn,,,,,-0.152569,-0.132138,,,,,,range of estimates; most influential state uttarakhand
+beside last year's transactions per resident x July-September,dy,rural_q3,-0.11524,0.0207485,-0.157362,-0.0731184,2.98979e-06,0.0200881,6699,609,36,
+"last year's transactions per resident x July-September, beside rural share",dy,spread_q3,0.0148091,0.00620951,0.00220307,0.027415,0.022633,0.00356899,6699,609,36,
+"rural shares shuffled within each state, 500 times",,,,,-0.0356428,0.0537727,0,,,,,range of shuffled estimates; p is the share at least as large as the real one

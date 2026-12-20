@@ -7,7 +7,9 @@ share times the calendar quarter, both known in advance.
 
 Tables written:
   by_quarter   within-state slope of growth on rural share for every quarter since 2018
-  pooled       the July-September slope against the district's other quarters, by period
+  pooled       the July-September slope against the district's other quarters, by period, and
+               the slope on normal seasonal rain: how much rainier a quarter normally is than the
+               one before (1991 to 2017 mean), alone and beside rural share
   later_years  seasonal slopes fitted on earlier years, scored on each later year
   bands        median growth by calendar quarter for four bands of rural share
   traits       what else goes with a deeper July-September dip, alone and next to rural share
@@ -70,7 +72,19 @@ def panel(cap=None):
     for q in (1, 2, 3, 4):
         d[f"rural_q{q}"] = d.rural * d.quarter.eq(q)
         d[f"rural_q{q}_so_far"] = d.groupby("unit")[f"rural_q{q}"].cumsum()       # its one-quarter change is rural x (quarter is q)
+    d = d.merge(normal_rain(), on=["unit", "quarter"], how="left").sort_values(["unit", "t"], ignore_index=True)
+    d["rain_step"] = d.normal_rain_m - d.groupby("unit").normal_rain_m.shift(1)    # how much rainier this quarter normally is than the last
+    d["rain_step_so_far"] = d.rain_step.fillna(0).groupby(d.unit).cumsum().where(d.normal_rain_m.notna())
     return d.dropna(subset=["rural"])
+
+
+def normal_rain():
+    """Census area by calendar quarter: rain the quarter normally brings (metres, 1991 to 2017 mean, CHIRPS)."""
+    _, pulse = census_clusters()
+    rain = pd.read_csv(DATA / "chirps_rainfall" / "india_district_month_v3p0.csv.gz")
+    rain = rain.assign(unit=(rain.state + "|" + rain.district).map(pulse)).dropna(subset=["unit"])
+    monthly = rain[rain.year.between(1991, 2017)].groupby(["unit", "month"]).rain_mm.mean().reset_index()
+    return (monthly.assign(quarter=(monthly.month - 1) // 3 + 1).groupby(["unit", "quarter"]).rain_mm.sum() / 1000).rename("normal_rain_m").reset_index()
 
 
 def by_quarter(d):
@@ -87,6 +101,9 @@ def pooled(d, label):
         for q in (1, 2, 3, 4):
             rows.append(Within(h, "dy", f"rural_q{q}", absorb=("unit", "st")).row(wild=(q == 3), period=period, quarter=q, compared="districts of the same state", outcome_change=label))
         rows.append(Within(h, "dy", "rural_q3", absorb=("unit", "t")).row(wild=True, period=period, quarter=3, compared="all districts", outcome_change=label))
+        wet = h.dropna(subset=["rain_step"])
+        rows.append(Within(wet, "dy", "rain_step", absorb=("unit", "st")).row(wild=True, period=period, quarter="all", compared="districts of the same state", outcome_change=label))
+        rows.append(Within(wet, "dy", ["rain_step", "rural_q2", "rural_q3", "rural_q4"], absorb=("unit", "st")).row(wild=True, period=period, quarter="all, beside rural share x quarter", compared="districts of the same state", outcome_change=label))
     return pd.DataFrame(rows)
 
 
@@ -101,6 +118,8 @@ def later_years(d, cap):
     for window, years in ((None, (2022, 2023, 2024, 2025, 2026)), (2, (2024, 2025, 2026))):
         out += [holdout_tests(d, xs, k=1, group=group, cap=cap, years=years, window=window, predictor="rural share x four calendar quarters") for group in ("state_t", "t")]
         out += [holdout_tests(d, "rural_q3_so_far", k=1, group="state_t", cap=cap, years=years, window=window, predictor="rural share x July-September only")]
+        out += [holdout_tests(d, "rain_step_so_far", k=1, group="state_t", cap=cap, years=years, window=window, predictor="normal seasonal rain")]
+        out += [holdout_tests(d, xs + ["rain_step_so_far"], k=1, group="state_t", cap=cap, years=years, window=window, predictor="rural share x four calendar quarters, and normal seasonal rain")]
     return pd.concat(out).assign(outcome_capped_at=cap)
 
 
@@ -224,8 +243,9 @@ def main():
     later = pd.concat([later_years(raw, None), later_years(raw, 3.0)])
     band, trait, check, robust = bands(raw), traits(capped), checks(), robustness(raw)
     save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check, robustness=robust)
-    main_row = pool[pool.period.eq("2019 to 2026") & pool.quarter.eq(3) & pool.compared.eq("districts of the same state") & pool.outcome_change.eq("as reported")].iloc[0]
-    score = later[later.year.eq("pooled") & later.predictor.str.contains("four") & later.compared_within.eq("state and quarter") & later.outcome_capped_at.isna() & later.fitted_on.str.contains("2 years")].iloc[0]
+    pool["quarter"] = pool.quarter.astype(str)
+    main_row = pool[pool.period.eq("2019 to 2026") & pool.quarter.eq("3") & pool.compared.eq("districts of the same state") & pool.outcome_change.eq("as reported")].iloc[0]
+    score = later[later.year.eq("pooled") & later.predictor.eq("rural share x four calendar quarters") & later.compared_within.eq("state and quarter") & later.outcome_capped_at.isna() & later.fitted_on.str.contains("2 years")].iloc[0]
     q3 = quarters[quarters.quarter.eq(3) & quarters.year.ge(2018)]
     log_idea("rural_season", "Rural districts' transactions stall every July to September", f"{raw.unit.nunique()} district areas x quarter", "2019 Q1 to 2026 Q3",
              "quarter-on-quarter change in log count on rural share x (quarter is July-September), area and state-quarter effects", main_row, verdict="promising",
