@@ -1,0 +1,3 @@
+# 82 census workbooks, 72 MB: not kept. sources_rows.csv lists each capture and its hash, and
+# analysis/fetch_census2011_migration.py downloads them again.
+raw/
