@@ -15,6 +15,8 @@ Tables written:
   traits       what else goes with a deeper July-September dip, alone and next to rural share
   rain_checks  the normal-rain slope from two rain sources, and whether Tamil Nadu's rural
                districts stall in October-December, when its rain falls
+               and whether a wetter July-September than usual deepens that year's stall
+  state_profiles  normal rain and the rural slope by calendar quarter in three states
   halves       each state's more rural half of districts against its less rural half
   robustness   the 2024-26 slope with each state left out, beside how far PhonePe had spread,
                and against rural shares shuffled within each state
@@ -211,6 +213,36 @@ def rain_checks(d):
         rows.append(Within(tamil, "dy", [f"rural_q{q}"] + others, absorb=("unit", "tt"), cluster="unit").row(
             check=f"Tamil Nadu: slope on rural share in {months}, against January-March", rain_normals=f"{tamil[tamil.quarter.eq(q)].normal_rain_m.mean():.2f} m of normal rain that quarter",
             compared="districts of Tamil Nadu", period="2022 to 2026"))
+    # That year's rain: does a wetter July-September than the district's usual deepen that year's stall?
+    rain = pd.read_csv(DATA / "chirps_rainfall" / "india_district_month_v3p0.csv.gz")
+    rain = rain.assign(unit=(rain.state + "|" + rain.district).map(pulse), quarter=(rain.month - 1) // 3 + 1).dropna(subset=["unit"])
+    rain = rain.groupby(["unit", "year", "quarter", "month"]).rain_mm.mean().groupby(["unit", "year", "quarter"]).agg(["sum", "size"]).reset_index()
+    rain = rain[rain["size"] == 3].rename(columns={"sum": "rain_mm"})
+    usual = rain[rain.year.between(1991, 2017)].groupby(["unit", "quarter"]).rain_mm.agg(["mean", "std"]).reset_index()
+    rain = rain.merge(usual, on=["unit", "quarter"]).assign(rain_sd=lambda x: (x.rain_mm - x["mean"]) / x["std"])
+    ahead = rain.assign(year=rain.year - 1)[["unit", "year", "quarter", "rain_sd"]].rename(columns={"rain_sd": "next_year_rain_sd"})
+    wet = d[d.quarter.eq(3)].merge(rain[["unit", "year", "quarter", "rain_sd"]], on=["unit", "year", "quarter"]).merge(ahead, on=["unit", "year", "quarter"], how="left")
+    source, state = "CHIRPS, in SDs of the district's 1991 to 2017 record", "districts of the same state"
+    h = wet[wet.year.between(2019, 2026)].dropna(subset=["dy", "rain_sd"])
+    rows.append(Within(h, "dy", "rain_sd", absorb=("unit", "st")).row(wild=True, check="July-September growth per SD that year's July-September rain is above the district's usual",
+                                                                      rain_normals=source, compared=state, period="2019 to 2026"))
+    # Does a wetter quarter deepen the stall in rural districts? Next year's rain cannot cause this year's stall, so it is the placebo.
+    for col, first, last, label in (("rain_sd", 2019, 2026, "that year's rain"), ("rain_sd", 2022, 2026, "that year's rain"), ("next_year_rain_sd", 2019, 2025, "placebo: the next year's rain")):
+        h = wet[wet.year.between(first, last)].dropna(subset=["dy", col])
+        h = h.assign(rain_x_rural=h[col] * h.rural)
+        rows.append(Within(h, "dy", ["rain_x_rural", col], absorb=("unit", "st")).row(wild=True, check=f"extra July-September growth per SD of rain for a fully rural district over a fully urban one, {label}",
+                                                                                      rain_normals=source, compared=state, period=f"{first} to {last}"))
+    return pd.DataFrame(rows)
+
+
+def state_profiles(d, states=("uttar pradesh", "bihar", "tamil nadu"), first=2022):
+    """For a few states: the rain each calendar quarter normally brings, and how rural districts grow against urban ones that quarter."""
+    rows = []
+    for state in states:
+        h = d[d.state.eq(state) & d.year.ge(first)].dropna(subset=["dy"]).assign(tt=lambda x: x.t.astype(str))
+        for q in (1, 2, 3, 4):
+            g = h[h.quarter.eq(q)]
+            rows.append(Within(g, "dy", "rural", absorb=("tt",), cluster="unit").row(state=state, quarter=q, normal_rain_m=g.groupby("unit").normal_rain_m.first().mean(), areas=g.unit.nunique(), period=f"{first} to 2026"))
     return pd.DataFrame(rows)
 
 
@@ -290,7 +322,8 @@ def main():
     pool = pd.concat([pooled(raw, "as reported"), pooled(capped, "erratic movements capped")])
     later = pd.concat([later_years(raw, None), later_years(raw, 3.0)])
     band, trait, check, robust = bands(raw), traits(capped), checks(), robustness(raw)
-    save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check, robustness=robust, rain_checks=rain_checks(raw), halves=halves(raw))
+    save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check, robustness=robust, rain_checks=rain_checks(raw), halves=halves(raw),
+               state_profiles=state_profiles(raw))
     pool["quarter"] = pool.quarter.astype(str)
     main_row = pool[pool.period.eq("2019 to 2026") & pool.quarter.eq("3") & pool.compared.eq("districts of the same state") & pool.outcome_change.eq("as reported")].iloc[0]
     score = later[later.year.eq("pooled") & later.predictor.eq("rural share x four calendar quarters") & later.compared_within.eq("state and quarter") & later.outcome_capped_at.isna() & later.fitted_on.str.contains("2 years")].iloc[0]
