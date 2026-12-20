@@ -43,19 +43,18 @@ def main():
         for s in SERIES:
             for k in (1, 4):
                 tests.append(growth_tests(d, s, outcomes, k=k, shifts=(0, 1, -1), geography=level))
-            holdouts.append(holdout_tests(d, s, years=(2021, 2022), geography=level))
+            holdouts.append(holdout_tests(d, s, years=(2021, 2022), k=1, group="state_t" if level == "district" else "t", geography=level))
     tests, holdouts = pd.concat(tests), pd.concat(holdouts)
     robust, loo = robustness(panel("district"))
     save_tests("google_mobility", tests=tests, holdout=holdouts, robustness=robust)
 
     main_row = tests.query("geography == 'district' and term == 'retail_and_recreation' and outcome == 'log_count' and k == 1 and shift == 0").iloc[0]
-    # The 2021 fold trains on three quarters of 2020 only, so 2022 is the informative holdout year.
-    gain = holdouts.query("geography == 'district' and regressors == 'retail_and_recreation' and year == 2022").gain_pct.iloc[0]
+    gain = holdouts.query("geography == 'district' and regressors == 'retail_and_recreation' and year == 'pooled'").r2_oos.iloc[0]
     log_idea("google_mobility", "Foot traffic predicts payments", "district x quarter", "2020 Q2-2022 Q3",
              "quarter-on-quarter change in log count on change in retail and recreation visits (per 10 points)",
-             main_row, verdict="promising", holdout_gain_pct=gain,
+             main_row, verdict="promising", holdout_r2=gain,
              note=f"positive in 2020, 2021 and 2022 and within state-quarters; leave-one-state-out {loo['loo_min']:.3f} to {loo['loo_max']:.3f}; "
-                  "series ended October 2022, so it validates Pulse as an activity measure more than it forecasts")
+                  "series ended October 2022, so it shows that Pulse measures local activity and cannot be used after that")
     print(tests.query("shift == 0 and k == 1 and outcome == 'log_count'")[["geography", "term", "estimate", "se", "p", "p_wild", "n", "units"]].round(4).to_string(index=False))
     print(robust[["sample", "estimate", "se", "p_wild", "partial_r2", "n"]].round(4).to_string(index=False))
 

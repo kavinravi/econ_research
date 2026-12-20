@@ -47,9 +47,8 @@ def main():
     d = districts()
     single = pd.DataFrame([Within(d, y, x, absorb=("state",)).row(wild=True) for y in OUTCOMES for x in LEVELS])
     joint = pd.DataFrame([Within(d, y, [x, *[o for o in JOINT if o != x]], absorb=("state",)).row(wild=True) for y in OUTCOMES for x in JOINT])
-    # Change between survey rounds, holding fixed the 2015-16 level and where payments started.
-    d["start"] = np.log(d.count_2019 / d.population)
-    changes = pd.DataFrame([Within(d.assign(first=d[x] - d[f"change_{x}"]), "count_growth_2019_2025", [f"change_{x}", "first", "start"], absorb=("state",)).row(wild=True)
+    # Change between survey rounds, holding fixed the 2015-16 level of the same measure.
+    changes = pd.DataFrame([Within(d.assign(first=d[x] - d[f"change_{x}"]), "count_growth_2019_2025", [f"change_{x}", "first"], absorb=("state",)).row(wild=True)
                             for x in CHANGES])
     fit = pd.DataFrame([{"outcome": y, "n": within_fit(d, y, JOINT)[2], "within_state_r2_joint": within_fit(d, y, JOINT)[1], "held_out_state_r2_joint": held_out_state_r2(d, y, JOINT),
                          "held_out_state_r2_internet_only": held_out_state_r2(d, y, ["women_internet"]), "held_out_state_r2_poverty_only": held_out_state_r2(d, y, ["mpi_headcount"])}
@@ -59,7 +58,7 @@ def main():
     f = fit.set_index("outcome").loc["log_count_per_resident_2025"]
     log_idea("district_welfare", "Poverty and women's internet use predict where payments are used", "720 survey districts, one cross-section", "2019-21 and 2025",
              "log transactions per resident in 2025 on the share of women who have used the internet (per ten points), within state", row, verdict="weak",
-             note=f"four survey shares explain {100 * f.within_state_r2_joint:.0f}% of within-state differences, {100 * f.held_out_state_r2_joint:.0f}% held out, less than half of what the 2011 census shares explain; changes between survey rounds do not predict payment growth once starting levels are held fixed")
+             note=f"four survey shares explain {100 * f.within_state_r2_joint:.0f}% of within-state differences, {100 * f.held_out_state_r2_joint:.0f}% held out, less than half of what the 2011 census shares explain; changes between survey rounds do not predict payment growth")
     show = ["outcome", "term", "estimate", "se", "p", "p_wild", "partial_r2", "n"]
     for table in (single, joint, changes):
         print(table[show].round(4).to_string(index=False))

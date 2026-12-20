@@ -129,19 +129,19 @@ def main():
                             "sd_regressor_change_within_state_quarter": float(np.std(within.Xt[:, 0])),
                             "areas": int(d.unit.nunique()), "area_quarters_where_calendar_moved": int(len(moved.dropna(subset=["dy"])))}])
 
-    holdout = pd.concat([holdout_tests(d, own if together else x, outcome=outcome, geography="district area", regressors_label="three festivals" if together else "Id-ul-Fitr")
+    holdout = pd.concat([holdout_tests(d, own if together else x, outcome=outcome, group="state_t", geography="district area", regressors_label="three festivals" if together else "Id-ul-Fitr")
                          for outcome in ("log_count", "log_value") for together in (False, True)])
 
     save_tests("festival_timing", tests=tests, other=other, placebo=placebo, robustness=robust, yearly=yearly, bins=bins, spread=spread, holdout=holdout)
     main_row = tests[(tests.term == NAMES[x]) & (tests.outcome == "log_count") & (tests.model == "alone")].iloc[0]
-    gain = holdout[(holdout.year == "pooled") & (holdout.outcome == "log_count") & (holdout.regressors_label == "Id-ul-Fitr")].gain_pct.iloc[0]
+    gain = holdout[(holdout.year == "pooled") & (holdout.outcome == "log_count") & (holdout.regressors_label == "Id-ul-Fitr")].r2_oos.iloc[0]
     early = placebo[(placebo.term == NAMES[x]) & placebo.placebo.eq("calendar moved 2 quarters earlier")].iloc[0]
     log_idea("festival_timing", "Festivals that move between quarters carry payments with them", "609 district areas x quarter", "2019 Q1-2026 Q3",
              "four-quarter change in log count on four-quarter change in Muslim share x share of the Id-ul-Fitr run-up in the quarter, within state and quarter",
              main_row, "no signal",
              note=f"No lift: the estimate is negative. Year by year it is {yearly.estimate.iloc[0]:.2f} in 2023, {yearly.estimate.iloc[1]:.2f} in 2024 and {yearly.estimate.iloc[2]:.2f} in 2025, "
                   f"and a calendar moved two quarters earlier gives {early.estimate:.3f} (bootstrap p {early.p_wild:.3f}). Nothing for transaction value, Id-ul-Zuha or Easter.",
-             holdout_gain_pct=gain)
+             holdout_r2=gain)
     for name, table in [("tests", tests), ("other", other), ("placebo", placebo), ("robustness", robust), ("yearly", yearly), ("spread", spread)]:
         print(f"\n== {name}")
         print(table.round(4).to_string(index=False))

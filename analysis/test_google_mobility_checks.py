@@ -74,9 +74,8 @@ def main():
     bins = binned(d, "d_log_count", "dx", absorb=STATE_QUARTER, outcome="log_count")
     spread = pd.DataFrame([{"sd_change_in_visits_within_state_quarter": Within(d, "dx", "d_log_count", absorb=STATE_QUARTER).yt.std(), "sd_change_in_visits": d.dx.std()}])
 
-    # 7. Forecast check: fit on 2020-21, predict 2022, with and without the quarter's change in visits
-    d["change_in_visits"] = d.dx
-    holdout = pd.concat([holdout_tests(d, "change_in_visits", outcome=y, years=(2022,), geography="district") for y in ("log_count", "log_value")])
+    # 7. Later years from a rule fitted on earlier ones: 2021 from 2020, and 2022 from 2020-21
+    holdout = pd.concat([holdout_tests(d, "retail_and_recreation", outcome=y, years=(2021, 2022), k=1, group="state_t", geography="district") for y in ("log_count", "log_value")])
 
     save_tests("google_mobility_checks", holdout=holdout, by_quarter=by_quarter, pooled=pooled, direction=direction, by_place=by_place, by_urban=by_urban,
                long_run=long_run, yearly=yearly, bins=bins, spread=spread)

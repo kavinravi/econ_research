@@ -34,11 +34,12 @@ def main():
     rows = []
     for outcome in ("log_count", "log_value"):
         for name, frame in [("main sample", d), ("all state-quarters", panel(consistent=False)), ("without Manipur", d[d.state.ne("manipur")]),
-                            ("states above 3 million residents", d[d.groupby("state").registered_users.transform("max") > 1.5e6]),
-                            ("2023 onward", d[d.year >= 2023])]:
+                            ("states above 3 million residents", d[d.groupby("state").registered_users.transform("max") > 1.5e6])]:
             e = frame.assign(dy=change(frame, outcome), dx=change(frame, "log_vehicles"))
             rows.append(Within(e, "dy", "dx").row(wild=True, sample=name) | {"outcome": outcome})
         e = d.assign(dy=change(d, outcome), dx=change(d, "log_vehicles"))
+        for year in (2023, 2024):  # year-on-year changes dated in that year or later
+            rows.append(Within(e[e.year >= year], "dy", "dx").row(wild=True, sample=f"{year} onward") | {"outcome": outcome})
         rows.append(leave_one_state_out(e, "dy", "dx") | {"sample": "leave one state out", "outcome": outcome})
         # one-quarter changes, with the previous and the next quarter's change alongside
         e = d.assign(dy=change(d, outcome, 1), dx=change(d, "log_vehicles", 1))
@@ -48,12 +49,12 @@ def main():
     save_tests("vahan_registrations", tests=tests, robustness=robust, holdout=holdout)
     row = tests.query("term == 'log_vehicles' and outcome == 'log_count' and shift == 0").iloc[0]
     value = tests.query("term == 'log_vehicles' and outcome == 'log_value' and shift == 0").iloc[0]
-    recent = robust.query("outcome == 'log_value' and sample == '2023 onward'").iloc[0]
+    recent = robust.query("outcome == 'log_value' and sample == '2024 onward'").iloc[0]
     log_idea("vahan_registrations", "Vehicle purchases predict payments", "state x quarter", "2022 Q1-2026 Q2",
              "four-quarter change in log count on four-quarter change in log newly registered vehicles", row, verdict="promising for value",
-             holdout_gain_pct=holdout.query("regressors == 'log_vehicles' and shift == 0 and year == 'pooled'").gain_pct.iloc[0],
+             holdout_r2=holdout.query("regressors == 'log_vehicles' and shift == 0 and year == 'pooled'").r2_oos.iloc[0],
              note=f"transaction value: elasticity {value.estimate:.2f} (bootstrap p {value.p_wild:.3f}), next year's registrations unrelated; counts are less certain (bootstrap p {row.p_wild:.2f}); "
-                  f"weaker from 2023 ({recent.estimate:.2f}), when changes no longer sit on the 2021 lockdown; no forecast gain")
+                  f"weaker from 2024 ({recent.estimate:.2f})")
     print(tests.query("outcome in ['log_count', 'log_value', 'log_users']")[["term", "outcome", "shift", "estimate", "se", "p", "p_wild", "partial_r2", "n", "units"]].round(4).to_string(index=False))
     print(robust[["outcome", "sample", "estimate", "se", "p", "p_wild", "n", "clusters", "loo_min", "loo_max"]].round(4).to_string(index=False))
     print(holdout[["regressors", "shift", "year", "n_test", "rmse_baseline", "rmse_with_x", "gain_pct", "states_improved", "states"]].round(4).to_string(index=False))

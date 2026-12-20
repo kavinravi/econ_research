@@ -65,18 +65,18 @@ def main():
         return tests.query("term == @term and outcome == 'log_count' and shift == 0").iloc[0]
 
     def gain(term):
-        return holdout.query("regressors == @term and shift == 0 and year == 'pooled'").gain_pct.iloc[0]
+        return holdout.query("regressors == @term and shift == 0 and year == 'pooled'").r2_oos.iloc[0]
 
     loo = robust.query("sample == 'leave one state out' and outcome == 'log_count'").iloc[0]
     log_idea("gst_collections", "GST collections predict payments", "state x quarter", "2019 Q1-2026 Q3",
              "four-quarter change in log count on four-quarter change in log GST collected in the state",
-             main_row("log_gst"), verdict="no signal", holdout_gain_pct=gain("log_gst"),
+             main_row("log_gst"), verdict="no signal", holdout_r2=gain("log_gst"),
              note="wrong sign for counts, zero for value; SGST after settlement and outgoing e-way bills also not distinguishable from zero")
     log_idea("eway_bills_incoming", "Goods arriving in a state predict payments", "state x quarter", "2019 Q3-2026 Q3",
              "four-quarter change in log count on four-quarter change in log e-way bills for goods arriving from other states",
-             main_row("log_eway_incoming"), verdict="promising", holdout_gain_pct=gain("log_eway_incoming"),
+             main_row("log_eway_incoming"), verdict="promising", holdout_r2=gain("log_eway_incoming"),
              note=f"value elasticity 0.29 (bootstrap p 0.001); next-year placebo near zero; leave-one-state-out {loo.loo_min:.2f} to {loo.loo_max:.2f}; "
-                  "one of four series tried from this source, and no pooled holdout gain")
+                  "one of four series tried from this source")
     print(tests.query("shift == 0 and outcome in ['log_count', 'log_value']")[["term", "outcome", "estimate", "se", "p", "p_wild", "n"]].round(4).to_string(index=False))
     print(robust[["outcome", "sample", "estimate", "se", "p_wild", "n", "loo_min", "loo_max"]].round(4).to_string(index=False))
 

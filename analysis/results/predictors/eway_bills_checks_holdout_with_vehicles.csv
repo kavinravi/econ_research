@@ -1,7 +1,7 @@
-year,n_train,n_test,rmse_baseline,rmse_with_x,coef_growth_arriving,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography,coef_growth_vehicles
-pooled,,276,0.062523,0.0652891,,9,33,0.013531,-4.42426,log_count,growth_arriving,0,state,
-pooled,,276,0.062523,0.0628645,,13,33,0.296206,-0.546218,log_count,growth_vehicles,0,state,
-pooled,,276,0.062523,0.0652471,,9,33,0.013531,-4.35707,log_count,growth_arriving+growth_vehicles,0,state,
-pooled,,276,0.0640128,0.0667086,,6,33,0.000324063,-4.21134,log_value,growth_arriving,0,state,
-pooled,,276,0.0640128,0.0641466,,19,33,0.48685,-0.208999,log_value,growth_vehicles,0,state,
-pooled,,276,0.0640128,0.0666143,,7,33,0.00131873,-4.06397,log_value,growth_arriving+growth_vehicles,0,state,
+year,n_train,n_test,rmse_baseline,rmse_with_x,r2_oos,r2_train,r2_oos_main,corr_oos,coef_log_arriving,main_coef_log_arriving,r2_low,r2_high,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,k,compared_within,geography,coef_log_vehicles,main_coef_log_vehicles
+pooled,,285,0.121289,0.122219,-0.0153908,,-0.060889,0.0985611,,,-0.303508,0.158514,12,33,0.162756,-0.766599,log_count,log_arriving,0,4,quarter,state,,
+pooled,,285,0.121289,0.123045,-0.0291666,,-0.0297425,0.146761,,,-0.196302,0.0714203,14,33,0.48685,-1.44785,log_count,log_vehicles,0,4,quarter,state,,
+pooled,,285,0.121289,0.122933,-0.0272912,,-0.0355555,0.152059,,,-0.225249,0.0957321,12,33,0.162756,-1.35538,log_count,log_arriving+log_vehicles,0,4,quarter,state,,
+pooled,,285,0.0702607,0.0718201,-0.0448807,,-0.062329,0.128587,,,-0.276068,0.159588,17,33,1,-2.2194,log_value,log_arriving,0,4,quarter,state,,
+pooled,,285,0.0702607,0.0724199,-0.0624063,,-0.0225132,0.183453,,,-0.173147,0.067786,13,33,0.296206,-3.0731,log_value,log_vehicles,0,4,quarter,state,,
+pooled,,285,0.0702607,0.0723959,-0.061703,,-0.0302746,0.194696,,,-0.157475,0.0448987,14,33,0.48685,-3.03897,log_value,log_arriving+log_vehicles,0,4,quarter,state,,

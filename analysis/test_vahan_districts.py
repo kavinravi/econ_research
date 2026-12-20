@@ -61,14 +61,17 @@ def main():
     v["quarter"] = (v.month - 1) // 3 + 1
     gap = v.assign(gap=(v.registrations_total_by_class / v.registrations_total - 1).abs() > 0.05).groupby(["state", "year", "quarter"]).gap.max()
     flagged = d.join(gap, on=["state", "year", "quarter"]).gap.fillna(False).astype(bool)
-    samples = [("all areas", d), ("2023 onward", d[d.year >= 2023]), ("same offices reporting as a year before", d[same_offices]),
+    samples = [("all areas", d), ("same offices reporting as a year before", d[same_offices]),
                ("areas with at least 500 registrations a quarter", d[d.groupby("unit").registrations_total.transform("min") >= 500]),
                ("without state-quarters where the source's totals disagree", d[~flagged]),
                ("present-day district labels", panel(areas=False))]
     rows = []
     for outcome in ("log_count", "log_value"):
         for name, frame in samples:
-            rows.append(Within(changes(frame, outcome), "dy", "dx", absorb=STATE_QUARTER).row(wild=name in ("all areas", "2023 onward"), sample=name) | {"outcome": outcome})
+            rows.append(Within(changes(frame, outcome), "dy", "dx", absorb=STATE_QUARTER).row(wild=name == "all areas", sample=name) | {"outcome": outcome})
+        for year in (2023, 2024):  # year-on-year changes dated in that year or later
+            e = changes(d, outcome)
+            rows.append(Within(e[e.year >= year], "dy", "dx", absorb=STATE_QUARTER).row(wild=True, sample=f"{year} onward") | {"outcome": outcome})
         rows.append(Within(changes(d, outcome, k=1), "dy", "dx", absorb=STATE_QUARTER).row(wild=True, sample="quarter-on-quarter changes") | {"outcome": outcome})
         rows.append(leave_one_state_out(changes(d, outcome), "dy", "dx", absorb=STATE_QUARTER) | {"sample": "leave one state out", "outcome": outcome})
     robust = pd.DataFrame(rows).drop(columns="term")
@@ -84,9 +87,8 @@ def main():
     timing = pd.DataFrame(rows)
     spread = pd.DataFrame([{"term": x, "sd_growth_within_state_quarter": Within(changes(d, "log_count", x), "dx", "dy", absorb=STATE_QUARTER).yt.std()} for x in SERIES])
 
-    d["growth_vehicles"] = change(d, "log_vehicles")
-    holdout = pd.concat([holdout_tests(d, x, outcome=y, shift=s, years=(2024, 2025, 2026), geography="district area")
-                         for x in ("log_vehicles", "growth_vehicles") for y in ("log_count", "log_value") for s in (0, 1)])
+    holdout = pd.concat([holdout_tests(d, x, outcome=y, shift=s, years=(2024, 2025, 2026), group=g, geography="district area")
+                         for x in ("log_vehicles", "log_two_wheelers") for y in ("log_count", "log_value") for s in (0, 1) for g in ("state_t", "t")])
     bins = pd.concat([binned(changes(d, y), "dy", "dx", absorb=STATE_QUARTER, outcome=y) for y in ("log_count", "log_value")])
     save_tests("vahan_districts", tests=tests, robustness=robust, timing=timing, spread=spread, holdout=holdout, bins=bins)
 
@@ -94,13 +96,13 @@ def main():
     row, value, lead = pick("log_count"), pick("log_value"), pick("log_count", -4)
     two = timing.query("term == 'log_two_wheelers' and k == 4 and outcome == 'log_count'").set_index("shift")
     national = tests.query("term == 'log_vehicles' and compared_within == 'area and quarter' and outcome == 'log_count' and shift == 0").iloc[0]
-    gain = holdout.query("regressors == 'growth_vehicles' and outcome == 'log_count' and shift == 0 and year == 'pooled'").gain_pct.iloc[0]
+    gain = holdout.query("regressors == 'log_vehicles' and outcome == 'log_count' and shift == 0 and year == 'pooled' and compared_within == 'state and quarter'").r2_oos.iloc[0]
     log_idea("vahan_districts", "Vehicle purchases predict payments, district by district", "609 district areas x quarter", "2022 Q1-2026 Q2",
              "four-quarter change in log count on four-quarter change in log newly registered vehicles, within state and quarter", row,
-             verdict="real but small within a state", holdout_gain_pct=gain,
+             verdict="real but small within a state", holdout_r2=gain,
              note=f"{national.estimate:.2f} when areas are compared across the country, {row.estimate:.3f} within a state and quarter (value {value.estimate:.3f}, bootstrap p {value.p_wild:.3f}); "
                   f"for all vehicles next year's registrations do as well ({lead.estimate:.3f}), a shared trend; two-wheelers are correctly timed "
-                  f"({two.estimate[0]:.3f}, bootstrap p {two.p_wild[0]:.3f}; next year {two.estimate[-4]:.3f}); cars show nothing; no forecast gain")
+                  f"({two.estimate[0]:.3f}, bootstrap p {two.p_wild[0]:.3f}; next year {two.estimate[-4]:.3f}); cars show nothing")
     show = ["estimate", "se", "p", "p_wild", "n", "units", "clusters"]
     print(tests.query("outcome in ['log_count', 'log_value']")[["term", "compared_within", "outcome", "shift", *show]].round(4).to_string(index=False))
     print(robust[["outcome", "sample", *show, "loo_min", "loo_max", "loo_most_influential"]].round(4).to_string(index=False))

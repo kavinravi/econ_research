@@ -1,3 +1,0 @@
-controls,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
-none,count_growth_2019_2025,log_count_per_resident_2019,-0.319533,0.0333368,-0.38721,-0.251856,2.53994e-11,0.338324,609,36,36,0
-"urban, literate, mobile_phone, computer_with_internet, banking, farm_workers",count_growth_2019_2025,log_count_per_resident_2019,-0.34213,0.0698539,-0.483941,-0.200319,2.18376e-05,0.224852,609,36,36,0.00040008

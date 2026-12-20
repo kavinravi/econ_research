@@ -1,21 +1,19 @@
-year,n_train,n_test,rmse_baseline,rmse_with_x,coef_muslim_eid_al_fitr,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography,regressors_label,coef_muslim_eid_al_adha,coef_christian_easter
-2023,11570,2436,0.128982,0.129132,0.0241025,,,,-0.116849,log_count,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2024,14006,2436,0.090116,0.0940052,0.0218881,,,,-4.31573,log_count,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2025,16442,2436,0.0777066,0.0831988,0.016944,,,,-7.06796,log_count,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2026,18878,1827,0.0735247,0.0786219,0.0116434,,,,-6.93255,log_count,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-pooled,,9135,0.0964017,0.0994253,,8,36,0.00119324,-3.13641,log_count,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2023,11570,2436,0.128982,0.132874,0.0236057,,,,-3.01748,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,-0.0173546,-0.00942408
-2024,14006,2436,0.090116,0.0971767,0.0211581,,,,-7.83512,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,-0.00804244,-0.0124272
-2025,16442,2436,0.0777066,0.0836946,0.0155986,,,,-7.70598,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,-9.35681e-05,-0.0116333
-2026,18878,1827,0.0735247,0.0759893,0.0101842,,,,-3.35202,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,0.00275485,-0.0105936
-pooled,,9135,0.0964017,0.101238,,4,36,1.94157e-06,-5.01679,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,,
-2023,11570,2436,0.131373,0.129837,0.0247434,,,,1.16878,log_value,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2024,14006,2436,0.111939,0.112314,0.0243742,,,,-0.33446,log_value,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2025,16442,2436,0.0978974,0.100722,0.0216912,,,,-2.88495,log_value,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2026,18878,1827,0.105587,0.108657,0.0176241,,,,-2.90731,log_value,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-pooled,,9135,0.112824,0.113692,,19,36,0.867939,-0.769119,log_value,muslim_eid_al_fitr,0,district area,Id-ul-Fitr,,
-2023,11570,2436,0.131373,0.127251,0.0214777,,,,3.13728,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,-0.00473175,-0.0216841
-2024,14006,2436,0.111939,0.113302,0.0206977,,,,-1.21704,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,-0.000574286,-0.0230161
-2025,16442,2436,0.0978974,0.0977899,0.0188506,,,,0.109864,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,0.00331146,-0.0195242
-2026,18878,1827,0.105587,0.105029,0.0149216,,,,0.52888,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,0.00443996,-0.0197212
-pooled,,9135,0.112824,0.111793,,20,36,0.617719,0.913705,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,district area,three festivals,,
+year,n_train,n_test,rmse_baseline,rmse_with_x,r2_oos,r2_train,r2_oos_main,corr_oos,coef_muslim_eid_al_fitr,main_coef_muslim_eid_al_fitr,r2_low,r2_high,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,k,compared_within,geography,regressors_label,coef_muslim_eid_al_adha,coef_christian_easter,main_coef_muslim_eid_al_adha,main_coef_christian_easter
+2024,12119,2424,0.0887088,0.0887889,-0.00180621,1.43943e-05,-0.00180621,-0.0227206,0.0758829,0.0758829,,,,,,-0.0902697,log_count,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+2025,14543,2424,0.055038,0.0550197,0.000665478,2.24634e-06,0.000665478,0.039028,-0.0180009,-0.0180009,,,,,,0.0332794,log_count,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+2026,16967,1818,0.0471232,0.0471232,0,1.75355e-05,0,,-0.039405,-0.039405,,,,,,0,log_count,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+pooled,,6666,0.0675921,0.0676249,-0.000970851,,-0.000970851,-0.0130713,,,-0.00344422,0.000547527,11,33,0.0801433,-0.0485308,log_count,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+2023,9695,2424,0.0749562,0.0749955,-0.00104706,4.00599e-06,-0.00103915,-0.00847108,0,0,,,,,,-0.0523395,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,-0.0320387,-0.00613055,-0.0305778,0.00493755
+2024,12119,2424,0.0887088,0.0888389,-0.00293376,2.52031e-05,-0.00293327,-0.0224497,0.105981,0.107208,,,,,,-0.146581,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,0.0232844,-0.00766245,0.0234495,-0.000546989
+2025,14543,2424,0.055038,0.0550167,0.000775182,4.35786e-06,0.000672595,0.0364734,-0.0176528,-0.0167382,,,,,,0.0387666,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,0.00338469,-0.00717925,0.00350895,-0.00213809
+2026,16967,1818,0.0471232,0.0470926,0.00129633,2.12818e-05,0.000787725,0.0898073,-0.0393386,-0.0393829,,,,,,0.0648378,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,-9.94952e-05,-0.00848101,-0.000122171,-0.00506421
+pooled,,9090,0.069632,0.0696789,-0.00134539,,-0.00140641,-0.009823,,,-0.00363316,2.40184e-05,13,33,0.296206,-0.0672467,log_count,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,,,,
+2024,12119,2424,0.0676404,0.067672,-0.000934007,3.20139e-06,-0.000934007,-0.0288956,0.0299024,0.0299024,,,,,,-0.0466894,log_value,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+2025,14543,2424,0.0490058,0.0490234,-0.000716829,1.0607e-05,-0.000716829,-0.00820504,-0.0325742,-0.0325742,,,,,,-0.035835,log_value,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+2026,16967,1818,0.0424552,0.0424552,0,3.34678e-06,0,,-0.0143516,-0.0143516,,,,,,0,log_value,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+pooled,,6666,0.0550326,0.0550524,-0.000719783,,-0.000719783,-0.017727,,,-0.00204795,0.000472052,17,33,1,-0.0359827,log_value,muslim_eid_al_fitr,0,4,state and quarter,district area,Id-ul-Fitr,,,,
+2023,9695,2424,0.0632926,0.0633146,-0.000696349,4.6528e-05,-0.000548938,-0.0137237,0,0,,,,,,-0.0348114,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,-0.0123978,-0.03288,-0.0108219,-0.0209404
+2024,12119,2424,0.0676404,0.0677179,-0.00229419,6.61787e-05,-0.00237297,-0.0148761,0.0657249,0.067113,,,,,,-0.114644,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,0.0299532,-0.0303389,0.03014,-0.0222896
+2025,14543,2424,0.0490058,0.0490136,-0.000316964,7.35791e-05,-0.000133468,0.0189582,-0.0315363,-0.0304917,,,,,,-0.0158469,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,0.0143117,-0.0329099,0.0144537,-0.0271522
+2026,16967,1818,0.0424552,0.0423601,0.00447067,7.57254e-05,0.00400023,0.09204,-0.00900651,-0.00905407,,,,,,0.223784,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,0.0179208,-0.0292002,0.0178965,-0.0255331
+pooled,,9090,0.0573517,0.0573703,-0.000648876,,-0.000646053,0.00593132,,,-0.0027878,0.00136272,16,33,1,-0.0324385,log_value,muslim_eid_al_fitr+muslim_eid_al_adha+christian_easter,0,4,state and quarter,district area,three festivals,,,,

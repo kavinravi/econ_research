@@ -187,24 +187,27 @@ def goods():
 def goods_scatter():
     bins = read("eway_bills_checks_bins")
     main = read("gst_revenue_tests").query("term == 'log_eway_incoming' and shift == 0").set_index("outcome")
-    h = read("eway_bills_checks_holdout").query("outcome == 'log_count' and shift == 0 and year != 'pooled'")
+    h = read("eway_bills_checks_holdout").query("shift == 0 and year != 'pooled'")
     fig, (a, b) = plt.subplots(1, 2, figsize=(WIDE, 2.75), gridspec_kw={"width_ratios": [1.2, 1]})
     fig.subplots_adjust(left=0.085, right=0.985, top=0.86, bottom=0.2, wspace=0.32)
     binned_panel(a, bins[bins.outcome.eq("log_count")], main.loc["log_count"].estimate, 1, "Growth in goods arriving, percent", "Growth in transactions, percent", percent_x=True)
     a.set_title("Each dot: one-fifteenth of state-quarters", loc="left", fontsize=8.5, color=MUTED)
-    x = np.arange(len(h))
-    b.bar(x, h.gain_pct, width=0.5, color=BLUE, zorder=2)
-    for xi, v in zip(x, h.gain_pct):
-        b.text(xi, v + (0.35 if v >= 0 else -0.35), signed(v) + "%", ha="center", va="bottom" if v >= 0 else "top", fontsize=8.5)
+    x, width = np.arange(len(h) // 2), 0.37
+    for k, (outcome, color, name) in enumerate([("log_count", BLUE, "Transactions"), ("log_value", ORANGE, "Rupee value")]):
+        v = h[h.outcome.eq(outcome)].corr_oos.to_numpy()
+        b.bar(x + (k - 0.5) * (width + 0.03), v, width=width, color=color, zorder=2, label=name)
+        for xi, vi in zip(x + (k - 0.5) * (width + 0.03), v):
+            b.text(xi, vi + (0.02 if vi >= 0 else -0.02), f"{vi:.2f}".replace("-", "−"), ha="center", va="bottom" if vi >= 0 else "top", fontsize=7.5)
     b.axhline(0, color=AXIS, lw=1, zorder=1)
     b.set_xticks(x)
-    b.set_xticklabels(h.year.astype(int))
+    b.set_xticklabels(h[h.outcome.eq("log_count")].year.astype(int))
     b.tick_params(axis="x", length=0)
-    b.set_ylim(-6, 11)
+    b.set_ylim(-0.3, 0.8)
     b.grid(axis="y")
     b.set_axisbelow(True)
-    b.set_ylabel("Forecast error removed, percent")
-    b.set_title("Does it sharpen the forecast, year by year?", loc="left", fontsize=8.5, color=MUTED)
+    b.set_ylabel("Correlation, predicted and actual")
+    b.set_title("Does the earlier rule rank states rightly?", loc="left", fontsize=8.5, color=MUTED)
+    b.legend(loc="upper right", frameon=False, fontsize=8, handlelength=1, borderaxespad=0.2)
     save(fig, "goods_scatter")
 
 
@@ -304,39 +307,41 @@ def devices():
     save(fig, "devices")
 
 
-def forecast_gains():
-    """Change in next-quarter forecast error when each lead is added to payment history and the calendar."""
-    g = read("eway_bills_checks_holdout").query("outcome == 'log_count' and year == 'pooled'").set_index("shift").gain_pct
-    o = read("ookla_speedtest_holdout").query("year == 'pooled'").set_index(["regressors", "shift"]).gain_pct
-    v = read("vahan_districts_holdout").query("year == 'pooled' and outcome == 'log_count' and regressors == 'growth_vehicles'").set_index("shift").gain_pct
-    s = read("internet_shutdowns_holdout").query("year == 'pooled'").set_index("shift").gain_pct
-    m = read("google_mobility_checks_holdout").query("year == 'pooled' and outcome == 'log_count'").gain_pct.iloc[0]
-    rows = [("Goods arriving, same quarter", g[0]), ("Goods arriving, previous quarter", g[1]), ("Smartphone activity, same quarter", o[("growth_devices", 0)]),
-            ("Smartphone activity, previous quarter", o[("growth_devices", 1)]), ("Shutdown days, same quarter", s[0]), ("Shutdown days, previous quarter", s[1]),
-            ("Vehicle purchases, same quarter", v[0]), ("Foot traffic, same quarter", m)]
-    c = read("combined_leads_holdout").query("year == 'pooled' and geography == 'district areas' and outcome == 'log_count' and leads == 'all three together'").set_index("timing").gain_pct
-    rows += [("Three leads together, same quarter", c["same quarter"]), ("Three leads together, previous quarter", c["previous quarter"])]
-    rows = sorted(rows, key=lambda r: -r[1])
-    fig, ax = plt.subplots(figsize=(WIDE, 2.5))
-    fig.subplots_adjust(left=0.36, right=0.97, top=0.98, bottom=0.19)
-    y = np.arange(len(rows))[::-1]
-    values = np.array([v for _, v in rows])
-    ax.barh(y, values, height=0.46, color=[BLUE if v >= 0 else FADE for v in values], zorder=2)
-    for yi, v in zip(y, values):
-        ax.text(v + (0.4 if v >= 0 else -0.4), yi, signed(v) + "%", va="center", ha="left" if v >= 0 else "right", fontsize=8.5)
-    ax.axvline(0, color=INK, lw=0.8, zorder=3)
-    ax.set_yticks(y)
-    ax.set_yticklabels([label for label, _ in rows], color=INK)
-    ax.tick_params(axis="y", length=0)
-    ax.set_xlim(-25, 8)
-    ax.grid(axis="x")
-    ax.set_axisbelow(True)
-    ax.set_xlabel("Forecast error removed (right of zero) or added (left), percent")
-    save(fig, "forecast_gains")
+def later_years():
+    """Of the differences between places in later years, the share explained by a rule fitted on the years before."""
+    def pooled(name, query="year == 'pooled'"):
+        return read(name).query("year == 'pooled' and outcome == 'log_count'").query(query)
+
+    def row(r, label, color=BLUE):
+        x, low, high = 100 * r.r2_oos, 100 * r.r2_low, 100 * r.r2_high
+        return {"label": label, "x": x, "low": low, "high": high, "color": color, "text": f"{signed(x)} ({signed(low)} to {signed(high)})", "rank": signed(r.corr_oos, 2)}
+
+    def pair(table, label):
+        t = table.set_index("shift")
+        return [row(t.loc[0], label), row(t.loc[1], "    a quarter earlier", AQUA)]
+
+    c = pooled("combined_leads_holdout", "geography == 'district areas' and compared_within == 'quarter' and leads == 'all together'").set_index("timing")
+    rows = [row(pooled("google_mobility_checks_holdout").iloc[0], "Foot traffic (districts in a state)"),
+            *pair(pooled("eway_bills_checks_holdout"), "Goods arriving (states)"),
+            *pair(pooled("vahan_registrations_holdout", "regressors == 'log_vehicles'"), "Vehicle purchases (states)"),
+            *pair(pooled("vahan_districts_holdout", "regressors == 'log_vehicles' and compared_within == 'state and quarter'"), "Vehicle purchases (districts in a state)"),
+            row(pooled("internet_shutdowns_holdout", "shift == 0 and compared_within == 'quarter'").iloc[0], "Internet shutdowns (districts)"),
+            *pair(pooled("ookla_speedtest_holdout", "regressors == 'log_devices'"), "Smartphone activity (districts in a state)"),
+            row(c.loc["same quarter"], "Three leads together (districts)"), row(c.loc["previous quarter"], "    a quarter earlier", AQUA)]
+    fig, ax = plt.subplots(figsize=(WIDE, 3.25))
+    fig.subplots_adjust(left=0.355, right=0.665, top=0.84, bottom=0.14)
+    forest(ax, rows, "Share of later differences between places explained, percent", [("share explained\n(95% interval)", "text"), ("ranking\n(correlation)", "rank")], column_gap=0.7)
+    ax.set_xlim(-27, 20)
+    for y in (1.5, 3.5, 4.5, 6.5, 8.5, 10.5):
+        ax.axhline(y, color=AXIS, lw=0.8)
+    handles = [plt.Line2D([], [], marker="o", ms=6.5, mfc=BLUE, mec="white", color=BLUE, lw=2, label="Lead measured in the same quarter as the payments"),
+               plt.Line2D([], [], marker="o", ms=6.5, mfc=AQUA, mec="white", color=AQUA, lw=2, label="Lead measured a quarter earlier")]
+    fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.005, 1.0), ncol=2, frameon=False, fontsize=8.5)
+    save(fig, "later_years")
 
 
 def main():
-    for figure in (overview, foot_traffic, foot_traffic_detail, goods, goods_scatter, vehicles, vehicles_detail, shutdown_episodes, shutdown_reasons, devices, forecast_gains):
+    for figure in (overview, foot_traffic, foot_traffic_detail, goods, goods_scatter, vehicles, vehicles_detail, shutdown_episodes, shutdown_reasons, devices, later_years):
         figure()
 
 

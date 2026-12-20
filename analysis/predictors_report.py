@@ -64,9 +64,14 @@ def num(x, digits=None):
     return signed(x, (2 if abs(x) < 0.995 else 1 if abs(x) < 19.95 else 0) if digits is None else digits)
 
 
-def error(gain, digits=1):
-    """A holdout gain in words: positive gains mean a smaller forecast error."""
-    return f"{abs(gain):.{digits}f}% {'smaller' if gain > 0 else 'larger'}"
+def share(r2, digits=0):
+    """A share of differences explained, in percent; negative when a rule does worse than assuming no differences."""
+    text = f"{100 * r2:.{digits}f}"
+    return ("0" if float(text) == 0 else text).replace("-", "−") + "%"
+
+
+def interval(row, digits=0):
+    return f"{share(row.r2_low, digits)} to {share(row.r2_high, digits)}"
 
 
 def plain(x, digits=1):
@@ -134,7 +139,8 @@ def build():
     mob_place = read("google_mobility_checks_by_place").query("model == 'all five together'").set_index("term")
     mob_urban = read("google_mobility_checks_by_urban").set_index("sample")
     mob_long = read("google_mobility_checks_long_run").set_index("outcome_name").loc["log_count"]
-    mob_hold = read("google_mobility_checks_holdout").query("year == 'pooled'").set_index("outcome").gain_pct
+    mob_hold = read("google_mobility_checks_holdout").set_index(["outcome", "year"])
+    m21, m22, m_all = (mob_hold.loc[("log_count", y)] for y in ("2021", "2022", "pooled"))
     mob_sd = 10 * read("google_mobility_checks_spread").sd_change_in_visits_within_state_quarter.iloc[0]
     mob_main = read("google_mobility_tests").query("geography == 'district' and term == 'retail_and_recreation' and k == 1 and outcome == 'log_count'").set_index("shift")
     positive_quarters = int(((mob_q.estimate > 0) & (mob_q.p_wild < 0.05)).sum())
@@ -143,7 +149,9 @@ def build():
     goods_r = read("gst_revenue_robustness").set_index(["outcome", "sample"])
     flows = read("eway_bills_checks_flows").set_index(["term", "outcome"])
     timing = read("eway_bills_checks_timing").query("k == 4").set_index(["outcome", "shift"])
-    goods_hold = read("eway_bills_checks_holdout").query("outcome == 'log_count'").set_index(["shift", "year"])
+    goods_hold = read("eway_bills_checks_holdout").set_index(["outcome", "shift", "year"])
+    gh, gh_value, gh_early = goods_hold.loc[("log_count", 0, "pooled")], goods_hold.loc[("log_value", 0, "pooled")], goods_hold.loc[("log_count", 1, "pooled")]
+    goods_p = read("eway_bills_checks_periods").set_index(["outcome", "period"])
     overlap = read("eway_bills_checks_overlap").set_index(["model", "outcome", "term"])
     goods_sd = read("eway_bills_checks_spread").iloc[0, 0]
 
@@ -153,13 +161,17 @@ def build():
     within, across = "area, and state by quarter", "area and quarter"
     vd_r = read("vahan_districts_robustness").set_index(["outcome", "sample"])
     vd_t = read("vahan_districts_timing").set_index(["term", "k", "outcome", "shift"])
-    vd_hold = read("vahan_districts_holdout").query("year == 'pooled' and regressors == 'growth_vehicles'").set_index(["outcome", "shift"]).gain_pct
+    vd_hold = read("vahan_districts_holdout").query("year == 'pooled' and regressors == 'log_vehicles' and compared_within == 'state and quarter'").set_index(["outcome", "shift"])
+    vdh = vd_hold.loc[("log_count", 0)]
+    veh_hold = read("vahan_registrations_holdout").query("regressors == 'log_vehicles' and outcome == 'log_count' and shift == 0").set_index("year")
     vd_sd = read("vahan_districts_spread").set_index("term").sd_growth_within_state_quarter
 
     shut = read("internet_shutdowns_tests").set_index(["outcome", "shift"])
     shut_r = read("internet_shutdowns_robustness").set_index(["outcome", "sample", "regressor"])
     shut_len = read("internet_shutdowns_by_length").set_index("days")
-    shut_hold = read("internet_shutdowns_holdout").query("year == 'pooled'").set_index("shift")
+    shut_hold = read("internet_shutdowns_holdout").query("compared_within == 'quarter' and shift == 0").set_index("year")
+    shut_m = read("internet_shutdowns_holdout_manipur_years").set_index("year")
+    shut_back = read("internet_shutdowns_holdout_manipur_quarters").set_index(["year", "quarter"]).loc[(2024, 1)]
     reasons = read("internet_shutdowns_checks_by_reason").query("compared_within == 'district, and state by quarter'").set_index(["outcome", "reason"])
     unrest, planned = reasons.loc[("log_count", "violence, protest or conflict")], reasons.loc[("log_count", "exam, festival, election or official visit")]
     jk, mn = (episode(s, EPISODES[s][2]).set_index(["year", "quarter"])["index"] for s in EPISODES)
@@ -167,6 +179,7 @@ def build():
     dev = read("ookla_speedtest_tests").query("compared_within == 'district, and state by quarter'").set_index(["term", "outcome", "shift"])
     dev_r = read("ookla_speedtest_robustness").set_index(["measure", "sample"])
     dev_hold = read("ookla_speedtest_holdout").query("year == 'pooled'").set_index(["regressors", "shift"])
+    dh = dev_hold.loc[("log_devices", 0)]
     census = read("census2011_districts_fit").set_index("outcome")
     fest = read("festival_timing_tests").query("model == 'alone'").set_index(["term", "outcome"])
     eid = fest.loc[("Muslim share x Id-ul-Fitr run-up", "log_count")]
@@ -176,8 +189,9 @@ def build():
     offices_placed = int(offices.pulse_district.notna().sum())
     share_placed = offices[offices.pulse_district.notna()].registrations_2025.sum() / offices.registrations_2025.sum()
     fuel_value = read("ppac_fuel_tests").query("sample == '33 states' and term == 'log_all_products' and outcome == 'log_value' and shift == 0").estimate.iloc[0]
-    both = read("combined_leads_holdout").query("geography == 'district areas' and outcome == 'log_count' and leads == 'all three together'").set_index(["timing", "year"]).gain_pct
-    usual_error = 100 * read("eway_bills_checks_holdout").query("outcome == 'log_count' and shift == 0 and year == 'pooled'").rmse_baseline.iloc[0]
+    both = read("combined_leads_holdout").query("year == 'pooled' and outcome == 'log_count' and geography == 'district areas' and compared_within == 'quarter'").set_index(["leads", "timing"])
+    best_later = max(r.r2_oos for r in (gh, gh_value, m_all, mob_hold.loc[("log_value", "pooled")], vdh, veh_hold.loc["pooled"], shut_hold.loc["pooled"], dh))
+    assert 0.08 < best_later < 0.12, best_later  # the summary says "about a tenth"
 
     g0, g1 = goods.loc[("log_count", 0)], goods.loc[("log_count", 1)]
     v_state_c, v_state_v = veh.loc[("log_count", 0)], veh.loc[("log_value", 0)]
@@ -194,29 +208,29 @@ def build():
         Paragraph("What predicts PhonePe payments?", TITLE),
         Paragraph("Public data tested against PhonePe Pulse by district and state, 2018–2026 · December 2026", SUBTITLE),
         Paragraph("SUMMARY", EYEBROW),
-        Paragraph("Five outside measures move with digital payments. None yet improves a forecast by much.", HEAD),
-        B("We tested about twenty public datasets to see which rise and fall with PhonePe payments, district by district and state by state. "
-          "Five show a real link, and each helps explain <i>why</i> payments grew faster in one place than another. But payments are already very predictable "
-          f"from their own recent history (a simple forecast of a state's next quarter is typically within about {usual_error:.0f}%), and none of the five, alone or combined, sharpens that forecast reliably."),
+        Paragraph("Five outside measures move with digital payments. The best explains about a tenth of later differences.", HEAD),
+        B("We tested about twenty public datasets to see which rise and fall with PhonePe payments. Five show a real link, and each helps explain <i>why</i> payments grew faster "
+          "in one place than another. We then asked a harder question: if a link's size is learned from earlier years, how much of the differences between places does it explain later? "
+          "Little: the links keep their direction but change size, so the best explains about a tenth and the weakest nothing. A place's own past payments are never used to predict it."),
         bullet(f"<b>Foot traffic is the strongest link.</b> Where visits to shops rose 10 points more than in the rest of the state, transactions rose "
                f"{plain(pct(mob_all.estimate))}% more. The link holds outside the lockdowns too. Google stopped publishing the data in October 2022."),
-        bullet(f"<b>Goods arriving in a state come first.</b> Where 10% more consignments arrived, transactions grew {plain(per10(g0.estimate))}% faster, "
-               "and last quarter's arrivals tell us as much as this quarter's."),
+        bullet(f"<b>Goods arriving in a state come first.</b> Where 10% more consignments arrived, transactions grew {plain(per10(g0.estimate))}% faster; "
+               "last quarter's arrivals say as much. The link has weakened since 2023."),
         bullet(f"<b>Vehicle purchases track payments across states, and only faintly inside them.</b> States where registrations grew 10% faster had "
                f"{plain(per10(v_state_v.estimate))}% faster growth in the rupee value of payments. Between districts of one state the figure is {plain(per10(v_in_v.estimate), 2)}%, carried by two-wheelers."),
         bullet(f"<b>Long internet shutdowns nearly stop payments.</b> In Jammu and Kashmir in 2019 and Manipur in 2023, payments fell to {jk.min():.0f}% and {mn.min():.0f}% "
                "of their usual level against the rest of India, and took more than a year to return."),
-        bullet("<b>Smartphone activity is a new, small lead.</b> The number of phones running an internet speed test in a district rises a quarter before its payments do. "
-               "Internet speed itself barely matters."),
+        bullet("<b>Smartphone activity is a small lead that has not lasted.</b> Phones running a speed test in a district rise a quarter before its payments, "
+               "but a rule learned before 2023 explains nothing since."),
         Spacer(1, 3),
-        *figure("overview", "<b>How much each lead explains.</b> The share of the differences in payment growth, between places and periods, that goes with each lead, in the comparison where it was tested."),
-        table([["Lead", "Moves with payments?", "Comes first?", "Sharpens a forecast?", "Still published?"],
-               ["Foot traffic", "Yes, strongly", "Same quarter only", "No", "Ended Oct 2022"],
-               ["Goods arriving", "Yes", "Yes, one quarter", "In 2023 only", "Yes, monthly"],
-               ["Vehicle purchases", "Between states, yes", "Two-wheelers only", "No", "Yes, monthly"],
-               ["Internet shutdowns", "Yes, when long", "Not applicable", "Slightly", "Yes"],
-               ["Smartphone activity", "Yes, slightly", "Yes, one quarter", "Slightly", "Yes, quarterly"]],
-              [1.45, 1.5, 1.45, 1.3, 1.2]),
+        *figure("overview", "<b>How much each lead explains over the years we have.</b> The share of the differences in payment growth, between places and periods, that goes with each lead, in the comparison where it was tested."),
+        table([["Lead", "Moves with payments?", "Comes first?", "Holds in later years?", "Still published?"],
+               ["Foot traffic", "Yes, strongly", "Same quarter only", "Direction yes, size no", "Ended Oct 2022"],
+               ["Goods arriving", "Yes", "Yes, one quarter", "Partly, and fading", "Yes, monthly"],
+               ["Vehicle purchases", "Between states, yes", "Two-wheelers only", "Barely", "Yes, monthly"],
+               ["Internet shutdowns", "Yes, when long", "Not applicable", "The fall yes, the recovery no", "Yes"],
+               ["Smartphone activity", "Yes, slightly", "Yes, one quarter", "No", "Yes, quarterly"]],
+              [1.3, 1.4, 1.3, 1.75, 1.15]),
         PageBreak(),
 
         Paragraph("BEFORE THE RESULTS", EYEBROW),
@@ -242,10 +256,12 @@ def build():
             "a year <b>later</b>. Next year's vehicle sales cannot cause this year's payments. If they appear to, the two are simply riding a shared trend, and the "
             "lead fails the timing check."]),
         Spacer(1, 5),
-        box("4. Does it sharpen a forecast?", [
-            "The hardest test. We fit a forecasting rule on the earlier years only, predict the later years, and measure the error. Then we add the lead and see whether the "
-            "error shrinks. The rule we try to beat uses only last quarter's payments, the long-run trend and the season. A lead can pass the first three tests and "
-            "still fail this one, because history already contains most of what the lead knows."]),
+        box("4. Does it hold in years it has not seen?", [
+            "The hardest test. We learn the size of the link from the earlier years only, then go to a later year and ask how much of the <b>differences between places</b> it explains there. "
+            "The yardstick needs no outside data: assume every place grew exactly as fast as its neighbours that quarter. A lead that “explains 10%” removes a tenth of what that assumption gets wrong. "
+            "A negative figure means the rule learned earlier does worse than the yardstick, usually because the link has changed size. We also report whether the rule at least "
+            "<b>ranks</b> places correctly: a correlation between what it predicted and what happened, where 0 is chance and 1 is perfect.",
+            "<b>A place's own past payments are never used to predict it.</b> Payments are so persistent that last quarter's figure would predict this quarter's very well and tell us nothing about the economy behind it."]),
         Spacer(1, 7),
         B("<b>Two kinds of chart appear throughout.</b> In a <b>dot cloud</b>, thousands of observations are sorted by how much the lead changed and averaged in groups, "
           "so each dot is a group; if the dots climb from left to right, the two move together. In a <b>dot-and-bar chart</b>, each row is one estimate with its interval, "
@@ -289,8 +305,10 @@ def build():
                "Registered users do not move with foot traffic at all; what moves is how much each user pays."),
         bullet(f"<b>It explains swings, not long-run growth.</b> Over the whole two years, districts whose foot traffic recovered more did not end up with more transactions "
                f"({num(pct(mob_long.estimate))}% per 10 points, p = {p(mob_long.p_wild)}). And the quarter after visits rise, part of the gain is given back."),
-        bullet(f"<b>It does not forecast.</b> A rule fitted on 2020–21 and used to predict 2022 does worse with foot traffic than without it for transactions (its error is {error(mob_hold['log_count'], 0)}) "
-               f"and slightly better for value ({error(mob_hold['log_value'], 0)}). The direction of the link is stable, but its size was three times larger in the waves, so a rule learned then overshoots later."),
+        bullet(f"<b>In later years the direction holds and the size does not.</b> A rule learned from 2020 alone explains {share(m21.r2_oos)} of the differences between districts of a state in 2021. "
+               f"A rule learned from 2020–21 still ranks districts well in 2022 (correlation {m22.corr_oos:.2f}), but it learned its size during the waves, when the link was three times larger, "
+               f"so it predicts gaps that are too wide and does worse than assuming every district moved with its state ({share(m22.r2_oos)}). "
+               f"For rupee value the two years give {share(mob_hold.loc[('log_value', '2021')].r2_oos)} and {share(mob_hold.loc[('log_value', '2022')].r2_oos)}."),
         bullet("<b>The series ended.</b> Airport passenger traffic is the best open candidate for a successor and has not been collected yet. "
                "Smartphone activity (Lead 5) is the nearest thing we found that continues to 2026."),
         tech(f"Quarter-on-quarter change in log transactions on the change in the mobility index, district fixed effects and state-by-quarter fixed effects, standard errors clustered by state "
@@ -307,7 +325,7 @@ def build():
         tiles([(f"{num(per10(g0.estimate))}%", "transactions per 10% more consignments arriving"),
                (f"{num(per10(g1.estimate))}%", "the same using last quarter's arrivals"),
                (f"{num(per10(flows.loc[('log_leaving', 'log_count')].estimate))}%", "per 10% more consignments leaving (no link)"),
-               (f"{num(goods_hold.loc[(0, 'pooled')].gain_pct)}%", "forecast error removed, 2023–26, all of it in 2023")]),
+               (share(gh.r2_oos), "of later differences between states explained, 2023–26, mostly in 2023")]),
         Spacer(1, 6),
         B("<b>The data.</b> Under India's goods and services tax, a consignment worth more than ₹50,000 needs an electronic permit, an <i>e-way bill</i>, before it moves. "
           "The tax network publishes monthly counts for every state: consignments moving within the state, leaving for other states, and arriving from other states. "
@@ -322,21 +340,24 @@ def build():
                 "that this is about local sales and not factory output. The number of consignments matters more than their rupee value, as one would expect if many small "
                 "retail deliveries, not a few large industrial ones, drive digital payments."),
         Spacer(1, 5),
-        *figure("goods_scatter", f"<b>The link itself, and the forecast test.</b> Left: state-quarters in 15 equal groups by growth in goods arriving, relative to the state's own average and to all states that quarter. "
-                                 "Right: how much smaller the forecast error is when the quarter's growth in arrivals is added, for each year predicted from the years before it."),
+        *figure("goods_scatter", f"<b>The link itself, and whether it lasts.</b> Left: state-quarters in 15 equal groups by growth in goods arriving, relative to the state's own average and to all states that quarter. "
+                                 "Right: for each year, how well a rule fitted on the years before it ranks the states (1 is perfect, 0 is no better than chance)."),
         reading("<b>Left.</b> The dots rise, but loosely, and the two ends carry much of the slope. With 36 states this is a noisier picture than the district charts.",
-                f"<b>Right.</b> In 2023 knowing the arrivals cut the forecast error by {plain(goods_hold.loc[(0, '2023')].gain_pct)}%. In 2024 to 2026 it made no consistent difference. "
-                "One good year in four is not a dependable forecasting tool. And that gain uses the same quarter's arrivals; using only last quarter's, the forecast is "
-                f"no better ({num(goods_hold.loc[(1, 'pooled')].gain_pct)}%)."),
+                f"<b>Right.</b> In 2023 a rule learned from 2019–22 ranked the states well (correlation {goods_hold.loc[('log_count', 0, '2023')].corr_oos:.2f}) and explained "
+                f"{share(goods_hold.loc[('log_count', 0, '2023')].r2_oos)} of the differences between them. It has done worse each year since: {share(goods_hold.loc[('log_count', 0, '2024')].r2_oos)} in 2024, "
+                "and worse than no rule in 2025 and 2026, when its ranking of states by transactions is close to chance. For rupee value the ranking stays positive but weak. "
+                f"Over 2023–26 together the rule explains {share(gh.r2_oos)} for transactions (95% interval {interval(gh)}) and {share(gh_value.r2_oos)} for value; with last quarter's arrivals, {share(gh_early.r2_oos)}."),
         Spacer(1, 5),
         Paragraph("What it means, and its limits", SUB),
-        bullet(f"<b>The link has not faded.</b> For 2023 onward the estimate is larger, not smaller ({goods_r.loc[('log_value', '2023 on')].estimate:.2f} for value, p = {p(goods_r.loc[('log_value', '2023 on')].p_wild)}), "
-               f"and dropping any one state leaves it between {goods_r.loc[('log_count', 'leave one state out')].loo_min:.2f} and {goods_r.loc[('log_count', 'leave one state out')].loo_max:.2f}."),
+        bullet(f"<b>The link peaked in 2023 and is now weaker.</b> Through 2022 the estimate for transactions is {goods_p.loc[('log_count', 'to 2022')].estimate:.2f}; on changes dated 2023 onward "
+               f"{goods_p.loc[('log_count', '2023 onward')].estimate:.2f}, from 2024 onward {goods_p.loc[('log_count', '2024 onward')].estimate:.2f}, and from 2025 onward "
+               f"{goods_p.loc[('log_count', '2025 onward')].estimate:.2f} (p = {p(goods_p.loc[('log_count', '2025 onward')].p_wild)}). It is still positive, "
+               f"and over the full period dropping any one state leaves it between {goods_r.loc[('log_count', 'leave one state out')].loo_min:.2f} and {goods_r.loc[('log_count', 'leave one state out')].loo_max:.2f}."),
         bullet(f"<b>It says something vehicles do not.</b> With goods arriving and vehicle registrations in one model, each keeps most of its estimate for value "
                f"(goods {overlap.loc[('both together', 'log_value', 'log_arriving')].estimate:.2f}, vehicles {overlap.loc[('both together', 'log_value', 'log_vehicles')].estimate:.2f})."),
         bullet("<b>State level only.</b> E-way bills are not published by district, so this cannot be checked inside a state the way foot traffic and vehicles can."),
         bullet("<b>We tried four series from this source</b> (tax collected, tax after settlement, goods leaving, goods arriving) and only arrivals worked, so some caution about a lucky draw is in order. "
-               "The timing pattern and the 2023-onward result are what make us take it seriously."),
+               "The timing pattern, and an estimate that stays positive in every period, are what make us take it seriously."),
         tech(f"Four-quarter change in log transactions on four-quarter change in log e-way bills for inward supplies, state and quarter fixed effects, clustered by state. "
              f"Elasticity {g0.estimate:.3f} (95% interval {g0.ci_low:.2f} to {g0.ci_high:.2f}; bootstrap p {p(g0.p_wild)}) for transactions and {goods.loc[('log_value', 0)].estimate:.3f} "
              f"(bootstrap p {p(goods.loc[('log_value', 0)].p_wild)}) for value; previous quarter's change {g1.estimate:.3f} (p {p(g1.p_wild)}); next year's change {goods.loc[('log_count', -4)].estimate:.2f} "
@@ -350,7 +371,7 @@ def build():
         tiles([(f"{num(per10(v_state_v.estimate))}%", "payment value per 10% more registrations, between states"),
                (f"{num(per10(v_in_v.estimate), 2)}%", "the same between districts of one state"),
                (f"{num(per10(two.estimate), 2)}%", "transactions per 10% more two-wheelers, within a state"),
-               ("No gain", f"in forecasts: the error is {error(vd_hold[('log_count', 0)])} with registrations added")]),
+               (share(vdh.r2_oos, 1), "of later differences between districts of a state explained, 2024–26")]),
         Spacer(1, 6),
         B("<b>The data.</b> Every new vehicle in India is registered at a regional transport office, and the national registry publishes monthly counts by office and vehicle type "
           f"from 2021. It covers 33 states and territories (not Telangana, Odisha or Ladakh). For this report {offices_placed:,} of the {len(offices):,} offices were assigned to a district, "
@@ -374,12 +395,14 @@ def build():
         bullet("<b>Vehicle sales are a thermometer of a state's economy.</b> Between states, registrations account for more of the differences in payment growth than any other lead "
                f"({100 * v_state_c.partial_r2:.0f}%). But the transactions result leans on a few states "
                f"(bootstrap p = {p(v_state_c.p_wild)}), while the value result is firm (p = {p(v_state_v.p_wild)})."),
-        bullet(f"<b>Part of it was the 2021–22 recovery.</b> From 2023 on, the state-level estimate for value falls from {v_state_v.estimate:.2f} to "
-               f"{veh_r.loc[('log_value', '2023 onward')].estimate:.2f}, and the within-state estimate for transactions from {v_in_c.estimate:.3f} to {vd_r.loc[('log_count', '2023 onward')].estimate:.3f} "
-               f"(still clear of zero, p = {p(vd_r.loc[('log_count', '2023 onward')].p_wild)})."),
+        bullet(f"<b>Between states it has weakened from 2024.</b> On changes dated 2023 onward the state-level estimate for value is still {veh_r.loc[('log_value', '2023 onward')].estimate:.2f}; "
+               f"from 2024 onward it is {veh_r.loc[('log_value', '2024 onward')].estimate:.2f} (p = {p(veh_r.loc[('log_value', '2024 onward')].p_wild)}). Within a state the estimate for transactions "
+               f"is {vd_r.loc[('log_count', '2024 onward')].estimate:.3f} from 2024 against {v_in_c.estimate:.3f} overall, still clear of zero (p = {p(vd_r.loc[('log_count', '2024 onward')].p_wild)})."),
         bullet("<b>Two-wheelers, not cars.</b> A motorcycle or scooter is the big purchase of the households that are still taking up digital payments; car buyers adopted them long ago. "
                "That fits a reading in which two-wheeler sales mark rising incomes among newer users."),
-        bullet(f"<b>No forecast gain.</b> With registrations added, the forecast error for districts is {error(vd_hold[('log_count', 0)])}."),
+        bullet(f"<b>In later years it explains very little.</b> Learned from earlier years, registrations explain {share(vdh.r2_oos, 1)} of the differences between districts of a state in 2024–26 "
+               f"(95% interval {interval(vdh, 1)}). Between states the rule explains {share(veh_hold.loc['2024'].r2_oos)} in 2024 and does worse than no rule in 2025 and 2026 "
+               f"({share(veh_hold.loc['pooled'].r2_oos)} over the three years, interval {interval(veh_hold.loc['pooled'])})."),
         tech(f"Four-quarter change in log payments on four-quarter change in log new registrations. States: state and quarter fixed effects, {int(v_state_c.n)} state-quarters, elasticity "
              f"{v_state_c.estimate:.3f} for transactions and {v_state_v.estimate:.3f} for value. Districts: offices summed to {int(v_in_c.units)} areas built from 2011 census districts so that "
              f"boundaries stay fixed; with area and state-by-quarter fixed effects, {v_in_c.estimate:.4f} (SE {v_in_c.se:.4f}; bootstrap p {p(v_in_c.p_wild)}) for transactions and {v_in_v.estimate:.4f} "
@@ -420,9 +443,11 @@ def build():
         bullet(f"<b>Length matters far more than count.</b> Quarters with 1 to 10 days shut show no measurable loss. Eleven to thirty days: about {plain(pct(shut_len.loc['days_11_30'].estimate), 0)}% fewer transactions. "
                f"More than thirty: about {plain(pct(shut_len.loc['days_31_plus'].estimate), 0)}% fewer."),
         bullet("<b>The damage outlasts the shutdown.</b> Both states took more than a year to regain their place, which suggests people and shops went back to cash and returned slowly."),
-        bullet(f"<b>For forecasting it is an adjustment, not a predictor.</b> Shutdowns cannot be foreseen, and adding the quarter's shutdown days makes the overall forecast worse "
-               f"(error {error(shut_hold.loc[0].gain_pct)}), because the rule is learned from two extreme episodes. Last quarter's shutdown days help slightly (error {error(shut_hold.loc[1].gain_pct, 2)}, "
-               f"better in {int(shut_hold.loc[1].states_improved)} of {int(shut_hold.loc[1].states)} states)."),
+        bullet(f"<b>A rule learned from one episode fits the next one's fall, not its recovery.</b> Learned from the years before 2023, in effect from Jammu and Kashmir, the rule explains "
+               f"{share(shut_hold.loc['2023'].r2_oos)} of all differences between Indian districts in 2023; without Manipur's districts it explains none ({share(shut_m.loc[2023].r2_oos_without_manipur)}). "
+               f"In 2024 it does far worse than no rule ({share(shut_hold.loc['2024'].r2_oos)}): when service returned it expected Manipur's payments to multiply {np.exp(shut_back.predicted):.1f} times "
+               f"against the rest of India, and they rose {pct(shut_back.actual):.0f}%. Over 2023–26 it explains {share(shut_hold.loc['pooled'].r2_oos)} (95% interval {interval(shut_hold.loc['pooled'])}). "
+               "Shutdowns also cannot be foreseen, so this adjusts for a known event and does not predict one."),
         bullet("<b>We could not confirm the dates independently.</b> We expected internet speed tests to vanish during shutdowns. They do in the two long episodes but not in the short ones, "
                "so the short-shutdown dates may be imprecise, which would also blur those estimates toward zero."),
         tech(f"Quarter-on-quarter change in log transactions on the change in the share of the quarter's days under a full shutdown, district and quarter fixed effects, clustered by state: "
@@ -434,56 +459,59 @@ def build():
         PageBreak(),
 
         # ------------------------------------------------------------------ devices
-        *section(5, "Smartphone activity: a small lead that is still published",
-                 "Districts where more phones ran an internet speed test saw payments grow slightly faster, in that year and a quarter later. How fast the internet is makes almost no difference. "
-                 "This lead was found last and has had the fewest checks."),
+        *section(5, "Smartphone activity: a small lead that has not lasted",
+                 "Districts where more phones ran a speed test saw payments grow slightly faster, that year and a quarter later. The tie was strongest in 2020–22, and a rule learned then "
+                 "explains nothing since. Internet speed itself barely matters. This lead has had the fewest checks."),
         tiles([(f"{num(per10(d0.estimate), 2)}%", "transactions per 10% more phones running a test"),
                (f"{num(per10(d1.estimate), 2)}%", "the same using last quarter's count"),
                (f"{num(per10(speed.estimate), 2)}%", "per 10% faster downloads (no link)"),
-               (f"{int(dev_hold.loc[('growth_devices', 0)].states_improved)} of {int(dev_hold.loc[('growth_devices', 0)].states)}", "states where the forecast improves, slightly")]),
+               (share(dh.r2_oos), "of later differences explained, 2023–26: the earlier rule misleads")]),
         Spacer(1, 6),
         B("<b>The data.</b> Ookla, the company behind the Speedtest app, publishes every quarter since 2019 the results of all tests run on mobile networks, on a fine map grid. "
-          "We summed them to 734 districts: average download speed, the number of tests, and the number of distinct phones that ran one. The last is a rough, noisy head-count of "
-          "active smartphone users, and unlike Google's foot traffic it is still published."),
+          "We summed them to 734 districts: download speed, the number of tests, and the number of distinct phones that ran one, a rough head-count of "
+          "active smartphone users. Unlike Google's foot traffic it is still published."),
         *figure("devices", f"<b>Three measures from the same source.</b> Percent faster growth in transactions where the measure grew 10% faster over a year, districts compared within their state and quarter, "
                            f"2020–2026, {int(d0.n):,} district-quarters, with 95% intervals."),
-        reading("Each block of three rows is one measure. <b>Blue</b>: the measure in the same year as the payments. <b>Green</b>: a quarter earlier; if still positive, the measure moves first. "
-                "<b>Grey</b>: the trap, the measure a year <i>after</i> the payments, which should show nothing.",
+        reading("Each block of three rows is one measure. <b>Blue</b>: the same year as the payments. <b>Green</b>: a quarter earlier; if still positive, the measure moves first. "
+                "<b>Grey</b>: the trap, a year <i>after</i>, which should show nothing.",
                 "Phones running a test, and the number of tests, pass all three: positive, still positive a quarter early, and not positive a year late. "
-                f"Download speed shows nothing: all three rows sit on zero. The one exception is the 5G rollout itself (late 2022 to 2023), when mobile speeds rose about eightfold: a district that got "
+                f"Download speed shows nothing: all three rows sit on zero. The one exception is the 5G rollout (late 2022 to 2023), when speeds rose about eightfold: a district that got "
                 f"the whole jump a year before its neighbours gained about {pct(speed_5g.estimate * np.log(8)):.1f}% in transactions (p = {p(speed_5g.p_wild)})."),
         Spacer(1, 5),
         Paragraph("What it means, and its limits", SUB),
-        bullet(f"<b>The effect is small.</b> Ten percent more active phones goes with {plain(per10(d0.estimate), 1)}% more transactions, and the measure explains under 2% of the differences between districts. "
-               f"It has also weakened: {dev_r.loc[('devices running a test', 'before 5G (changes through 2022 Q3)')].estimate:.2f} before 5G, "
+        bullet(f"<b>The effect is small.</b> Ten percent more active phones goes with {plain(per10(d0.estimate), 1)}% more transactions, under 2% of the differences between districts. "
+               f"It has weakened: {dev_r.loc[('devices running a test', 'before 5G (changes through 2022 Q3)')].estimate:.2f} before 5G, "
                f"{dev_r.loc[('devices running a test', 'after (2024 onward)')].estimate:.3f} from 2024."),
-        bullet(f"<b>It is the steadiest forecast gain we found, and a tiny one.</b> The error falls by {plain(dev_hold.loc[('growth_devices', 0)].gain_pct)}%, in "
-               f"{int(dev_hold.loc[('growth_devices', 0)].states_improved)} of {int(dev_hold.loc[('growth_devices', 0)].states)} states: consistent, but too small to matter."),
+        bullet(f"<b>It does not hold in later years.</b> Learned from earlier years, the rule does worse in 2023–26 than assuming every district moved with its state "
+               f"({share(dh.r2_oos)}, 95% interval {interval(dh)}; better in {int(dh.states_improved)} of {int(dh.states)} states): it expects the gaps of 2020–22, which no longer appear. "
+               f"Learned from 2022 onward and compared across India, active phones explain {share(both.loc[('phones running a test', 'same quarter')].r2_oos, 1)} of differences in 2024–26 "
+               f"(interval {interval(both.loc[('phones running a test', 'same quarter')])})."),
         tech(f"Four-quarter change in log transactions on four-quarter change in log devices, district and state-by-quarter fixed effects, clustered by state; cells with under 50 tests dropped. "
              f"Devices {d0.estimate:.4f} (SE {d0.se:.4f}, bootstrap p {p(d0.p_wild)}); a quarter earlier {d1.estimate:.4f} (p {p(d1.p_wild)}); a year later {d_lead.estimate:.4f} (p {p(d_lead.p_wild)}). "
              f"Download speed {speed.estimate:.4f} (p {p(speed.p_wild)})."),
         PageBreak(),
 
-        # ------------------------------------------------------------------ forecasting
-        *section("THE HARDEST TEST", "Can any of this forecast next quarter?",
-                 "Not yet. The best gain is a few percent and does not repeat from year to year, and combining the leads does not help. Payments are so steady that their own history is very hard to beat."),
-        *figure("forecast_gains", "<b>Forecast error with each lead added</b> to last quarter's payments, the trend and the season. Years predicted: 2023–26 (vehicles and the combination 2024–26, foot traffic 2022), each from the years before it."),
-        reading("Zero means the lead adds nothing to what the history of payments already tells us. A bar to the right means better forecasts. A bar to the left means the lead made the forecast <i>worse</i>, "
-                "which happens when a link's size in the years we learn from differs from its size in the years we predict.",
-                "Foot traffic is the clearest case: a strong, real link whose strength during the pandemic waves misleads a rule applied to 2022. "
-                "The gain for goods arriving comes entirely from one year. The small but steady gains come from smartphone activity and from last quarter's shutdown days.",
-                f"<b>Three leads together.</b> Adding the three well-timed leads at once (goods arriving, two-wheelers, active phones) makes district forecasts worse: the error is {error(both[('same quarter', 'pooled')])} "
-                f"using the same quarter's figures and {error(both[('previous quarter', 'pooled')])} a quarter ahead. Only 2026, the year with the most history to learn from, shows a gain "
-                f"({num(both[('same quarter', '2026')])}% and {num(both[('previous quarter', '2026')])}%)."),
-        Paragraph("Why strong links make weak forecasts", SUB),
-        B(f"A state's payments next quarter are, to within roughly {usual_error:.0f}%, what its last quarter, its trend and the season say. A lead can only help with the rest, and three things stand in its way."),
-        bullet("<b>History already knows.</b> If a state had a strong quarter for goods and vehicles, its payments were probably strong last quarter too, and the forecast has already used that."),
-        bullet("<b>Links change size.</b> Foot traffic, vehicles and smartphone activity were all much more strongly tied to payments in 2020–22 than since. A rule fitted in one period misjudges the next."),
-        bullet("<b>Timing.</b> Three of the five leads move in the same quarter as payments, so they say little about the next one."),
+        # ------------------------------------------------------------------ later years
+        *section("THE HARDEST TEST", "Do the links hold in years they have not seen?",
+                 "Their direction does. Their size does not: the best rule explains about a tenth of the later differences between places, and the smartphone rule does worse than none."),
+        *figure("later_years", "<b>What a rule learned earlier explains later, for transactions.</b> The size of each link is fitted on all quarters before the year tested. "
+                               "Bars are 95% intervals. Years tested: foot traffic 2021–22; vehicles and the three leads together 2024–26; the others 2023–26."),
+        reading("<b>The dot</b> is the share of the differences in payment growth between places that the rule explains in the later years. The yardstick is to assume every place grew "
+                "like its neighbours that quarter. At zero the lead adds nothing to that; below zero the rule does worse, which happens when a link has changed size.",
+                "<b>Ranking</b> asks less: did the places the rule expected to grow faster actually do so? Zero is chance and 1 is perfect. Every lead measured in the "
+                "same quarter scores above zero, so the direction of each link survives. Internet shutdowns and foot traffic rank places best.",
+                f"<b>Three leads together.</b> Goods arriving, two-wheelers and active phones in one rule explain none of the later differences between districts "
+                f"({share(both.loc[('all together', 'same quarter')].r2_oos, 1)}; {share(both.loc[('all together', 'previous quarter')].r2_oos, 1)} a quarter earlier), "
+                f"while active phones alone explain {share(both.loc[('phones running a test', 'same quarter')].r2_oos, 1)}."),
+        Paragraph("Why a real link explains so little later", SUB),
+        bullet("<b>Links change size.</b> Foot traffic moved payments about three times as much during the pandemic waves as in calm quarters. Vehicles and smartphone activity have been tied "
+               "to payments much less closely since 2024, and goods arriving since 2025. A rule sized in one period overshoots in the next."),
+        bullet(f"<b>There is less and less to explain.</b> In 2023 a state's payment growth typically differed from the all-India figure by {100 * goods_hold.loc[('log_count', 0, '2023')].rmse_baseline:.0f} "
+               f"percentage points; in 2026 by {100 * goods_hold.loc[('log_count', 0, '2026')].rmse_baseline:.0f}. States are settling toward one pace."),
+        bullet("<b>Few years to learn from.</b> Vehicle data start in 2021 and foot traffic covers under three years, so the rules are learned from few years, and the earliest of those were pandemic years."),
         Paragraph("What we would do next", SUB),
-        B("<b>Re-test each year, and on finer data.</b> Vehicle data start in 2021, so the combined rule is learned from two to four years that include the pandemic recovery. "
-          "Monthly payment figures would triple the evidence and settle the exam-shutdown question; pin-code figures could be matched to the speed-test grid. "
-          "The other gap is a successor to foot traffic (Lead 1)."),
+        B("<b>Let the size of a link drift, and test on finer data.</b> A rule that re-learns its size from the most recent years only is the natural next model. "
+          "Monthly payment figures would triple the evidence and settle the exam-shutdown question. The other gap is a successor to foot traffic (Lead 1)."),
         PageBreak(),
 
         # ------------------------------------------------------------------ back pages
@@ -530,7 +558,7 @@ def build():
             "“Explained” is the share of the differences between districts that the six census facts account for: 0% would be no better than guessing the state average, 100% would be perfect. "
             "The right-hand column is the honest version, because the rule is built without seeing the state it is tested on.",
             "This is a picture of <b>levels</b>: urban, literate, connected districts in 2011 are heavy users in 2025. It is why the idea is shelved as a predictor. A district's 2011 make-up never changes, "
-            f"so it cannot explain a good or bad quarter, and with it added the forecast error is {error(read('census2011_districts_holdout').query('year == \"pooled\" and outcome == \"log_count\"').gain_pct.iloc[0])}. "
+            "so it cannot explain a good or bad quarter. "
             "Its use is different: as a benchmark for where adoption <i>should</i> be, against which under- and over-performing districts stand out."]),
         PageBreak(),
 
@@ -542,7 +570,11 @@ def build():
                "(quarter-on-quarter or year-on-year). Fixed effects for the unit and the quarter, or the unit and the state-by-quarter; standard errors clustered by state; p-values from a wild cluster "
                "bootstrap with 4,999 draws."),
         bullet("<b>How a lead was judged.</b> Each idea has one main test, and its result is in the ledger whether or not it showed anything. Verdicts are judgments, not a mechanical rule: we weighed "
-               "the bootstrap p-value, the timing check, whether the sign survives dropping any one state, and the forecast test. The text says where the call is close."),
+               "the bootstrap p-value, the timing check, whether the sign survives dropping any one state, and the test on later years. The text says where the call is close."),
+        bullet("<b>The test on later years.</b> For each year tested, the change in log payments is regressed on the change in the lead over all earlier quarters, both measured against the mean of all places "
+               "(or of the state's places) in that quarter; the fitted coefficient is applied to the tested year. “Share explained” is one minus the ratio of the rule's squared error to that of predicting "
+               "the group mean, and can be negative. Intervals resample states. No lagged payments or earlier payment levels enter any model in this report as predictors; "
+               "payments appear only as the outcome, in changes."),
         bullet("<b>Many ideas were tried.</b> With about twenty ideas, one would look significant by luck alone. Foot traffic and smartphone activity are far beyond that bar, and for shutdowns the evidence is the two episodes themselves. "
                "Goods arriving and vehicles are closer to it, which is why their timing and within-state checks matter."),
         bullet("<b>Reproducing this report.</b> Branch <i>phonepe-predictors</i>. Each lead has a script analysis/test_*.py that writes its tables to analysis/results/predictors; "

@@ -65,13 +65,25 @@ def main():
     e = e[e.first_long.notna() | e.groupby("unit").shutdown_days.transform("max").eq(0)]
     path = event_study(e, "first_long", "log_count_per_user", leads=4, lags=6, wild=True)
 
-    holdout = pd.concat([holdout_tests(d, "share", shift=s, geography="district") for s in (0, 1)])
-    save_tests("internet_shutdowns", tests=tests, robustness=robust, by_length=by_length, event_path=path, holdout=holdout)
+    holdout = pd.concat([holdout_tests(d, "share", shift=s, k=1, group=g, geography="district") for s in (0, 1) for g in ("t", "state_t")])
+    # Where the later-years result comes from: Manipur's share of it, and the rule's prediction for Manipur quarter by quarter.
+    # Both sides are relative to all districts that quarter, as in `holdout_tests`.
+    coef = holdout.query("shift == 0 and compared_within == 'quarter' and year != 'pooled'").set_index("year").coef_share
+    e = d.assign(dy=change(d, "log_count", 1), dx=change(d, "share", 1)).dropna(subset=["dy", "dx"])
+    e = e[e.year.isin(list(coef.index))]
+    e = e.assign(actual=e.dy - e.groupby("t").dy.transform("mean"), change_in_share=e.dx - e.groupby("t").dx.transform("mean"))
+    e["predicted"] = e.change_in_share * e.year.map(coef).astype(float)
+    e["e0"], e["e1"], e["manipur"] = e.actual**2, (e.actual - e.predicted) ** 2, e.state.eq("manipur")
+    years = pd.DataFrame([{"year": y, "r2_oos": 1 - g.e1.sum() / g.e0.sum(), "r2_oos_without_manipur": 1 - g.e1[~g.manipur].sum() / g.e0[~g.manipur].sum(),
+                           "manipur_share_of_differences": g.e0[g.manipur].sum() / g.e0.sum(), "manipur_share_of_rule_error": g.e1[g.manipur].sum() / g.e1.sum()}
+                          for y, g in e.groupby("year")])
+    quarters = e[e.manipur].groupby(["year", "quarter"], as_index=False)[["change_in_share", "actual", "predicted"]].mean()
+    save_tests("internet_shutdowns", tests=tests, robustness=robust, by_length=by_length, event_path=path, holdout=holdout, holdout_manipur_years=years, holdout_manipur_quarters=quarters)
     main_row = tests.query("outcome == 'log_count' and shift == 0").iloc[0]
     rest = robust.query("sample == 'without either' and outcome == 'log_count' and regressor == 'change in share of quarter shut down'").iloc[0]
     log_idea("internet_shutdowns", "Internet shutdowns suppress payments", "district x quarter", "2018 Q1-2026 Q3",
              "quarter-on-quarter change in log count on change in the share of the quarter under shutdown",
-             main_row, verdict="promising", holdout_gain_pct=holdout.query("shift == 0 and year == 'pooled'").gain_pct.iloc[0],
+             main_row, verdict="promising", holdout_r2=holdout.query("shift == 0 and year == 'pooled' and compared_within == 'quarter'").r2_oos.iloc[0],
              note=f"a fully shut quarter cuts transactions by about {100 * (1 - np.exp(main_row.estimate)):.0f}%; long shutdowns are all in Jammu and Kashmir or Manipur and came with unrest; "
                   f"outside both the estimate is {rest.estimate:.2f} (bootstrap p {rest.p_wild:.2f})")
     cols = ["outcome", "sample", "regressor", "estimate", "se", "p", "p_wild", "n", "loo_min", "loo_max"]

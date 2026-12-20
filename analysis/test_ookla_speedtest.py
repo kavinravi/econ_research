@@ -54,22 +54,21 @@ def main():
         e = d.assign(dy=change(d, "log_count"), dx=change(d, x))
         rows.append(leave_one_state_out(e, "dy", "dx", absorb=STATE_QUARTER) | {"sample": "leave one state out", "measure": SERIES[x]})
     robust = pd.DataFrame(rows)
-    d["growth_download"], d["growth_tests"], d["growth_devices"] = change(d, "log_download"), change(d, "log_tests"), change(d, "log_devices")
-    holdout = pd.concat([holdout_tests(d, x, outcome="log_count", shift=s, geography="district") for x in ("growth_download", "growth_tests", "growth_devices") for s in (0, 1)])
+    holdout = pd.concat([holdout_tests(d, x, outcome="log_count", shift=s, group="state_t", geography="district") for x in ("log_download", "log_tests", "log_devices") for s in (0, 1)])
     save_tests("ookla_speedtest", tests=tests, robustness=robust, holdout=holdout)
     pick = lambda x, shift=0: tests.query("term == @x and compared_within == 'district, and state by quarter' and outcome == 'log_count' and shift == @shift").iloc[0]
     speed, devices = pick("log_download"), pick("log_devices")
     recent = robust.query("measure == 'devices running a test' and sample == 'after (2024 onward)'").iloc[0]
-    gain = holdout.query("regressors == 'growth_devices' and shift == 0 and year == 'pooled'").iloc[0]
+    gain = holdout.query("regressors == 'log_devices' and shift == 0 and year == 'pooled'").iloc[0]
     log_idea("ookla_speedtest", "Faster mobile internet predicts payments", "734 district polygons x quarter", "2020 Q1-2026 Q3",
              "four-quarter change in log count on four-quarter change in log mobile download speed, within state and quarter", speed, verdict="no signal",
-             holdout_gain_pct=holdout.query("regressors == 'growth_download' and shift == 0 and year == 'pooled'").gain_pct.iloc[0],
+             holdout_r2=holdout.query("regressors == 'log_download' and shift == 0 and year == 'pooled'").r2_oos.iloc[0],
              note="measured speed is unrelated to payments before, during and after the arrival of 5G")
     log_idea("ookla_devices", "Smartphone activity predicts payments", "734 district polygons x quarter", "2020 Q1-2026 Q3",
              "four-quarter change in log count on four-quarter change in log devices running a Speedtest, within state and quarter", devices, verdict="promising, small",
-             holdout_gain_pct=gain.gain_pct,
+             holdout_r2=gain.r2_oos,
              note=f"the previous quarter's change also predicts ({pick('log_devices', 1).estimate:.3f}) and next year's does not ({pick('log_devices', -4).estimate:.3f}); "
-                  f"smaller from 2024 ({recent.estimate:.3f}, bootstrap p {recent.p_wild:.3f}); forecast error {gain.gain_pct:+.1f}%, better in {int(gain.states_improved)} of {int(gain.states)} states")
+                  f"smaller from 2024 ({recent.estimate:.3f}, bootstrap p {recent.p_wild:.3f}); fitted on earlier years, it explains {100 * gain.r2_oos:.1f}% of later differences between districts of a state, and helps in {int(gain.states_improved)} of {int(gain.states)} states")
     show = ["estimate", "se", "p", "p_wild", "n", "units", "clusters"]
     print(tests[["measure", "compared_within", "outcome", "shift", *show]].round(4).to_string(index=False))
     print(robust[["measure", "sample", *show, "loo_min", "loo_max"]].round(4).to_string(index=False))

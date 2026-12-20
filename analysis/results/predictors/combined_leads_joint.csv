@@ -1,13 +1,17 @@
-geography,lead,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
-33 states,goods arriving,log_count,growth_goods,0.0856512,0.134694,-0.188712,0.360014,0.529368,0.00581447,461,33,33,0.574715
-33 states,two-wheelers registered,log_count,growth_two_wheelers,0.0270149,0.0490408,-0.072878,0.126908,0.585552,0.00208352,461,33,33,0.591318
-33 states,phones running a test,log_count,growth_devices,0.0560373,0.0487628,-0.0432893,0.155364,0.258998,0.0174524,461,33,33,0.329666
-33 states,goods arriving,log_value,growth_goods,0.143127,0.0909389,-0.0421099,0.328363,0.125352,0.031966,461,33,33,0.181236
-33 states,two-wheelers registered,log_value,growth_two_wheelers,0.0979185,0.0317354,0.0332756,0.162561,0.00417116,0.052549,461,33,33,0.00880176
-33 states,phones running a test,log_value,growth_devices,0.0167582,0.0329985,-0.0504575,0.0839739,0.615042,0.00320179,461,33,33,0.665133
-district areas,goods arriving,log_count,growth_goods,0.254018,0.20683,-0.167281,0.675317,0.228349,0.0280789,9278,558,33,
-district areas,two-wheelers registered,log_count,growth_two_wheelers,0.0477211,0.0200446,0.00689168,0.0885506,0.0233995,0.0205578,9278,558,33,
-district areas,phones running a test,log_count,growth_devices,0.0743542,0.0446313,-0.0165566,0.165265,0.105481,0.0332622,9278,558,33,
-district areas,goods arriving,log_value,growth_goods,0.258569,0.145503,-0.0378117,0.554949,0.085065,0.0462814,9278,558,33,
-district areas,two-wheelers registered,log_value,growth_two_wheelers,0.0389949,0.0121435,0.0142595,0.0637303,0.00300702,0.0222151,9278,558,33,
-district areas,phones running a test,log_value,growth_devices,0.0500243,0.031118,-0.0133609,0.113409,0.117753,0.0246251,9278,558,33,
+geography,lead,compared_within,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+33 states,goods arriving,quarter,log_count,d_log_arriving,0.0856512,0.134694,-0.188712,0.360014,0.529368,0.00581447,461,33,33,0.574715
+33 states,two-wheelers registered,quarter,log_count,d_log_two_wheelers,0.0270149,0.0490408,-0.072878,0.126908,0.585552,0.00208352,461,33,33,0.591318
+33 states,phones running a test,quarter,log_count,d_log_devices,0.0560373,0.0487628,-0.0432893,0.155364,0.258998,0.0174524,461,33,33,0.329666
+33 states,goods arriving,quarter,log_value,d_log_arriving,0.143127,0.0909389,-0.0421099,0.328363,0.125352,0.031966,461,33,33,0.181236
+33 states,two-wheelers registered,quarter,log_value,d_log_two_wheelers,0.0979185,0.0317354,0.0332756,0.162561,0.00417116,0.052549,461,33,33,0.00880176
+33 states,phones running a test,quarter,log_value,d_log_devices,0.0167582,0.0329985,-0.0504575,0.0839739,0.615042,0.00320179,461,33,33,0.665133
+district areas,goods arriving,quarter,log_count,d_log_arriving,0.254018,0.20683,-0.167281,0.675317,0.228349,0.0280789,9278,558,33,
+district areas,two-wheelers registered,quarter,log_count,d_log_two_wheelers,0.0477211,0.0200446,0.00689168,0.0885506,0.0233995,0.0205578,9278,558,33,
+district areas,phones running a test,quarter,log_count,d_log_devices,0.0743542,0.0446313,-0.0165566,0.165265,0.105481,0.0332622,9278,558,33,
+district areas,goods arriving,quarter,log_value,d_log_arriving,0.258569,0.145503,-0.0378117,0.554949,0.085065,0.0462814,9278,558,33,
+district areas,two-wheelers registered,quarter,log_value,d_log_two_wheelers,0.0389949,0.0121435,0.0142595,0.0637303,0.00300702,0.0222151,9278,558,33,
+district areas,phones running a test,quarter,log_value,d_log_devices,0.0500243,0.031118,-0.0133609,0.113409,0.117753,0.0246251,9278,558,33,
+district areas,two-wheelers registered,state and quarter,log_count,d_log_two_wheelers,0.0154137,0.00457587,0.00609299,0.0247345,0.00198311,0.00520247,9278,558,33,
+district areas,phones running a test,state and quarter,log_count,d_log_devices,0.00816996,0.00826215,-0.00865949,0.0249994,0.330159,0.00087297,9278,558,33,
+district areas,two-wheelers registered,state and quarter,log_value,d_log_two_wheelers,0.0141372,0.00495164,0.00405104,0.0242234,0.00749216,0.00578766,9278,558,33,
+district areas,phones running a test,state and quarter,log_value,d_log_devices,0.0113541,0.00690593,-0.00271283,0.025421,0.109944,0.00222799,9278,558,33,

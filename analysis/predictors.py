@@ -5,6 +5,7 @@ state and, for districts, on the Pulse district label. `match_districts` builds 
 crosswalk from a source's own district names and reports every name it could not place.
 """
 
+import fcntl
 import re
 from difflib import SequenceMatcher
 
@@ -339,48 +340,66 @@ def growth_tests(df, x, outcomes=OUTCOMES, k=4, shifts=(0, 1, -4), controls=(), 
     return pd.DataFrame(rows)
 
 
-def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025, 2026), **labels):
-    """Out-of-sample check against the repository's history-and-calendar baseline.
+def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025, 2026), k=4, group="t", rows=None, draws=1999, **labels):
+    """Does a rule learned in earlier years explain differences between places in a later year?
 
-    For each evaluation year the model is fitted on all earlier quarters. The baseline is the
-    previous quarter's log outcome, a linear trend and quarter-of-year indicators. The
-    augmented model adds `xs` (moved `shift` quarters earlier). Rows are the units and
-    quarters where every regressor is observed, identical for both models.
+    No past payments enter as a predictor. The outcome is the k-quarter change in log payments
+    and each series in `xs` enters as its own k-quarter change (moved `shift` quarters earlier).
+    Both sides are measured against the mean of the place's `group` that quarter: all places
+    ("t") or the places of its state ("state_t"). The benchmark says every place changed by its
+    group's mean, which is all that can be said without outside data. The model adds
+    coefficient x relative change in x, with coefficients fitted on all earlier quarters.
+
+    `r2_oos` is the share of the benchmark's squared error that the model removes in the
+    evaluation year (negative when the rule misleads), `gain_pct` the same as a fall in
+    root-mean-square error and `r2_train` the share on the fitting quarters. `r2_oos_main` uses
+    instead the coefficients of the main tests, which also set aside each place's average growth
+    (unit fixed effects). `corr_oos` is the correlation between predicted and actual relative
+    change in the evaluation year: it stays positive when the direction of a link holds but its
+    size does not. The pooled interval resamples states. `rows` is an optional mask of the
+    unit-quarters to use, so that several models can share one sample.
     """
     xs = [xs] if isinstance(xs, str) else list(xs)
-    d = df[["unit", "state", "year", "quarter", "t", outcome]].copy()
-    d["prior"] = earlier(df, outcome, 1)[outcome]
+    d = df[["unit", "state", "year", "quarter", "t"]].copy()
+    d["dy"] = change(df, outcome, k)
     for x in xs:
-        d[x] = earlier(df, x, shift)[x] if shift else df[x]
-    d = d.dropna().reset_index(drop=True)
-    base = np.column_stack([np.ones(len(d)), d.t - d.t.min(), d.prior] + [d.quarter.eq(q) for q in (2, 3, 4)]).astype(float)
-    y = d[outcome].to_numpy(float)
+        d[x] = change(df, x, k)
+    if shift:
+        d[xs] = earlier(d, xs, shift)
+    d["group"] = d.t.astype(str) if group == "t" else d.state + "|" + d.t.astype(str)
+    d = d.dropna() if rows is None else d[np.asarray(rows, bool)].dropna()
+    d = d[d.groupby("group").unit.transform("size") > 1].reset_index(drop=True)  # a place alone in its group has nothing to be compared with
+    relative = d[["dy", *xs]] - d.groupby("group")[["dy", *xs]].transform("mean")
+    y, X = relative.dy.to_numpy(float), relative[xs].to_numpy(float)
     rows, errors = [], []
     for year in years:
         train, test = (d.year < year).to_numpy(), (d.year == year).to_numpy()
-        if test.sum() == 0 or train.sum() < 50:
+        if test.sum() == 0 or train.sum() < 50 or np.allclose(X[train], 0):  # no rule can be learned from a series that has not moved yet
             continue
-        X = d[xs].to_numpy(float)
-        X = (X - X[train].mean(axis=0)) / X[train].std(axis=0)
-        full = np.column_stack([base, X])
-        e0 = y[test] - base[test] @ np.linalg.lstsq(base[train], y[train], rcond=None)[0]
-        coef = np.linalg.lstsq(full[train], y[train], rcond=None)[0]
-        e1 = y[test] - full[test] @ coef
-        errors.append(d.loc[test, ["state", "year"]].assign(e0=e0**2, e1=e1**2))
+        coef = np.linalg.lstsq(X[train], y[train], rcond=None)[0]
+        Z = _absorb(d.loc[train, ["dy", *xs]].to_numpy(float), [pd.factorize(d.loc[train, a])[0] for a in ("unit", "group")])
+        main = np.linalg.lstsq(Z[:, 1:], Z[:, 0], rcond=None)[0]
+        e0, e1, e2 = y**2, (y - X @ coef) ** 2, (y - X @ main) ** 2
+        errors.append(d.loc[test, ["state", "year"]].assign(e0=e0[test], e1=e1[test], e2=e2[test], actual=y[test], predicted=(X @ coef)[test]))
         rows.append({"year": year, "n_train": int(train.sum()), "n_test": int(test.sum()),
-                     "rmse_baseline": np.sqrt(np.mean(e0**2)), "rmse_with_x": np.sqrt(np.mean(e1**2)),
-                     **{f"coef_{x}": c for x, c in zip(xs, coef[base.shape[1]:])}})
+                     "rmse_baseline": np.sqrt(e0[test].mean()), "rmse_with_x": np.sqrt(e1[test].mean()),
+                     "r2_oos": 1 - e1[test].sum() / e0[test].sum(), "r2_train": 1 - e1[train].sum() / e0[train].sum(),
+                     "r2_oos_main": 1 - e2[test].sum() / e0[test].sum(), "corr_oos": np.corrcoef(y[test], (X @ coef)[test])[0, 1],
+                     **{f"coef_{x}": c for x, c in zip(xs, coef)}, **{f"main_coef_{x}": c for x, c in zip(xs, main)}})
     if not rows:
         return pd.DataFrame()
     e = pd.concat(errors)
-    by_state = e.groupby("state")[["e0", "e1"]].mean()
-    diff = by_state.e0 - by_state.e1
+    by_state = e.groupby("state")[["e0", "e1"]].sum()
+    improved = int((by_state.e1 < by_state.e0).sum())
+    picks = np.random.default_rng(0).integers(len(by_state), size=(draws, len(by_state)))
+    resampled = 1 - by_state.e1.to_numpy()[picks].sum(axis=1) / by_state.e0.to_numpy()[picks].sum(axis=1)
     pooled = {"year": "pooled", "n_test": len(e), "rmse_baseline": np.sqrt(e.e0.mean()), "rmse_with_x": np.sqrt(e.e1.mean()),
-              "states_improved": int((diff > 0).sum()), "states": len(diff),
-              "p_state_sign": float(stats.binomtest(int((diff > 0).sum()), len(diff)).pvalue)}
+              "r2_oos": 1 - e.e1.sum() / e.e0.sum(), "r2_low": np.quantile(resampled, 0.025), "r2_high": np.quantile(resampled, 0.975),
+              "r2_oos_main": 1 - e.e2.sum() / e.e0.sum(), "corr_oos": np.corrcoef(e.actual, e.predicted)[0, 1],
+              "states_improved": improved, "states": len(by_state), "p_state_sign": float(stats.binomtest(improved, len(by_state)).pvalue)}
     out = pd.DataFrame([*rows, pooled])
     out["gain_pct"] = 100 * (1 - out.rmse_with_x / out.rmse_baseline)
-    return out.assign(outcome=outcome, regressors="+".join(xs), shift=shift, **labels)
+    return out.assign(outcome=outcome, regressors="+".join(xs), shift=shift, k=k, compared_within="quarter" if group == "t" else "state and quarter", **labels)
 
 
 def event_study(df, start, outcome, leads=4, lags=6, wild=False, **kwargs):
@@ -427,7 +446,7 @@ def leave_one_state_out(df, y, x, **kwargs):
 
 RESULTS = DATA.parent / "analysis" / "results" / "predictors"
 SUMMARY_COLUMNS = ["idea", "hypothesis", "geography", "period", "primary_test", "estimate", "ci_low", "ci_high",
-                   "p", "p_wild", "n", "clusters", "holdout_gain_pct", "verdict", "note"]
+                   "p", "p_wild", "n", "clusters", "holdout_r2", "verdict", "note"]
 
 
 def save_tests(idea, **tables):
@@ -437,16 +456,21 @@ def save_tests(idea, **tables):
         table.to_csv(RESULTS / f"{idea}_{name}.csv", index=False, float_format="%.6g")
 
 
-def log_idea(idea, hypothesis, geography, period, primary_test, row, verdict, note="", holdout_gain_pct=None):
-    """Keep one line per idea in results/predictors/summary.csv, nulls included."""
+def log_idea(idea, hypothesis, geography, period, primary_test, row, verdict, note="", holdout_r2=None):
+    """Keep one line per idea in results/predictors/summary.csv, nulls included.
+
+    `holdout_r2` is the pooled `r2_oos` of `holdout_tests` for the primary test.
+    """
     RESULTS.mkdir(parents=True, exist_ok=True)
     path = RESULTS / "summary.csv"
-    old = pd.read_csv(path) if path.exists() else pd.DataFrame(columns=SUMMARY_COLUMNS)
     new = {"idea": idea, "hypothesis": hypothesis, "geography": geography, "period": period,
-           "primary_test": primary_test, "holdout_gain_pct": holdout_gain_pct, "verdict": verdict, "note": note,
+           "primary_test": primary_test, "holdout_r2": holdout_r2, "verdict": verdict, "note": note,
            **{k: row.get(k) for k in ["estimate", "ci_low", "ci_high", "p", "p_wild", "n", "clusters"]}}
-    out = pd.concat([old[old.idea.ne(idea)], pd.DataFrame([new])], ignore_index=True)[SUMMARY_COLUMNS]
-    out.sort_values("idea").to_csv(path, index=False, float_format="%.5g")
+    with open(path, "a") as lock:  # test scripts may run side by side
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        old = pd.read_csv(path).reindex(columns=SUMMARY_COLUMNS) if path.stat().st_size else pd.DataFrame(columns=SUMMARY_COLUMNS)
+        out = pd.concat([old[old.idea.ne(idea)], pd.DataFrame([new])], ignore_index=True)[SUMMARY_COLUMNS]
+        out.sort_values("idea").to_csv(path, index=False, float_format="%.5g")
 
 
 def register_sources(folder):

@@ -47,9 +47,9 @@ def main():
     peak = tests.query("term == 'log_peak_met' and outcome == 'log_value'").set_index("shift")
     log_idea("electricity_demand", "Electricity use predicts payments", "state x quarter", "2019 Q1-2026 Q3",
              "four-quarter change in log count on four-quarter change in log electricity supplied", row, verdict="weak",
-             holdout_gain_pct=holdout.query("regressors == 'log_energy_met' and shift == 0 and year == 'pooled'").gain_pct.iloc[0],
+             holdout_r2=holdout.query("regressors == 'log_energy_met' and shift == 0 and year == 'pooled'").r2_oos.iloc[0],
              note=f"electricity supplied shows nothing; peak demand, one of three series tried, gives {peak.estimate[0]:.2f} for transaction value (bootstrap p {peak.p_wild[0]:.3f}) "
-                  f"but next year's change gives {peak.estimate[-4]:.2f}, and no series improves forecasts")
+                  f"but next year's change gives {peak.estimate[-4]:.2f}")
     print(tests.query("outcome in ['log_count', 'log_value']")[["term", "shift", "outcome", "estimate", "se", "p", "p_wild", "partial_r2", "n", "units"]].round(4).to_string(index=False))
     print(robust[["series", "outcome", "sample", "estimate", "se", "p", "p_wild", "n", "loo_min", "loo_max"]].round(4).to_string(index=False))
     print(holdout.query("year == 'pooled'")[["regressors", "shift", "n_test", "gain_pct", "states_improved", "states"]].round(3).to_string(index=False))

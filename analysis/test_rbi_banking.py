@@ -32,9 +32,9 @@ def main():
     save_tests("rbi_banking", tests=tests, holdout=holdout)
     latest = panel("district").query("year == 2026 and quarter == 2")
     row = tests.query("geography == 'district' and term == 'log_deposits' and outcome == 'log_count' and shift == 0").iloc[0]
-    gain = holdout.query("geography == 'district' and regressors == 'log_deposits' and shift == 0 and year == 'pooled'").gain_pct.iloc[0]
+    gain = holdout.query("geography == 'district' and regressors == 'log_deposits' and shift == 0 and year == 'pooled'").r2_oos.iloc[0]
     log_idea("rbi_banking", "Bank deposits and credit predict payments", "district x quarter", "2018 Q1-2026 Q3",
-             "four-quarter change in log count on four-quarter change in log bank deposits", row, verdict="no signal", holdout_gain_pct=gain,
+             "four-quarter change in log count on four-quarter change in log bank deposits", row, verdict="no signal", holdout_r2=gain,
              note=f"credit and the state panel also show nothing; levels are strongly related across districts (correlation of logs {latest.log_deposits.corr(latest.log_value):.2f} "
                   "with transaction value in 2026 Q2) but that is district size; RBI's district list changes at splits, which adds noise")
     print(tests.query("shift == 0 and outcome in ['log_count', 'log_value']")[["geography", "term", "outcome", "estimate", "se", "p", "p_wild", "n", "units"]].round(4).to_string(index=False))

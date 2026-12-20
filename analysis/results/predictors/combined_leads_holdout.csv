@@ -1,129 +1,177 @@
-year,n_train,n_test,rmse_baseline,rmse_with_x,coef_growth_goods,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,geography,leads,timing,coef_growth_two_wheelers,coef_growth_devices
-2024,166,102,0.059361,0.0594819,-0.000723906,,,,-0.203702,log_count,growth_goods,0,33 states,goods arriving,same quarter,,
-2025,268,97,0.0543632,0.0526121,-0.00366581,,,,3.22114,log_count,growth_goods,0,33 states,goods arriving,same quarter,,
-2026,365,51,0.0429107,0.043206,-0.00556176,,,,-0.688075,log_count,growth_goods,0,33 states,goods arriving,same quarter,,
-pooled,,250,0.0544058,0.0538364,,18,28,0.184933,1.04657,log_count,growth_goods,0,33 states,goods arriving,same quarter,,
-2024,166,102,0.059361,0.059649,,,,,-0.485125,log_count,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,0.00703282,
-2025,268,97,0.0543632,0.0542279,,,,,0.248999,log_count,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,0.00314416,
-2026,365,51,0.0429107,0.0421699,,,,,1.72642,log_count,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,0.00331585,
-pooled,,250,0.0544058,0.0543637,,19,28,0.0871586,0.0773675,log_count,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,,
-2024,166,102,0.059361,0.0660515,,,,,-11.2709,log_count,growth_devices,0,33 states,phones running a test,same quarter,,0.00562395
-2025,268,97,0.0543632,0.0536193,,,,,1.36835,log_count,growth_devices,0,33 states,phones running a test,same quarter,,-0.00372458
-2026,365,51,0.0429107,0.0440618,,,,,-2.68249,log_count,growth_devices,0,33 states,phones running a test,same quarter,,-0.00308494
-pooled,,250,0.0544058,0.0573724,,5,28,0.000912234,-5.45269,log_count,growth_devices,0,33 states,phones running a test,same quarter,,
-2024,166,102,0.059361,0.0677691,-0.00321079,,,,-14.1642,log_count,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,0.00737099,0.00590447
-2025,268,97,0.0543632,0.0515226,-0.00490099,,,,5.2253,log_count,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,0.00354757,-0.00421348
-2026,365,51,0.0429107,0.0431842,-0.00620432,,,,-0.637292,log_count,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,0.00389575,-0.00322842
-pooled,,250,0.0544058,0.057308,,9,28,0.0871586,-5.33436,log_count,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,,
-2024,166,102,0.059361,0.0574314,0.00676684,,,,3.25067,log_count,growth_goods,1,33 states,goods arriving,previous quarter,,
-2025,268,97,0.0543632,0.0580161,0.00517233,,,,-6.71946,log_count,growth_goods,1,33 states,goods arriving,previous quarter,,
-2026,365,51,0.0429107,0.0432596,-0.00210388,,,,-0.813167,log_count,growth_goods,1,33 states,goods arriving,previous quarter,,
-pooled,,250,0.0544058,0.0550768,,11,28,0.344928,-1.23333,log_count,growth_goods,1,33 states,goods arriving,previous quarter,,
-2024,166,102,0.059361,0.0557152,,,,,6.14171,log_count,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,0.0094162,
-2025,268,97,0.0543632,0.0568142,,,,,-4.50857,log_count,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,0.0114387,
-2026,365,51,0.0429107,0.0421754,,,,,1.71348,log_count,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,0.00718418,
-pooled,,250,0.0544058,0.0536823,,17,28,0.344928,1.32992,log_count,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,,
-2024,166,102,0.059361,0.0920307,,,,,-55.0355,log_count,growth_devices,1,33 states,phones running a test,previous quarter,,0.0198636
-2025,268,97,0.0543632,0.0542073,,,,,0.28679,log_count,growth_devices,1,33 states,phones running a test,previous quarter,,0.00477191
-2026,365,51,0.0429107,0.0420714,,,,,1.95593,log_count,growth_devices,1,33 states,phones running a test,previous quarter,,0.00504579
-pooled,,250,0.0544058,0.0704046,,1,28,2.16067e-07,-29.4064,log_count,growth_devices,1,33 states,phones running a test,previous quarter,,
-2024,166,102,0.059361,0.086407,-0.00301895,,,,-45.5619,log_count,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,0.00975896,0.0199587
-2025,268,97,0.0543632,0.0578403,0.00150749,,,,-6.39604,log_count,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,0.0120585,0.00687124
-2026,365,51,0.0429107,0.0426899,-0.00502861,,,,0.514634,log_count,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,0.0101907,0.00593904
-pooled,,250,0.0544058,0.0686734,,2,28,3.03239e-06,-26.2243,log_count,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,,
-2024,166,102,0.0515032,0.0517046,0.00136548,,,,-0.391056,log_value,growth_goods,0,33 states,goods arriving,same quarter,,
-2025,268,97,0.0560801,0.0549592,-0.00323412,,,,1.9987,log_value,growth_goods,0,33 states,goods arriving,same quarter,,
-2026,365,51,0.0500856,0.0506264,-0.00473171,,,,-1.07968,log_value,growth_goods,0,33 states,goods arriving,same quarter,,
-pooled,,250,0.0530495,0.0527783,,18,28,0.184933,0.51121,log_value,growth_goods,0,33 states,goods arriving,same quarter,,
-2024,166,102,0.0515032,0.0526254,,,,,-2.17899,log_value,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,0.00946287,
-2025,268,97,0.0560801,0.0552835,,,,,1.42049,log_value,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,0.00520706,
-2026,365,51,0.0500856,0.0492556,,,,,1.65717,log_value,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,0.00654187,
-pooled,,250,0.0530495,0.0530159,,19,28,0.0871586,0.0633284,log_value,growth_two_wheelers,0,33 states,two-wheelers registered,same quarter,,
-2024,166,102,0.0515032,0.0527822,,,,,-2.48333,log_value,growth_devices,0,33 states,phones running a test,same quarter,,-0.00547769
-2025,268,97,0.0560801,0.0559255,,,,,0.275691,log_value,growth_devices,0,33 states,phones running a test,same quarter,,-0.00232324
-2026,365,51,0.0500856,0.0503438,,,,,-0.515579,log_value,growth_devices,0,33 states,phones running a test,same quarter,,-0.000854539
-pooled,,250,0.0530495,0.0535466,,10,28,0.184933,-0.93708,log_value,growth_devices,0,33 states,phones running a test,same quarter,,
-2024,166,102,0.0515032,0.0545079,0.000209621,,,,-5.83402,log_value,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,0.00952236,-0.0057188
-2025,268,97,0.0560801,0.0537976,-0.00456366,,,,4.07001,log_value,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,0.0056501,-0.00262787
-2026,365,51,0.0500856,0.0497135,-0.0056493,,,,0.742824,log_value,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,0.00716458,-0.000819567
-pooled,,250,0.0530495,0.0532854,,14,28,1,-0.444583,log_value,growth_goods+growth_two_wheelers+growth_devices,0,33 states,all three together,same quarter,,
-2024,166,102,0.0515032,0.0515312,0.00934337,,,,-0.0544164,log_value,growth_goods,1,33 states,goods arriving,previous quarter,,
-2025,268,97,0.0560801,0.0592032,0.00628971,,,,-5.56905,log_value,growth_goods,1,33 states,goods arriving,previous quarter,,
-2026,365,51,0.0500856,0.0499973,0.000621985,,,,0.176198,log_value,growth_goods,1,33 states,goods arriving,previous quarter,,
-pooled,,250,0.0530495,0.0543445,,10,28,0.184933,-2.44109,log_value,growth_goods,1,33 states,goods arriving,previous quarter,,
-2024,166,102,0.0515032,0.0521551,,,,,-1.26572,log_value,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,0.0110176,
-2025,268,97,0.0560801,0.0572581,,,,,-2.10061,log_value,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,0.00757064,
-2026,365,51,0.0500856,0.0489747,,,,,2.21796,log_value,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,0.00450188,
-pooled,,250,0.0530495,0.0535833,,11,28,0.344928,-1.0063,log_value,growth_two_wheelers,1,33 states,two-wheelers registered,previous quarter,,
-2024,166,102,0.0515032,0.0610049,,,,,-18.4488,log_value,growth_devices,1,33 states,phones running a test,previous quarter,,0.0106882
-2025,268,97,0.0560801,0.055793,,,,,0.512032,log_value,growth_devices,1,33 states,phones running a test,previous quarter,,0.00374442
-2026,365,51,0.0500856,0.0493269,,,,,1.51475,log_value,growth_devices,1,33 states,phones running a test,previous quarter,,0.00462044
-pooled,,250,0.0530495,0.0567676,,4,28,0.000179991,-7.00872,log_value,growth_devices,1,33 states,phones running a test,previous quarter,,
-2024,166,102,0.0515032,0.0547285,0.00156838,,,,-6.26244,log_value,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,0.0101665,0.0100269
-2025,268,97,0.0560801,0.059216,0.00466795,,,,-5.59181,log_value,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,0.00690396,0.00564122
-2026,365,51,0.0500856,0.0486473,-0.000659608,,,,2.87165,log_value,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,0.00571715,0.00545088
-pooled,,250,0.0530495,0.0553657,,9,28,0.0871586,-4.36608,log_value,growth_goods+growth_two_wheelers+growth_devices,1,33 states,all three together,previous quarter,,
-2024,3238,2191,0.0813552,0.0867311,0.0204643,,,,-6.60792,log_count,growth_goods,0,district areas,goods arriving,same quarter,,
-2025,5429,2177,0.0746046,0.078572,0.0067513,,,,-5.31784,log_count,growth_goods,0,district areas,goods arriving,same quarter,,
-2026,7606,1092,0.0685727,0.0685098,-0.000783089,,,,0.0917542,log_count,growth_goods,0,district areas,goods arriving,same quarter,,
-pooled,,5460,0.0762601,0.0801173,,4,33,1.09286e-05,-5.05798,log_count,growth_goods,0,district areas,goods arriving,same quarter,,
-2024,3238,2191,0.0813552,0.0832489,,,,,-2.32772,log_count,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,0.00825739,
-2025,5429,2177,0.0746046,0.0745313,,,,,0.0982977,log_count,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,0.000424163,
-2026,7606,1092,0.0685727,0.0685034,,,,,0.101121,log_count,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,0.00335033,
-pooled,,5460,0.0762601,0.0770352,,12,33,0.162756,-1.01643,log_count,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,,
-2024,3238,2191,0.0813552,0.0884656,,,,,-8.73995,log_count,growth_devices,0,district areas,phones running a test,same quarter,,0.0110105
-2025,5429,2177,0.0746046,0.074793,,,,,-0.252483,log_count,growth_devices,0,district areas,phones running a test,same quarter,,0.00225863
-2026,7606,1092,0.0685727,0.068038,,,,,0.779759,log_count,growth_devices,0,district areas,phones running a test,same quarter,,0.00269353
-pooled,,5460,0.0762601,0.0793521,,8,33,0.00455138,-4.05458,log_count,growth_devices,0,district areas,phones running a test,same quarter,,
-2024,3238,2191,0.0813552,0.0867548,0.0185289,,,,-6.63706,log_count,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,0.00406286,0.00935017
-2025,5429,2177,0.0746046,0.0793622,0.00717565,,,,-6.37707,log_count,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,-0.000524833,0.00302191
-2026,7606,1092,0.0685727,0.0679663,-0.000904462,,,,0.884355,log_count,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,0.00328264,0.00246524
-pooled,,5460,0.0762601,0.0803453,,1,33,7.91624e-09,-5.35689,log_count,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,,
-2024,3238,2191,0.0813552,0.0824029,0.0114011,,,,-1.28776,log_count,growth_goods,1,district areas,goods arriving,previous quarter,,
-2025,5429,2177,0.0746046,0.0763694,0.00387816,,,,-2.36546,log_count,growth_goods,1,district areas,goods arriving,previous quarter,,
-2026,7606,1092,0.0685727,0.06863,-0.00131405,,,,-0.0835944,log_count,growth_goods,1,district areas,goods arriving,previous quarter,,
-pooled,,5460,0.0762601,0.0774096,,10,33,0.035082,-1.50739,log_count,growth_goods,1,district areas,goods arriving,previous quarter,,
-2024,3238,2191,0.0813552,0.081343,,,,,0.0150738,log_count,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,0.00242096,
-2025,5429,2177,0.0746046,0.0747061,,,,,-0.13604,log_count,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,0.000955333,
-2026,7606,1092,0.0685727,0.068694,,,,,-0.176844,log_count,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,-0.000801898,
-pooled,,5460,0.0762601,0.0763163,,19,33,0.48685,-0.0736596,log_count,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,,
-2024,3238,2191,0.0813552,0.0869598,,,,,-6.88905,log_count,growth_devices,1,district areas,phones running a test,previous quarter,,0.0107001
-2025,5429,2177,0.0746046,0.0740853,,,,,0.696144,log_count,growth_devices,1,district areas,phones running a test,previous quarter,,0.00447094
-2026,7606,1092,0.0685727,0.0680589,,,,,0.74924,log_count,growth_devices,1,district areas,phones running a test,previous quarter,,0.00514106
-pooled,,5460,0.0762601,0.0784176,,9,33,0.013531,-2.82912,log_count,growth_devices,1,district areas,phones running a test,previous quarter,,
-2024,3238,2191,0.0813552,0.0833513,0.0116338,,,,-2.45349,log_count,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,-0.000708362,0.0106168
-2025,5429,2177,0.0746046,0.0765285,0.00545766,,,,-2.57876,log_count,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,-0.000164825,0.00548773
-2026,7606,1092,0.0685727,0.0681451,-0.000301348,,,,0.623515,log_count,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,-0.000650874,0.00508285
-pooled,,5460,0.0762601,0.0777931,,11,33,0.0801433,-2.01025,log_count,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,,
-2024,3238,2191,0.0839922,0.087787,0.0138812,,,,-4.51797,log_value,growth_goods,0,district areas,goods arriving,same quarter,,
-2025,5429,2177,0.0855058,0.0875515,0.00377643,,,,-2.39253,log_value,growth_goods,0,district areas,goods arriving,same quarter,,
-2026,7606,1092,0.0856181,0.0855585,-0.00363802,,,,0.0695638,log_value,growth_goods,0,district areas,goods arriving,same quarter,,
-pooled,,5460,0.0849243,0.0872516,,4,33,1.09286e-05,-2.7404,log_value,growth_goods,0,district areas,goods arriving,same quarter,,
-2024,3238,2191,0.0839922,0.0848308,,,,,-0.998444,log_value,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,0.00713639,
-2025,5429,2177,0.0855058,0.0851967,,,,,0.361446,log_value,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,0.00214503,
-2026,7606,1092,0.0856181,0.0855825,,,,,0.0415717,log_value,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,0.0044629,
-pooled,,5460,0.0849243,0.0851275,,17,33,1,-0.239301,log_value,growth_two_wheelers,0,district areas,two-wheelers registered,same quarter,,
-2024,3238,2191,0.0839922,0.0839873,,,,,0.00579908,log_value,growth_devices,0,district areas,phones running a test,same quarter,,0.000103149
-2025,5429,2177,0.0855058,0.0855306,,,,,-0.0290114,log_value,growth_devices,0,district areas,phones running a test,same quarter,,0.000517197
-2026,7606,1092,0.0856181,0.0852895,,,,,0.383857,log_value,growth_devices,0,district areas,phones running a test,same quarter,,0.00174787
-pooled,,5460,0.0849243,0.0848662,,21,33,0.162756,0.0684527,log_value,growth_devices,0,district areas,phones running a test,same quarter,,
-2024,3238,2191,0.0839922,0.0880493,0.0124816,,,,-4.83031,log_value,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,0.00503442,-0.00134289
-2025,5429,2177,0.0855058,0.0872684,0.0036355,,,,-2.06139,log_value,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,0.00171071,0.000760059
-2026,7606,1092,0.0856181,0.0852839,-0.00392019,,,,0.390306,log_value,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,0.00467349,0.00129278
-pooled,,5460,0.0849243,0.0871907,,4,33,1.09286e-05,-2.66879,log_value,growth_goods+growth_two_wheelers+growth_devices,0,district areas,all three together,same quarter,,
-2024,3238,2191,0.0839922,0.0845655,0.00831831,,,,-0.682608,log_value,growth_goods,1,district areas,goods arriving,previous quarter,,
-2025,5429,2177,0.0855058,0.0878099,0.00608908,,,,-2.69465,log_value,growth_goods,1,district areas,goods arriving,previous quarter,,
-2026,7606,1092,0.0856181,0.0855321,0.00109763,,,,0.100469,log_value,growth_goods,1,district areas,goods arriving,previous quarter,,
-pooled,,5460,0.0849243,0.0860651,,5,33,6.61877e-05,-1.34326,log_value,growth_goods,1,district areas,goods arriving,previous quarter,,
-2024,3238,2191,0.0839922,0.0841123,,,,,-0.143024,log_value,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,0.00375718,
-2025,5429,2177,0.0855058,0.0857201,,,,,-0.250604,log_value,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,0.00181929,
-2026,7606,1092,0.0856181,0.0857674,,,,,-0.174317,log_value,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,-0.000746236,
-pooled,,5460,0.0849243,0.0850881,,10,33,0.035082,-0.192881,log_value,growth_two_wheelers,1,district areas,two-wheelers registered,previous quarter,,
-2024,3238,2191,0.0839922,0.0849472,,,,,-1.13704,log_value,growth_devices,1,district areas,phones running a test,previous quarter,,0.00571118
-2025,5429,2177,0.0855058,0.0852492,,,,,0.30008,log_value,growth_devices,1,district areas,phones running a test,previous quarter,,0.00218196
-2026,7606,1092,0.0856181,0.0851582,,,,,0.537155,log_value,growth_devices,1,district areas,phones running a test,previous quarter,,0.00334471
-pooled,,5460,0.0849243,0.0851099,,18,33,0.728332,-0.218601,log_value,growth_devices,1,district areas,phones running a test,previous quarter,,
-2024,3238,2191,0.0839922,0.0837849,0.0072163,,,,0.246769,log_value,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,0.00182502,0.00555662
-2025,5429,2177,0.0855058,0.0878209,0.00695005,,,,-2.7075,log_value,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,0.000313273,0.00348572
-2026,7606,1092,0.0856181,0.0851993,0.00195927,,,,0.48919,log_value,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,-0.00108608,0.00362912
-pooled,,5460,0.0849243,0.0856963,,10,33,0.035082,-0.909105,log_value,growth_goods+growth_two_wheelers+growth_devices,1,district areas,all three together,previous quarter,,
+year,n_train,n_test,rmse_baseline,rmse_with_x,r2_oos,r2_train,r2_oos_main,corr_oos,coef_log_arriving,main_coef_log_arriving,r2_low,r2_high,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,k,compared_within,geography,leads,timing,coef_log_two_wheelers,main_coef_log_two_wheelers,coef_log_devices,main_coef_log_devices
+2024,198,106,0.131832,0.132587,-0.0114872,0.00144867,-0.0742981,-0.106845,0.0669626,0.279821,,,,,,-0.572721,log_count,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+2025,304,100,0.0833384,0.0829862,0.00843252,0.0003304,-0.0396599,0.163217,-0.0300963,0.100315,,,,,,0.422518,log_count,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+2026,404,57,0.0459187,0.0451977,0.0311582,0.0017987,-0.0593823,0.195377,-0.0650171,0.0681232,,,,,,1.57024,log_count,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+pooled,,263,0.100511,0.10073,-0.00435117,,-0.064569,-0.023812,,,-0.0219163,0.0179043,14,33,0.48685,-0.217322,log_count,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+2024,198,106,0.131832,0.131993,-0.00244771,0.00720122,-0.00425707,0.0101835,,,,,,,,-0.122311,log_count,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,0.0681287,0.0855549,,
+2025,304,100,0.0833384,0.084728,-0.0336285,0.00399939,-0.0210009,-0.209953,,,,,,,,-1.66752,log_count,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,0.0557958,0.0366164,,
+2026,404,57,0.0459187,0.0464552,-0.0235062,0.000826725,-0.0380635,-0.1602,,,,,,,,-1.16848,log_count,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,0.025099,0.0376189,,
+pooled,,263,0.100511,0.10109,-0.0115509,,-0.0101631,-0.0602627,,,-0.0365732,0.0153048,16,33,1,-0.575887,log_count,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,,,,
+2024,198,106,0.131832,0.130634,0.0180909,0.0965931,-0.00189179,0.134543,,,,,,,,0.908674,log_count,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,0.152923,-0.00760617
+2025,304,100,0.0833384,0.073746,0.216955,0.0689541,0.0578508,0.572627,,,,,,,,11.5102,log_count,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,0.15257,0.0337335
+2026,404,57,0.0459187,0.044842,0.0463439,0.0875903,0.0538338,0.266093,,,,,,,,2.34468,log_count,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,0.173672,0.0558296
+pooled,,263,0.100511,0.0968591,0.0713519,,0.0162456,0.282581,,,-0.00310175,0.142239,20,33,0.296206,3.63361,log_count,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,,
+2024,198,106,0.131832,0.130686,0.0173113,0.101837,-0.0834232,0.133437,-0.0251394,0.262779,,,,,,0.869345,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,0.059686,0.0649394,0.152099,-0.0295035
+2025,304,100,0.0833384,0.0743059,0.205018,0.0725137,0.00909685,0.549805,-0.0517164,0.082574,,,,,,10.8382,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,0.0504026,0.0269872,0.151196,0.0308722
+2026,404,57,0.0459187,0.0449785,0.0405302,0.0899188,-0.0131337,0.267856,-0.0591769,0.0498615,,,,,,2.04747,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,0.0323813,0.0319678,0.172928,0.0546213
+pooled,,263,0.100511,0.0970635,0.0674281,,-0.056059,0.268119,,,-0.011758,0.147677,18,33,0.728332,3.43024,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,,,,
+2024,198,106,0.131832,0.131827,7.2468e-05,1.28043e-07,-0.00624319,0.0894891,-0.000634647,0.0467448,,,,,,0.00362346,log_count,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+2025,304,100,0.0833384,0.082194,0.0272744,0.00117506,0.0168183,0.273753,-0.0579479,-0.0341529,,,,,,1.37315,log_count,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+2026,404,57,0.0459187,0.0444624,0.0624245,0.00567242,0.0508994,0.2546,-0.116753,-0.0775587,,,,,,3.17152,log_count,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+pooled,,263,0.100511,0.100007,0.0100035,,0.00236987,0.122031,,,0.000380031,0.0192646,19,33,0.48685,0.501432,log_count,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+2024,198,106,0.131832,0.13232,-0.00740976,0.000638242,0.0106631,-0.203543,,,,,,,,-0.369804,log_count,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,-0.0197846,0.0318967,,
+2025,304,100,0.0833384,0.0846087,-0.0307183,0.0013461,-0.0205462,-0.331757,,,,,,,,-1.5243,log_count,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,0.0318081,0.021699,,
+2026,404,57,0.0459187,0.0458541,0.00281192,0.000177944,-0.0118812,0.0533271,,,,,,,,0.140695,log_count,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,-0.0113014,0.0161214,,
+pooled,,263,0.100511,0.101164,-0.0130402,,0.00148522,-0.215227,,,-0.0247126,-0.00349471,12,33,0.162756,-0.6499,log_count,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,,,,
+2024,198,106,0.131832,0.132533,-0.0106565,0.150788,0.00629611,0.0794075,,,,,,,,-0.531411,log_count,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,0.188881,0.0687735
+2025,304,100,0.0833384,0.0742954,0.205243,0.0947627,0.119545,0.518198,,,,,,,,10.8509,log_count,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,0.172837,0.0857038
+2026,404,57,0.0459187,0.0421286,0.158268,0.108381,0.150378,0.407128,,,,,,,,8.25402,log_count,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,0.187605,0.107601
+pooled,,263,0.100511,0.0977897,0.0534207,,0.0424167,0.231528,,,-0.0537954,0.155808,20,33,0.296206,2.70769,log_count,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,,
+2024,198,106,0.131832,0.133324,-0.0227556,0.155815,0.0149303,0.0840104,-0.117574,-0.0193409,,,,,,-1.13138,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,-0.012911,0.0241564,0.194626,0.0685668
+2025,304,100,0.0833384,0.0740026,0.211495,0.0970054,0.130092,0.51307,-0.0727705,-0.0662788,,,,,,11.2022,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,0.0229399,0.0210625,0.172465,0.0869478
+2026,404,57,0.0459187,0.0412785,0.191894,0.112107,0.185152,0.44771,-0.0946873,-0.101503,,,,,,10.1053,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,-0.000120911,0.0237979,0.18609,0.109015
+pooled,,263,0.100511,0.0980597,0.0481869,,0.0527334,0.226675,,,-0.104829,0.175405,19,33,0.48685,2.43909,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,,,,
+2024,198,106,0.0872334,0.088047,-0.0187413,0.0106567,-0.0761899,-0.00311113,0.133271,0.271806,,,,,,-0.932716,log_value,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+2025,304,100,0.0567968,0.0569646,-0.00591969,0.00409621,-0.0551732,0.0232585,0.0751597,0.188048,,,,,,-0.295548,log_value,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+2026,404,57,0.0364589,0.0360028,0.0248638,0.00317424,-0.0176264,0.16021,0.0609829,0.170314,,,,,,1.25102,log_value,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+pooled,,263,0.067688,0.068112,-0.012567,,-0.0668811,0.0134182,,,-0.0666367,0.0373577,18,33,0.728332,-0.626387,log_value,log_arriving,0,4,quarter,33 states,goods arriving,same quarter,,,,
+2024,198,106,0.0872334,0.0860683,0.0265348,0.0402918,0.0264019,0.162938,,,,,,,,1.33566,log_value,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,0.118253,0.11202,,
+2025,304,100,0.0567968,0.058401,-0.0572862,0.0360768,-0.0467927,-0.0256399,,,,,,,,-2.82443,log_value,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,0.118855,0.106209,,
+2026,404,57,0.0364589,0.0386359,-0.122989,0.0267427,-0.140963,-0.0419296,,,,,,,,-5.97118,log_value,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,0.10079,0.108753,,
+pooled,,263,0.067688,0.0678674,-0.00530691,,-0.00371688,0.0800388,,,-0.0575423,0.0463516,17,33,1,-0.264995,log_value,log_two_wheelers,0,4,quarter,33 states,two-wheelers registered,same quarter,,,,
+2024,198,106,0.0872334,0.0880514,-0.0188421,0.0575918,-0.00161395,-0.0208058,,,,,,,,-0.937706,log_value,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,0.0866478,0.0179392
+2025,304,100,0.0567968,0.0523828,0.149389,0.0347386,0.00989968,0.510617,,,,,,,,7.77145,log_value,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,0.0768061,0.00424862
+2026,404,57,0.0364589,0.0385892,-0.120271,0.0484651,-0.0121472,-0.0754432,,,,,,,,-5.84288,log_value,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,0.0912132,0.0189689
+pooled,,263,0.067688,0.067014,0.0198178,,0.000806066,0.141083,,,-0.0436871,0.0996012,19,33,0.48685,0.995847,log_value,log_devices,0,4,quarter,33 states,phones running a test,same quarter,,,,
+2024,198,106,0.0872334,0.0869356,0.00681568,0.0949632,-0.0353255,0.112189,0.0459154,0.225827,,,,,,0.341367,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,0.107502,0.0891851,0.0822414,-0.00463569
+2025,304,100,0.0567968,0.0532597,0.120673,0.0685119,-0.0924347,0.392823,0.0342549,0.14964,,,,,,6.22757,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,0.110267,0.0940308,0.0733494,-0.00288993
+2026,404,57,0.0364589,0.0397678,-0.18975,0.0766558,-0.119955,-0.0539621,0.0377759,0.134161,,,,,,-9.07568,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,0.0972837,0.0972167,0.0919889,0.0155606
+pooled,,263,0.067688,0.0668387,0.0249369,,-0.0559357,0.164716,,,-0.0518754,0.11379,18,33,0.728332,1.25472,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,33 states,all together,same quarter,,,,
+2024,198,106,0.0872334,0.0874243,-0.00438238,0.00073671,-0.00345832,-0.0471208,0.0353249,0.0292192,,,,,,-0.218879,log_value,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+2025,304,100,0.0567968,0.0568066,-0.000346139,3.73013e-07,-0.0120052,-0.167888,0.000732267,0.0232213,,,,,,-0.0173054,log_value,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+2026,404,57,0.0364589,0.0363322,0.00693897,0.000765079,0.00254791,0.0852398,-0.0302745,-0.0074616,,,,,,0.347552,log_value,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+pooled,,263,0.067688,0.0677756,-0.00258996,,-0.00536876,-0.0233916,,,-0.0132393,0.00949962,15,33,0.728332,-0.129414,log_value,log_arriving,1,4,quarter,33 states,goods arriving,previous quarter,,,,
+2024,198,106,0.0872334,0.0869236,0.0070899,0.00058319,0.0109312,0.200851,,,,,,,,0.355126,log_value,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,0.0138777,0.0220204,,
+2025,304,100,0.0567968,0.0577953,-0.0354723,0.00467585,-0.0248043,-0.16831,,,,,,,,-1.75816,log_value,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,0.0420466,0.0310294,,
+2026,404,57,0.0364589,0.0373391,-0.0488661,0.00138581,-0.0810534,-0.147315,,,,,,,,-2.41416,log_value,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,0.0222681,0.032601,,
+pooled,,263,0.067688,0.0679523,-0.00782295,,-0.00441951,-0.0438454,,,-0.0246599,0.00577318,19,33,0.48685,-0.390386,log_value,log_two_wheelers,1,4,quarter,33 states,two-wheelers registered,previous quarter,,,,
+2024,198,106,0.0872334,0.0881605,-0.0213694,0.0617337,-0.0025737,0.00255284,,,,,,,,-1.06282,log_value,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,0.0886838,0.0318044
+2025,304,100,0.0567968,0.0525755,0.143121,0.037162,0.0390168,0.498706,,,,,,,,7.43225,log_value,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,0.0767658,0.0180183
+2026,404,57,0.0364589,0.037752,-0.0721927,0.0497744,-0.00835477,0.0274079,,,,,,,,-3.54674,log_value,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,0.0897661,0.0370643
+pooled,,263,0.067688,0.0670258,0.019471,,0.00819706,0.14206,,,-0.0493615,0.109184,19,33,0.48685,0.978335,log_value,log_devices,1,4,quarter,33 states,phones running a test,previous quarter,,,,
+2024,198,106,0.0872334,0.0880162,-0.018028,0.0626079,0.00623762,0.0328095,-0.0293278,-0.00510275,,,,,,-0.897373,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,0.0145299,0.0180206,0.0899411,0.0310325
+2025,304,100,0.0567968,0.0530749,0.126764,0.0406814,0.011261,0.479231,-0.0128697,0.00871573,,,,,,6.5529,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,0.036832,0.0294105,0.0755885,0.0170064
+2026,404,57,0.0364589,0.0384321,-0.111171,0.0519255,-0.0824194,-0.0221833,-0.0279538,-0.0256736,,,,,,-5.4121,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,0.0259727,0.0344691,0.0894564,0.0373162
+pooled,,263,0.067688,0.0671826,0.0148778,,0.00200782,0.131344,,,-0.0627923,0.109186,20,33,0.296206,0.746678,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,33 states,all together,previous quarter,,,,
+2024,3800,2199,0.154152,0.155297,-0.0149077,0.0429981,-0.0197016,0.0607379,0.465098,0.504197,,,,,,-0.742626,log_count,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+2025,5999,2184,0.0898661,0.0935952,-0.0847144,0.0241175,-0.171677,-0.00793318,0.354649,0.508977,,,,,,-4.14962,log_count,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+2026,8183,1095,0.0673651,0.0717199,-0.133468,0.0148579,-0.245299,-0.121899,0.248374,0.366246,,,,,,-6.46446,log_count,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+pooled,,5478,0.116901,0.119172,-0.0392244,,-0.0704828,0.0253226,,,-0.126698,0.0194214,12,33,0.162756,-1.94236,log_count,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+2024,3800,2199,0.154152,0.157467,-0.0434762,0.0330281,-0.0340145,0.00085572,,,,,,,,-2.15068,log_count,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,0.0987199,0.0873663,,
+2025,5999,2184,0.0898661,0.0889249,0.020837,0.0119119,0.0211593,0.159435,,,,,,,,1.04733,log_count,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,0.0560228,0.0554249,,
+2026,8183,1095,0.0673651,0.0682172,-0.0254563,0.0130703,-0.0307666,-0.0223075,,,,,,,,-1.26482,log_count,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,0.0501985,0.0558821,,
+pooled,,5478,0.116901,0.118476,-0.0271275,,-0.0207996,0.0402764,,,-0.0721207,0.000622736,14,33,0.48685,-1.3473,log_count,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,,,,
+2024,3800,2199,0.154152,0.151921,0.0287338,0.0890257,0.0176458,0.177727,,,,,,,,1.44716,log_count,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,0.156515,0.0403946
+2025,5999,2184,0.0898661,0.0886965,0.0258616,0.0672009,0.0454936,0.213293,,,,,,,,1.30155,log_count,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,0.147195,0.0891018
+2026,8183,1095,0.0673651,0.069499,-0.064355,0.0630544,0.00665582,0.136693,,,,,,,,-3.16758,log_count,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,0.136287,0.0790309
+pooled,,5478,0.116901,0.115615,0.021878,,0.0234774,0.179261,,,-0.0739274,0.0907793,15,33,0.728332,1.09995,log_count,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,,
+2024,3800,2199,0.154152,0.154427,-0.00356875,0.143974,-0.0218581,0.154276,0.375883,0.429329,,,,,,-0.178278,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,0.0704704,0.0646109,0.150575,0.024155
+2025,5999,2184,0.0898661,0.0903547,-0.010902,0.0950024,-0.0687239,0.215388,0.305798,0.453136,,,,,,-0.543622,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,0.0408128,0.0371649,0.143533,0.0785714
+2026,8183,1095,0.0673651,0.072798,-0.1678,0.0856716,-0.209108,0.0570291,0.214427,0.327277,,,,,,-8.06481,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,0.0416301,0.0453167,0.134019,0.0738142
+pooled,,5478,0.116901,0.117844,-0.0161979,,-0.0453293,0.161496,,,-0.164798,0.0946966,14,33,0.48685,-0.806642,log_count,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,,,,
+2024,3800,2199,0.154152,0.154222,-0.000913844,0.0170215,-0.000977911,0.0603595,0.300698,0.30181,,,,,,-0.0456818,log_count,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+2025,5999,2184,0.0898661,0.0932499,-0.0767254,0.0110455,-0.130603,-0.12033,0.243999,0.349962,,,,,,-3.76538,log_count,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+2026,8183,1095,0.0673651,0.070135,-0.0839257,0.00409323,-0.1966,-0.191454,0.134541,0.251745,,,,,,-4.11175,log_count,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+pooled,,5478,0.116901,0.118312,-0.0242857,,-0.0445034,-0.0120865,,,-0.0819003,0.0136964,14,33,0.48685,-1.207,log_count,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+2024,3800,2199,0.154152,0.154743,-0.00768869,0.00215048,-0.00540846,-0.0543588,,,,,,,,-0.383699,log_count,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,0.0250307,0.0190222,,
+2025,5999,2184,0.0898661,0.0897118,0.00343095,6.80961e-05,-0.0190227,0.112887,,,,,,,,0.171695,log_count,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,0.00436871,-0.0174219,,
+2026,8183,1095,0.0673651,0.0673543,0.000321467,0.000774305,0.00051407,0.0327684,,,,,,,,0.0160746,log_count,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,0.0128031,0.0120012,,
+pooled,,5478,0.116901,0.117166,-0.00453714,,-0.00822294,-0.0289811,,,-0.0123715,0.00478396,13,33,0.296206,-0.2266,log_count,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,,,,
+2024,3800,2199,0.154152,0.151947,0.028407,0.0890526,0.0201399,0.178081,,,,,,,,1.43058,log_count,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,0.152965,0.0457798
+2025,5999,2184,0.0898661,0.089224,0.0142404,0.0671498,0.0373657,0.193535,,,,,,,,0.714573,log_count,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,0.143074,0.083981
+2026,8183,1095,0.0673651,0.0671731,0.00569239,0.0617872,0.0395775,0.202822,,,,,,,,0.285026,log_count,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,0.131692,0.0815942
+pooled,,5478,0.116901,0.115516,0.0235615,,0.0254887,0.181249,,,-0.0527936,0.0766033,14,33,0.48685,1.1851,log_count,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,,
+2024,3800,2199,0.154152,0.152515,0.0211308,0.104706,0.0154186,0.174668,0.275383,0.275606,,,,,,1.06218,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,0.0111068,0.00539432,0.151438,0.0386696
+2025,5999,2184,0.0898661,0.0919599,-0.0471398,0.0761285,-0.105033,0.119613,0.222492,0.330116,,,,,,-2.32985,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,-0.00481392,-0.027747,0.140904,0.0768928
+2026,8183,1095,0.0673651,0.0695809,-0.0668663,0.065663,-0.138116,0.128072,0.120984,0.2338,,,,,,-3.28922,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,0.00796579,0.00408837,0.131081,0.0788545
+pooled,,5478,0.116901,0.116947,-0.000795302,,-0.023152,0.152654,,,-0.0968053,0.0657701,16,33,1,-0.0397572,log_count,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,,,,
+2024,3800,2199,0.116548,0.11497,0.0269119,0.051643,0.0272875,0.171361,0.394066,0.387022,,,,,,1.35477,log_value,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+2025,5999,2184,0.0680667,0.071681,-0.109019,0.0431346,-0.172843,0.0496367,0.363739,0.44417,,,,,,-5.30995,log_value,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+2026,8183,1095,0.0518573,0.0528395,-0.0382398,0.0302523,-0.0930791,0.135686,0.271432,0.341079,,,,,,-1.89405,log_value,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+pooled,,5478,0.0885293,0.0889529,-0.00959289,,-0.028135,0.12266,,,-0.103885,0.0609785,17,33,1,-0.4785,log_value,log_arriving,0,4,quarter,district areas,goods arriving,same quarter,,,,
+2024,3800,2199,0.116548,0.118467,-0.033188,0.0357509,-0.0187108,0.0368696,,,,,,,,-1.64585,log_value,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,0.0794054,0.0636484,,
+2025,5999,2184,0.0680667,0.0678392,0.00667337,0.0165412,0.0107213,0.147813,,,,,,,,0.334227,log_value,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,0.0506292,0.047322,,
+2026,8183,1095,0.0518573,0.0514745,0.0147096,0.0160487,0.0136625,0.124573,,,,,,,,0.738207,log_value,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,0.0426013,0.0466775,,
+pooled,,5478,0.0885293,0.0894325,-0.0205083,,-0.00955383,0.0712155,,,-0.0640957,0.0111982,18,33,0.728332,-1.02021,log_value,log_two_wheelers,0,4,quarter,district areas,two-wheelers registered,same quarter,,,,
+2024,3800,2199,0.116548,0.115243,0.0222826,0.079151,0.0193854,0.161422,,,,,,,,1.12041,log_value,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,0.114096,0.0408245
+2025,5999,2184,0.0680667,0.0677341,0.00974833,0.0592431,0.0331646,0.182498,,,,,,,,0.48861,log_value,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,0.105991,0.0613148
+2026,8183,1095,0.0518573,0.0552769,-0.136233,0.0543885,-0.0390145,0.0227746,,,,,,,,-6.59423,log_value,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,0.0969406,0.054722
+pooled,,5478,0.0885293,0.0881542,0.00845649,,0.0186275,0.149699,,,-0.0663714,0.0810697,11,33,0.0801433,0.423722,log_value,log_devices,0,4,quarter,district areas,phones running a test,same quarter,,,,
+2024,3800,2199,0.116548,0.114571,0.0336532,0.143488,0.0334347,0.216117,0.324674,0.32794,,,,,,1.69706,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,0.0559719,0.0456769,0.109177,0.0286418
+2025,5999,2184,0.0680667,0.0698032,-0.0516755,0.107302,-0.0870334,0.204628,0.323903,0.402096,,,,,,-2.55123,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,0.0357723,0.0317429,0.102342,0.0520194
+2026,8183,1095,0.0518573,0.0548015,-0.116776,0.0932309,-0.0790426,0.137638,0.244726,0.310678,,,,,,-5.67761,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,0.0339574,0.0371785,0.0947559,0.0500158
+pooled,,5478,0.0885293,0.0883864,0.00322546,,-0.00267176,0.200894,,,-0.131167,0.111702,17,33,1,0.161403,log_value,log_arriving+log_two_wheelers+log_devices,0,4,quarter,district areas,all together,same quarter,,,,
+2024,3800,2199,0.116548,0.115771,0.0132999,0.0142302,0.0117377,0.1154,0.21256,0.134519,,,,,,0.667222,log_value,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+2025,5999,2184,0.0680667,0.0702529,-0.0652685,0.0139011,-0.0818673,-0.0549639,0.209925,0.240477,,,,,,-3.21184,log_value,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+2026,8183,1095,0.0518573,0.0528483,-0.0385846,0.00736161,-0.0821146,0.0111208,0.138186,0.198036,,,,,,-1.91097,log_value,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+pooled,,5478,0.0885293,0.0889169,-0.00877577,,-0.0167603,0.0467663,,,-0.0543028,0.0278264,14,33,0.48685,-0.43783,log_value,log_arriving,1,4,quarter,district areas,goods arriving,previous quarter,,,,
+2024,3800,2199,0.116548,0.116902,-0.00608071,0.00188845,-0.00152423,-0.0416211,,,,,,,,-0.303575,log_value,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,0.0181343,0.00598854,,
+2025,5999,2184,0.0680667,0.0679169,0.00439572,0.000136873,-0.0257934,0.105201,,,,,,,,0.220028,log_value,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,0.00475002,-0.0175267,,
+2026,8183,1095,0.0518573,0.0517835,0.00284413,0.000830846,0.00290504,0.0539415,,,,,,,,0.142308,log_value,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,0.0101572,0.00847886,,
+pooled,,5478,0.0885293,0.088662,-0.00299949,,-0.00694023,-0.0123729,,,-0.0102222,0.00437287,18,33,0.728332,-0.149862,log_value,log_two_wheelers,1,4,quarter,district areas,two-wheelers registered,previous quarter,,,,
+2024,3800,2199,0.116548,0.115505,0.0178181,0.0464669,0.00469421,0.138203,,,,,,,,0.89491,log_value,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,0.0854249,0.00892442
+2025,5999,2184,0.0680667,0.067435,0.0184741,0.0363843,0.0238544,0.164732,,,,,,,,0.928009,log_value,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,0.0807678,0.0336598
+2026,8183,1095,0.0518573,0.0530647,-0.0471101,0.0346245,-0.00173148,0.0647668,,,,,,,,-2.3284,log_value,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,0.0755019,0.0367432
+pooled,,5478,0.0885293,0.0879289,0.0135195,,0.00876919,0.135908,,,-0.0241199,0.0495033,17,33,1,0.678277,log_value,log_devices,1,4,quarter,district areas,phones running a test,previous quarter,,,,
+2024,3800,2199,0.116548,0.115065,0.0253001,0.0599089,0.0145193,0.166167,0.196613,0.131577,,,,,,1.27311,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,0.00839619,-0.000103049,0.0843311,0.0056171
+2025,5999,2184,0.0680667,0.0692646,-0.035507,0.0485407,-0.0926012,0.0952252,0.198114,0.240967,,,,,,-1.75986,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,-0.00301424,-0.0245894,0.0788239,0.0285614
+2026,8183,1095,0.0518573,0.0538657,-0.0789607,0.0417146,-0.075536,0.0644404,0.12979,0.189596,,,,,,-3.87303,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,0.00561112,0.00269804,0.0748843,0.03454
+pooled,,5478,0.0885293,0.0883602,0.00381817,,-0.0169036,0.132718,,,-0.0502075,0.0543378,18,33,0.728332,0.191091,log_value,log_arriving+log_two_wheelers+log_devices,1,4,quarter,district areas,all together,previous quarter,,,,
+2024,3779,2186,0.072219,0.0722953,-0.00211393,0.00247716,-0.00214503,0.0203019,,,,,,,,-0.105641,log_count,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,0.0172317,0.017307,,
+2025,5965,2171,0.0468875,0.0467689,0.00505013,0.00135863,0.00408455,0.0710685,,,,,,,,0.252826,log_count,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,0.01102,0.0160155,,
+2026,8136,1087,0.0481387,0.0479883,0.00623696,0.00181582,0.00772092,0.11554,,,,,,,,0.312336,log_count,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,0.0110615,0.0143625,,
+pooled,,5444,0.0585977,0.0585731,0.000840542,,0.000775005,0.0395919,,,-0.00507635,0.00632514,13,29,0.711071,0.042036,log_count,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,,,,
+2024,3779,2186,0.072219,0.072142,0.00213179,0.0007558,0.00212542,0.0539504,,,,,,,,0.106646,log_count,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,0.00993487,0.00989145
+2025,5965,2171,0.0468875,0.046623,0.0112489,0.00130295,0.0107098,0.133405,,,,,,,,0.564037,log_count,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,0.0132765,0.0124505
+2026,8136,1087,0.0481387,0.0482599,-0.00504455,0.00272127,-0.00268386,-0.00512392,,,,,,,,-0.25191,log_count,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,0.0179861,0.0127739
+pooled,,5444,0.0585977,0.0584953,0.00349259,,0.00366917,0.0629344,,,-0.0028867,0.009699,18,29,0.264931,0.174782,log_count,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,,
+2024,3779,2186,0.072219,0.0722245,-0.000152202,0.00331409,-0.000251692,0.037824,,,,,,,,-0.00760981,log_count,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,0.0175187,0.0178645,0.0104587,0.0108667
+2025,5965,2171,0.0468875,0.0465194,0.0156383,0.00267223,0.0138747,0.131017,,,,,,,,0.784994,log_count,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,0.0110632,0.0160542,0.0133307,0.0125163
+2026,8136,1087,0.0481387,0.0481082,0.00126622,0.00443589,0.00514523,0.0445141,,,,,,,,0.0633309,log_count,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,0.0107518,0.0141845,0.0176533,0.0124083
+pooled,,5444,0.0585977,0.0584783,0.00407064,,0.0040824,0.065575,,,-0.00472206,0.0127723,15,29,1,0.20374,log_count,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,,,,
+2024,3779,2186,0.072219,0.0722226,-9.91935e-05,7.11468e-05,-0.000494793,0.0002174,,,,,,,,-0.00495955,log_count,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,0.00278189,-0.00601987,,
+2025,5965,2171,0.0468875,0.0468636,0.00101926,2.7909e-05,-0.000117478,0.0579312,,,,,,,,0.0509758,log_count,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,0.00162185,-0.000169984,,
+2026,8136,1087,0.0481387,0.0481216,0.000708756,0.000242656,0.000709947,0.0269317,,,,,,,,0.0354441,log_count,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,0.00421981,0.00424733,,
+pooled,,5444,0.0585977,0.0585891,0.000295249,,-0.000236113,0.0180446,,,-0.000619176,0.00120358,18,29,0.264931,0.0147635,log_count,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,,,,
+2024,3779,2186,0.072219,0.0721436,0.00208828,0.00050951,-0.000145838,0.0579734,,,,,,,,0.104468,log_count,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,0.00818326,-0.000456676
+2025,5965,2171,0.0468875,0.0466663,0.00941075,0.00118535,0.00795148,0.119991,,,,,,,,0.47165,log_count,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,0.0125326,0.010078
+2026,8136,1087,0.0481387,0.0478859,0.0104722,0.0023431,0.00821748,0.12124,,,,,,,,0.524986,log_count,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,0.0165698,0.0120037
+pooled,,5444,0.0585977,0.0584484,0.00508764,,0.00304859,0.0875742,,,-0.000209054,0.0109654,17,29,0.458258,0.254707,log_count,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,,
+2024,3779,2186,0.072219,0.0721469,0.00199628,0.000598928,-0.000811386,0.0520453,,,,,,,,0.0998641,log_count,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,0.00312186,-0.00608201,0.00833708,-0.000951249
+2025,5965,2171,0.0468875,0.0466395,0.0105512,0.00122549,0.00798988,0.127552,,,,,,,,0.528961,log_count,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,0.0019461,5.8147e-05,0.012603,0.0100797
+2026,8136,1087,0.0481387,0.0478679,0.0112184,0.00258405,0.00894596,0.123162,,,,,,,,0.562502,log_count,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,0.00420498,0.00421634,0.0165638,0.0119859
+pooled,,5444,0.0585977,0.0584386,0.00542329,,0.00275063,0.0882348,,,-8.3739e-05,0.0115428,15,29,1,0.271533,log_count,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,,,,
+2024,3779,2186,0.0590017,0.0592147,-0.00723416,0.0046601,-0.00457532,0.0164342,,,,,,,,-0.361056,log_value,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,0.0205619,0.0171666,,
+2025,5965,2171,0.0450135,0.044879,0.00596836,0.00214914,0.00562985,0.077265,,,,,,,,0.298865,log_value,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,0.0118152,0.014405,,
+2026,8136,1087,0.0417811,0.0416375,0.00686021,0.00272981,0.00789194,0.108899,,,,,,,,0.343601,log_value,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,0.0117522,0.0141267,,
+pooled,,5444,0.0505414,0.0505701,-0.0011347,,0.000353988,0.0382525,,,-0.0125599,0.00741207,16,29,0.711071,-0.0567189,log_value,log_two_wheelers,0,4,state and quarter,district areas,two-wheelers registered,same quarter,,,,
+2024,3779,2186,0.0590017,0.0588669,0.00456458,0.00113155,0.00569501,0.0842258,,,,,,,,0.22849,log_value,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,0.0105758,0.0145933
+2025,5965,2171,0.0450135,0.0447861,0.0100769,0.00244245,0.0105158,0.110866,,,,,,,,0.505119,log_value,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,0.0154956,0.0166906
+2026,8136,1087,0.0417811,0.0419099,-0.0061775,0.00368048,-0.00423227,-0.0018904,,,,,,,,-0.308399,log_value,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,0.018125,0.0149274
+pooled,,5444,0.0505414,0.0504189,0.00484249,,0.00586536,0.0724971,,,-0.00283997,0.011859,14,29,1,0.242418,log_value,log_devices,0,4,state and quarter,district areas,phones running a test,same quarter,,,,
+2024,3779,2186,0.0590017,0.0590896,-0.00298094,0.0059281,0.000485028,0.0424939,,,,,,,,-0.148936,log_value,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,0.0208693,0.0179656,0.0111998,0.015574
+2025,5965,2171,0.0450135,0.0446719,0.0151221,0.00460992,0.0149138,0.12431,,,,,,,,0.758984,log_value,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,0.0118656,0.0144567,0.0155538,0.0167499
+2026,8136,1087,0.0417811,0.0417635,0.000841945,0.00626596,0.00383892,0.0467913,,,,,,,,0.0421061,log_value,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,0.0114404,0.0139177,0.0177708,0.0145687
+pooled,,5444,0.0505414,0.0504588,0.00326712,,0.00550685,0.0685828,,,-0.0137944,0.0161974,14,29,1,0.16349,log_value,log_two_wheelers+log_devices,0,4,state and quarter,district areas,all together,same quarter,,,,
+2024,3779,2186,0.0590017,0.0590187,-0.00057665,0.000272929,-0.000401536,-0.00296483,,,,,,,,-0.0288283,log_value,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,0.00474028,-0.00518466,,
+2025,5965,2171,0.0450135,0.0449881,0.00112866,8.68121e-05,-0.00138693,0.0450814,,,,,,,,0.0564487,log_value,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,0.0024384,-0.00217425,,
+2026,8136,1087,0.0417811,0.0417881,-0.000335113,0.000288853,-0.00019652,0.0057232,,,,,,,,-0.0167542,log_value,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,0.00398942,0.00334253,,
+pooled,,5444,0.0505414,0.0505415,-4.2625e-06,,-0.000685266,0.00992688,,,-0.00231593,0.00200892,15,29,1,-0.000213125,log_value,log_two_wheelers,1,4,state and quarter,district areas,two-wheelers registered,previous quarter,,,,
+2024,3779,2186,0.0590017,0.0591098,-0.00366686,0.000346412,-0.00619421,-0.083847,,,,,,,,-0.183175,log_value,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,-0.00587033,-0.00933938
+2025,5965,2171,0.0450135,0.0449486,0.00288201,0.000203964,0.00323333,0.0883327,,,,,,,,0.144204,log_value,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,0.00443172,0.00505329
+2026,8136,1087,0.0417811,0.0417154,0.00314103,0.000779541,0.00232639,0.0646951,,,,,,,,0.157175,log_value,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,0.0082816,0.00551934
+pooled,,5444,0.0505414,0.0505583,-0.000666352,,-0.00204941,-0.00488369,,,-0.00370351,0.00194831,13,29,0.711071,-0.0333121,log_value,log_devices,1,4,state and quarter,district areas,phones running a test,previous quarter,,,,
+2024,3779,2186,0.0590017,0.059121,-0.00404746,0.000592968,-0.0070737,-0.0591403,,,,,,,,-0.202169,log_value,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,0.00450996,-0.00582569,-0.00564812,-0.00981311
+2025,5965,2171,0.0450135,0.0449221,0.0040554,0.000299173,0.0019397,0.0926327,,,,,,,,0.202976,log_value,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,0.00255479,-0.00206123,0.00452413,0.00499396
+2026,8136,1087,0.0417811,0.0417219,0.00283188,0.00106732,0.00214206,0.0552166,,,,,,,,0.141694,log_value,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,0.00398201,0.0033283,0.00827591,0.00550529
+pooled,,5444,0.0505414,0.0505552,-0.000545639,,-0.00296505,0.00518676,,,-0.00462371,0.00306267,12,29,0.458258,-0.0272782,log_value,log_two_wheelers+log_devices,1,4,state and quarter,district areas,all together,previous quarter,,,,

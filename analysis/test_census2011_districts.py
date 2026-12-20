@@ -9,7 +9,7 @@ predicts each state's districts from coefficients fitted on the other states.
 import numpy as np
 import pandas as pd
 
-from predictors import DATA, Within, census_clusters, cluster_panel, held_out_state_r2, holdout_tests, log_idea, save_tests, within_fit
+from predictors import DATA, Within, census_clusters, cluster_panel, held_out_state_r2, log_idea, save_tests, within_fit
 
 SHARES = {  # name: (numerator columns, denominator columns)
     "urban": (["population_urban"], ["population_total"]),
@@ -54,7 +54,6 @@ def clusters():
     d["log_users_per_resident_2025"] = np.log(d.users_2025 / d.population_total)
     d["log_value_per_resident_2025"] = np.log(d.value_2025 / d.population_total)
     d["count_growth_2019_2025"] = np.log(d.count_2025 / d.count_2019)
-    d["log_count_per_resident_2019"] = np.log(d.count_2019 / d.population_total)
     return d.reset_index()
 
 
@@ -73,26 +72,18 @@ def main():
                         "held_out_state_r2_joint": held_out_state_r2(d, y, JOINT), "held_out_state_r2_all": held_out_state_r2(d, y, xs),
                         "held_out_state_r2_urban_only": held_out_state_r2(d, y, ["urban"]),
                         "held_out_state_r2_mobile_only": held_out_state_r2(d, y, ["mobile_phone"])})
-    # Catch-up: is growth explained by where a district started, once its 2011 make-up is known?
-    catch_up = pd.DataFrame([Within(d, "count_growth_2019_2025", ["log_count_per_resident_2019", *extra], absorb=("state",)).row(wild=True, controls=", ".join(extra) or "none")
-                             for extra in ([], JOINT)])
     single, joint, summary = pd.DataFrame(single), pd.DataFrame(joint), pd.DataFrame(summary)
-    # Do the 2011 shares help forecast the next quarter, once last quarter's level is known?
-    p = cluster_panel().merge(d[["unit", *JOINT]], on="unit", validate="many_to_one")
-    holdout = pd.concat([holdout_tests(p, JOINT, outcome=y, geography="district area") for y in ("log_count", "log_value", "log_users")])
-    save_tests("census2011_districts", single=single, joint=joint, fit=summary, catch_up=catch_up, holdout=holdout)
+    save_tests("census2011_districts", single=single, joint=joint, fit=summary)
     row = single.query("outcome == 'log_count_per_resident_2025' and term == 'mobile_phone'").iloc[0]
     fit = summary.set_index("outcome").loc["log_count_per_resident_2025"]
     log_idea("census2011_districts", "A district's 2011 make-up predicts where payments are used", "609 district clusters, one cross-section", "2011 and 2025",
              "log transactions per resident in 2025 on the 2011 share of households with a mobile phone (per ten points), within state", row, verdict="promising",
              note=f"six 2011 shares explain {100 * fit.within_state_r2_joint:.0f}% of within-state differences in 2025 transactions per resident, {100 * fit.held_out_state_r2_joint:.0f}% "
-                  "when each state is predicted from the others; a level relation: added to last quarter's level, the shares do not improve next-quarter forecasts")
+                  "when each state is predicted from the others; a relation between levels, not between changes over time")
     show = ["outcome", "term", "estimate", "se", "p", "p_wild", "partial_r2", "n"]
     print(single[show].round(4).to_string(index=False))
     print(joint[show].round(4).to_string(index=False))
     print(summary.drop(columns="description").round(3).to_string(index=False))
-    print(holdout.query("year == 'pooled'")[["outcome", "n_test", "gain_pct", "states_improved", "states"]].round(3).to_string(index=False))
-    print(catch_up[["controls", "estimate", "se", "p", "p_wild", "partial_r2", "n"]].round(4).to_string(index=False))
 
 
 if __name__ == "__main__":

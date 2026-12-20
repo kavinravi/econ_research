@@ -3,7 +3,7 @@
 An e-way bill is the permit a consignment of goods needs before it moves. Bills for goods
 arriving from other states grow with a state's payments (test_gst_revenue.py). Further checks:
 which movement carries it (arriving, leaving, within the state; number or rupee value of bills),
-whether goods lead payments or follow them, whether it adds to a forecast, and whether it says
+whether goods lead payments or follow them, whether the relation holds in later years, and whether it says
 anything that vehicle registrations do not.
 """
 
@@ -44,9 +44,8 @@ def main():
     # Timing: goods moved earlier (positive shift) or later (negative) than the payments they are compared with
     timing = pd.DataFrame([fit(d, y, "log_arriving", shift=s, wild=s in (-4, 0, 1, 2)) for y in OUTCOMES for s in (-4, -2, -1, 0, 1, 2, 4)]
                           + [fit(d, y, "log_arriving", k=1, shift=s) for y in OUTCOMES for s in (-1, 0, 1)])
-    # Forecast check with growth in goods arriving, known a quarter ahead (shift 1) or in the same quarter
-    d["growth_arriving"] = change(d, "log_arriving")
-    holdout = pd.concat([holdout_tests(d, "growth_arriving", outcome=y, shift=s, geography="state") for y in OUTCOMES for s in (0, 1)])
+    # Later years, from a rule fitted on earlier ones: growth in goods arriving in the same quarter or a quarter ahead (shift 1)
+    holdout = pd.concat([holdout_tests(d, "log_arriving", outcome=y, shift=s, geography="state") for y in OUTCOMES for s in (0, 1)])
     # Overlap with vehicle registrations, on the state-quarters where both exist
     v = vehicle_panel()[["state", "year", "quarter", "log_vehicles"]]
     b = d.merge(v, on=["state", "year", "quarter"], validate="one_to_one")
@@ -58,14 +57,16 @@ def main():
         rows.append(fit(b, y, "log_arriving", controls=["log_vehicles"], model="both together"))
         rows.append(fit(b, y, "log_vehicles", controls=["log_arriving"], model="both together"))
     overlap = pd.DataFrame(rows)
-    # The same forecast check on the vehicle sample (2024-2026): goods, vehicles, and both
-    b = b.assign(growth_arriving=change(b, "log_arriving"), growth_vehicles=change(b, "log_vehicles"))
+    # The same later-year check on the vehicle sample (2024-2026): goods, vehicles, and both
     both = pd.concat([holdout_tests(b, xs, outcome=y, years=(2024, 2025, 2026), geography="state").query("year == 'pooled'")
-                      for y in OUTCOMES for xs in ("growth_arriving", "growth_vehicles", ["growth_arriving", "growth_vehicles"])])
+                      for y in OUTCOMES for xs in ("log_arriving", "log_vehicles", ["log_arriving", "log_vehicles"])])
     e = d.assign(dy=change(d, "log_count"), dv=change(d, "log_value"), dx=change(d, "log_arriving"))
+    # Has the link kept its size? The same estimate on the year-on-year changes of earlier and of recent quarters only
+    periods = pd.DataFrame([Within(sub, y, "dx").row(wild=True, period=name) | {"outcome": outcome} for y, outcome in [("dy", "log_count"), ("dv", "log_value")]
+                            for name, sub in [("to 2022", e[e.year <= 2022]), ("2023 onward", e[e.year >= 2023]), ("2024 onward", e[e.year >= 2024]), ("2025 onward", e[e.year >= 2025])]])
     bins = pd.concat([binned(e, y, "dx", bins=15, outcome=name) for y, name in [("dy", "log_count"), ("dv", "log_value")]])
     spread = pd.DataFrame([{"sd_growth_arriving_within_state_and_quarter": Within(e, "dx", "dy").yt.std()}])
-    save_tests("eway_bills_checks", flows=flows, together=together, timing=timing, holdout=holdout, overlap=overlap, holdout_with_vehicles=both, bins=bins, spread=spread)
+    save_tests("eway_bills_checks", flows=flows, together=together, timing=timing, periods=periods, holdout=holdout, overlap=overlap, holdout_with_vehicles=both, bins=bins, spread=spread)
     show = ["estimate", "se", "p", "p_wild", "n", "clusters"]
     print(flows[["flow", "outcome", *show]].round(3).to_string(index=False))
     print(together[["flow", "outcome", *show]].round(3).to_string(index=False))
