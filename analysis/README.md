@@ -125,6 +125,8 @@ python3 analysis/india_report.py            # figures and the PDF
 
 ## Outside predictors of payments
 
+**Payments follow people.** A nine-page [report](results/predictors/payments_follow_people_toll_traffic_and_visitors.pdf) covers the two leads that tie a district's transactions to the people physically present in it, car traffic at toll plazas and visitors, with a plain-language reading under every chart and one line on each idea set aside in the same round; `python3 analysis/payments_follow_people_report.py` rebuilds it from the result tables.
+
 **Rural districts stall every July–September.** A six-page [short report](results/predictors/rural_payments_stall_every_july_to_september.pdf) covers that pattern, why rain is not shown to be its cause, and one line on each of the 25 ideas that did not work; `python3 analysis/rural_stall_report.py` rebuilds it.
 
 **District payments rose and fell with foot traffic during 2020–2022.** The [report](results/predictors/what_predicts_phonepe_payments.pdf) explains the five leads that showed a link, and how little of later years a rule learned from earlier ones explains, for readers who do not work with regressions. Each outside source is joined to the restated Pulse panel and put through the same tests in [predictors.py](predictors.py). The main test relates the change in log transactions to the change in the outside series with place and quarter fixed effects, so each place is compared with its own average growth and with the all-India change that quarter. Standard errors are clustered by state, with a wild cluster bootstrap p-value alongside. A second test asks whether the relation holds in years it was not fitted on: the coefficient is fitted on all quarters before a year and applied to that year, and the result is the share of the differences in payment growth between places that it explains, against assuming every place grew like the others that quarter (negative when the rule does worse than that). On that test, for transactions, the 95% interval for the share explained includes zero for retail visits, goods arriving, vehicles between states and shutdowns. It lies above zero only for transit-station visits (8.8%, 2.7% to 13.8%) and for vehicles within a state (0.3%, 0.04% to 0.53%), and below zero for devices running a Speedtest. The correlation between predicted and actual is clearly above zero for retail visits (0.28, interval 0.23 to 0.33) and for shutdowns (0.50, 0.08 to 0.67, resting on Manipur); its interval includes zero for goods arriving (−0.11 to 0.47) and vehicles between states (−0.21 to 0.30). The yardstick is never a forecast from a place's own past payments; where an earlier payment level enters a model, as in the census and survey tests, it is a control. [One line per idea, including those that showed nothing](results/predictors/summary.csv).
@@ -204,8 +206,8 @@ python3 analysis/india_report.py            # figures and the PDF
 python3 analysis/prepare_google_mobility.py   # tidy tables from the raw snapshot
 python3 analysis/test_rural_season.py         # the July-September stall in rural districts (about ten minutes)
 python3 analysis/test_seasonal_leads.py        # two-wheelers, phones and goods arriving on quarter-to-quarter changes
-python3 analysis/fetch_fastag_tolls.py && python3 -I analysis/prepare_fastag_tolls.py && python3 analysis/test_fastag_tolls.py   # car traffic at toll plazas (about ten minutes); the toll tables are not in the repository
-python3 analysis/fetch_osm_lodging.py && python3 -I analysis/prepare_osm_lodging.py && python3 analysis/prepare_mass_gatherings.py && python3 analysis/test_visitors.py   # visitors (about five minutes); the tourist-count check runs only if data/tourism_arrivals has been rebuilt
+python3 analysis/test_fastag_tolls.py   # car traffic at toll plazas (about ten minutes). To rebuild its tables from the source first: python3 analysis/fetch_fastag_tolls.py && python3 -I analysis/prepare_fastag_tolls.py
+python3 analysis/test_visitors.py   # visitors (about five minutes). To rebuild its tables from the sources first: python3 analysis/fetch_osm_lodging.py && python3 -I analysis/prepare_osm_lodging.py && python3 analysis/prepare_mass_gatherings.py && python3 analysis/fetch_tourism_arrivals.py && python3 -I analysis/prepare_tourism_arrivals.py
 python3 analysis/test_wedding_dates.py
 python3 analysis/test_udyam_registrations.py
 python3 analysis/test_migration.py
@@ -238,6 +240,7 @@ python3 analysis/prepare_ookla_speedtest.py && python3 analysis/test_ookla_speed
 python3 analysis/prepare_census2011_religion.py && python3 analysis/prepare_festival_calendar.py && python3 analysis/test_festival_timing.py   # about 10 minutes
 python3 analysis/test_combined_leads.py       # the three well-timed leads in one rule
 python3 analysis/predictors_report.py         # figures and the PDF, from the tables above
+python3 analysis/payments_follow_people_report.py   # the report on car traffic and visitors, from the tables of test_fastag_tolls.py and test_visitors.py
 ```
 
 ## Reproduce

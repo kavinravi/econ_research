@@ -1,0 +1,37 @@
+name,unit,year,quarter,car_traffic_growth_against_state,goods_traffic_growth_against_state,transaction_growth_against_state,matched_plazas
+Mulugu,telangana|Mulugu,2022,2,-0.647816,0.184651,-0.127182,1
+Mulugu,telangana|Mulugu,2022,3,-0.0970973,-0.680498,-0.0409102,1
+Mulugu,telangana|Mulugu,2022,4,0.0919421,0.374491,0.00247252,1
+Mulugu,telangana|Mulugu,2023,1,0.13367,-0.103444,0.0234725,1
+Mulugu,telangana|Mulugu,2023,2,-0.165923,-0.0845397,-0.0437203,1
+Mulugu,telangana|Mulugu,2023,3,-0.0733593,-0.377296,-0.0144451,1
+Mulugu,telangana|Mulugu,2023,4,0.0992332,0.391734,0.0176428,1
+Mulugu,telangana|Mulugu,2024,1,0.713659,0.292064,0.153651,1
+Mulugu,telangana|Mulugu,2024,2,-0.74926,0.248184,-0.139228,1
+Mulugu,telangana|Mulugu,2024,3,-0.00825196,-0.537668,-0.0386872,1
+Mulugu,telangana|Mulugu,2024,4,0.00891588,0.122806,0.0220629,1
+Mulugu,telangana|Mulugu,2025,1,0.153423,0.0284978,0.0402399,1
+Mulugu,telangana|Mulugu,2025,2,-0.126046,0.234945,-0.0252229,1
+Mulugu,telangana|Mulugu,2025,3,-0.0591641,-0.260125,-0.0221445,1
+Mulugu,telangana|Mulugu,2025,4,0.172777,0.246337,0.0413723,1
+Mulugu,telangana|Mulugu,2026,1,0.66545,0.0260824,0.161505,1
+Mulugu,telangana|Mulugu,2026,2,-0.762585,-0.0359141,-0.157475,1
+Mulugu,telangana|Mulugu,2026,3,-0.03345,-0.214912,-0.0313639,1
+Prayagraj,uttar pradesh|Allahabad,2022,2,-0.0216647,-0.00135693,0.00421538,6
+Prayagraj,uttar pradesh|Allahabad,2022,3,0.045488,0.00940728,0.00817273,6
+Prayagraj,uttar pradesh|Allahabad,2022,4,-0.0228658,-0.00306783,-0.0457362,6
+Prayagraj,uttar pradesh|Allahabad,2023,1,0.044263,0.0246536,-0.016834,6
+Prayagraj,uttar pradesh|Allahabad,2023,2,-0.032955,7.54822e-05,-0.0324051,6
+Prayagraj,uttar pradesh|Allahabad,2023,3,-0.0150795,0.0624504,0.00667523,6
+Prayagraj,uttar pradesh|Allahabad,2023,4,-0.07312,-0.133986,-0.0335531,6
+Prayagraj,uttar pradesh|Allahabad,2024,1,0.0847449,0.0191824,-0.0101157,6
+Prayagraj,uttar pradesh|Allahabad,2024,2,-0.0346871,0.0055612,-0.0245917,6
+Prayagraj,uttar pradesh|Allahabad,2024,3,-0.0113283,0.012316,0.0102865,6
+Prayagraj,uttar pradesh|Allahabad,2024,4,0.0744401,0.108361,0.00187695,6
+Prayagraj,uttar pradesh|Allahabad,2025,1,0.567854,-0.123342,0.143737,6
+Prayagraj,uttar pradesh|Allahabad,2025,2,-0.678421,0.0323298,-0.192083,6
+Prayagraj,uttar pradesh|Allahabad,2025,3,-0.00525117,0.00226701,-0.00418226,6
+Prayagraj,uttar pradesh|Allahabad,2025,4,0.0280836,0.0103951,0.0100541,6
+Prayagraj,uttar pradesh|Allahabad,2026,1,0.0768689,0.00339001,0.000251168,6
+Prayagraj,uttar pradesh|Allahabad,2026,2,-0.00497542,0.0371975,-0.0356329,6
+Prayagraj,uttar pradesh|Allahabad,2026,3,0.0023238,-0.0315759,0.00358266,6

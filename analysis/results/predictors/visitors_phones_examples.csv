@@ -1,0 +1,58 @@
+name,unit,year,quarter,phones_growth_against_state,transaction_growth_against_state,devices,places_to_stay_per_100k
+Kullu,himachal pradesh|Kullu,2022,1,-0.164519,-0.0446978,1381,89.0608
+Kullu,himachal pradesh|Kullu,2022,2,0.237838,0.0549084,2339,89.0608
+Kullu,himachal pradesh|Kullu,2022,3,-0.352936,-0.297933,1234,89.0608
+Kullu,himachal pradesh|Kullu,2022,4,0.125283,0.258743,1411,89.0608
+Kullu,himachal pradesh|Kullu,2023,1,-0.00239113,0.0470959,1420,89.0608
+Kullu,himachal pradesh|Kullu,2023,2,0.244946,0.001538,2767,89.0608
+Kullu,himachal pradesh|Kullu,2023,3,-0.474513,-0.575241,1207,89.0608
+Kullu,himachal pradesh|Kullu,2023,4,0.133961,0.366628,1439,89.0608
+Kullu,himachal pradesh|Kullu,2024,1,-0.0312851,0.110786,1136,89.0608
+Kullu,himachal pradesh|Kullu,2024,2,0.128255,0.11481,1686,89.0608
+Kullu,himachal pradesh|Kullu,2024,3,-0.536401,-0.404728,836,89.0608
+Kullu,himachal pradesh|Kullu,2024,4,0.218075,0.295677,960,89.0608
+Kullu,himachal pradesh|Kullu,2025,1,0.087236,0.125493,824,89.0608
+Kullu,himachal pradesh|Kullu,2025,2,0.0436339,-0.0768319,1017,89.0608
+Kullu,himachal pradesh|Kullu,2025,3,-0.435263,-0.489528,504,89.0608
+Kullu,himachal pradesh|Kullu,2025,4,0.305326,0.389517,916,89.0608
+Kullu,himachal pradesh|Kullu,2026,1,0.141743,0.0795417,984,89.0608
+Kullu,himachal pradesh|Kullu,2026,2,0.00196811,0.108712,1307,89.0608
+Kullu,himachal pradesh|Kullu,2026,3,-0.280195,-0.383941,827,89.0608
+The Nilgiris,tamil nadu|The Nilgiris,2022,1,-0.159089,-0.0170016,980,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2022,2,0.173553,0.12587,1153,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2022,3,-0.291515,-0.13486,839,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2022,4,-0.0551165,0.0183228,861,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2023,1,-0.206551,-0.0751153,824,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2023,2,0.397296,0.17718,1225,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2023,3,-0.136835,-0.136638,983,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2023,4,0.0535869,-0.0140354,1026,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2024,1,-0.170708,-0.111404,803,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2024,2,0.201478,0.154443,880,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2024,3,-0.203555,-0.195473,758,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2024,4,0.210766,0.0791005,914,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2025,1,-0.17252,-0.0594729,733,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2025,2,0.342949,0.098022,945,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2025,3,-0.297078,-0.11836,670,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2025,4,0.121712,0.0388006,867,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2026,1,-0.142743,-0.0975132,713,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2026,2,0.300764,0.193943,920,26.6524
+The Nilgiris,tamil nadu|The Nilgiris,2026,3,-0.331739,-0.147603,668,26.6524
+Rudraprayag,uttarakhand|Rudraprayag,2022,1,-0.307229,-0.151801,168,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2022,2,0.54838,0.379713,373,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2022,3,0.0204365,0.0604011,297,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2022,4,-0.246963,-0.200862,230,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2023,1,-0.315362,-0.147495,163,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2023,2,0.64308,0.593944,440,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2023,3,-0.290925,-0.125956,259,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2023,4,0.0477675,-0.0686383,286,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2024,1,-0.427261,-0.341854,139,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2024,2,0.566181,0.418647,313,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2024,3,-0.287108,-0.192418,188,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2024,4,0.0431034,-0.0782341,197,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2025,1,-0.288462,-0.266626,126,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2025,2,0.614593,0.56746,282,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2025,3,-0.43559,-0.23211,138,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2025,4,0.0709759,-0.185068,179,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2026,1,-0.171534,-0.196837,143,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2026,2,0.564822,0.701915,352,11.5566
+Rudraprayag,uttarakhand|Rudraprayag,2026,3,-0.337684,-0.307048,211,11.5566

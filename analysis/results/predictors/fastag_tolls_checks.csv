@@ -7,6 +7,8 @@ without the 1% highest and lowest growth in car traffic,dy,cars_1,0.0508701,0.01
 only plazas placed by the same name in the highway authority's list,dy,cars_1,0.0365043,0.00905794,0.0176098,0.0553989,0.000655727,0.0170771,5347,378,21,299,True,
 districts with one matched plaza,dy,cars_1,0.0433454,0.0121653,0.0179691,0.0687218,0.00194857,0.02276,3157,346,21,205,True,
 districts with two or more matched plazas,dy,cars_1,0.0496556,0.0142502,0.0195904,0.0797209,0.00283744,0.0309166,3016,323,18,184,True,
+"without Prayagraj and Mulugu, hosts of the largest gatherings",dy,cars_1,0.0339926,0.00704986,0.0193721,0.0486131,8.11938e-05,0.0134589,6185,396,23,356,True,
+"without Prayagraj and Mulugu, own seasonal pattern kept",dy,cars_1,0.0660108,0.0085642,0.0482497,0.0837718,1.08879e-07,0.0367225,6185,396,23,356,False,
 2022 to 2023,dy,cars_1,0.0747721,0.0151969,0.0431684,0.106376,7.23778e-05,0.0378339,2377,153,22,345,False,
 2024 to 2026,dy,cars_1,0.0751151,0.00890958,0.0566377,0.0935924,2.44454e-08,0.0545562,3844,243,23,357,False,
 "2025 Q3 on, after the annual pass",dy,cars_1,0.115114,0.0194006,0.0747679,0.155459,6.87262e-06,0.0687816,1757,110,22,354,False,

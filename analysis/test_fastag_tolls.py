@@ -19,6 +19,8 @@ Tables written:
   beside_the_seasonal_rule  the same, added to the rules of test_rural_season.py and test_seasonal_leads.py
   top_ups                   whether FASTag top-ups paid on PhonePe could produce the link by themselves
   states                    the same link with whole states as the units
+  bins, examples, areas, vehicle_classes, coverage
+                            what the report's charts are drawn from; no new estimates (see `pictures`)
 """
 import numpy as np
 import pandas as pd
@@ -28,6 +30,9 @@ from test_seasonal_leads import SEASON, district_panel as seasonal_panel
 from test_visitors import areas
 
 CLASSES = {"cars": ["car_jeep_transactions"], "goods": ["lcv_transactions", "bus_truck_transactions", "axle_3_transactions", "axle_4_6_transactions", "osv_transactions"]}
+# District polygons that host the two largest gatherings in the period: the Maha Kumbh at Prayagraj (January-February 2025)
+# and the Medaram Jatara in Mulugu (February 2024 and 2026). The polygon keeps the district's older name, Allahabad.
+GATHERINGS = {"uttar pradesh|Allahabad": "Prayagraj", "telangana|Mulugu": "Mulugu"}
 
 
 def plaza_quarters(by="polygon", exact=False):
@@ -130,6 +135,8 @@ def checks(g):
     add("only plazas placed by the same name in the highway authority's list", with_traffic(areas(), plaza_quarters(exact=True)))
     add("districts with one matched plaza", g[g.plazas_1.eq(1)])
     add("districts with two or more matched plazas", g[g.plazas_1.ge(2)])
+    add("without Prayagraj and Mulugu, hosts of the largest gatherings", g[~g.unit.isin(GATHERINGS)])
+    add("without Prayagraj and Mulugu, own seasonal pattern kept", g[~g.unit.isin(GATHERINGS)], absorb=("st",))
     add("2022 to 2023", g[g.year <= 2023], absorb=("st",))
     add("2024 to 2026", g[g.year >= 2024], absorb=("st",))
     add("2025 Q3 on, after the annual pass", g[g.t >= 2025 * 4 + 2], absorb=("st",))
@@ -191,6 +198,54 @@ def top_ups(g):
     return pd.DataFrame(rows)
 
 
+def against_state(g):
+    """Growth in transactions and in each class of traffic, each less the average of the state's districts that quarter."""
+    s = g.dropna(subset=["dy", "cars_1", "goods_1"])
+    s = s[s.groupby("st").unit.transform("size") > 1].copy()
+    for column in ("dy", "cars_1", "goods_1"):
+        s[column] = s[column] - s.groupby("st")[column].transform("mean")
+    return s
+
+
+def pictures(g):
+    """The tables the report's charts are drawn from. Nothing here is a new estimate.
+
+    bins             twenty groups of district-quarters from the largest fall in traffic to the largest rise, with average
+                     growth in transactions, both against the state that quarter; for goods vehicles, car traffic is
+                     taken out of both first, so the slope is the one `estimates` reports beside cars
+    examples         the two districts in GATHERINGS, quarter by quarter
+    areas            the district polygons that have a growth rate
+    vehicle_classes  FASTag transactions by vehicle class in the latest year
+    coverage         how much of the reports could be placed in a district
+    """
+    s = against_state(g)
+    held = lambda y, x: y - x * (x * y).sum() / (x**2).sum()  # what is left of y once x is taken out
+    bins = []
+    for name, x, y in (("cars", s.cars_1, s.dy), ("goods, car traffic held fixed", held(s.goods_1, s.cars_1), held(s.dy, s.cars_1))):
+        cut = pd.qcut(x, 20, labels=False)
+        bins.append(pd.DataFrame({"vehicles": name, "traffic_growth_against_state": x.groupby(cut).mean(), "transaction_growth_against_state": y.groupby(cut).mean(),
+                                  "district_quarters": x.groupby(cut).size(), "slope": (x * y).sum() / (x**2).sum()}).rename_axis("bin").reset_index())
+    examples = s[s.unit.isin(GATHERINGS)].assign(name=lambda x: x.unit.map(GATHERINGS))[["name", "unit", "year", "quarter", "cars_1", "goods_1", "dy", "plazas_1"]]
+    examples = examples.rename(columns={"cars_1": "car_traffic_growth_against_state", "goods_1": "goods_traffic_growth_against_state", "dy": "transaction_growth_against_state", "plazas_1": "matched_plazas"})
+    areas = s.groupby(["state", "unit"], as_index=False).agg(quarters=("t", "size"), matched_plazas=("plazas_1", "median"))
+
+    months = pd.read_csv(DATA / "fastag_tolls" / "plaza_month.csv")
+    where = pd.read_csv(DATA / "fastag_tolls" / "plazas.csv")
+    placed = where[where.polygon_name.notna()]
+    latest = months[months.year.eq(months.year.max())]
+    totals = latest[[c for columns in CLASSES.values() for c in columns]].sum()
+    classes = pd.DataFrame({"vehicle_class": totals.index.str.replace("_transactions", ""), "counted_as": ["cars"] + ["goods"] * (len(totals) - 1), "year": int(months.year.max()),
+                            "months": latest.month.nunique(), "transactions": totals.to_numpy(), "share": totals.to_numpy() / totals.sum()})
+    in_district = months.plaza_id.isin(placed.plaza_id)
+    coverage = pd.DataFrame([("toll plazas in the reports", len(where)), ("plazas placed in a district", len(placed)), ("months of reports", months[["year", "month"]].drop_duplicates().shape[0]),
+                             ("share of FASTag transactions at placed plazas", months[in_district].transactions.sum() / months.transactions.sum()),
+                             ("share of FASTag transactions at placed plazas, latest year", latest[latest.plaza_id.isin(placed.plaza_id)].transactions.sum() / latest.transactions.sum()),
+                             ("district polygons with a placed plaza", placed.drop_duplicates(["state", "polygon_name"]).shape[0]), ("district polygons with a growth rate", s.unit.nunique()),
+                             ("district-quarters", len(s)), ("car and jeep transactions a month at placed plazas, latest year", latest[latest.plaza_id.isin(placed.plaza_id)].car_jeep_transactions.sum() / latest.month.nunique())],
+                            columns=["measure", "value"])
+    return {"bins": pd.concat(bins, ignore_index=True), "examples": examples, "areas": areas, "vehicle_classes": classes, "coverage": coverage}
+
+
 def states():
     """The same link with whole states as the units: located plazas added up by state, states compared within a quarter."""
     q = plaza_quarters()
@@ -213,7 +268,7 @@ def later_years(g):
 
 def main():
     g = panel()
-    tables = {"estimates": estimates(g), "checks": checks(g), "timing": timing(g), "later_years": later_years(g), "beside_the_seasonal_rule": beside_the_seasonal_rule(), "top_ups": top_ups(g), "states": states()}
+    tables = {"estimates": estimates(g), "checks": checks(g), "timing": timing(g), "later_years": later_years(g), "beside_the_seasonal_rule": beside_the_seasonal_rule(), "top_ups": top_ups(g), "states": states(), **pictures(g)}
     save_tests("fastag_tolls", **tables)
     e, later = tables["estimates"], tables["later_years"]
     pick = lambda change, vehicles="cars", model="alone": e[e.districts.eq("all districts with a plaza") & e.change.eq(change) & e.vehicles.eq(vehicles) & e.model.eq(model)].iloc[0]

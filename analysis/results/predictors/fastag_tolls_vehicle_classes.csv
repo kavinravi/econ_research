@@ -1,0 +1,7 @@
+vehicle_class,counted_as,year,months,transactions,share
+car_jeep,cars,2026,11,2426862511,0.635129
+lcv,goods,2026,11,168135331,0.0440023
+bus_truck,goods,2026,11,467559100,0.122364
+axle_3,goods,2026,11,155142703,0.040602
+axle_4_6,goods,2026,11,602304158,0.157628
+osv,goods,2026,11,1052158,0.000275358

@@ -31,6 +31,7 @@ BANDS = [(0.0, 0.8, "bottom 80%"), (0.8, 0.9, "80th to 90th"), (0.9, 0.95, "90th
 SHOCKS = [("jammu and kashmir", 2025, 2, "attack on tourists at Pahalgam, 22 April 2025"), ("himachal pradesh", 2023, 3, "floods and road closures, July-August 2023"),
           ("sikkim", 2023, 4, "Teesta flood, 4 October 2023"), ("kerala", 2024, 3, "Wayanad landslide, 30 July 2024"), ("uttarakhand", 2023, 1, "Joshimath subsidence, January 2023")]
 MIN_DEVICES = 20  # a quarter with fewer devices is too thin to give a growth rate
+EXAMPLES = {"himachal pradesh|Kullu": "Kullu", "uttarakhand|Rudraprayag": "Rudraprayag", "tamil nadu|The Nilgiris": "The Nilgiris"}  # three tourist districts drawn in the report
 
 
 def districts():
@@ -76,6 +77,17 @@ def phones_by_dependence(g, first=2022):
             row = Within(s, y, x, absorb=absorb, cluster="state").row(wild=name in ("top 5%", "top 20%", "bottom 80%"))
             rows.append({"areas_group": name, "change": how, **row, "areas": s.unit.nunique(), "median_places_to_stay_per_100k": part.drop_duplicates("unit").per_100k.median()})
     return pd.DataFrame(rows)
+
+
+def phones_examples(g, first=2022):
+    """Three tourist districts quarter by quarter, for the report's chart: growth in phones present and in transactions, each less the state's average that quarter."""
+    h = g[g.year >= first].dropna(subset=["dy", "dx"])
+    h = h[h.groupby("st").unit.transform("size") > 1].copy()
+    for column in ("dy", "dx"):
+        h[column] = h[column] - h.groupby("st")[column].transform("mean")
+    h = h[h.unit.isin(EXAMPLES)].assign(name=lambda x: x.unit.map(EXAMPLES))
+    return h.rename(columns={"dx": "phones_growth_against_state", "dy": "transaction_growth_against_state", "per_100k": "places_to_stay_per_100k"})[
+        ["name", "unit", "year", "quarter", "phones_growth_against_state", "transaction_growth_against_state", "devices", "places_to_stay_per_100k"]]
 
 
 def phones_checks(g, first=2022):
@@ -307,14 +319,13 @@ def arrivals(d, draws=5000, seed=13):
 
 def main():
     g = areas()
-    tables = {"phones_by_dependence": phones_by_dependence(g), "phones_checks": phones_checks(g), "phones_later_years": phones_later_years(g), "shocks": shocks(g)}
+    tables = {"phones_by_dependence": phones_by_dependence(g), "phones_checks": phones_checks(g), "phones_later_years": phones_later_years(g), "shocks": shocks(g), "phones_examples": phones_examples(g)}
     d = hosts()
     tables["gatherings"], tables["gatherings_summary"] = gatherings(d)
     primary, primary_fit = counted_visitors(d, COUNTED, "four series with registered or ticketed counts")
     secondary, secondary_fit = counted_visitors(d, {**COUNTED, **SECONDARY}, "with three less reliable series added")
     tables["counted_visitors"], tables["counted_visitors_fit"] = secondary.assign(primary=secondary.site.isin(COUNTED)), pd.concat([primary_fit, secondary_fit], ignore_index=True)
-    if (DATA / "tourism_arrivals" / "district_period.csv").exists():  # the state tourism tables are rebuilt locally, not kept in the repository
-        tables["arrivals_fit"] = arrivals(d)[1]  # estimates only: the district figures themselves are not ours to republish
+    tables["arrivals_fit"] = arrivals(d)[1]  # estimates only: the district figures are in data/tourism_arrivals
     save_tests("visitors", **tables)
     by, later, fairs, counted = tables["phones_by_dependence"], tables["phones_later_years"], tables["gatherings_summary"].set_index("group"), tables["counted_visitors_fit"]
     main_row = by[by.areas_group.eq("top 20%") & by.change.eq("quarter on quarter")].iloc[0]
@@ -331,8 +342,7 @@ def main():
     print(tables["gatherings_summary"].round(3).to_string(index=False))
     print(tables["counted_visitors"].round(3).to_string(index=False))
     print(tables["counted_visitors_fit"].round(3).to_string(index=False))
-    if "arrivals_fit" in tables:
-        print(tables["arrivals_fit"].round(3).to_string(index=False))
+    print(tables["arrivals_fit"].round(3).to_string(index=False))
     t = tables["phones_by_dependence"]
     print(t[["areas_group", "change", "estimate", "ci_low", "ci_high", "p", "p_wild", "partial_r2", "n", "areas"]].round(4).to_string(index=False))
     l = tables["phones_later_years"]

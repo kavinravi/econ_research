@@ -1,0 +1,359 @@
+state,unit,quarters,matched_plazas
+andhra pradesh,andhra pradesh|Anantapur,18,8
+andhra pradesh,andhra pradesh|Chittoor,18,8
+andhra pradesh,andhra pradesh|East Godavari,18,3
+andhra pradesh,andhra pradesh|Guntur,10,1
+andhra pradesh,andhra pradesh|Kadapa(YSR),18,4
+andhra pradesh,andhra pradesh|Krishna,18,6
+andhra pradesh,andhra pradesh|Kurnool,18,5
+andhra pradesh,andhra pradesh|Prakasam,18,6
+andhra pradesh,andhra pradesh|Sri Potti Sriramulu Nellore,18,6
+andhra pradesh,andhra pradesh|Srikakulam,18,3
+andhra pradesh,andhra pradesh|Visakhapatnam,18,3
+andhra pradesh,andhra pradesh|Vizianagaram,18,2
+andhra pradesh,andhra pradesh|West Godavari,18,2
+assam,assam|Bongaigaon,18,1
+assam,assam|Cachar,18,1
+assam,assam|Dima Hasao,18,1
+assam,assam|Hojai,18,1
+assam,assam|Kamrup,18,1
+assam,assam|Kamrup Metropolitan,18,1
+assam,assam|Kokrajhar,18,1
+assam,assam|Nagaon,18,1
+bihar,bihar|Araria,18,1
+bihar,bihar|Begusarai,18,1
+bihar,bihar|Bhagalpur,18,2
+bihar,bihar|Darbhanga,18,1
+bihar,bihar|Gaya,18,1
+bihar,bihar|Kaimur (Bhabua),18,1
+bihar,bihar|Kishanganj,9,1
+bihar,bihar|Lakhisarai,18,1
+bihar,bihar|Muzaffarpur,18,3
+bihar,bihar|Nalanda,18,1
+bihar,bihar|Pashchim Champaran,18,1
+bihar,bihar|Purba Champaran,18,1
+bihar,bihar|Purnia,18,2
+bihar,bihar|Rohtas,18,1
+bihar,bihar|Saran,18,1
+bihar,bihar|Sitamarhi,18,1
+bihar,bihar|Supaul,18,1
+bihar,bihar|Vaishali,18,1
+chhattisgarh,chhattisgarh|Balod,18,1
+chhattisgarh,chhattisgarh|Bastar,18,1
+chhattisgarh,chhattisgarh|Bilaspur,18,1
+chhattisgarh,chhattisgarh|Durg,18,2
+chhattisgarh,chhattisgarh|Janjgir-Champa,18,1
+chhattisgarh,chhattisgarh|Kondagaon,18,1
+chhattisgarh,chhattisgarh|Korba,18,1
+chhattisgarh,chhattisgarh|Mahasamund,18,2
+chhattisgarh,chhattisgarh|Raipur,18,1
+chhattisgarh,chhattisgarh|Rajnandgaon,18,1
+chhattisgarh,chhattisgarh|Surajpur,18,1
+delhi,delhi|South East,17,1
+delhi,delhi|South West,17,1
+delhi,delhi|West,1,1
+gujarat,gujarat|Ahmadabad,18,4
+gujarat,gujarat|Amreli,18,1
+gujarat,gujarat|Anand,18,2
+gujarat,gujarat|Aravali,18,1
+gujarat,gujarat|Banas Kantha,18,3
+gujarat,gujarat|Bharuch,18,1
+gujarat,gujarat|Bhavnagar,18,1
+gujarat,gujarat|Devbhumi Dwarka,18,1
+gujarat,gujarat|Dohad,18,2
+gujarat,gujarat|Gir Somnath,18,1
+gujarat,gujarat|Junagadh,18,1
+gujarat,gujarat|Kachchh,18,4
+gujarat,gujarat|Kheda,18,2
+gujarat,gujarat|Morbi,18,1
+gujarat,gujarat|Navsari,18,1
+gujarat,gujarat|Patan,18,1
+gujarat,gujarat|Porbandar,18,3
+gujarat,gujarat|Rajkot,18,3
+gujarat,gujarat|Sabar Kantha,18,1
+gujarat,gujarat|Surat,18,2
+gujarat,gujarat|Tapi,18,1
+gujarat,gujarat|Valsad,18,1
+haryana,haryana|Bhiwani,18,2
+haryana,haryana|Faridabad,18,1
+haryana,haryana|Gurgaon,18,1
+haryana,haryana|Hisar,18,3
+haryana,haryana|Jhajjar,18,3
+haryana,haryana|Jind,18,3
+haryana,haryana|Kaithal,15,1
+haryana,haryana|Karnal,18,2
+haryana,haryana|Palwal,18,2
+haryana,haryana|Panchkula,18,1
+haryana,haryana|Panipat,18,2
+haryana,haryana|Rewari,18,1
+haryana,haryana|Rohtak,18,2
+haryana,haryana|Sirsa,18,2
+haryana,haryana|Sonipat,18,2
+haryana,haryana|Yamunanagar,18,2
+himachal pradesh,himachal pradesh|Mandi,1,1
+himachal pradesh,himachal pradesh|Solan,1,1
+jammu and kashmir,jammu and kashmir|Anantnag,18,1
+jammu and kashmir,jammu and kashmir|Jammu,18,1
+jammu and kashmir,jammu and kashmir|Kathua,18,1
+jammu and kashmir,jammu and kashmir|Kulgam,18,1
+jammu and kashmir,jammu and kashmir|Ramban,18,1
+jammu and kashmir,jammu and kashmir|Samba,7,1
+jammu and kashmir,jammu and kashmir|Udhampur,18,1
+jharkhand,jharkhand|Bokaro,18,1
+jharkhand,jharkhand|Dhanbad,18,1
+jharkhand,jharkhand|Dumka,18,1
+jharkhand,jharkhand|Giridih,18,2
+jharkhand,jharkhand|Hazaribagh,18,1
+jharkhand,jharkhand|Purbi Singhbhum,18,1
+jharkhand,jharkhand|Ramgarh,18,1
+jharkhand,jharkhand|Ranchi,18,2
+jharkhand,jharkhand|Saraikela-Kharsawan,17,2
+karnataka,karnataka|Bagalkot,18,1
+karnataka,karnataka|Bangalore,18,2
+karnataka,karnataka|Bangalore Rural,18,2
+karnataka,karnataka|Belgaum,18,4
+karnataka,karnataka|Bidar,18,1
+karnataka,karnataka|Bijapur,18,2
+karnataka,karnataka|Chamarajanagar,18,1
+karnataka,karnataka|Chikkaballapura,18,1
+karnataka,karnataka|Chitradurga,18,2
+karnataka,karnataka|Dakshina Kannada,18,3
+karnataka,karnataka|Davanagere,18,2
+karnataka,karnataka|Dharwad,18,1
+karnataka,karnataka|Hassan,18,1
+karnataka,karnataka|Haveri,18,2
+karnataka,karnataka|Kolar,18,2
+karnataka,karnataka|Koppal,18,2
+karnataka,karnataka|Mandya,18,3
+karnataka,karnataka|Mysore,18,2
+karnataka,karnataka|Ramanagara,13,2
+karnataka,karnataka|Tumkur,18,2
+karnataka,karnataka|Udupi,18,2
+karnataka,karnataka|Uttara Kannada,18,2
+kerala,kerala|Ernakulam,18,2
+kerala,kerala|Idukki,7,1
+kerala,kerala|Malappuram,2,1
+kerala,kerala|Palakkad,18,2
+kerala,kerala|Thrissur,16,1
+madhya pradesh,madhya pradesh|Anuppur,18,1
+madhya pradesh,madhya pradesh|Balaghat,18,1
+madhya pradesh,madhya pradesh|Barwani,18,1
+madhya pradesh,madhya pradesh|Betul,18,3
+madhya pradesh,madhya pradesh|Chhatarpur,18,3
+madhya pradesh,madhya pradesh|Chhindwara,18,1
+madhya pradesh,madhya pradesh|Datia,18,1
+madhya pradesh,madhya pradesh|Dewas,16,1
+madhya pradesh,madhya pradesh|Dhar,18,2
+madhya pradesh,madhya pradesh|Guna,18,2
+madhya pradesh,madhya pradesh|Gwalior,18,2
+madhya pradesh,madhya pradesh|Indore,18,1
+madhya pradesh,madhya pradesh|Jabalpur,18,2
+madhya pradesh,madhya pradesh|Katni,18,1
+madhya pradesh,madhya pradesh|Mandsaur,9,1
+madhya pradesh,madhya pradesh|Morena,18,1
+madhya pradesh,madhya pradesh|Narsimhapur,18,1
+madhya pradesh,madhya pradesh|Raisen,18,3
+madhya pradesh,madhya pradesh|Rajgarh,18,2
+madhya pradesh,madhya pradesh|Ratlam,11,1
+madhya pradesh,madhya pradesh|Rewa,18,1
+madhya pradesh,madhya pradesh|Sagar,18,4
+madhya pradesh,madhya pradesh|Satna,18,2
+madhya pradesh,madhya pradesh|Sehore,18,3
+madhya pradesh,madhya pradesh|Seoni,18,4
+madhya pradesh,madhya pradesh|Shivpuri,18,3
+madhya pradesh,madhya pradesh|Sidhi,18,1
+madhya pradesh,madhya pradesh|Tikamgarh,13,1
+madhya pradesh,madhya pradesh|Ujjain,18,2
+madhya pradesh,madhya pradesh|Vidisha,17,1
+maharashtra,maharashtra|Ahmadnagar,18,3
+maharashtra,maharashtra|Aurangabad,18,2
+maharashtra,maharashtra|Bhandara,18,1
+maharashtra,maharashtra|Bid,18,2
+maharashtra,maharashtra|Chandrapur,18,2
+maharashtra,maharashtra|Dhule,18,3
+maharashtra,maharashtra|Jalgaon,18,1
+maharashtra,maharashtra|Jalna,18,1
+maharashtra,maharashtra|Kolhapur,18,1
+maharashtra,maharashtra|Latur,18,1
+maharashtra,maharashtra|Mumbai Suburban,4,1
+maharashtra,maharashtra|Nagpur,18,11
+maharashtra,maharashtra|Nashik,18,3
+maharashtra,maharashtra|Osmanabad,18,5
+maharashtra,maharashtra|Palghar,18,2
+maharashtra,maharashtra|Pune,18,4
+maharashtra,maharashtra|Raigarh,13,1
+maharashtra,maharashtra|Satara,18,2
+maharashtra,maharashtra|Solapur,18,4
+maharashtra,maharashtra|Thane,18,1
+maharashtra,maharashtra|Wardha,18,3
+maharashtra,maharashtra|Yavatmal,18,3
+meghalaya,meghalaya|East Khasi Hills,18,1
+meghalaya,meghalaya|Ribhoi,18,1
+meghalaya,meghalaya|West Jaintia Hills,18,1
+odisha,odisha|Baleshwar,18,2
+odisha,odisha|Cuttack,18,1
+odisha,odisha|Debagarh,18,1
+odisha,odisha|Ganjam,18,1
+odisha,odisha|Jajapur,18,1
+odisha,odisha|Kendujhar,18,5
+odisha,odisha|Khordha,18,1
+odisha,odisha|Mayurbhanj,18,2
+odisha,odisha|Puri,18,1
+punjab,punjab|Amritsar,18,3
+punjab,punjab|Barnala,18,2
+punjab,punjab|Bathinda,18,1
+punjab,punjab|Firozpur,18,3
+punjab,punjab|Hoshiarpur,18,2
+punjab,punjab|Jalandhar,18,1
+punjab,punjab|Kapurthala,18,1
+punjab,punjab|Ludhiana,18,4
+punjab,punjab|Moga,12,1
+punjab,punjab|Pathankot,18,1
+punjab,punjab|Patiala,18,3
+punjab,punjab|Sahibzada Ajit Singh Nagar,18,4
+punjab,punjab|Sangrur,16,1
+punjab,punjab|Shahid Bhagat Singh Nagar,18,2
+punjab,punjab|Tarn Taran,18,1
+rajasthan,rajasthan|Ajmer,18,5
+rajasthan,rajasthan|Alwar,18,4
+rajasthan,rajasthan|Baran,18,2
+rajasthan,rajasthan|Barmer,18,7
+rajasthan,rajasthan|Bharatpur,18,3
+rajasthan,rajasthan|Bhilwara,18,5.5
+rajasthan,rajasthan|Bikaner,18,8
+rajasthan,rajasthan|Bundi,18,1
+rajasthan,rajasthan|Chittaurgarh,18,3
+rajasthan,rajasthan|Churu,18,4
+rajasthan,rajasthan|Dausa,18,1
+rajasthan,rajasthan|Dhaulpur,18,2
+rajasthan,rajasthan|Hanumangarh,8,1
+rajasthan,rajasthan|Jaipur,18,10
+rajasthan,rajasthan|Jaisalmer,18,4
+rajasthan,rajasthan|Jalor,18,2
+rajasthan,rajasthan|Jhalawar,18,1
+rajasthan,rajasthan|Jodhpur,18,7
+rajasthan,rajasthan|Karauli,18,1
+rajasthan,rajasthan|Kota,18,4
+rajasthan,rajasthan|Nagaur,18,4
+rajasthan,rajasthan|Pali,18,3
+rajasthan,rajasthan|Rajsamand,18,4
+rajasthan,rajasthan|Sikar,18,1
+rajasthan,rajasthan|Sirohi,18,2
+rajasthan,rajasthan|Tonk,18,3
+rajasthan,rajasthan|Udaipur,18,2.5
+tamil nadu,tamil nadu|Chengalputtu,18,1
+tamil nadu,tamil nadu|Coimbatore,18,1
+tamil nadu,tamil nadu|Cuddalore,8,1
+tamil nadu,tamil nadu|Dharmapuri,18,1
+tamil nadu,tamil nadu|Erode,18,1
+tamil nadu,tamil nadu|Kallakurichi,18,3
+tamil nadu,tamil nadu|Kancheepuram,18,2
+tamil nadu,tamil nadu|Kanniyakumari,15,1
+tamil nadu,tamil nadu|Karur,18,2
+tamil nadu,tamil nadu|Krishnagiri,18,1
+tamil nadu,tamil nadu|Madurai,18,3
+tamil nadu,tamil nadu|Namakkal,18,1
+tamil nadu,tamil nadu|Perambalur,18,1
+tamil nadu,tamil nadu|Pudukkottai,18,4
+tamil nadu,tamil nadu|Ramanathapuram,18,1
+tamil nadu,tamil nadu|Ranipet,18,1
+tamil nadu,tamil nadu|Salem,18,4
+tamil nadu,tamil nadu|Sivaganga,18,2
+tamil nadu,tamil nadu|Theni,15,1
+tamil nadu,tamil nadu|Thiruvallur,18,4
+tamil nadu,tamil nadu|Thoothukkudi,18,3
+tamil nadu,tamil nadu|Tiruchirappalli,18,5
+tamil nadu,tamil nadu|Tirunelveli,18,1
+tamil nadu,tamil nadu|Tirupathur,18,1
+tamil nadu,tamil nadu|Tiruppur,2,1
+tamil nadu,tamil nadu|Tiruvannamalai,7,1
+tamil nadu,tamil nadu|Vellore,18,1
+tamil nadu,tamil nadu|Viluppuram,18,1
+tamil nadu,tamil nadu|Virudhunagar,18,1
+telangana,telangana|Adilabad,18,2
+telangana,telangana|Jangaon,18,1
+telangana,telangana|Jogulamba,18,1
+telangana,telangana|Kamareddy,18,2
+telangana,telangana|Khammam,18,1
+telangana,telangana|Mahabubabad,18,1
+telangana,telangana|Mahabubnagar,18,1
+telangana,telangana|Medak,18,1
+telangana,telangana|Mulugu,18,1
+telangana,telangana|Nagarkurnool,18,1
+telangana,telangana|Nalgonda,18,2
+telangana,telangana|Nirmal,18,2
+telangana,telangana|Nizamabad,18,1
+telangana,telangana|Rangareddy,18,2
+telangana,telangana|Sangareddy,18,2
+telangana,telangana|Suryapet,18,1
+telangana,telangana|Vikarabad,18,1
+telangana,telangana|Warangal (R),18,1
+telangana,telangana|Warangal (U),18,1
+telangana,telangana|Yadadri Bhongiri,18,3
+uttar pradesh,uttar pradesh|Agra,18,3
+uttar pradesh,uttar pradesh|Aligarh,18,2
+uttar pradesh,uttar pradesh|Allahabad,18,6
+uttar pradesh,uttar pradesh|Amethi,18,1
+uttar pradesh,uttar pradesh|Auraiya,18,1
+uttar pradesh,uttar pradesh|Baghpat,18,1
+uttar pradesh,uttar pradesh|Bahraich,18,3
+uttar pradesh,uttar pradesh|Bara Banki,18,2
+uttar pradesh,uttar pradesh|Bareilly,18,2
+uttar pradesh,uttar pradesh|Basti,18,2
+uttar pradesh,uttar pradesh|Bijnor,18,1
+uttar pradesh,uttar pradesh|Bulandshahr,18,1
+uttar pradesh,uttar pradesh|Etah,18,1
+uttar pradesh,uttar pradesh|Faizabad,18,2
+uttar pradesh,uttar pradesh|Fatehpur,18,3
+uttar pradesh,uttar pradesh|Firozabad,18,2
+uttar pradesh,uttar pradesh|Gautam Buddha Nagar,18,3
+uttar pradesh,uttar pradesh|Ghaziabad,18,2
+uttar pradesh,uttar pradesh|Gorakhpur,18,3
+uttar pradesh,uttar pradesh|Hapur,18,3
+uttar pradesh,uttar pradesh|Jalaun,18,1
+uttar pradesh,uttar pradesh|Jaunpur,18,1
+uttar pradesh,uttar pradesh|Jhansi,18,3
+uttar pradesh,uttar pradesh|Jyotiba Phule Nagar,18,1
+uttar pradesh,uttar pradesh|Kanpur Dehat,18,2
+uttar pradesh,uttar pradesh|Kanpur Nagar,18,1
+uttar pradesh,uttar pradesh|Kaushambi,18,1
+uttar pradesh,uttar pradesh|Kushinagar,18,2
+uttar pradesh,uttar pradesh|Lalitpur,18,1
+uttar pradesh,uttar pradesh|Lucknow,18,1
+uttar pradesh,uttar pradesh|Mahamaya Nagar,18,1
+uttar pradesh,uttar pradesh|Mahoba,18,2
+uttar pradesh,uttar pradesh|Mahrajganj,18,2
+uttar pradesh,uttar pradesh|Mainpuri,18,1
+uttar pradesh,uttar pradesh|Mathura,18,1
+uttar pradesh,uttar pradesh|Mirzapur,18,1
+uttar pradesh,uttar pradesh|Moradabad,18,2
+uttar pradesh,uttar pradesh|Muzaffarnagar,18,1
+uttar pradesh,uttar pradesh|Rae Bareli,18,3
+uttar pradesh,uttar pradesh|Rampur,18,1
+uttar pradesh,uttar pradesh|Saharanpur,18,1
+uttar pradesh,uttar pradesh|Sant Ravidas Nagar (Bhadohi),18,1
+uttar pradesh,uttar pradesh|Shahjahanpur,18,1
+uttar pradesh,uttar pradesh|Sitapur,18,2
+uttar pradesh,uttar pradesh|Sultanpur,18,1
+uttar pradesh,uttar pradesh|Unnao,18,3
+uttar pradesh,uttar pradesh|Varanasi,18,2
+uttarakhand,uttarakhand|Dehradun,18,1
+uttarakhand,uttarakhand|Hardwar,18,2
+uttarakhand,uttarakhand|Udham Singh Nagar,18,3
+west bengal,west bengal|Alipurduar,18,2
+west bengal,west bengal|Bankura,18,2
+west bengal,west bengal|Barddhaman,18,1
+west bengal,west bengal|Darjiling,18,2
+west bengal,west bengal|Haora,18,1
+west bengal,west bengal|Hugli,18,1
+west bengal,west bengal|Jalpaiguri,18,3
+west bengal,west bengal|Jhargram,18,1
+west bengal,west bengal|Koch Bihar,18,1
+west bengal,west bengal|Maldah,18,1
+west bengal,west bengal|Murshidabad,18,2
+west bengal,west bengal|Nadia,18,2
+west bengal,west bengal|Paschim Barddhaman,18,1
+west bengal,west bengal|Paschim Medinipur,18,2
+west bengal,west bengal|Purba Medinipur,18,1
+west bengal,west bengal|South Twenty Four Parganas,18,1
+west bengal,west bengal|Uttar Dinajpur,18,1
