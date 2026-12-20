@@ -211,7 +211,7 @@ def build():
         Paragraph("Five outside measures move with digital payments. The best explains about a tenth of later differences.", HEAD),
         B("We tested about twenty public datasets to see which rise and fall with PhonePe payments. Five show a real link, and each helps explain <i>why</i> payments grew faster "
           "in one place than another. We then asked a harder question: if a link's size is learned from earlier years, how much of the differences between places does it explain later? "
-          "Little: the links keep their direction but change size, so the best explains about a tenth and the weakest nothing. A place's own past payments are never used to predict it."),
+          "Little: the links keep their direction but change size, so the best explains about a tenth and the weakest nothing. No lead is compared with a forecast from past payments."),
         bullet(f"<b>Foot traffic is the strongest link.</b> Where visits to shops rose 10 points more than in the rest of the state, transactions rose "
                f"{plain(pct(mob_all.estimate))}% more. The link holds outside the lockdowns too. Google stopped publishing the data in October 2022."),
         bullet(f"<b>Goods arriving in a state come first.</b> Where 10% more consignments arrived, transactions grew {plain(per10(g0.estimate))}% faster; "
@@ -261,7 +261,7 @@ def build():
             "The yardstick needs no outside data: assume every place grew exactly as fast as its neighbours that quarter. A lead that “explains 10%” removes a tenth of what that assumption gets wrong. "
             "A negative figure means the rule learned earlier does worse than the yardstick, usually because the link has changed size. We also report whether the rule at least "
             "<b>ranks</b> places correctly: a correlation between what it predicted and what happened, where 0 is chance and 1 is perfect.",
-            "<b>A place's own past payments are never used to predict it.</b> Payments are so persistent that last quarter's figure would predict this quarter's very well and tell us nothing about the economy behind it."]),
+            "<b>The yardstick is never a forecast from a place's own past payments.</b> Payments are so persistent that beating or losing to last quarter's figure would say little about the economy."]),
         Spacer(1, 7),
         B("<b>Two kinds of chart appear throughout.</b> In a <b>dot cloud</b>, thousands of observations are sorted by how much the lead changed and averaged in groups, "
           "so each dot is a group; if the dots climb from left to right, the two move together. In a <b>dot-and-bar chart</b>, each row is one estimate with its interval, "
@@ -573,8 +573,8 @@ def build():
                "the bootstrap p-value, the timing check, whether the sign survives dropping any one state, and the test on later years. The text says where the call is close."),
         bullet("<b>The test on later years.</b> For each year tested, the change in log payments is regressed on the change in the lead over all earlier quarters, both measured against the mean of all places "
                "(or of the state's places) in that quarter; the fitted coefficient is applied to the tested year. “Share explained” is one minus the ratio of the rule's squared error to that of predicting "
-               "the group mean, and can be negative. Intervals resample states. No lagged payments or earlier payment levels enter any model in this report as predictors; "
-               "payments appear only as the outcome, in changes."),
+               "the group mean, and can be negative. Intervals resample states. The yardstick is never a forecast from past payments; "
+               "where an earlier payment level enters a model (the survey test on the back pages), it is a control."),
         bullet("<b>Many ideas were tried.</b> With about twenty ideas, one would look significant by luck alone. Foot traffic and smartphone activity are far beyond that bar, and for shutdowns the evidence is the two episodes themselves. "
                "Goods arriving and vehicles are closer to it, which is why their timing and within-state checks matter."),
         bullet("<b>Reproducing this report.</b> Branch <i>phonepe-predictors</i>. Each lead has a script analysis/test_*.py that writes its tables to analysis/results/predictors; "

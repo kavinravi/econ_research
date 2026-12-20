@@ -54,6 +54,7 @@ def clusters():
     d["log_users_per_resident_2025"] = np.log(d.users_2025 / d.population_total)
     d["log_value_per_resident_2025"] = np.log(d.value_2025 / d.population_total)
     d["count_growth_2019_2025"] = np.log(d.count_2025 / d.count_2019)
+    d["log_count_per_resident_2019"] = np.log(d.count_2019 / d.population_total)
     return d.reset_index()
 
 
@@ -72,8 +73,11 @@ def main():
                         "held_out_state_r2_joint": held_out_state_r2(d, y, JOINT), "held_out_state_r2_all": held_out_state_r2(d, y, xs),
                         "held_out_state_r2_urban_only": held_out_state_r2(d, y, ["urban"]),
                         "held_out_state_r2_mobile_only": held_out_state_r2(d, y, ["mobile_phone"])})
+    # Catch-up: is growth explained by where a district started, once its 2011 make-up is known?
+    catch_up = pd.DataFrame([Within(d, "count_growth_2019_2025", ["log_count_per_resident_2019", *extra], absorb=("state",)).row(wild=True, controls=", ".join(extra) or "none")
+                             for extra in ([], JOINT)])
     single, joint, summary = pd.DataFrame(single), pd.DataFrame(joint), pd.DataFrame(summary)
-    save_tests("census2011_districts", single=single, joint=joint, fit=summary)
+    save_tests("census2011_districts", single=single, joint=joint, fit=summary, catch_up=catch_up)
     row = single.query("outcome == 'log_count_per_resident_2025' and term == 'mobile_phone'").iloc[0]
     fit = summary.set_index("outcome").loc["log_count_per_resident_2025"]
     log_idea("census2011_districts", "A district's 2011 make-up predicts where payments are used", "609 district clusters, one cross-section", "2011 and 2025",
@@ -84,6 +88,7 @@ def main():
     print(single[show].round(4).to_string(index=False))
     print(joint[show].round(4).to_string(index=False))
     print(summary.drop(columns="description").round(3).to_string(index=False))
+    print(catch_up[["controls", "estimate", "se", "p", "p_wild", "partial_r2", "n"]].round(4).to_string(index=False))
 
 
 if __name__ == "__main__":
