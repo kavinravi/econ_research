@@ -1,7 +1,7 @@
-year,n_train,n_test,rmse_baseline,rmse_with_x,r2_oos,r2_train,r2_oos_main,corr_oos,coef_retail_and_recreation,main_coef_retail_and_recreation,r2_low,r2_high,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,k,compared_within,geography
-2021,1157,2372,0.0689691,0.0647178,0.119482,0.0119191,0.178755,0.512554,0.0154809,0.0257214,,,,,,6.16406,log_count,retail_and_recreation,0,1,state and quarter,district
-2022,3529,1770,0.0393521,0.0450641,-0.311375,0.146694,-0.447703,0.40571,0.0471979,0.0511864,,,,,,-14.5153,log_count,retail_and_recreation,0,1,state and quarter,district
-pooled,,4142,0.0581876,0.0571522,0.0352704,,0.0563134,0.284876,,,-0.0269243,0.0823867,20,31,0.149613,1.77935,log_count,retail_and_recreation,0,1,state and quarter,district
-2021,1157,2372,0.0653212,0.0615186,0.113039,0.0114657,0.155286,0.474383,0.0152767,0.0229913,,,,,,5.82138,log_value,retail_and_recreation,0,1,state and quarter,district
-2022,3529,1770,0.0451694,0.0448465,0.0142457,0.122788,-0.0525905,0.4315,0.0418402,0.0454987,,,,,,0.714839,log_value,retail_and_recreation,0,1,state and quarter,district
-pooled,,4142,0.0575793,0.0550158,0.0870584,,0.100619,0.321788,,,0.0181996,0.140787,23,31,0.0106738,4.45202,log_value,retail_and_recreation,0,1,state and quarter,district
+year,n_train,n_test,rmse_baseline,rmse_with_x,r2_oos,r2_train,r2_oos_main,corr_oos,coef_retail_and_recreation,main_coef_retail_and_recreation,r2_low,r2_high,corr_low,corr_high,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,k,compared_within,geography
+2021,1157,2372,0.0689691,0.0647178,0.119482,0.0119191,0.178755,0.512554,0.0154809,0.0257214,,,,,,,,6.16406,log_count,retail_and_recreation,0,1,state and quarter,district
+2022,3529,1770,0.0393521,0.0450641,-0.311375,0.146694,-0.447703,0.40571,0.0471979,0.0511864,,,,,,,,-14.5153,log_count,retail_and_recreation,0,1,state and quarter,district
+pooled,,4142,0.0581876,0.0571522,0.0352704,,0.0563134,0.284876,,,-0.0269243,0.0823867,0.22625,0.334148,20,31,0.149613,1.77935,log_count,retail_and_recreation,0,1,state and quarter,district
+2021,1157,2372,0.0653212,0.0615186,0.113039,0.0114657,0.155286,0.474383,0.0152767,0.0229913,,,,,,,,5.82138,log_value,retail_and_recreation,0,1,state and quarter,district
+2022,3529,1770,0.0451694,0.0448465,0.0142457,0.122788,-0.0525905,0.4315,0.0418402,0.0454987,,,,,,,,0.714839,log_value,retail_and_recreation,0,1,state and quarter,district
+pooled,,4142,0.0575793,0.0550158,0.0870584,,0.100619,0.321788,,,0.0181996,0.140787,0.249074,0.382559,23,31,0.0106738,4.45202,log_value,retail_and_recreation,0,1,state and quarter,district

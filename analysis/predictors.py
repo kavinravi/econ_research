@@ -393,9 +393,15 @@ def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025,
     improved = int((by_state.e1 < by_state.e0).sum())
     picks = np.random.default_rng(0).integers(len(by_state), size=(draws, len(by_state)))
     resampled = 1 - by_state.e1.to_numpy()[picks].sum(axis=1) / by_state.e0.to_numpy()[picks].sum(axis=1)
+    # The same resampled states give an interval for the correlation between predicted and actual.
+    m = e.assign(n=1.0, ap=e.actual * e.predicted, aa=e.actual**2, pp=e.predicted**2).groupby("state")[["n", "actual", "predicted", "ap", "aa", "pp"]].sum()
+    n, a, q, ap, aa, pp = (m[c].to_numpy()[picks].sum(axis=1) for c in m.columns)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        corr = (ap - a * q / n) / np.sqrt((aa - a**2 / n) * (pp - q**2 / n))
     pooled = {"year": "pooled", "n_test": len(e), "rmse_baseline": np.sqrt(e.e0.mean()), "rmse_with_x": np.sqrt(e.e1.mean()),
               "r2_oos": 1 - e.e1.sum() / e.e0.sum(), "r2_low": np.quantile(resampled, 0.025), "r2_high": np.quantile(resampled, 0.975),
               "r2_oos_main": 1 - e.e2.sum() / e.e0.sum(), "corr_oos": np.corrcoef(e.actual, e.predicted)[0, 1],
+              "corr_low": np.nanquantile(corr, 0.025), "corr_high": np.nanquantile(corr, 0.975),
               "states_improved": improved, "states": len(by_state), "p_state_sign": float(stats.binomtest(improved, len(by_state)).pvalue)}
     out = pd.DataFrame([*rows, pooled])
     out["gain_pct"] = 100 * (1 - out.rmse_with_x / out.rmse_baseline)

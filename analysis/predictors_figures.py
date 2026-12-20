@@ -314,7 +314,8 @@ def later_years():
 
     def row(r, label, color=BLUE):
         x, low, high = 100 * r.r2_oos, 100 * r.r2_low, 100 * r.r2_high
-        return {"label": label, "x": x, "low": low, "high": high, "color": color, "text": f"{signed(x)} ({signed(low)} to {signed(high)})", "rank": signed(r.corr_oos, 2)}
+        return {"label": label, "x": x, "low": low, "high": high, "color": color, "text": f"{signed(x)} ({signed(low)} to {signed(high)})",
+                "rank": f"{signed(r.corr_oos, 2)} ({signed(r.corr_low, 2)} to {signed(r.corr_high, 2)})"}
 
     def pair(table, label):
         t = table.set_index("shift")
@@ -329,8 +330,8 @@ def later_years():
             *pair(pooled("ookla_speedtest_holdout", "regressors == 'log_devices'"), "Smartphone activity (districts in a state)"),
             row(c.loc["same quarter"], "Three leads together (districts)"), row(c.loc["previous quarter"], "    a quarter earlier", AQUA)]
     fig, ax = plt.subplots(figsize=(WIDE, 3.25))
-    fig.subplots_adjust(left=0.355, right=0.665, top=0.84, bottom=0.14)
-    forest(ax, rows, "Share of later differences between places explained, percent", [("share explained\n(95% interval)", "text"), ("ranking\n(correlation)", "rank")], column_gap=0.7)
+    fig.subplots_adjust(left=0.345, right=0.6, top=0.84, bottom=0.14)
+    forest(ax, rows, "Share of later differences explained, percent", [("share explained\n(95% interval)", "text"), ("ranking: correlation\n(95% interval)", "rank")], column_gap=0.76)
     ax.set_xlim(-27, 20)
     for y in (1.5, 3.5, 4.5, 6.5, 8.5, 10.5):
         ax.axhline(y, color=AXIS, lw=0.8)
