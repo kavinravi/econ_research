@@ -1,0 +1,7 @@
+change,traffic,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+quarter on quarter,same period,dy,cars_1,0.0750263,0.00887439,0.0566219,0.0934306,2.3318e-08,0.0489866,6221,396,23
+quarter on quarter,a quarter earlier,dy,earlier,-0.02434,0.0067394,-0.0383166,-0.0103633,0.00154761,0.00526561,5868,374,23
+quarter on quarter,the following period,dy,later,-0.0233391,0.00613527,-0.0360629,-0.0106153,0.0009714,0.00482735,6221,396,23
+year on year,same period,dy4,cars_4,0.0409747,0.0165179,0.00662383,0.0753255,0.0216653,0.00860763,5155,329,22
+year on year,a quarter earlier,dy4,earlier,0.0223042,0.0139714,-0.00675096,0.0513595,0.125336,0.00266066,4805,307,22
+year on year,the following period,dy4,later,-0.0135864,0.0116614,-0.0378376,0.0106648,0.257054,0.000685144,5155,329,22

@@ -1,0 +1,16 @@
+check,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,areas,own_seasonal_pattern_removed,p_wild
+all quarters,dy,cars_1,0.0419692,0.00887166,0.0235705,0.0603679,0.000101328,0.0207734,6221,396,23,358,True,
+beside phones present,dy,cars_1,0.0412325,0.00859017,0.0234176,0.0590474,8.56105e-05,0.0200585,6221,396,23,358,True,
+"through 2025 Q2, before the annual pass",dy,cars_1,0.0406537,0.0116133,0.0165692,0.0647383,0.00202111,0.0252637,4464,286,23,354,True,
+without the 1% highest and lowest growth in transactions,dy,cars_1,0.030154,0.00815278,0.0132462,0.0470619,0.00125426,0.0163659,6089,390,23,358,True,
+without the 1% highest and lowest growth in car traffic,dy,cars_1,0.0508701,0.0145959,0.0205162,0.0812241,0.00220795,0.0119343,6096,394,22,356,True,
+only plazas placed by the same name in the highway authority's list,dy,cars_1,0.0365043,0.00905794,0.0176098,0.0553989,0.000655727,0.0170771,5347,378,21,299,True,
+districts with one matched plaza,dy,cars_1,0.0433454,0.0121653,0.0179691,0.0687218,0.00194857,0.02276,3157,346,21,205,True,
+districts with two or more matched plazas,dy,cars_1,0.0496556,0.0142502,0.0195904,0.0797209,0.00283744,0.0309166,3016,323,18,184,True,
+2022 to 2023,dy,cars_1,0.0747721,0.0151969,0.0431684,0.106376,7.23778e-05,0.0378339,2377,153,22,345,False,
+2024 to 2026,dy,cars_1,0.0751151,0.00890958,0.0566377,0.0935924,2.44454e-08,0.0545562,3844,243,23,357,False,
+"2025 Q3 on, after the annual pass",dy,cars_1,0.115114,0.0194006,0.0747679,0.155459,6.87262e-06,0.0687816,1757,110,22,354,False,
+lowest with one state left out (uttar pradesh),,,0.0347458,,,,,,,,,,True,
+highest with one state left out (bihar),,,0.0452966,,,,,,,,,,True,
+"rise in the elasticity per log point of visitor dependence, quarter on quarter",dy,gradient,0.0184138,0.0105219,-0.00335248,0.04018,0.0934431,0.00288026,6241,416,24,359,False,0.223045
+"rise in the elasticity per log point of visitor dependence, year on year",dy4,gradient,-0.0224981,0.0243237,-0.0729423,0.0279461,0.365029,0.0017838,5171,345,23,354,False,0.410682

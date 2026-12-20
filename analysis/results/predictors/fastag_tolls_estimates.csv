@@ -1,0 +1,49 @@
+districts,change,vehicles,model,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+all districts with a plaza,quarter on quarter,cars,alone,358,dy,cars_1,0.0750263,0.00887439,0.0566219,0.0934306,2.3318e-08,0.0489866,6221,396,23,0
+all districts with a plaza,quarter on quarter,cars,beside goods,358,dy,cars_1,0.0708639,0.0105335,0.0490188,0.092709,9.22114e-07,0.0379233,6221,396,23,
+all districts with a plaza,quarter on quarter,goods,alone,358,dy,goods_1,0.0374795,0.00627159,0.024473,0.0504859,5.15301e-06,0.0124384,6221,396,23,0
+all districts with a plaza,quarter on quarter,goods,beside cars,358,dy,goods_1,0.0109113,0.00671346,-0.0030116,0.0248341,0.118344,0.000949974,6221,396,23,
+all districts with a plaza,"quarter on quarter, own seasonal pattern removed",cars,alone,358,dy,cars_1,0.0419692,0.00887166,0.0235705,0.0603679,0.000101328,0.0207734,6221,396,23,0
+all districts with a plaza,"quarter on quarter, own seasonal pattern removed",cars,beside goods,358,dy,cars_1,0.0415572,0.0102849,0.0202277,0.0628867,0.000546279,0.0171488,6221,396,23,
+all districts with a plaza,"quarter on quarter, own seasonal pattern removed",goods,alone,358,dy,goods_1,0.0171259,0.00403435,0.00875913,0.0254926,0.000331651,0.00369846,6221,396,23,0.0010002
+all districts with a plaza,"quarter on quarter, own seasonal pattern removed",goods,beside cars,358,dy,goods_1,0.000992682,0.00567951,-0.0107859,0.0127713,0.862849,1.06448e-05,6221,396,23,
+all districts with a plaza,year on year,cars,alone,353,dy4,cars_4,0.0409747,0.0165179,0.00662383,0.0753255,0.0216653,0.00860763,5155,329,22,0.00760152
+all districts with a plaza,year on year,cars,beside goods,353,dy4,cars_4,0.0361225,0.0190921,-0.00358175,0.0758268,0.0723599,0.00539039,5155,329,22,
+all districts with a plaza,year on year,goods,alone,353,dy4,goods_4,0.0228882,0.00551991,0.0114089,0.0343675,0.000457773,0.00372862,5155,329,22,0.00020004
+all districts with a plaza,year on year,goods,beside cars,353,dy4,goods_4,0.00927273,0.0067003,-0.0046613,0.0232068,0.180914,0.000495546,5155,329,22,
+all districts with a plaza,"year on year, own average growth removed",cars,alone,353,dy4,cars_4,0.051409,0.023212,0.00313705,0.0996809,0.0379676,0.0178488,5155,329,22,0.00060012
+all districts with a plaza,"year on year, own average growth removed",cars,beside goods,353,dy4,cars_4,0.0480691,0.0249651,-0.00384868,0.099987,0.0678222,0.0132057,5155,329,22,
+all districts with a plaza,"year on year, own average growth removed",goods,alone,353,dy4,goods_4,0.0237722,0.00739087,0.00840207,0.0391424,0.00414245,0.00511179,5155,329,22,0.00260052
+all districts with a plaza,"year on year, own average growth removed",goods,beside cars,353,dy4,goods_4,0.00725843,0.00681932,-0.00692312,0.02144,0.299237,0.00040852,5155,329,22,
+most visitor-dependent fifth,quarter on quarter,cars,alone,51,dy,cars_1,0.156032,0.0325679,0.0856729,0.22639,0.000352509,0.167711,833,235,14,
+most visitor-dependent fifth,quarter on quarter,cars,beside goods,51,dy,cars_1,0.149644,0.0364837,0.0708258,0.228462,0.00124923,0.130783,833,235,14,
+most visitor-dependent fifth,quarter on quarter,goods,alone,51,dy,goods_1,0.0802826,0.0231024,0.0303728,0.130192,0.00410575,0.0438679,833,235,14,
+most visitor-dependent fifth,quarter on quarter,goods,beside cars,51,dy,goods_1,0.0147666,0.0283362,-0.0464499,0.0759831,0.611044,0.00144546,833,235,14,
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",cars,alone,51,dy,cars_1,0.110291,0.0370002,0.030357,0.190225,0.0106234,0.054756,833,235,14,
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",cars,beside goods,51,dy,cars_1,0.0962966,0.022503,0.0476818,0.144912,0.000897094,0.035335,833,235,14,
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",goods,alone,51,dy,goods_1,0.0510057,0.0435904,-0.0431657,0.145177,0.262961,0.0244645,833,235,14,
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",goods,beside cars,51,dy,goods_1,0.0231984,0.041495,-0.0664462,0.112843,0.585621,0.00442125,833,235,14,
+most visitor-dependent fifth,year on year,cars,alone,48,dy4,cars_4,0.119526,0.0857978,-0.0674116,0.306463,0.188856,0.0505354,685,195,13,
+most visitor-dependent fifth,year on year,cars,beside goods,48,dy4,cars_4,0.0729116,0.0617627,-0.0616577,0.207481,0.260668,0.0155678,685,195,13,
+most visitor-dependent fifth,year on year,goods,alone,48,dy4,goods_4,0.0849485,0.0686166,-0.0645543,0.234451,0.239385,0.0625782,685,195,13,
+most visitor-dependent fifth,year on year,goods,beside cars,48,dy4,goods_4,0.062912,0.062038,-0.072257,0.198081,0.330551,0.0280542,685,195,13,
+most visitor-dependent fifth,"year on year, own average growth removed",cars,alone,48,dy4,cars_4,0.0953486,0.0657651,-0.0479412,0.238638,0.172733,0.0316132,685,195,13,
+most visitor-dependent fifth,"year on year, own average growth removed",cars,beside goods,48,dy4,cars_4,0.0637449,0.0536097,-0.0530607,0.180551,0.257415,0.0119649,685,195,13,
+most visitor-dependent fifth,"year on year, own average growth removed",goods,alone,48,dy4,goods_4,0.059646,0.0543106,-0.0586867,0.177979,0.293648,0.0355475,685,195,13,
+most visitor-dependent fifth,"year on year, own average growth removed",goods,beside cars,48,dy4,goods_4,0.0435458,0.0505772,-0.0666524,0.153744,0.406125,0.0159791,685,195,13,
+the other four fifths,quarter on quarter,cars,alone,300,dy,cars_1,0.0627031,0.00860216,0.0446986,0.0807076,6.48637e-07,0.0439818,5247,343,20,
+the other four fifths,quarter on quarter,cars,beside goods,300,dy,cars_1,0.0605708,0.0100268,0.0395844,0.0815572,8.23395e-06,0.0357654,5247,343,20,
+the other four fifths,quarter on quarter,goods,alone,300,dy,goods_1,0.0276784,0.00610583,0.0148987,0.040458,0.000227446,0.00885551,5247,343,20,
+the other four fifths,quarter on quarter,goods,beside cars,300,dy,goods_1,0.0056823,0.00695099,-0.00886629,0.0202309,0.423787,0.000337204,5247,343,20,
+the other four fifths,"quarter on quarter, own seasonal pattern removed",cars,alone,300,dy,cars_1,0.0375683,0.00873711,0.0192813,0.0558553,0.000386508,0.026457,5247,343,20,
+the other four fifths,"quarter on quarter, own seasonal pattern removed",cars,beside goods,300,dy,cars_1,0.0392915,0.00951956,0.0193668,0.0592162,0.000572709,0.0243172,5247,343,20,
+the other four fifths,"quarter on quarter, own seasonal pattern removed",goods,alone,300,dy,goods_1,0.0112943,0.00211137,0.0068751,0.0157134,3.66604e-05,0.00248861,5247,343,20,
+the other four fifths,"quarter on quarter, own seasonal pattern removed",goods,beside cars,300,dy,goods_1,-0.00419903,0.00545714,-0.015621,0.00722289,0.451083,0.000296157,5247,343,20,
+the other four fifths,year on year,cars,alone,297,dy4,cars_4,0.0314139,0.0118867,0.0064408,0.056387,0.0165396,0.00707381,4352,285,19,
+the other four fifths,year on year,cars,beside goods,297,dy4,cars_4,0.0313141,0.0128609,0.00429438,0.0583337,0.0255303,0.00559531,4352,285,19,
+the other four fifths,year on year,goods,alone,297,dy4,goods_4,0.0124784,0.0067477,-0.00169804,0.0266548,0.0809098,0.0014871,4352,285,19,
+the other four fifths,year on year,goods,beside cars,297,dy4,goods_4,0.000190954,0.00791737,-0.0164428,0.0168247,0.981024,2.78776e-07,4352,285,19,
+the other four fifths,"year on year, own average growth removed",cars,alone,297,dy4,cars_4,0.032961,0.00744226,0.0173254,0.0485966,0.000324082,0.0126804,4352,285,19,
+the other four fifths,"year on year, own average growth removed",cars,beside goods,297,dy4,cars_4,0.032649,0.00851776,0.0147539,0.0505442,0.00121826,0.0104677,4352,285,19,
+the other four fifths,"year on year, own average growth removed",goods,alone,297,dy4,goods_4,0.0123189,0.00376716,0.00440438,0.0202334,0.00425303,0.00224213,4352,285,19,
+the other four fifths,"year on year, own average growth removed",goods,beside cars,297,dy4,goods_4,0.000692125,0.00599301,-0.0118987,0.013283,0.909336,6.01774e-06,4352,285,19,

@@ -1,0 +1,7 @@
+districts_by_car_crossings_per_phonepe_transaction,change,areas,median_crossings_per_100_transactions,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+lowest third,quarter on quarter,117,0.776436,dy,cars_1,0.0710789,0.0150514,0.0387969,0.103361,0.000327043,0.0613341,2009,254,15
+lowest third,"quarter on quarter, own seasonal pattern removed",117,0.776436,dy,cars_1,0.02788,0.0119841,0.00217667,0.0535833,0.035523,0.0163785,2009,254,15
+middle third,quarter on quarter,114,2.47033,dy,cars_1,0.111032,0.0174768,0.0739827,0.148081,9.58377e-06,0.139199,1992,287,17
+middle third,"quarter on quarter, own seasonal pattern removed",114,2.47033,dy,cars_1,0.056398,0.012938,0.0289707,0.0838253,0.00048691,0.0528142,1992,287,17
+highest third,quarter on quarter,118,9.2909,dy,cars_1,0.0565648,0.0218763,0.0101892,0.10294,0.0199117,0.0192353,2063,289,17
+highest third,"quarter on quarter, own seasonal pattern removed",118,9.2909,dy,cars_1,0.0546446,0.0202143,0.0117922,0.097497,0.0156669,0.0195165,2063,289,17
