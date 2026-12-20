@@ -7,8 +7,8 @@ an instalment and the same quarter a year later holds none. Exposure is the shar
 faster, against the rest of their state, when a quarter gains an instalment over the year before.
 
 Dates are the days the Prime Minister released each instalment, from the 8th (May 2021) on, when
-releases became single events. Sources: the PM-KISAN portal and Press Information Bureau for the
-19th to 23rd; news tables for the 8th to 18th (they agree with each other to within a day).
+releases became single events. The 22nd is from the PM-KISAN portal; the others are from
+published news tables, which agree with each other to within a day.
 """
 import numpy as np
 import pandas as pd

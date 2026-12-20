@@ -13,6 +13,9 @@ Tables written:
   later_years  seasonal slopes fitted on earlier years, scored on each later year
   bands        median growth by calendar quarter for four bands of rural share
   traits       what else goes with a deeper July-September dip, alone and next to rural share
+  rain_checks  the normal-rain slope from two rain sources, and whether Tamil Nadu's rural
+               districts stall in October-December, when its rain falls
+  halves       each state's more rural half of districts against its less rural half
   robustness   the 2024-26 slope with each state left out, beside how far PhonePe had spread,
                and against rural shares shuffled within each state
   checks       the same seasonal slopes for phones running speed tests, for payment categories
@@ -181,6 +184,51 @@ def robustness(d, shuffles=500, seed=5):
     return pd.DataFrame(rows)
 
 
+def rain_checks(d):
+    """Is the rain link an artefact of the fine rain grid, and does the stall follow the local rainy season?
+
+    The normal-rain slope is refitted with the weather department's own gauge normals, which exist
+    only for 36 subdivisions. Tamil Nadu gets most of its rain in October-December, so if rain
+    itself stalled rural payments its rural districts would stall then.
+    """
+    from india_panel import subdivision_of
+    _, pulse = census_clusters()
+    names = pulse.rename("unit").reset_index()
+    names["subdivision"] = [subdivision_of(*key.split("|", 1)) for key in names.iloc[:, 0]]
+    gauge = pd.read_csv(DATA / "imd_rainfall" / "subdivision_month.csv").groupby(["subdivision", "month"]).normal_mm.mean().reset_index()
+    gauge = (gauge.assign(quarter=(gauge.month - 1) // 3 + 1).groupby(["subdivision", "quarter"]).normal_mm.sum() / 1000).rename("gauge_rain_m").reset_index()
+    d = d.assign(subdivision=d.unit.map(names.dropna().groupby("unit").subdivision.agg(lambda v: v.mode().iat[0]))).merge(gauge, on=["subdivision", "quarter"], how="left")
+    d = d.sort_values(["unit", "t"], ignore_index=True)
+    d["gauge_step"], d["tt"] = d.gauge_rain_m - d.groupby("unit").gauge_rain_m.shift(1), d.t.astype(str)
+    h, rows = d[d.year.between(2024, 2026)].dropna(subset=["dy", "rain_step", "gauge_step"]), []
+    for compared, absorb in (("all districts", ("unit", "tt")), ("districts of the same state", ("unit", "st"))):
+        for col, source in (("rain_step", "satellite and gauges on a 5 km grid (CHIRPS), 1991 to 2017"), ("gauge_step", "gauges by 36 weather subdivisions (IMD), 1971 to 2020")):
+            rows.append(Within(h, "dy", [col, "rural_q2", "rural_q3", "rural_q4"], absorb=absorb).row(
+                wild=True, check="growth per metre a quarter is normally rainier than the last, beside rural share x quarter", rain_normals=source, compared=compared, period="2024 to 2026"))
+    tamil = d[d.state.eq("tamil nadu") & d.year.between(2022, 2026)].dropna(subset=["dy"])
+    for q, months in ((2, "April-June"), (3, "July-September"), (4, "October-December")):
+        others = [f"rural_q{k}" for k in (2, 3, 4) if k != q]
+        rows.append(Within(tamil, "dy", [f"rural_q{q}"] + others, absorb=("unit", "tt"), cluster="unit").row(
+            check=f"Tamil Nadu: slope on rural share in {months}, against January-March", rain_normals=f"{tamil[tamil.quarter.eq(q)].normal_rain_m.mean():.2f} m of normal rain that quarter",
+            compared="districts of Tamil Nadu", period="2022 to 2026"))
+    return pd.DataFrame(rows)
+
+
+def halves(d, first=2024):
+    """Each state's more rural half of districts against its less rural half, by calendar quarter: the finding with no regression."""
+    h = d[d.year.ge(first)].dropna(subset=["dy"])
+    h = h[h.groupby("state").unit.transform("nunique") >= 6].copy()
+    h["more_rural"] = h.rural > h.groupby("st").rural.transform("median")
+    h["slower_than_state_median"] = h.dy < h.groupby("st").dy.transform("median")
+    gap = h.groupby(["st", "quarter", "more_rural"]).dy.mean().unstack()
+    gap = (gap[True] - gap[False]).rename("gap").reset_index()
+    median = (np.expm1(h.dy) * 100).groupby([h.quarter, h.more_rural]).median().unstack()
+    return pd.DataFrame({"median_growth_pct_less_rural_half": median[False], "median_growth_pct_more_rural_half": median[True],
+                         "state_quarters": gap.groupby("quarter").gap.size(), "state_quarters_where_rural_half_grew_slower": gap.groupby("quarter").gap.agg(lambda v: (v < 0).sum()),
+                         "mean_gap_log_points": gap.groupby("quarter").gap.mean(),
+                         "share_of_rural_half_districts_below_state_median": h[h.more_rural].groupby("quarter").slower_than_state_median.mean()}).reset_index().assign(period=f"{first} to 2026")
+
+
 def seasonal_slopes(h, outcome, absorb, label, first=2022):
     h = h.assign(dy=change(h, outcome, 1))
     rows = []
@@ -242,7 +290,7 @@ def main():
     pool = pd.concat([pooled(raw, "as reported"), pooled(capped, "erratic movements capped")])
     later = pd.concat([later_years(raw, None), later_years(raw, 3.0)])
     band, trait, check, robust = bands(raw), traits(capped), checks(), robustness(raw)
-    save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check, robustness=robust)
+    save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check, robustness=robust, rain_checks=rain_checks(raw), halves=halves(raw))
     pool["quarter"] = pool.quarter.astype(str)
     main_row = pool[pool.period.eq("2019 to 2026") & pool.quarter.eq("3") & pool.compared.eq("districts of the same state") & pool.outcome_change.eq("as reported")].iloc[0]
     score = later[later.year.eq("pooled") & later.predictor.eq("rural share x four calendar quarters") & later.compared_within.eq("state and quarter") & later.outcome_capped_at.isna() & later.fitted_on.str.contains("2 years")].iloc[0]

@@ -1,0 +1,5 @@
+quarter,median_growth_pct_less_rural_half,median_growth_pct_more_rural_half,state_quarters,state_quarters_where_rural_half_grew_slower,mean_gap_log_points,share_of_rural_half_districts_below_state_median,period
+1,5.27396,6.67607,78,25,0.00788884,0.447154,2024 to 2026
+2,9.64681,10.477,78,31,0.00861267,0.441347,2024 to 2026
+3,6.48206,4.37676,78,67,-0.0232406,0.617886,2024 to 2026
+4,7.7291,8.92242,52,15,0.0116663,0.400697,2024 to 2026
