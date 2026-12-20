@@ -11,6 +11,8 @@ Tables written:
   later_years  seasonal slopes fitted on earlier years, scored on each later year
   bands        median growth by calendar quarter for four bands of rural share
   traits       what else goes with a deeper July-September dip, alone and next to rural share
+  robustness   the 2024-26 slope with each state left out, beside how far PhonePe had spread,
+               and against rural shares shuffled within each state
   checks       the same seasonal slopes for phones running speed tests, for payment categories
                by state, and for all-app UPI by state and month and, for 2026, by district and
                month (NPCI figures for every UPI app, not PhonePe data)
@@ -18,7 +20,8 @@ Tables written:
 import numpy as np
 import pandas as pd
 
-from predictors import DATA, Within, capped_change, census_clusters, change, cluster_panel, holdout_tests, log_idea, match_districts, pulse_panel, save_tests, state_key
+from predictors import (DATA, Within, capped_change, census_clusters, change, cluster_panel, holdout_tests, leave_one_state_out, log_idea, match_districts,
+                        pulse_panel, save_tests, state_key)
 
 BANDS = ([0, 0.5, 0.75, 0.9, 1.0], ["under 50% rural", "50 to 75%", "75 to 90%", "over 90% rural"])
 PERIODS = (("2019 to 2026", 2019, 2026), ("2019 to 2021", 2019, 2021), ("2022 to 2023", 2022, 2023), ("2024 to 2026", 2024, 2026))
@@ -132,6 +135,33 @@ def traits(d):
     return pd.DataFrame(rows)
 
 
+def robustness(d, shuffles=500, seed=5):
+    """The 2024 to 2026 July-September slope under three challenges."""
+    f = d[d.year.between(2024, 2026)].dropna(subset=["dy"]).copy()
+    real = Within(f, "dy", "rural_q3", absorb=("unit", "st"))
+    rows = [real.row(check="2024 to 2026, as estimated")]
+    left_out = leave_one_state_out(f, "dy", "rural_q3", absorb=("unit", "st"))
+    rows.append({"check": "each state left out in turn", "estimate": np.nan, "ci_low": left_out["loo_min"], "ci_high": left_out["loo_max"], "note": f"range of estimates; most influential state {left_out['loo_most_influential']}"})
+    # Is it rurality, or how far PhonePe had spread? Last year's transactions per resident enter as a control, alone and in July-September.
+    c, _, _ = census()
+    per_resident = np.log(d.transaction_count / d.unit.map(c.groupby("cluster").population_total.sum()))
+    spread = per_resident.groupby([d.unit, d.year]).mean().rename("spread").reset_index().assign(year=lambda x: x.year + 1)
+    g = f.merge(spread, on=["unit", "year"], how="left").dropna(subset=["spread"])
+    g["spread_q3"] = g.spread * g.quarter.eq(3)
+    rows.append(Within(g, "dy", ["rural_q3", "spread_q3", "spread"], absorb=("unit", "st")).row(check="beside last year's transactions per resident x July-September"))
+    rows.append(Within(g, "dy", ["spread_q3", "rural_q3", "spread"], absorb=("unit", "st")).row(check="last year's transactions per resident x July-September, beside rural share"))
+    # Rural shares dealt at random among the districts of each state.
+    rng, areas = np.random.default_rng(seed), f.drop_duplicates("unit")[["unit", "state", "rural"]]
+    fake = []
+    for _ in range(shuffles):
+        dealt = areas.assign(dealt=areas.groupby("state").rural.transform(lambda v: rng.permutation(v.to_numpy()))).set_index("unit").dealt
+        fake.append(Within(f.assign(dealt_q3=f.unit.map(dealt) * f.quarter.eq(3)), "dy", "dealt_q3", absorb=("unit", "st")).beta)
+    fake = np.array(fake)
+    rows.append({"check": f"rural shares shuffled within each state, {shuffles} times", "estimate": np.nan, "ci_low": fake.min(), "ci_high": fake.max(),
+                 "p": (np.abs(fake) >= abs(real.beta)).mean(), "note": "range of shuffled estimates; p is the share at least as large as the real one"})
+    return pd.DataFrame(rows)
+
+
 def seasonal_slopes(h, outcome, absorb, label, first=2022):
     h = h.assign(dy=change(h, outcome, 1))
     rows = []
@@ -192,8 +222,8 @@ def main():
     quarters = by_quarter(raw)
     pool = pd.concat([pooled(raw, "as reported"), pooled(capped, "erratic movements capped")])
     later = pd.concat([later_years(raw, None), later_years(raw, 3.0)])
-    band, trait, check = bands(raw), traits(capped), checks()
-    save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check)
+    band, trait, check, robust = bands(raw), traits(capped), checks(), robustness(raw)
+    save_tests("rural_season", by_quarter=quarters, pooled=pool, later_years=later, bands=band, traits=trait, checks=check, robustness=robust)
     main_row = pool[pool.period.eq("2019 to 2026") & pool.quarter.eq(3) & pool.compared.eq("districts of the same state") & pool.outcome_change.eq("as reported")].iloc[0]
     score = later[later.year.eq("pooled") & later.predictor.str.contains("four") & later.compared_within.eq("state and quarter") & later.outcome_capped_at.isna() & later.fitted_on.str.contains("2 years")].iloc[0]
     q3 = quarters[quarters.quarter.eq(3) & quarters.year.ge(2018)]
@@ -208,6 +238,7 @@ def main():
     print(band.round(3).to_string(index=False))
     print(trait.round(4).to_string(index=False))
     print(check[["check", "period", "estimate", "ci_low", "ci_high", "p", "n"]].round(3).to_string(index=False))
+    print(robust[["check", "estimate", "ci_low", "ci_high", "p", "note"]].round(4).to_string(index=False))
 
 
 if __name__ == "__main__":
