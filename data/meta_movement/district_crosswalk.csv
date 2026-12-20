@@ -1,0 +1,791 @@
+state,district,gadm_id,gadm_state,gadm_name,has_data,method,name_score,area_share,largest_overlap_gadm_id,centroid_gadm_id,polygon_source
+andaman and nicobar islands,nicobar district,IND.1.1_1,Andaman and Nicobar,Nicobar Islands,True,name_alias,1.0,0.995,IND.1.1_1,IND.1.1_1,own
+andaman and nicobar islands,north and middle andaman district,IND.1.2_1,Andaman and Nicobar,North and Middle Andaman,True,name_exact,1.0,0.985,IND.1.2_1,IND.1.2_1,own
+andaman and nicobar islands,south andaman district,IND.1.3_1,Andaman and Nicobar,South Andaman,True,name_exact,1.0,0.99,IND.1.3_1,IND.1.3_1,own
+andhra pradesh,alluri sitharama raju district,IND.2.10_1,Andhra Pradesh,Visakhapatnam,True,overlap,,0.973,IND.2.10_1,IND.2.10_1,parent
+andhra pradesh,anakapalli district,IND.2.10_1,Andhra Pradesh,Visakhapatnam,True,overlap,,0.973,IND.2.10_1,IND.2.10_1,parent
+andhra pradesh,ananthapuramu district,IND.2.1_1,Andhra Pradesh,Anantapur,True,name_alias,1.0,0.974,IND.2.1_1,IND.2.1_1,own
+andhra pradesh,annamayya district,IND.2.2_1,Andhra Pradesh,Chittoor,True,overlap,,0.958,IND.2.2_1,IND.2.2_1,parent
+andhra pradesh,bapatla district,IND.2.8_1,Andhra Pradesh,Prakasam,True,overlap,,0.985,IND.2.8_1,IND.2.8_1,parent
+andhra pradesh,chittoor district,IND.2.2_1,Andhra Pradesh,Chittoor,True,name_exact,1.0,0.958,IND.2.2_1,IND.2.2_1,own
+andhra pradesh,dr br ambedkar konaseema district,IND.2.3_1,Andhra Pradesh,East Godavari,True,overlap,,0.972,IND.2.3_1,IND.2.3_1,parent
+andhra pradesh,east godavari district,IND.2.3_1,Andhra Pradesh,East Godavari,True,name_exact,1.0,0.972,IND.2.3_1,IND.2.3_1,own
+andhra pradesh,eluru district,IND.2.12_1,Andhra Pradesh,West Godavari,True,overlap,,0.951,IND.2.12_1,IND.2.12_1,parent
+andhra pradesh,guntur district,IND.2.4_1,Andhra Pradesh,Guntur,True,name_exact,1.0,0.967,IND.2.4_1,IND.2.4_1,own
+andhra pradesh,kakinada district,IND.2.3_1,Andhra Pradesh,East Godavari,True,overlap,,0.972,IND.2.3_1,IND.2.3_1,parent
+andhra pradesh,krishna district,IND.2.5_1,Andhra Pradesh,Krishna,True,name_exact,1.0,0.956,IND.2.5_1,IND.2.5_1,own
+andhra pradesh,kurnool district,IND.2.6_1,Andhra Pradesh,Kurnool,True,name_exact,1.0,0.984,IND.2.6_1,IND.2.6_1,own
+andhra pradesh,markapuram district,IND.2.8_1,Andhra Pradesh,Prakasam,True,overlap,,0.985,IND.2.8_1,IND.2.8_1,parent
+andhra pradesh,nandyal district,IND.2.6_1,Andhra Pradesh,Kurnool,True,overlap,,0.984,IND.2.6_1,IND.2.6_1,parent
+andhra pradesh,ntr district,IND.2.5_1,Andhra Pradesh,Krishna,True,overlap,,0.956,IND.2.5_1,IND.2.5_1,parent
+andhra pradesh,palnadu district,IND.2.4_1,Andhra Pradesh,Guntur,True,overlap,,0.967,IND.2.4_1,IND.2.4_1,parent
+andhra pradesh,parvathipuram manyam district,IND.2.11_1,Andhra Pradesh,Vizianagaram,True,overlap,,0.886,IND.2.11_1,IND.2.11_1,parent
+andhra pradesh,polavaram district,IND.2.3_1,Andhra Pradesh,East Godavari,True,overlap,,0.972,IND.2.3_1,IND.2.3_1,parent
+andhra pradesh,prakasam district,IND.2.8_1,Andhra Pradesh,Prakasam,True,name_exact,1.0,0.985,IND.2.8_1,IND.2.8_1,own
+andhra pradesh,sri potti sriramulu nellore district,IND.2.7_1,Andhra Pradesh,Nellore,True,name_alias,1.0,0.957,IND.2.7_1,IND.2.7_1,own
+andhra pradesh,sri sathyasai district,IND.2.1_1,Andhra Pradesh,Anantapur,True,overlap,,0.974,IND.2.1_1,IND.2.1_1,parent
+andhra pradesh,srikakulam district,IND.2.9_1,Andhra Pradesh,Srikakulam,True,name_exact,1.0,0.968,IND.2.9_1,IND.2.9_1,own
+andhra pradesh,tirupati district,IND.2.2_1,Andhra Pradesh,Chittoor,True,overlap,,0.958,IND.2.2_1,IND.2.2_1,parent
+andhra pradesh,visakhapatnam district,IND.2.10_1,Andhra Pradesh,Visakhapatnam,True,name_exact,1.0,0.973,IND.2.10_1,IND.2.10_1,own
+andhra pradesh,vizianagaram district,IND.2.11_1,Andhra Pradesh,Vizianagaram,True,name_exact,1.0,0.886,IND.2.11_1,IND.2.11_1,own
+andhra pradesh,west godavari district,IND.2.12_1,Andhra Pradesh,West Godavari,True,name_exact,1.0,0.951,IND.2.12_1,IND.2.12_1,own
+andhra pradesh,ysr kadapa district,IND.2.13_1,Andhra Pradesh,Y.S.R.,True,name_alias,1.0,0.977,IND.2.13_1,IND.2.13_1,own
+arunachal pradesh,anjaw district,IND.3.1_1,Arunachal Pradesh,Anjaw,True,name_exact,1.0,0.975,IND.3.1_1,IND.3.1_1,own
+arunachal pradesh,bichom district,IND.3.17_1,Arunachal Pradesh,West Kameng,True,overlap,,0.971,IND.3.17_1,IND.3.17_1,parent
+arunachal pradesh,changlang district,IND.3.2_1,Arunachal Pradesh,Changlang,True,name_exact,1.0,0.986,IND.3.2_1,IND.3.2_1,own
+arunachal pradesh,dibang valley district,IND.3.3_1,Arunachal Pradesh,Dibang Valley,True,name_exact,1.0,0.761,IND.3.3_1,IND.3.3_1,own
+arunachal pradesh,east kameng district,IND.3.4_1,Arunachal Pradesh,East Kameng,True,name_exact,1.0,0.478,IND.3.17_1,IND.3.4_1,own
+arunachal pradesh,east siang district,IND.3.5_1,Arunachal Pradesh,East Siang,True,name_exact,1.0,0.938,IND.3.5_1,IND.3.5_1,own
+arunachal pradesh,itanagar capital complex district,IND.3.12_1,Arunachal Pradesh,Papum Pare,True,overlap,,0.957,IND.3.12_1,IND.3.12_1,parent
+arunachal pradesh,kamle district,IND.3.10_1,Arunachal Pradesh,Lower Subansiri,True,overlap,,0.959,IND.3.10_1,IND.3.10_1,own
+arunachal pradesh,keyi panyor district,IND.3.10_1,Arunachal Pradesh,Lower Subansiri,True,overlap,,0.992,IND.3.10_1,IND.3.10_1,parent
+arunachal pradesh,kra daadi district,IND.3.6_1,Arunachal Pradesh,Kurung Kumey,True,overlap,,0.612,IND.3.6_1,IND.3.6_1,own
+arunachal pradesh,kurung kumey district,IND.3.6_1,Arunachal Pradesh,Kurung Kumey,True,name_exact,1.0,0.953,IND.3.6_1,IND.3.6_1,own
+arunachal pradesh,lepa rada district,IND.3.18_1,Arunachal Pradesh,West Siang,True,overlap,,0.977,IND.3.18_1,IND.3.18_1,own
+arunachal pradesh,lohit district,IND.3.7_1,Arunachal Pradesh,Lohit,True,name_exact,1.0,0.847,IND.3.7_1,IND.3.7_1,own
+arunachal pradesh,longding district,IND.3.8_1,Arunachal Pradesh,Longding,True,name_exact,1.0,0.947,IND.3.8_1,IND.3.8_1,own
+arunachal pradesh,lower dibang valley district,IND.3.9_1,Arunachal Pradesh,Lower Dibang Valley,True,name_exact,1.0,0.927,IND.3.9_1,IND.3.9_1,own
+arunachal pradesh,lower siang district,IND.3.18_1,Arunachal Pradesh,West Siang,True,overlap,,0.93,IND.3.18_1,IND.3.18_1,own
+arunachal pradesh,lower subansiri district,IND.3.10_1,Arunachal Pradesh,Lower Subansiri,True,name_exact,1.0,0.992,IND.3.10_1,IND.3.10_1,own
+arunachal pradesh,namsai district,IND.3.11_1,Arunachal Pradesh,Namsai,True,name_exact,1.0,0.316,IND.3.7_1,IND.3.7_1,own
+arunachal pradesh,pakke kessang district,IND.3.4_1,Arunachal Pradesh,East Kameng,True,overlap,,0.903,IND.3.4_1,IND.3.4_1,own
+arunachal pradesh,papum pare district,IND.3.12_1,Arunachal Pradesh,Papum Pare,True,name_exact,1.0,0.957,IND.3.12_1,IND.3.12_1,own
+arunachal pradesh,shi yomi district,IND.3.18_1,Arunachal Pradesh,West Siang,True,overlap,,0.937,IND.3.18_1,IND.3.18_1,own
+arunachal pradesh,siang district,IND.3.5_1,Arunachal Pradesh,East Siang,True,overlap,,0.953,IND.3.5_1,IND.3.5_1,own
+arunachal pradesh,tawang district,IND.3.13_1,Arunachal Pradesh,Tawang,True,name_exact,1.0,0.87,IND.3.13_1,IND.3.13_1,own
+arunachal pradesh,tirap district,IND.3.14_1,Arunachal Pradesh,Tirap,True,name_exact,1.0,0.889,IND.3.14_1,IND.3.14_1,own
+arunachal pradesh,upper siang district,IND.3.15_1,Arunachal Pradesh,Upper Siang,True,name_exact,1.0,0.971,IND.3.15_1,IND.3.15_1,own
+arunachal pradesh,upper subansiri district,IND.3.16_1,Arunachal Pradesh,Upper Subansiri,True,name_exact,1.0,0.984,IND.3.16_1,IND.3.16_1,own
+arunachal pradesh,west kameng district,IND.3.17_1,Arunachal Pradesh,West Kameng,True,name_exact,1.0,0.971,IND.3.17_1,IND.3.17_1,own
+arunachal pradesh,west siang district,IND.3.18_1,Arunachal Pradesh,West Siang,True,name_exact,1.0,0.969,IND.3.18_1,IND.3.18_1,own
+assam,bajali district,IND.4.2_1,Assam,Barpeta,True,overlap,,0.95,IND.4.2_1,IND.4.2_1,parent
+assam,baksa district,IND.4.1_1,Assam,Baksa,True,name_exact,1.0,0.946,IND.4.1_1,IND.4.1_1,own
+assam,barpeta district,IND.4.2_1,Assam,Barpeta,True,name_exact,1.0,0.95,IND.4.2_1,IND.4.2_1,own
+assam,biswanath district,IND.4.25_1,Assam,Sonitpur,True,overlap,,0.956,IND.4.25_1,IND.4.25_1,own
+assam,bongaigaon district,IND.4.3_1,Assam,Bongaigaon,True,name_exact,1.0,0.891,IND.4.3_1,IND.4.3_1,own
+assam,cachar district,IND.4.4_1,Assam,Cachar,True,name_exact,1.0,0.985,IND.4.4_1,IND.4.4_1,own
+assam,charaideo district,IND.4.24_1,Assam,Sivasagar,True,overlap,,0.964,IND.4.24_1,IND.4.24_1,own
+assam,chirang district,IND.4.5_1,Assam,Chirang,True,name_exact,1.0,0.672,IND.4.5_1,IND.4.5_1,own
+assam,darrang district,IND.4.6_1,Assam,Darrang,True,name_exact,1.0,0.921,IND.4.6_1,IND.4.6_1,own
+assam,dhemaji district,IND.4.7_1,Assam,Dhemaji,True,name_exact,1.0,0.9,IND.4.7_1,IND.4.7_1,own
+assam,dhubri district,IND.4.8_1,Assam,Dhubri,True,name_exact,1.0,0.914,IND.4.8_1,IND.4.8_1,own
+assam,dibrugarh district,IND.4.9_1,Assam,Dibrugarh,True,name_exact,1.0,0.947,IND.4.9_1,IND.4.9_1,own
+assam,dima hasao district,IND.4.10_1,Assam,Dima Hasao,True,name_exact,1.0,0.992,IND.4.10_1,IND.4.10_1,own
+assam,goalpara district,IND.4.11_1,Assam,Goalpara,True,name_exact,1.0,0.933,IND.4.11_1,IND.4.11_1,own
+assam,golaghat district,IND.4.12_1,Assam,Golaghat,True,name_exact,1.0,0.962,IND.4.12_1,IND.4.12_1,own
+assam,hailakandi district,IND.4.13_1,Assam,Hailakandi,True,name_exact,1.0,0.989,IND.4.13_1,IND.4.13_1,own
+assam,hojai district,IND.4.22_1,Assam,Nagaon,True,overlap,,0.988,IND.4.22_1,IND.4.22_1,own
+assam,jorhat district,IND.4.14_1,Assam,Jorhat,True,name_exact,1.0,0.974,IND.4.14_1,IND.4.14_1,own
+assam,kamrup district,IND.4.16_1,Assam,Kamrup,True,name_exact,1.0,0.971,IND.4.16_1,IND.4.16_1,own
+assam,kamrup metropolitan district,IND.4.15_1,Assam,Kamrup Metropolitan,True,name_exact,1.0,0.688,IND.4.15_1,IND.4.15_1,own
+assam,karbi anglong district,IND.4.17_1,Assam,Karbi Anglong,True,name_exact,1.0,0.986,IND.4.17_1,IND.4.17_1,own
+assam,kokrajhar district,IND.4.19_1,Assam,Kokrajhar,True,name_exact,1.0,0.848,IND.4.19_1,IND.4.19_1,own
+assam,lakhimpur district,IND.4.20_1,Assam,Lakhimpur,True,name_exact,1.0,0.974,IND.4.20_1,IND.4.20_1,own
+assam,majuli district,IND.4.14_1,Assam,Jorhat,True,overlap,,0.746,IND.4.14_1,IND.4.14_1,own
+assam,morigaon district,IND.4.21_1,Assam,Morigaon,True,name_exact,1.0,0.966,IND.4.21_1,IND.4.21_1,own
+assam,nagaon district,IND.4.22_1,Assam,Nagaon,True,name_exact,1.0,0.971,IND.4.22_1,IND.4.22_1,own
+assam,nalbari district,IND.4.23_1,Assam,Nalbari,True,name_exact,1.0,0.923,IND.4.23_1,IND.4.23_1,own
+assam,sivasagar district,IND.4.24_1,Assam,Sivasagar,True,name_exact,1.0,0.967,IND.4.24_1,IND.4.24_1,own
+assam,sonitpur district,IND.4.25_1,Assam,Sonitpur,True,name_exact,1.0,0.991,IND.4.25_1,IND.4.25_1,own
+assam,south salmara mankachar district,IND.4.8_1,Assam,Dhubri,True,overlap,,0.952,IND.4.8_1,IND.4.8_1,own
+assam,sribhumi district,IND.4.18_1,Assam,Karimganj,True,name_alias,1.0,0.977,IND.4.18_1,IND.4.18_1,own
+assam,tamulpur district,IND.4.1_1,Assam,Baksa,True,overlap,,0.946,IND.4.1_1,IND.4.1_1,parent
+assam,tinsukia district,IND.4.26_1,Assam,Tinsukia,True,name_exact,1.0,0.951,IND.4.26_1,IND.4.26_1,own
+assam,udalguri district,IND.4.27_1,Assam,Udalguri,True,name_exact,1.0,0.934,IND.4.27_1,IND.4.27_1,own
+assam,west karbi anglong district,IND.4.17_1,Assam,Karbi Anglong,True,overlap,,0.991,IND.4.17_1,IND.4.17_1,own
+bihar,araria district,IND.5.1_1,Bihar,Araria,True,name_exact,1.0,0.967,IND.5.1_1,IND.5.1_1,own
+bihar,arwal district,IND.5.2_1,Bihar,Arwal,True,name_exact,1.0,0.865,IND.5.2_1,IND.5.2_1,own
+bihar,aurangabad district,IND.5.3_1,Bihar,Aurangabad,True,name_exact,1.0,0.922,IND.5.3_1,IND.5.3_1,own
+bihar,banka district,IND.5.4_1,Bihar,Banka,True,name_exact,1.0,0.976,IND.5.4_1,IND.5.4_1,own
+bihar,begusarai district,IND.5.5_1,Bihar,Begusarai,True,name_exact,1.0,0.901,IND.5.5_1,IND.5.5_1,own
+bihar,bhagalpur district,IND.5.6_1,Bihar,Bhagalpur,True,name_exact,1.0,0.961,IND.5.6_1,IND.5.6_1,own
+bihar,bhojpur district,IND.5.7_1,Bihar,Bhojpur,True,name_exact,1.0,0.894,IND.5.7_1,IND.5.7_1,own
+bihar,buxar district,IND.5.8_1,Bihar,Buxar,True,name_exact,1.0,0.984,IND.5.8_1,IND.5.8_1,own
+bihar,darbhanga district,IND.5.9_1,Bihar,Darbhanga,True,name_exact,1.0,0.88,IND.5.9_1,IND.5.9_1,own
+bihar,gaya district,IND.5.10_1,Bihar,Gaya,True,name_exact,1.0,0.944,IND.5.10_1,IND.5.10_1,own
+bihar,gopalganj district,IND.5.11_1,Bihar,Gopalganj,True,name_exact,1.0,0.905,IND.5.11_1,IND.5.11_1,own
+bihar,jamui district,IND.5.12_1,Bihar,Jamui,True,name_exact,1.0,0.972,IND.5.12_1,IND.5.12_1,own
+bihar,jehanabad district,IND.5.13_1,Bihar,Jehanabad,True,name_exact,1.0,0.945,IND.5.13_1,IND.5.13_1,own
+bihar,kaimur district,IND.5.14_1,Bihar,Kaimur,True,name_exact,1.0,0.978,IND.5.14_1,IND.5.14_1,own
+bihar,katihar district,IND.5.15_1,Bihar,Katihar,True,name_exact,1.0,0.97,IND.5.15_1,IND.5.15_1,own
+bihar,khagaria district,IND.5.16_1,Bihar,Khagaria,True,name_exact,1.0,0.932,IND.5.16_1,IND.5.16_1,own
+bihar,kishanganj district,IND.5.17_1,Bihar,Kishanganj,True,name_exact,1.0,0.958,IND.5.17_1,IND.5.17_1,own
+bihar,lakhisarai district,IND.5.18_1,Bihar,Lakhisarai,True,name_exact,1.0,0.943,IND.5.18_1,IND.5.18_1,own
+bihar,madhepura district,IND.5.19_1,Bihar,Madhepura,True,name_exact,1.0,0.863,IND.5.19_1,IND.5.19_1,own
+bihar,madhubani district,IND.5.20_1,Bihar,Madhubani,True,name_exact,1.0,0.958,IND.5.20_1,IND.5.20_1,own
+bihar,munger district,IND.5.21_1,Bihar,Munger,True,name_exact,1.0,0.903,IND.5.21_1,IND.5.21_1,own
+bihar,muzaffarpur district,IND.5.22_1,Bihar,Muzaffarpur,True,name_exact,1.0,0.96,IND.5.22_1,IND.5.22_1,own
+bihar,nalanda district,IND.5.23_1,Bihar,Nalanda,True,name_exact,1.0,0.943,IND.5.23_1,IND.5.23_1,own
+bihar,nawada district,IND.5.24_1,Bihar,Nawada,True,name_exact,1.0,0.936,IND.5.24_1,IND.5.24_1,own
+bihar,pashchim champaran district,IND.5.25_1,Bihar,Pashchim Champaran,True,name_exact,1.0,0.982,IND.5.25_1,IND.5.25_1,own
+bihar,patna district,IND.5.26_1,Bihar,Patna,True,name_exact,1.0,0.887,IND.5.26_1,IND.5.26_1,own
+bihar,purbi champaran district,IND.5.27_1,Bihar,Purba Champaran,True,name_fuzzy,0.933,0.93,IND.5.27_1,IND.5.27_1,own
+bihar,purnea district,IND.5.28_1,Bihar,Purnia,True,name_alias,1.0,0.965,IND.5.28_1,IND.5.28_1,own
+bihar,rohtas district,IND.5.29_1,Bihar,Rohtas,True,name_exact,1.0,0.975,IND.5.29_1,IND.5.29_1,own
+bihar,saharsa district,IND.5.30_1,Bihar,Saharsa,True,name_exact,1.0,0.961,IND.5.30_1,IND.5.30_1,own
+bihar,samastipur district,IND.5.31_1,Bihar,Samastipur,True,name_exact,1.0,0.963,IND.5.31_1,IND.5.31_1,own
+bihar,saran district,IND.5.32_1,Bihar,Saran,True,name_exact,1.0,0.945,IND.5.32_1,IND.5.32_1,own
+bihar,sheikhpura district,IND.5.33_1,Bihar,Sheikhpura,True,name_exact,1.0,0.847,IND.5.33_1,IND.5.33_1,own
+bihar,sheohar district,IND.5.34_1,Bihar,Sheohar,True,name_exact,1.0,0.919,IND.5.34_1,IND.5.34_1,own
+bihar,sitamarhi district,IND.5.35_1,Bihar,Sitamarhi,True,name_exact,1.0,0.92,IND.5.35_1,IND.5.35_1,own
+bihar,siwan district,IND.5.36_1,Bihar,Siwan,True,name_exact,1.0,0.986,IND.5.36_1,IND.5.36_1,own
+bihar,supaul district,IND.5.37_1,Bihar,Supaul,True,name_exact,1.0,0.941,IND.5.37_1,IND.5.37_1,own
+bihar,vaishali district,IND.5.38_1,Bihar,Vaishali,True,name_exact,1.0,0.939,IND.5.38_1,IND.5.38_1,own
+chandigarh,chandigarh district,IND.6.1_1,Chandigarh,Chandigarh,True,name_exact,1.0,0.834,IND.6.1_1,IND.6.1_1,own
+chhattisgarh,balod district,IND.7.2_1,Chhattisgarh,Balod,True,name_exact,1.0,0.78,IND.7.2_1,IND.7.2_1,own
+chhattisgarh,balodabazar bhatapara district,IND.7.1_1,Chhattisgarh,Baloda Bazar,True,name_alias,1.0,0.986,IND.7.1_1,IND.7.1_1,own
+chhattisgarh,balrampur ramanujganj district,IND.7.3_1,Chhattisgarh,Balrampur,True,name_alias,1.0,0.791,IND.7.3_1,IND.7.3_1,own
+chhattisgarh,bastar district,IND.7.4_1,Chhattisgarh,Bastar,True,name_exact,1.0,0.97,IND.7.4_1,IND.7.4_1,own
+chhattisgarh,bemetara district,IND.7.5_1,Chhattisgarh,Bemetara,True,name_exact,1.0,0.97,IND.7.5_1,IND.7.5_1,own
+chhattisgarh,bijapur district,IND.7.6_1,Chhattisgarh,Bijapur,True,name_exact,1.0,0.932,IND.7.6_1,IND.7.6_1,own
+chhattisgarh,bilaspur district,IND.7.7_1,Chhattisgarh,Bilaspur,True,name_exact,1.0,0.78,IND.7.7_1,IND.7.7_1,own
+chhattisgarh,dantewada district,IND.7.8_1,Chhattisgarh,Dantewada,True,name_exact,1.0,0.912,IND.7.8_1,IND.7.8_1,own
+chhattisgarh,dhamtari district,IND.7.9_1,Chhattisgarh,Dhamtari,True,name_exact,1.0,0.972,IND.7.9_1,IND.7.9_1,own
+chhattisgarh,durg district,IND.7.10_1,Chhattisgarh,Durg,True,name_exact,1.0,0.973,IND.7.10_1,IND.7.10_1,own
+chhattisgarh,gariaband district,IND.7.11_1,Chhattisgarh,Gariaband,True,name_exact,1.0,0.839,IND.7.11_1,IND.7.11_1,own
+chhattisgarh,gaurela pendra marwahi district,IND.7.7_1,Chhattisgarh,Bilaspur,True,overlap,,0.966,IND.7.7_1,IND.7.7_1,own
+chhattisgarh,janjgir champa district,IND.7.12_1,Chhattisgarh,Janjgir-Champa,True,name_exact,1.0,0.843,IND.7.12_1,IND.7.12_1,own
+chhattisgarh,jashpur district,IND.7.13_1,Chhattisgarh,Jashpur,True,name_exact,1.0,0.982,IND.7.13_1,IND.7.13_1,own
+chhattisgarh,kabirdham district,IND.7.14_1,Chhattisgarh,Kabeerdham,True,name_alias,1.0,0.974,IND.7.14_1,IND.7.14_1,own
+chhattisgarh,khairagarh chhuikhadan gandai district,IND.7.23_1,Chhattisgarh,Rajnandgaon,True,overlap,,0.979,IND.7.23_1,IND.7.23_1,parent
+chhattisgarh,kondagaon district,IND.7.15_1,Chhattisgarh,Kondagaon,True,name_exact,1.0,0.955,IND.7.15_1,IND.7.15_1,own
+chhattisgarh,korba district,IND.7.16_1,Chhattisgarh,Korba,True,name_exact,1.0,0.981,IND.7.16_1,IND.7.16_1,own
+chhattisgarh,korea district,IND.7.17_1,Chhattisgarh,Koriya,True,name_alias,1.0,0.981,IND.7.17_1,IND.7.17_1,own
+chhattisgarh,mahasamund district,IND.7.18_1,Chhattisgarh,Mahasamund,True,name_exact,1.0,0.978,IND.7.18_1,IND.7.18_1,own
+chhattisgarh,manendragarh chirmiri bharatpur district,IND.7.17_1,Chhattisgarh,Koriya,True,overlap,,0.981,IND.7.17_1,IND.7.17_1,parent
+chhattisgarh,mohla manpur ambagarh chouki district,IND.7.23_1,Chhattisgarh,Rajnandgaon,True,overlap,,0.979,IND.7.23_1,IND.7.23_1,parent
+chhattisgarh,mungeli district,IND.7.19_1,Chhattisgarh,Mungeli,True,name_exact,1.0,0.817,IND.7.19_1,IND.7.19_1,own
+chhattisgarh,narayanpur district,IND.7.20_1,Chhattisgarh,Narayanpur,True,name_exact,1.0,0.937,IND.7.20_1,IND.7.20_1,own
+chhattisgarh,north bastar kanker district,IND.7.27_1,Chhattisgarh,Uttar Bastar Kanker,True,name_alias,1.0,0.951,IND.7.27_1,IND.7.27_1,own
+chhattisgarh,raigarh district,IND.7.21_1,Chhattisgarh,Raigarh,True,name_exact,1.0,0.969,IND.7.21_1,IND.7.21_1,own
+chhattisgarh,raipur district,IND.7.22_1,Chhattisgarh,Raipur,True,name_exact,1.0,0.987,IND.7.22_1,IND.7.22_1,own
+chhattisgarh,rajnandgaon district,IND.7.23_1,Chhattisgarh,Rajnandgaon,True,name_exact,1.0,0.979,IND.7.23_1,IND.7.23_1,own
+chhattisgarh,sakti district,IND.7.12_1,Chhattisgarh,Janjgir-Champa,True,overlap,,0.843,IND.7.12_1,IND.7.12_1,parent
+chhattisgarh,sarangarh bilaigarh district,IND.7.21_1,Chhattisgarh,Raigarh,True,overlap,,0.969,IND.7.21_1,IND.7.21_1,parent
+chhattisgarh,sukma district,IND.7.24_1,Chhattisgarh,Sukma,True,name_exact,1.0,0.878,IND.7.24_1,IND.7.24_1,own
+chhattisgarh,surajpur district,IND.7.25_1,Chhattisgarh,Surajpur,True,name_exact,1.0,0.914,IND.7.25_1,IND.7.25_1,own
+chhattisgarh,surguja district,IND.7.26_1,Chhattisgarh,Surguja,True,name_exact,1.0,0.782,IND.7.26_1,IND.7.26_1,own
+dadra and nagar haveli and daman and diu,dadra and nagar haveli district,IND.8.1_1,Dadra and Nagar Haveli,Dadra and Nagar Haveli,True,name_exact,1.0,0.892,IND.8.1_1,IND.8.1_1,own
+dadra and nagar haveli and daman and diu,daman district,IND.9.1_1,Daman and Diu,Daman,True,name_exact,1.0,0.625,IND.9.1_1,IND.9.1_1,own
+dadra and nagar haveli and daman and diu,diu district,IND.9.2_1,Daman and Diu,Diu,True,name_exact,1.0,0.501,IND.9.2_1,IND.9.2_1,own
+delhi,central district,IND.25.1_1,NCT of Delhi,West,True,overlap,,1.0,IND.25.1_1,IND.25.1_1,own
+delhi,central north district,IND.25.1_1,NCT of Delhi,West,True,single_region,,,,,none
+delhi,east district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.909,IND.25.1_1,IND.25.1_1,own
+delhi,new delhi district,IND.25.1_1,NCT of Delhi,West,True,overlap,,1.0,IND.25.1_1,IND.25.1_1,own
+delhi,north district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.973,IND.25.1_1,IND.25.1_1,own
+delhi,north east district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.92,IND.25.1_1,IND.25.1_1,own
+delhi,north west district,IND.25.1_1,NCT of Delhi,West,True,overlap,,1.0,IND.25.1_1,IND.25.1_1,own
+delhi,old delhi district,IND.25.1_1,NCT of Delhi,West,True,single_region,,,,,none
+delhi,outer north district,IND.25.1_1,NCT of Delhi,West,True,single_region,,,,,none
+delhi,shahdara district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.926,IND.25.1_1,IND.25.1_1,own
+delhi,south district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.922,IND.25.1_1,IND.25.1_1,own
+delhi,south east district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.916,IND.25.1_1,IND.25.1_1,own
+delhi,south west district,IND.25.1_1,NCT of Delhi,West,True,overlap,,0.953,IND.25.1_1,IND.25.1_1,own
+delhi,west district,IND.25.1_1,NCT of Delhi,West,True,name_exact,1.0,1.0,IND.25.1_1,IND.25.1_1,own
+goa,kushavati district,IND.10.2_1,Goa,South Goa,True,overlap,,0.994,IND.10.2_1,IND.10.2_1,parent
+goa,north goa district,IND.10.1_1,Goa,North Goa,True,name_exact,1.0,0.974,IND.10.1_1,IND.10.1_1,own
+goa,south goa district,IND.10.2_1,Goa,South Goa,True,name_exact,1.0,0.994,IND.10.2_1,IND.10.2_1,own
+gujarat,ahmedabad district,IND.11.1_1,Gujarat,Ahmadabad,True,name_fuzzy,0.889,0.91,IND.11.1_1,IND.11.1_1,own
+gujarat,amreli district,IND.11.2_1,Gujarat,Amreli,True,name_exact,1.0,0.958,IND.11.2_1,IND.11.2_1,own
+gujarat,anand district,IND.11.3_1,Gujarat,Anand,True,name_exact,1.0,0.972,IND.11.3_1,IND.11.3_1,own
+gujarat,aravalli district,IND.11.4_1,Gujarat,Aravalli,True,name_exact,1.0,0.979,IND.11.4_1,IND.11.4_1,own
+gujarat,banaskantha district,IND.11.5_1,Gujarat,Banas Kantha,True,name_fuzzy,1.0,0.983,IND.11.5_1,IND.11.5_1,own
+gujarat,bharuch district,IND.11.6_1,Gujarat,Bharuch,True,name_exact,1.0,0.976,IND.11.6_1,IND.11.6_1,own
+gujarat,bhavnagar district,IND.11.7_1,Gujarat,Bhavnagar,True,name_exact,1.0,0.955,IND.11.7_1,IND.11.7_1,own
+gujarat,botad district,IND.11.8_1,Gujarat,Botad,True,name_exact,1.0,0.587,IND.11.8_1,IND.11.8_1,own
+gujarat,chhotaudepur district,IND.11.9_1,Gujarat,Chhota Udaipur,True,name_fuzzy,0.88,0.983,IND.11.9_1,IND.11.9_1,own
+gujarat,dahod district,IND.11.10_1,Gujarat,Dahod,True,name_exact,1.0,0.902,IND.11.10_1,IND.11.10_1,own
+gujarat,dangs district,IND.11.31_1,Gujarat,The Dangs,True,name_alias,1.0,0.97,IND.11.31_1,IND.11.31_1,own
+gujarat,devbhumi dwarka district,IND.11.11_1,Gujarat,Devbhumi Dwarka,True,name_exact,1.0,0.974,IND.11.11_1,IND.11.11_1,own
+gujarat,gandhinagar district,IND.11.12_1,Gujarat,Gandhinagar,True,name_exact,1.0,0.779,IND.11.12_1,IND.11.12_1,own
+gujarat,gir somnath district,IND.11.13_1,Gujarat,Gir Somnath,True,name_exact,1.0,0.45,IND.11.15_1,IND.11.13_1,own
+gujarat,jamnagar district,IND.11.14_1,Gujarat,Jamnagar,True,name_exact,1.0,0.952,IND.11.14_1,IND.11.14_1,own
+gujarat,junagadh district,IND.11.15_1,Gujarat,Junagadh,True,name_exact,1.0,0.94,IND.11.15_1,IND.11.15_1,own
+gujarat,kachchh district,IND.11.16_1,Gujarat,Kachchh,True,name_exact,1.0,0.976,IND.11.16_1,IND.11.16_1,own
+gujarat,kheda district,IND.11.17_1,Gujarat,Kheda,True,name_exact,1.0,0.978,IND.11.17_1,IND.11.17_1,own
+gujarat,mahesana district,IND.11.18_1,Gujarat,Mahesana,True,name_exact,1.0,0.889,IND.11.18_1,IND.11.18_1,own
+gujarat,mahisagar district,IND.11.19_1,Gujarat,Mahisagar,True,name_exact,1.0,0.761,IND.11.19_1,IND.11.19_1,own
+gujarat,morbi district,IND.11.20_1,Gujarat,Morbi,True,name_exact,1.0,0.945,IND.11.20_1,IND.11.20_1,own
+gujarat,narmada district,IND.11.21_1,Gujarat,Narmada,True,name_exact,1.0,0.897,IND.11.21_1,IND.11.21_1,own
+gujarat,navsari district,IND.11.22_1,Gujarat,Navsari,True,name_exact,1.0,0.964,IND.11.22_1,IND.11.22_1,own
+gujarat,panchmahals district,IND.11.23_1,Gujarat,Panch Mahals,True,name_fuzzy,1.0,0.796,IND.11.23_1,IND.11.23_1,own
+gujarat,patan district,IND.11.24_1,Gujarat,Patan,True,name_exact,1.0,0.964,IND.11.24_1,IND.11.24_1,own
+gujarat,porbandar district,IND.11.25_1,Gujarat,Porbandar,True,name_exact,1.0,0.9,IND.11.25_1,IND.11.25_1,own
+gujarat,rajkot district,IND.11.26_1,Gujarat,Rajkot,True,name_exact,1.0,0.941,IND.11.26_1,IND.11.26_1,own
+gujarat,sabarkantha district,IND.11.27_1,Gujarat,Sabar Kantha,True,name_fuzzy,1.0,0.98,IND.11.27_1,IND.11.27_1,own
+gujarat,surat district,IND.11.28_1,Gujarat,Surat,True,name_exact,1.0,0.977,IND.11.28_1,IND.11.28_1,own
+gujarat,surendranagar district,IND.11.29_1,Gujarat,Surendranagar,True,name_exact,1.0,0.963,IND.11.29_1,IND.11.29_1,own
+gujarat,tapi district,IND.11.30_1,Gujarat,Tapi,True,name_exact,1.0,0.957,IND.11.30_1,IND.11.30_1,own
+gujarat,vadodara district,IND.11.32_1,Gujarat,Vadodara,True,name_exact,1.0,0.953,IND.11.32_1,IND.11.32_1,own
+gujarat,valsad district,IND.11.33_1,Gujarat,Valsad,True,name_exact,1.0,0.974,IND.11.33_1,IND.11.33_1,own
+gujarat,vav tharad district,IND.11.5_1,Gujarat,Banas Kantha,True,overlap,,0.983,IND.11.5_1,IND.11.5_1,parent
+haryana,ambala district,IND.12.1_1,Haryana,Ambala,True,name_exact,1.0,0.929,IND.12.1_1,IND.12.1_1,own
+haryana,bhiwani district,IND.12.2_1,Haryana,Bhiwani,True,name_exact,1.0,0.976,IND.12.2_1,IND.12.2_1,own
+haryana,charkhi dadri district,IND.12.2_1,Haryana,Bhiwani,True,overlap,,0.976,IND.12.2_1,IND.12.2_1,parent
+haryana,faridabad district,IND.12.3_1,Haryana,Faridabad,True,name_exact,1.0,0.962,IND.12.3_1,IND.12.3_1,own
+haryana,fatehabad district,IND.12.4_1,Haryana,Fatehabad,True,name_exact,1.0,0.95,IND.12.4_1,IND.12.4_1,own
+haryana,gurugram district,IND.12.5_1,Haryana,Gurgaon,True,name_alias,1.0,0.946,IND.12.5_1,IND.12.5_1,own
+haryana,hansi district,IND.12.6_1,Haryana,Hisar,True,overlap,,0.965,IND.12.6_1,IND.12.6_1,parent
+haryana,hisar district,IND.12.6_1,Haryana,Hisar,True,name_exact,1.0,0.965,IND.12.6_1,IND.12.6_1,own
+haryana,jhajjar district,IND.12.7_1,Haryana,Jhajjar,True,name_exact,1.0,0.936,IND.12.7_1,IND.12.7_1,own
+haryana,jind district,IND.12.8_1,Haryana,Jind,True,name_exact,1.0,0.944,IND.12.8_1,IND.12.8_1,own
+haryana,kaithal district,IND.12.9_1,Haryana,Kaithal,True,name_exact,1.0,0.938,IND.12.9_1,IND.12.9_1,own
+haryana,karnal district,IND.12.10_1,Haryana,Karnal,True,name_exact,1.0,0.958,IND.12.10_1,IND.12.10_1,own
+haryana,kurukshetra district,IND.12.11_1,Haryana,Kurukshetra,True,name_exact,1.0,0.894,IND.12.11_1,IND.12.11_1,own
+haryana,mahendragarh district,IND.12.12_1,Haryana,Mahendragarh,True,name_exact,1.0,0.949,IND.12.12_1,IND.12.12_1,own
+haryana,nuh district,IND.12.13_1,Haryana,Mewat,True,name_alias,1.0,0.89,IND.12.13_1,IND.12.13_1,own
+haryana,palwal district,IND.12.14_1,Haryana,Palwal,True,name_exact,1.0,0.659,IND.12.14_1,IND.12.14_1,own
+haryana,panchkula district,IND.12.15_1,Haryana,Panchkula,True,name_exact,1.0,0.742,IND.12.15_1,IND.12.15_1,own
+haryana,panipat district,IND.12.16_1,Haryana,Panipat,True,name_exact,1.0,0.928,IND.12.16_1,IND.12.16_1,own
+haryana,rewari district,IND.12.17_1,Haryana,Rewari,True,name_exact,1.0,0.795,IND.12.17_1,IND.12.17_1,own
+haryana,rohtak district,IND.12.18_1,Haryana,Rohtak,True,name_exact,1.0,0.919,IND.12.18_1,IND.12.18_1,own
+haryana,sirsa district,IND.12.19_1,Haryana,Sirsa,True,name_exact,1.0,0.968,IND.12.19_1,IND.12.19_1,own
+haryana,sonipat district,IND.12.20_1,Haryana,Sonipat,True,name_exact,1.0,0.963,IND.12.20_1,IND.12.20_1,own
+haryana,yamunanagar district,IND.12.21_1,Haryana,Yamunanagar,True,name_exact,1.0,0.731,IND.12.21_1,IND.12.21_1,own
+himachal pradesh,bilaspur district,IND.13.1_1,Himachal Pradesh,Bilaspur,True,name_exact,1.0,0.924,IND.13.1_1,IND.13.1_1,own
+himachal pradesh,chamba district,IND.13.2_1,Himachal Pradesh,Chamba,True,name_exact,1.0,0.96,IND.13.2_1,IND.13.2_1,own
+himachal pradesh,hamirpur district,IND.13.3_1,Himachal Pradesh,Hamirpur,True,name_exact,1.0,0.928,IND.13.3_1,IND.13.3_1,own
+himachal pradesh,kangra district,IND.13.4_1,Himachal Pradesh,Kangra,True,name_exact,1.0,0.959,IND.13.4_1,IND.13.4_1,own
+himachal pradesh,kinnaur district,IND.13.5_1,Himachal Pradesh,Kinnaur,True,name_exact,1.0,0.966,IND.13.5_1,IND.13.5_1,own
+himachal pradesh,kullu district,IND.13.6_1,Himachal Pradesh,Kullu,True,name_exact,1.0,0.964,IND.13.6_1,IND.13.6_1,own
+himachal pradesh,lahaul and spiti district,IND.13.7_1,Himachal Pradesh,Lahul & Spiti,True,name_fuzzy,0.968,0.969,IND.13.7_1,IND.13.7_1,own
+himachal pradesh,mandi district,IND.13.8_1,Himachal Pradesh,Mandi,True,name_exact,1.0,0.963,IND.13.8_1,IND.13.8_1,own
+himachal pradesh,shimla district,IND.13.9_1,Himachal Pradesh,Shimla,True,name_exact,1.0,0.95,IND.13.9_1,IND.13.9_1,own
+himachal pradesh,sirmaur district,IND.13.10_1,Himachal Pradesh,Sirmaur,True,name_exact,1.0,0.948,IND.13.10_1,IND.13.10_1,own
+himachal pradesh,solan district,IND.13.11_1,Himachal Pradesh,Solan,True,name_exact,1.0,0.943,IND.13.11_1,IND.13.11_1,own
+himachal pradesh,una district,IND.13.12_1,Himachal Pradesh,Una,True,name_exact,1.0,0.936,IND.13.12_1,IND.13.12_1,own
+jammu and kashmir,anantnag district,IND.14.1_1,Jammu and Kashmir,Anantnag,False,name_exact,1.0,0.918,IND.14.1_1,IND.14.1_1,own
+jammu and kashmir,bandipore district,IND.14.3_1,Jammu and Kashmir,Bandipore,False,name_exact,1.0,0.797,IND.14.3_1,IND.14.3_1,own
+jammu and kashmir,baramulla district,IND.14.4_1,Jammu and Kashmir,Baramulla,False,name_exact,1.0,0.861,IND.14.4_1,IND.14.4_1,own
+jammu and kashmir,budgam district,IND.14.2_1,Jammu and Kashmir,Badgam,False,name_alias,1.0,0.733,IND.14.2_1,IND.14.2_1,own
+jammu and kashmir,doda district,IND.14.5_1,Jammu and Kashmir,Doda,False,name_exact,1.0,0.951,IND.14.5_1,IND.14.5_1,own
+jammu and kashmir,ganderbal district,IND.14.6_1,Jammu and Kashmir,Ganderbal,False,name_exact,1.0,0.767,IND.14.6_1,IND.14.6_1,own
+jammu and kashmir,jammu district,IND.14.7_1,Jammu and Kashmir,Jammu,False,name_exact,1.0,0.909,IND.14.7_1,IND.14.7_1,own
+jammu and kashmir,kathua district,IND.14.9_1,Jammu and Kashmir,Kathua,False,name_exact,1.0,0.937,IND.14.9_1,IND.14.9_1,own
+jammu and kashmir,kishtwar district,IND.14.10_1,Jammu and Kashmir,Kishtwar,False,name_exact,1.0,0.927,IND.14.10_1,IND.14.10_1,own
+jammu and kashmir,kulgam district,IND.14.11_1,Jammu and Kashmir,Kulgam,False,name_exact,1.0,0.851,IND.14.11_1,IND.14.11_1,own
+jammu and kashmir,kupwara district,IND.14.12_1,Jammu and Kashmir,Kupwara,False,name_exact,1.0,0.889,IND.14.12_1,IND.14.12_1,own
+jammu and kashmir,mirpur district,,,,False,unmatched,,,,,none
+jammu and kashmir,muzaffarabad district,,,,False,unmatched,,,,,none
+jammu and kashmir,poonch district,IND.14.14_1,Jammu and Kashmir,Poonch,False,name_exact,1.0,0.791,IND.14.14_1,IND.14.14_1,own
+jammu and kashmir,pulwama district,IND.14.15_1,Jammu and Kashmir,Pulwama,False,name_exact,1.0,0.662,IND.14.15_1,IND.14.15_1,own
+jammu and kashmir,rajouri district,IND.14.16_1,Jammu and Kashmir,Rajouri,False,name_exact,1.0,0.897,IND.14.16_1,IND.14.16_1,own
+jammu and kashmir,ramban district,IND.14.17_1,Jammu and Kashmir,Ramban,False,name_exact,1.0,0.743,IND.14.17_1,IND.14.17_1,own
+jammu and kashmir,reasi district,IND.14.18_1,Jammu and Kashmir,Reasi,False,name_exact,1.0,0.847,IND.14.18_1,IND.14.18_1,own
+jammu and kashmir,samba district,IND.14.19_1,Jammu and Kashmir,Samba,False,name_exact,1.0,0.885,IND.14.19_1,IND.14.19_1,own
+jammu and kashmir,shopian district,IND.14.20_1,Jammu and Kashmir,Shupiyan,False,name_alias,1.0,0.67,IND.14.20_1,IND.14.20_1,own
+jammu and kashmir,srinagar district,IND.14.21_1,Jammu and Kashmir,Srinagar,False,name_exact,1.0,0.692,IND.14.21_1,IND.14.21_1,own
+jammu and kashmir,udhampur district,IND.14.22_1,Jammu and Kashmir,Udhampur,False,name_exact,1.0,0.959,IND.14.22_1,IND.14.22_1,own
+jharkhand,bokaro district,IND.15.1_1,Jharkhand,Bokaro,True,name_exact,1.0,0.956,IND.15.1_1,IND.15.1_1,own
+jharkhand,chatra district,IND.15.2_1,Jharkhand,Chatra,True,name_exact,1.0,0.946,IND.15.2_1,IND.15.2_1,own
+jharkhand,deoghar district,IND.15.3_1,Jharkhand,Deoghar,True,name_exact,1.0,0.974,IND.15.3_1,IND.15.3_1,own
+jharkhand,dhanbad district,IND.15.4_1,Jharkhand,Dhanbad,True,name_exact,1.0,0.961,IND.15.4_1,IND.15.4_1,own
+jharkhand,dumka district,IND.15.5_1,Jharkhand,Dumka,True,name_exact,1.0,0.984,IND.15.5_1,IND.15.5_1,own
+jharkhand,east singhbhum district,IND.15.19_1,Jharkhand,Purbi Singhbhum,True,name_alias,1.0,0.976,IND.15.19_1,IND.15.19_1,own
+jharkhand,garhwa district,IND.15.6_1,Jharkhand,Garhwa,True,name_exact,1.0,0.966,IND.15.6_1,IND.15.6_1,own
+jharkhand,giridih district,IND.15.7_1,Jharkhand,Giridih,True,name_exact,1.0,0.949,IND.15.7_1,IND.15.7_1,own
+jharkhand,godda district,IND.15.8_1,Jharkhand,Godda,True,name_exact,1.0,0.951,IND.15.8_1,IND.15.8_1,own
+jharkhand,gumla district,IND.15.9_1,Jharkhand,Gumla,True,name_exact,1.0,0.978,IND.15.9_1,IND.15.9_1,own
+jharkhand,hazaribag district,IND.15.10_1,Jharkhand,Hazaribagh,True,name_fuzzy,0.947,0.963,IND.15.10_1,IND.15.10_1,own
+jharkhand,jamtara district,IND.15.11_1,Jharkhand,Jamtara,True,name_exact,1.0,0.898,IND.15.11_1,IND.15.11_1,own
+jharkhand,khunti district,IND.15.12_1,Jharkhand,Khunti,True,name_exact,1.0,0.95,IND.15.12_1,IND.15.12_1,own
+jharkhand,koderma district,IND.15.13_1,Jharkhand,Kodarma,True,name_fuzzy,0.857,0.695,IND.15.13_1,IND.15.13_1,own
+jharkhand,latehar district,IND.15.14_1,Jharkhand,Latehar,True,name_exact,1.0,0.979,IND.15.14_1,IND.15.14_1,own
+jharkhand,lohardaga district,IND.15.15_1,Jharkhand,Lohardaga,True,name_exact,1.0,0.803,IND.15.15_1,IND.15.15_1,own
+jharkhand,pakur district,IND.15.16_1,Jharkhand,Pakur,True,name_exact,1.0,0.974,IND.15.16_1,IND.15.16_1,own
+jharkhand,palamu district,IND.15.17_1,Jharkhand,Palamu,True,name_exact,1.0,0.968,IND.15.17_1,IND.15.17_1,own
+jharkhand,ramgarh district,IND.15.20_1,Jharkhand,Ramgarh,True,name_exact,1.0,0.937,IND.15.20_1,IND.15.20_1,own
+jharkhand,ranchi district,IND.15.21_1,Jharkhand,Ranchi,True,name_exact,1.0,0.933,IND.15.21_1,IND.15.21_1,own
+jharkhand,sahibganj district,IND.15.22_1,Jharkhand,Sahibganj,True,name_exact,1.0,0.969,IND.15.22_1,IND.15.22_1,own
+jharkhand,seraikela kharsawan district,IND.15.23_1,Jharkhand,Saraikela-kharsawan,True,name_fuzzy,0.947,0.975,IND.15.23_1,IND.15.23_1,own
+jharkhand,simdega district,IND.15.24_1,Jharkhand,Simdega,True,name_exact,1.0,0.982,IND.15.24_1,IND.15.24_1,own
+jharkhand,west singhbhum district,IND.15.18_1,Jharkhand,Pashchimi Singhbhum,True,name_alias,1.0,0.986,IND.15.18_1,IND.15.18_1,own
+karnataka,bagalkote district,IND.16.1_1,Karnataka,Bagalkot,True,name_fuzzy,0.941,0.971,IND.16.1_1,IND.16.1_1,own
+karnataka,ballari district,IND.16.5_1,Karnataka,Bellary,True,name_alias,1.0,0.981,IND.16.5_1,IND.16.5_1,own
+karnataka,belagavi district,IND.16.4_1,Karnataka,Belgaum,True,name_alias,1.0,0.985,IND.16.4_1,IND.16.4_1,own
+karnataka,bengaluru rural district,IND.16.2_1,Karnataka,Bangalore Rural,True,name_alias,1.0,0.885,IND.16.2_1,IND.16.2_1,own
+karnataka,bengaluru south district,IND.16.25_1,Karnataka,Ramanagara,True,name_alias,1.0,0.951,IND.16.25_1,IND.16.25_1,own
+karnataka,bengaluru urban district,IND.16.3_1,Karnataka,Bangalore,True,name_alias,1.0,0.956,IND.16.3_1,IND.16.3_1,own
+karnataka,bidar district,IND.16.6_1,Karnataka,Bidar,True,name_exact,1.0,0.986,IND.16.6_1,IND.16.6_1,own
+karnataka,chamarajanagar district,IND.16.8_1,Karnataka,Chamrajnagar,True,name_fuzzy,0.923,0.946,IND.16.8_1,IND.16.8_1,own
+karnataka,chikkaballapur district,IND.16.9_1,Karnataka,Chikballapura,True,name_fuzzy,0.889,0.957,IND.16.9_1,IND.16.9_1,own
+karnataka,chikkamagaluru district,IND.16.10_1,Karnataka,Chikmagalur,True,name_fuzzy,0.88,0.98,IND.16.10_1,IND.16.10_1,own
+karnataka,chitradurga district,IND.16.11_1,Karnataka,Chitradurga,True,name_exact,1.0,0.979,IND.16.11_1,IND.16.11_1,own
+karnataka,dakshina kannada district,IND.16.12_1,Karnataka,Dakshina Kannada,True,name_exact,1.0,0.86,IND.16.12_1,IND.16.12_1,own
+karnataka,davanagere district,IND.16.13_1,Karnataka,Davanagere,True,name_exact,1.0,0.979,IND.16.13_1,IND.16.13_1,own
+karnataka,dharwad district,IND.16.14_1,Karnataka,Dharwad,True,name_exact,1.0,0.985,IND.16.14_1,IND.16.14_1,own
+karnataka,gadag district,IND.16.15_1,Karnataka,Gadag,True,name_exact,1.0,0.983,IND.16.15_1,IND.16.15_1,own
+karnataka,hassan district,IND.16.17_1,Karnataka,Hassan,True,name_exact,1.0,0.975,IND.16.17_1,IND.16.17_1,own
+karnataka,haveri district,IND.16.18_1,Karnataka,Haveri,True,name_exact,1.0,0.984,IND.16.18_1,IND.16.18_1,own
+karnataka,kalaburagi district,IND.16.16_1,Karnataka,Gulbarga,True,name_alias,1.0,0.988,IND.16.16_1,IND.16.16_1,own
+karnataka,kodagu district,IND.16.19_1,Karnataka,Kodagu,True,name_exact,1.0,0.963,IND.16.19_1,IND.16.19_1,own
+karnataka,kolar district,IND.16.20_1,Karnataka,Kolar,True,name_exact,1.0,0.93,IND.16.20_1,IND.16.20_1,own
+karnataka,koppal district,IND.16.21_1,Karnataka,Koppal,True,name_exact,1.0,0.971,IND.16.21_1,IND.16.21_1,own
+karnataka,mandya district,IND.16.22_1,Karnataka,Mandya,True,name_exact,1.0,0.96,IND.16.22_1,IND.16.22_1,own
+karnataka,mysuru district,IND.16.23_1,Karnataka,Mysore,True,name_alias,1.0,0.947,IND.16.23_1,IND.16.23_1,own
+karnataka,raichur district,IND.16.24_1,Karnataka,Raichur,True,name_exact,1.0,0.986,IND.16.24_1,IND.16.24_1,own
+karnataka,shivamogga district,IND.16.26_1,Karnataka,Shimoga,True,name_alias,1.0,0.891,IND.16.26_1,IND.16.26_1,own
+karnataka,tumakuru district,IND.16.27_1,Karnataka,Tumkur,True,name_fuzzy,0.857,0.966,IND.16.27_1,IND.16.27_1,own
+karnataka,udupi district,IND.16.28_1,Karnataka,Udupi,True,name_exact,1.0,0.953,IND.16.28_1,IND.16.28_1,own
+karnataka,uttara kannada district,IND.16.29_1,Karnataka,Uttara Kannada,True,name_exact,1.0,0.983,IND.16.29_1,IND.16.29_1,own
+karnataka,vijayanagara district,IND.16.5_1,Karnataka,Bellary,True,overlap,,0.981,IND.16.5_1,IND.16.5_1,parent
+karnataka,vijayapura district,IND.16.7_1,Karnataka,Bijapur,True,name_alias,1.0,0.992,IND.16.7_1,IND.16.7_1,own
+karnataka,yadgiri district,IND.16.30_1,Karnataka,Yadgir,True,name_fuzzy,0.923,0.98,IND.16.30_1,IND.16.30_1,own
+kerala,alappuzha district,IND.17.1_1,Kerala,Alappuzha,True,name_exact,1.0,0.844,IND.17.1_1,IND.17.1_1,own
+kerala,ernakulam district,IND.17.2_1,Kerala,Ernakulam,True,name_exact,1.0,0.716,IND.17.2_1,IND.17.2_1,own
+kerala,idukki district,IND.17.3_1,Kerala,Idukki,True,name_exact,1.0,0.938,IND.17.3_1,IND.17.3_1,own
+kerala,kannur district,IND.17.4_1,Kerala,Kannur,True,name_exact,1.0,0.914,IND.17.4_1,IND.17.4_1,own
+kerala,kasargod district,IND.17.5_1,Kerala,Kasaragod,True,name_fuzzy,0.941,0.955,IND.17.5_1,IND.17.5_1,own
+kerala,kollam district,IND.17.6_1,Kerala,Kollam,True,name_exact,1.0,0.917,IND.17.6_1,IND.17.6_1,own
+kerala,kottayam district,IND.17.7_1,Kerala,Kottayam,True,name_exact,1.0,0.914,IND.17.7_1,IND.17.7_1,own
+kerala,kozhikode district,IND.17.8_1,Kerala,Kozhikode,True,name_exact,1.0,0.95,IND.17.8_1,IND.17.8_1,own
+kerala,malappuram district,IND.17.9_1,Kerala,Malappuram,True,name_exact,1.0,0.963,IND.17.9_1,IND.17.9_1,own
+kerala,palakkad district,IND.17.10_1,Kerala,Palakkad,True,name_exact,1.0,0.948,IND.17.10_1,IND.17.10_1,own
+kerala,pathanamthitta district,IND.17.11_1,Kerala,Pathanamthitta,True,name_exact,1.0,0.925,IND.17.11_1,IND.17.11_1,own
+kerala,thiruvananthapuram district,IND.17.12_1,Kerala,Thiruvananthapuram,True,name_exact,1.0,0.905,IND.17.12_1,IND.17.12_1,own
+kerala,thrissur district,IND.17.13_1,Kerala,Thrissur,True,name_exact,1.0,0.942,IND.17.13_1,IND.17.13_1,own
+kerala,wayanad district,IND.17.14_1,Kerala,Wayanad,True,name_exact,1.0,0.966,IND.17.14_1,IND.17.14_1,own
+ladakh,kargil district,IND.14.8_1,Jammu and Kashmir,Kargil,False,name_exact,1.0,0.932,IND.14.8_1,IND.14.8_1,own
+ladakh,leh ladakh district,IND.14.13_1,Jammu and Kashmir,Leh (Ladakh),False,name_exact,1.0,0.598,IND.14.13_1,IND.14.13_1,own
+lakshadweep,lakshadweep district,IND.18.1_1,Lakshadweep,Lakshadweep,True,name_exact,1.0,0.142,IND.18.1_1,,own
+madhya pradesh,agar malwa district,IND.19.1_1,Madhya Pradesh,Agar Malwa,True,name_exact,1.0,0.967,IND.19.1_1,IND.19.1_1,own
+madhya pradesh,alirajpur district,IND.19.2_1,Madhya Pradesh,Alirajpur,True,name_exact,1.0,0.981,IND.19.2_1,IND.19.2_1,own
+madhya pradesh,anuppur district,IND.19.3_1,Madhya Pradesh,Anuppur,True,name_exact,1.0,0.482,IND.19.3_1,IND.19.3_1,own
+madhya pradesh,ashoknagar district,IND.19.4_1,Madhya Pradesh,Ashoknagar,True,name_exact,1.0,0.972,IND.19.4_1,IND.19.4_1,own
+madhya pradesh,balaghat district,IND.19.5_1,Madhya Pradesh,Balaghat,True,name_exact,1.0,0.975,IND.19.5_1,IND.19.5_1,own
+madhya pradesh,barwani district,IND.19.6_1,Madhya Pradesh,Barwani,True,name_exact,1.0,0.989,IND.19.6_1,IND.19.6_1,own
+madhya pradesh,betul district,IND.19.7_1,Madhya Pradesh,Betul,True,name_exact,1.0,0.986,IND.19.7_1,IND.19.7_1,own
+madhya pradesh,bhind district,IND.19.8_1,Madhya Pradesh,Bhind,True,name_exact,1.0,0.961,IND.19.8_1,IND.19.8_1,own
+madhya pradesh,bhopal district,IND.19.9_1,Madhya Pradesh,Bhopal,True,name_exact,1.0,0.939,IND.19.9_1,IND.19.9_1,own
+madhya pradesh,burhanpur district,IND.19.10_1,Madhya Pradesh,Burhanpur,True,name_exact,1.0,0.989,IND.19.10_1,IND.19.10_1,own
+madhya pradesh,chhatarpur district,IND.19.11_1,Madhya Pradesh,Chhatarpur,True,name_exact,1.0,0.962,IND.19.11_1,IND.19.11_1,own
+madhya pradesh,chhindwara district,IND.19.12_1,Madhya Pradesh,Chhindwara,True,name_exact,1.0,0.984,IND.19.12_1,IND.19.12_1,own
+madhya pradesh,damoh district,IND.19.13_1,Madhya Pradesh,Damoh,True,name_exact,1.0,0.973,IND.19.13_1,IND.19.13_1,own
+madhya pradesh,datia district,IND.19.14_1,Madhya Pradesh,Datia,True,name_exact,1.0,0.949,IND.19.14_1,IND.19.14_1,own
+madhya pradesh,dewas district,IND.19.15_1,Madhya Pradesh,Dewas,True,name_exact,1.0,0.967,IND.19.15_1,IND.19.15_1,own
+madhya pradesh,dhar district,IND.19.16_1,Madhya Pradesh,Dhar,True,name_exact,1.0,0.985,IND.19.16_1,IND.19.16_1,own
+madhya pradesh,dindori district,IND.19.17_1,Madhya Pradesh,Dindori,True,name_exact,1.0,0.965,IND.19.17_1,IND.19.17_1,own
+madhya pradesh,guna district,IND.19.19_1,Madhya Pradesh,Guna,True,name_exact,1.0,0.969,IND.19.19_1,IND.19.19_1,own
+madhya pradesh,gwalior district,IND.19.20_1,Madhya Pradesh,Gwalior,True,name_exact,1.0,0.97,IND.19.20_1,IND.19.20_1,own
+madhya pradesh,harda district,IND.19.21_1,Madhya Pradesh,Harda,True,name_exact,1.0,0.958,IND.19.21_1,IND.19.21_1,own
+madhya pradesh,indore district,IND.19.23_1,Madhya Pradesh,Indore,True,name_exact,1.0,0.976,IND.19.23_1,IND.19.23_1,own
+madhya pradesh,jabalpur district,IND.19.24_1,Madhya Pradesh,Jabalpur,True,name_exact,1.0,0.762,IND.19.24_1,IND.19.24_1,own
+madhya pradesh,jhabua district,IND.19.25_1,Madhya Pradesh,Jhabua,True,name_exact,1.0,0.979,IND.19.25_1,IND.19.25_1,own
+madhya pradesh,katni district,IND.19.26_1,Madhya Pradesh,Katni,True,name_exact,1.0,0.968,IND.19.26_1,IND.19.26_1,own
+madhya pradesh,khandwa district,IND.19.18_1,Madhya Pradesh,East Nimar,True,name_alias,1.0,0.965,IND.19.18_1,IND.19.18_1,own
+madhya pradesh,khargone district,IND.19.51_1,Madhya Pradesh,West Nimar,True,name_alias,1.0,0.987,IND.19.51_1,IND.19.51_1,own
+madhya pradesh,maihar district,IND.19.38_1,Madhya Pradesh,Satna,True,overlap,,0.959,IND.19.38_1,IND.19.38_1,parent
+madhya pradesh,mandla district,IND.19.27_1,Madhya Pradesh,Mandla,True,name_exact,1.0,0.89,IND.19.27_1,IND.19.27_1,own
+madhya pradesh,mandsaur district,IND.19.28_1,Madhya Pradesh,Mandsaur,True,name_exact,1.0,0.97,IND.19.28_1,IND.19.28_1,own
+madhya pradesh,mauganj district,IND.19.36_1,Madhya Pradesh,Rewa,True,overlap,,0.967,IND.19.36_1,IND.19.36_1,parent
+madhya pradesh,morena district,IND.19.29_1,Madhya Pradesh,Morena,True,name_exact,1.0,0.945,IND.19.29_1,IND.19.29_1,own
+madhya pradesh,narmadapuram district,IND.19.22_1,Madhya Pradesh,Hoshangabad,True,name_alias,1.0,0.975,IND.19.22_1,IND.19.22_1,own
+madhya pradesh,narsinghpur district,IND.19.30_1,Madhya Pradesh,Narsimhapur,True,name_alias,1.0,0.97,IND.19.30_1,IND.19.30_1,own
+madhya pradesh,neemuch district,IND.19.31_1,Madhya Pradesh,Neemuch,True,name_exact,1.0,0.936,IND.19.31_1,IND.19.31_1,own
+madhya pradesh,niwari district,IND.19.47_1,Madhya Pradesh,Tikamgarh,True,overlap,,0.932,IND.19.47_1,IND.19.47_1,own
+madhya pradesh,pandhurna district,IND.19.12_1,Madhya Pradesh,Chhindwara,True,overlap,,0.984,IND.19.12_1,IND.19.12_1,parent
+madhya pradesh,panna district,IND.19.32_1,Madhya Pradesh,Panna,True,name_exact,1.0,0.973,IND.19.32_1,IND.19.32_1,own
+madhya pradesh,raisen district,IND.19.33_1,Madhya Pradesh,Raisen,True,name_exact,1.0,0.972,IND.19.33_1,IND.19.33_1,own
+madhya pradesh,rajgarh district,IND.19.34_1,Madhya Pradesh,Rajgarh,True,name_exact,1.0,0.973,IND.19.34_1,IND.19.34_1,own
+madhya pradesh,ratlam district,IND.19.35_1,Madhya Pradesh,Ratlam,True,name_exact,1.0,0.974,IND.19.35_1,IND.19.35_1,own
+madhya pradesh,rewa district,IND.19.36_1,Madhya Pradesh,Rewa,True,name_exact,1.0,0.967,IND.19.36_1,IND.19.36_1,own
+madhya pradesh,sagar district,IND.19.37_1,Madhya Pradesh,Sagar,True,name_exact,1.0,0.972,IND.19.37_1,IND.19.37_1,own
+madhya pradesh,satna district,IND.19.38_1,Madhya Pradesh,Satna,True,name_exact,1.0,0.959,IND.19.38_1,IND.19.38_1,own
+madhya pradesh,sehore district,IND.19.39_1,Madhya Pradesh,Sehore,True,name_exact,1.0,0.961,IND.19.39_1,IND.19.39_1,own
+madhya pradesh,seoni district,IND.19.40_1,Madhya Pradesh,Seoni,True,name_exact,1.0,0.981,IND.19.40_1,IND.19.40_1,own
+madhya pradesh,shahdol district,IND.19.41_1,Madhya Pradesh,Shahdol,True,name_exact,1.0,0.955,IND.19.41_1,IND.19.41_1,own
+madhya pradesh,shajapur district,IND.19.42_1,Madhya Pradesh,Shajapur,True,name_exact,1.0,0.982,IND.19.42_1,IND.19.42_1,own
+madhya pradesh,sheopur district,IND.19.43_1,Madhya Pradesh,Sheopur,True,name_exact,1.0,0.949,IND.19.43_1,IND.19.43_1,own
+madhya pradesh,shivpuri district,IND.19.44_1,Madhya Pradesh,Shivpuri,True,name_exact,1.0,0.97,IND.19.44_1,IND.19.44_1,own
+madhya pradesh,sidhi district,IND.19.45_1,Madhya Pradesh,Sidhi,True,name_exact,1.0,0.978,IND.19.45_1,IND.19.45_1,own
+madhya pradesh,singrauli district,IND.19.46_1,Madhya Pradesh,Singrauli,True,name_exact,1.0,0.952,IND.19.46_1,IND.19.46_1,own
+madhya pradesh,tikamgarh district,IND.19.47_1,Madhya Pradesh,Tikamgarh,True,name_exact,1.0,0.968,IND.19.47_1,IND.19.47_1,own
+madhya pradesh,ujjain district,IND.19.48_1,Madhya Pradesh,Ujjain,True,name_exact,1.0,0.961,IND.19.48_1,IND.19.48_1,own
+madhya pradesh,umaria district,IND.19.49_1,Madhya Pradesh,Umaria,True,name_exact,1.0,0.781,IND.19.49_1,IND.19.49_1,own
+madhya pradesh,vidisha district,IND.19.50_1,Madhya Pradesh,Vidisha,True,name_exact,1.0,0.974,IND.19.50_1,IND.19.50_1,own
+maharashtra,ahilyanagar district,IND.20.1_1,Maharashtra,Ahmadnagar,True,name_alias,1.0,0.94,IND.20.1_1,IND.20.1_1,own
+maharashtra,akola district,IND.20.2_1,Maharashtra,Akola,True,name_exact,1.0,0.99,IND.20.2_1,IND.20.2_1,own
+maharashtra,amravati district,IND.20.3_1,Maharashtra,Amravati,True,name_exact,1.0,0.989,IND.20.3_1,IND.20.3_1,own
+maharashtra,beed district,IND.20.6_1,Maharashtra,Bid,True,name_alias,1.0,0.991,IND.20.6_1,IND.20.6_1,own
+maharashtra,bhandara district,IND.20.5_1,Maharashtra,Bhandara,True,name_exact,1.0,0.902,IND.20.5_1,IND.20.5_1,own
+maharashtra,buldhana district,IND.20.7_1,Maharashtra,Buldana,True,name_fuzzy,0.933,0.978,IND.20.7_1,IND.20.7_1,own
+maharashtra,chandrapur district,IND.20.8_1,Maharashtra,Chandrapur,True,name_exact,1.0,0.988,IND.20.8_1,IND.20.8_1,own
+maharashtra,chhatrapati sambhaji nagar district,IND.20.4_1,Maharashtra,Aurangabad,True,name_alias,1.0,0.982,IND.20.4_1,IND.20.4_1,own
+maharashtra,dharashiv district,IND.20.23_1,Maharashtra,Osmanabad,True,name_alias,1.0,0.992,IND.20.23_1,IND.20.23_1,own
+maharashtra,dhule district,IND.20.9_1,Maharashtra,Dhule,True,name_exact,1.0,0.991,IND.20.9_1,IND.20.9_1,own
+maharashtra,gadchiroli district,IND.20.10_1,Maharashtra,Garhchiroli,True,name_fuzzy,0.857,0.984,IND.20.10_1,IND.20.10_1,own
+maharashtra,gondia district,IND.20.11_1,Maharashtra,Gondiya,True,name_fuzzy,0.923,0.819,IND.20.11_1,IND.20.11_1,own
+maharashtra,hingoli district,IND.20.12_1,Maharashtra,Hingoli,True,name_exact,1.0,0.931,IND.20.12_1,IND.20.12_1,own
+maharashtra,jalgaon district,IND.20.13_1,Maharashtra,Jalgaon,True,name_exact,1.0,0.995,IND.20.13_1,IND.20.13_1,own
+maharashtra,jalna district,IND.20.14_1,Maharashtra,Jalna,True,name_exact,1.0,0.992,IND.20.14_1,IND.20.14_1,own
+maharashtra,kolhapur district,IND.20.15_1,Maharashtra,Kolhapur,True,name_exact,1.0,0.974,IND.20.15_1,IND.20.15_1,own
+maharashtra,latur district,IND.20.16_1,Maharashtra,Latur,True,name_exact,1.0,0.988,IND.20.16_1,IND.20.16_1,own
+maharashtra,mumbai district,IND.20.17_1,Maharashtra,Mumbai City,True,name_alias,1.0,0.769,IND.20.17_1,IND.20.17_1,own
+maharashtra,mumbai suburban district,IND.20.18_1,Maharashtra,Mumbai Suburban,True,name_exact,1.0,0.943,IND.20.18_1,IND.20.18_1,own
+maharashtra,nagpur district,IND.20.19_1,Maharashtra,Nagpur,True,name_exact,1.0,0.99,IND.20.19_1,IND.20.19_1,own
+maharashtra,nanded district,IND.20.20_1,Maharashtra,Nanded,True,name_exact,1.0,0.986,IND.20.20_1,IND.20.20_1,own
+maharashtra,nandurbar district,IND.20.21_1,Maharashtra,Nandurbar,True,name_exact,1.0,0.987,IND.20.21_1,IND.20.21_1,own
+maharashtra,nashik district,IND.20.22_1,Maharashtra,Nashik,True,name_exact,1.0,0.99,IND.20.22_1,IND.20.22_1,own
+maharashtra,palghar district,IND.20.24_1,Maharashtra,Palghar,True,name_exact,1.0,0.972,IND.20.24_1,IND.20.24_1,own
+maharashtra,parbhani district,IND.20.25_1,Maharashtra,Parbhani,True,name_exact,1.0,0.948,IND.20.25_1,IND.20.25_1,own
+maharashtra,pune district,IND.20.26_1,Maharashtra,Pune,True,name_exact,1.0,0.987,IND.20.26_1,IND.20.26_1,own
+maharashtra,raigad district,IND.20.27_1,Maharashtra,Raigarh,True,name_alias,1.0,0.979,IND.20.27_1,IND.20.27_1,own
+maharashtra,ratnagiri district,IND.20.28_1,Maharashtra,Ratnagiri,True,name_exact,1.0,0.99,IND.20.28_1,IND.20.28_1,own
+maharashtra,sangli district,IND.20.29_1,Maharashtra,Sangli,True,name_exact,1.0,0.982,IND.20.29_1,IND.20.29_1,own
+maharashtra,satara district,IND.20.30_1,Maharashtra,Satara,True,name_exact,1.0,0.98,IND.20.30_1,IND.20.30_1,own
+maharashtra,sindhudurg district,IND.20.31_1,Maharashtra,Sindhudurg,True,name_exact,1.0,0.981,IND.20.31_1,IND.20.31_1,own
+maharashtra,solapur district,IND.20.32_1,Maharashtra,Solapur,True,name_exact,1.0,0.991,IND.20.32_1,IND.20.32_1,own
+maharashtra,thane district,IND.20.33_1,Maharashtra,Thane,True,name_exact,1.0,0.979,IND.20.33_1,IND.20.33_1,own
+maharashtra,wardha district,IND.20.34_1,Maharashtra,Wardha,True,name_exact,1.0,0.988,IND.20.34_1,IND.20.34_1,own
+maharashtra,washim district,IND.20.35_1,Maharashtra,Washim,True,name_exact,1.0,0.987,IND.20.35_1,IND.20.35_1,own
+maharashtra,yavatmal district,IND.20.36_1,Maharashtra,Yavatmal,True,name_exact,1.0,0.99,IND.20.36_1,IND.20.36_1,own
+manipur,bishnupur district,IND.21.1_1,Manipur,Bishnupur,True,name_exact,1.0,0.896,IND.21.1_1,IND.21.1_1,own
+manipur,chandel district,IND.21.2_1,Manipur,Chandel,True,name_exact,1.0,0.952,IND.21.2_1,IND.21.2_1,own
+manipur,churachandpur district,IND.21.3_1,Manipur,Churachandpur,True,name_exact,1.0,0.938,IND.21.3_1,IND.21.3_1,own
+manipur,imphal east district,IND.21.4_1,Manipur,Imphal East,True,name_exact,1.0,0.706,IND.21.4_1,IND.21.4_1,own
+manipur,imphal west district,IND.21.5_1,Manipur,Imphal West,True,name_exact,1.0,0.784,IND.21.5_1,IND.21.5_1,own
+manipur,jiribam district,IND.21.4_1,Manipur,Imphal East,True,overlap,,0.863,IND.21.4_1,IND.21.4_1,own
+manipur,kakching district,IND.21.8_1,Manipur,Thoubal,True,overlap,,0.942,IND.21.8_1,IND.21.8_1,own
+manipur,kamjong district,IND.21.9_1,Manipur,Ukhrul,True,overlap,,0.945,IND.21.9_1,IND.21.9_1,own
+manipur,kangpokpi district,IND.21.6_1,Manipur,Senapati,True,overlap,,0.828,IND.21.6_1,IND.21.6_1,own
+manipur,noney district,IND.21.7_1,Manipur,Tamenglong,True,overlap,,0.972,IND.21.7_1,IND.21.7_1,own
+manipur,pherzawl district,IND.21.3_1,Manipur,Churachandpur,True,overlap,,0.957,IND.21.3_1,IND.21.3_1,own
+manipur,senapati district,IND.21.6_1,Manipur,Senapati,True,name_exact,1.0,0.976,IND.21.6_1,IND.21.6_1,own
+manipur,tamenglong district,IND.21.7_1,Manipur,Tamenglong,True,name_exact,1.0,0.981,IND.21.7_1,IND.21.7_1,own
+manipur,tengnoupal district,IND.21.2_1,Manipur,Chandel,True,overlap,,0.935,IND.21.2_1,IND.21.2_1,own
+manipur,thoubal district,IND.21.8_1,Manipur,Thoubal,True,name_exact,1.0,0.909,IND.21.8_1,IND.21.8_1,own
+manipur,ukhrul district,IND.21.9_1,Manipur,Ukhrul,True,name_exact,1.0,0.972,IND.21.9_1,IND.21.9_1,own
+meghalaya,east garo hills district,IND.22.1_1,Meghalaya,East Garo Hills,True,name_exact,1.0,0.923,IND.22.1_1,IND.22.1_1,own
+meghalaya,east jaintia hills district,IND.22.3_1,Meghalaya,Jaintia Hills,True,overlap,,0.995,IND.22.3_1,IND.22.3_1,own
+meghalaya,east khasi hills district,IND.22.2_1,Meghalaya,East Khasi Hills,True,name_exact,1.0,0.956,IND.22.2_1,IND.22.2_1,own
+meghalaya,eastern west khasi hills district,IND.22.10_1,Meghalaya,West Khasi Hills,True,overlap,,0.941,IND.22.10_1,IND.22.10_1,parent
+meghalaya,north garo hills district,IND.22.4_1,Meghalaya,North Garo Hills,True,name_exact,1.0,0.505,IND.22.4_1,IND.22.4_1,own
+meghalaya,ri bhoi district,IND.22.5_1,Meghalaya,Ri Bhoi,True,name_exact,1.0,0.955,IND.22.5_1,IND.22.5_1,own
+meghalaya,south garo hills district,IND.22.6_1,Meghalaya,South Garo Hills,True,name_exact,1.0,0.905,IND.22.6_1,IND.22.6_1,own
+meghalaya,south west garo hills district,IND.22.7_1,Meghalaya,South West Garo Hills,True,name_exact,1.0,0.832,IND.22.7_1,IND.22.7_1,own
+meghalaya,south west khasi hills district,IND.22.8_1,Meghalaya,South West Khasi Hills,True,name_exact,1.0,0.915,IND.22.8_1,IND.22.8_1,own
+meghalaya,west garo hills district,IND.22.9_1,Meghalaya,West Garo Hills,True,name_exact,1.0,0.967,IND.22.9_1,IND.22.9_1,own
+meghalaya,west jaintia hills district,IND.22.3_1,Meghalaya,Jaintia Hills,True,overlap,,0.98,IND.22.3_1,IND.22.3_1,own
+meghalaya,west khasi hills district,IND.22.10_1,Meghalaya,West Khasi Hills,True,name_exact,1.0,0.941,IND.22.10_1,IND.22.10_1,own
+mizoram,aizawl district,IND.23.1_1,Mizoram,Aizawl,True,name_exact,1.0,0.919,IND.23.1_1,IND.23.1_1,own
+mizoram,champhai district,IND.23.2_1,Mizoram,Champhai,True,name_exact,1.0,0.945,IND.23.2_1,IND.23.2_1,own
+mizoram,hnahthial district,IND.23.5_1,Mizoram,Lunglei,True,overlap,,0.97,IND.23.5_1,IND.23.5_1,own
+mizoram,khawzawl district,IND.23.2_1,Mizoram,Champhai,True,overlap,,0.946,IND.23.2_1,IND.23.2_1,own
+mizoram,kolasib district,IND.23.3_1,Mizoram,Kolasib,True,name_exact,1.0,0.78,IND.23.3_1,IND.23.3_1,own
+mizoram,lawngtlai district,IND.23.4_1,Mizoram,Lawangtlai,True,name_fuzzy,0.947,0.768,IND.23.4_1,IND.23.4_1,own
+mizoram,lunglei district,IND.23.5_1,Mizoram,Lunglei,True,name_exact,1.0,0.974,IND.23.5_1,IND.23.5_1,own
+mizoram,mamit district,IND.23.6_1,Mizoram,Mamit,True,name_exact,1.0,0.979,IND.23.6_1,IND.23.6_1,own
+mizoram,saitual district,IND.23.2_1,Mizoram,Champhai,True,overlap,,0.548,IND.23.2_1,IND.23.1_1,own
+mizoram,serchhip district,IND.23.8_1,Mizoram,Serchhip,True,name_exact,1.0,0.866,IND.23.8_1,IND.23.8_1,own
+mizoram,siaha district,IND.23.7_1,Mizoram,Saiha,True,name_alias,1.0,0.918,IND.23.7_1,IND.23.7_1,own
+nagaland,chumoukedima district,IND.24.1_1,Nagaland,Dimapur,True,overlap,,0.916,IND.24.1_1,IND.24.1_1,parent
+nagaland,dimapur district,IND.24.1_1,Nagaland,Dimapur,True,name_exact,1.0,0.916,IND.24.1_1,IND.24.1_1,own
+nagaland,kiphire district,IND.24.2_1,Nagaland,Kiphire,True,name_exact,1.0,0.907,IND.24.2_1,IND.24.2_1,own
+nagaland,kohima district,IND.24.3_1,Nagaland,Kohima,True,name_exact,1.0,0.88,IND.24.3_1,IND.24.3_1,own
+nagaland,longleng district,IND.24.4_1,Nagaland,Longleng,True,name_exact,1.0,0.924,IND.24.4_1,IND.24.4_1,own
+nagaland,meluri district,IND.24.8_1,Nagaland,Phek,True,overlap,,0.945,IND.24.8_1,IND.21.9_1,parent
+nagaland,mokokchung district,IND.24.5_1,Nagaland,Mokokchung,True,name_exact,1.0,0.955,IND.24.5_1,IND.24.5_1,own
+nagaland,mon district,IND.24.6_1,Nagaland,Mon,True,name_exact,1.0,0.955,IND.24.6_1,IND.24.6_1,own
+nagaland,niuland district,IND.24.1_1,Nagaland,Dimapur,True,overlap,,0.916,IND.24.1_1,IND.24.1_1,parent
+nagaland,noklak district,IND.24.9_1,Nagaland,Tuensang,True,overlap,,0.909,IND.24.9_1,IND.24.9_1,parent
+nagaland,peren district,IND.24.7_1,Nagaland,Peren,True,name_exact,1.0,0.912,IND.24.7_1,IND.24.7_1,own
+nagaland,phek district,IND.24.8_1,Nagaland,Phek,True,name_exact,1.0,0.945,IND.24.8_1,IND.21.9_1,own
+nagaland,shamator district,IND.24.9_1,Nagaland,Tuensang,True,overlap,,0.909,IND.24.9_1,IND.24.9_1,parent
+nagaland,tseminyu district,IND.24.3_1,Nagaland,Kohima,True,overlap,,0.88,IND.24.3_1,IND.24.3_1,parent
+nagaland,tuensang district,IND.24.9_1,Nagaland,Tuensang,True,name_exact,1.0,0.909,IND.24.9_1,IND.24.9_1,own
+nagaland,wokha district,IND.24.10_1,Nagaland,Wokha,True,name_exact,1.0,0.983,IND.24.10_1,IND.24.10_1,own
+nagaland,zunheboto district,IND.24.11_1,Nagaland,Zunheboto,True,name_exact,1.0,0.931,IND.24.11_1,IND.24.11_1,own
+odisha,angul district,IND.26.1_1,Odisha,Anugul,True,name_fuzzy,0.909,0.964,IND.26.1_1,IND.26.1_1,own
+odisha,balangir district,IND.26.2_1,Odisha,Balangir,True,name_exact,1.0,0.979,IND.26.2_1,IND.26.2_1,own
+odisha,balasore district,IND.26.3_1,Odisha,Baleshwar,True,name_alias,1.0,0.971,IND.26.3_1,IND.26.3_1,own
+odisha,bargarh district,IND.26.4_1,Odisha,Bargarh,True,name_exact,1.0,0.976,IND.26.4_1,IND.26.4_1,own
+odisha,bhadrak district,IND.26.6_1,Odisha,Bhadrak,True,name_exact,1.0,0.962,IND.26.6_1,IND.26.6_1,own
+odisha,boudh district,IND.26.5_1,Odisha,Bauda,True,name_alias,1.0,0.964,IND.26.5_1,IND.26.5_1,own
+odisha,cuttack district,IND.26.7_1,Odisha,Cuttack,True,name_exact,1.0,0.957,IND.26.7_1,IND.26.7_1,own
+odisha,deogarh district,IND.26.8_1,Odisha,Debagarh,True,name_alias,1.0,0.912,IND.26.8_1,IND.26.8_1,own
+odisha,dhenkanal district,IND.26.9_1,Odisha,Dhenkanal,True,name_exact,1.0,0.977,IND.26.9_1,IND.26.9_1,own
+odisha,gajapati district,IND.26.10_1,Odisha,Gajapati,True,name_exact,1.0,0.954,IND.26.10_1,IND.26.10_1,own
+odisha,ganjam district,IND.26.11_1,Odisha,Ganjam,True,name_exact,1.0,0.965,IND.26.11_1,IND.26.11_1,own
+odisha,jagatsinghpur district,IND.26.12_1,Odisha,Jagatsinghapur,True,name_fuzzy,0.963,0.932,IND.26.12_1,IND.26.12_1,own
+odisha,jajpur district,IND.26.13_1,Odisha,Jajapur,True,name_fuzzy,0.923,0.949,IND.26.13_1,IND.26.13_1,own
+odisha,jharsuguda district,IND.26.14_1,Odisha,Jharsuguda,True,name_exact,1.0,0.964,IND.26.14_1,IND.26.14_1,own
+odisha,kalahandi district,IND.26.15_1,Odisha,Kalahandi,True,name_exact,1.0,0.979,IND.26.15_1,IND.26.15_1,own
+odisha,kandhamal district,IND.26.16_1,Odisha,Kandhamal,True,name_exact,1.0,0.972,IND.26.16_1,IND.26.16_1,own
+odisha,kendrapara district,IND.26.17_1,Odisha,Kendrapara,True,name_exact,1.0,0.97,IND.26.17_1,IND.26.17_1,own
+odisha,kendujhar district,IND.26.18_1,Odisha,Kendujhar,True,name_exact,1.0,0.982,IND.26.18_1,IND.26.18_1,own
+odisha,khordha district,IND.26.19_1,Odisha,Khordha,True,name_exact,1.0,0.911,IND.26.19_1,IND.26.19_1,own
+odisha,koraput district,IND.26.20_1,Odisha,Koraput,True,name_exact,1.0,0.971,IND.26.20_1,IND.26.20_1,own
+odisha,malkangiri district,IND.26.21_1,Odisha,Malkangiri,True,name_exact,1.0,0.974,IND.26.21_1,IND.26.21_1,own
+odisha,mayurbhanj district,IND.26.22_1,Odisha,Mayurbhanj,True,name_exact,1.0,0.984,IND.26.22_1,IND.26.22_1,own
+odisha,nabarangpur district,IND.26.23_1,Odisha,Nabarangapur,True,name_fuzzy,0.957,0.953,IND.26.23_1,IND.26.23_1,own
+odisha,nayagarh district,IND.26.24_1,Odisha,Nayagarh,True,name_exact,1.0,0.952,IND.26.24_1,IND.26.24_1,own
+odisha,nuapada district,IND.26.25_1,Odisha,Nuapada,True,name_exact,1.0,0.97,IND.26.25_1,IND.26.25_1,own
+odisha,puri district,IND.26.26_1,Odisha,Puri,True,name_exact,1.0,0.956,IND.26.26_1,IND.26.26_1,own
+odisha,rayagada district,IND.26.27_1,Odisha,Rayagada,True,name_exact,1.0,0.966,IND.26.27_1,IND.26.27_1,own
+odisha,sambalpur district,IND.26.28_1,Odisha,Sambalpur,True,name_exact,1.0,0.981,IND.26.28_1,IND.26.28_1,own
+odisha,subarnapur district,IND.26.29_1,Odisha,Subarnapur,True,name_exact,1.0,0.967,IND.26.29_1,IND.26.29_1,own
+odisha,sundargarh district,IND.26.30_1,Odisha,Sundargarh,True,name_exact,1.0,0.983,IND.26.30_1,IND.26.30_1,own
+puducherry,karaikal district,IND.27.1_1,Puducherry,Karaikal,True,name_exact,1.0,0.848,IND.27.1_1,IND.27.1_1,own
+puducherry,mahe district,IND.27.2_1,Puducherry,Mahe,True,name_exact,1.0,0.0,IND.17.4_1,IND.17.4_1,own
+puducherry,puducherry district,IND.27.3_1,Puducherry,Puducherry,True,name_exact,1.0,0.318,IND.31.31_1,IND.27.3_1,own
+puducherry,yanam district,IND.27.4_1,Puducherry,Yanam,True,name_exact,1.0,0.207,IND.2.3_1,IND.27.4_1,own
+punjab,amritsar district,IND.28.1_1,Punjab,Amritsar,True,name_exact,1.0,0.941,IND.28.1_1,IND.28.1_1,own
+punjab,barnala district,IND.28.2_1,Punjab,Barnala,True,name_exact,1.0,0.953,IND.28.2_1,IND.28.2_1,own
+punjab,bathinda district,IND.28.3_1,Punjab,Bathinda,True,name_exact,1.0,0.96,IND.28.3_1,IND.28.3_1,own
+punjab,faridkot district,IND.28.4_1,Punjab,Faridkot,True,name_exact,1.0,0.944,IND.28.4_1,IND.28.4_1,own
+punjab,fatehgarh sahib district,IND.28.5_1,Punjab,Fatehgarh Sahib,True,name_exact,1.0,0.858,IND.28.5_1,IND.28.5_1,own
+punjab,fazilka district,IND.28.6_1,Punjab,Fazilka,True,name_exact,1.0,0.81,IND.28.6_1,IND.28.6_1,own
+punjab,ferozepur district,IND.28.7_1,Punjab,Firozpur,True,name_alias,1.0,0.928,IND.28.7_1,IND.28.7_1,own
+punjab,gurdaspur district,IND.28.8_1,Punjab,Gurdaspur,True,name_exact,1.0,0.951,IND.28.8_1,IND.28.8_1,own
+punjab,hoshiarpur district,IND.28.9_1,Punjab,Hoshiarpur,True,name_exact,1.0,0.948,IND.28.9_1,IND.28.9_1,own
+punjab,jalandhar district,IND.28.10_1,Punjab,Jalandhar,True,name_exact,1.0,0.946,IND.28.10_1,IND.28.10_1,own
+punjab,kapurthala district,IND.28.11_1,Punjab,Kapurthala,True,name_exact,1.0,0.907,IND.28.11_1,IND.28.11_1,own
+punjab,ludhiana district,IND.28.12_1,Punjab,Ludhiana,True,name_exact,1.0,0.931,IND.28.12_1,IND.28.12_1,own
+punjab,malerkotla district,IND.28.20_1,Punjab,Sangrur,True,overlap,,0.953,IND.28.20_1,IND.28.20_1,parent
+punjab,mansa district,IND.28.13_1,Punjab,Mansa,True,name_exact,1.0,0.949,IND.28.13_1,IND.28.13_1,own
+punjab,moga district,IND.28.14_1,Punjab,Moga,True,name_exact,1.0,0.953,IND.28.14_1,IND.28.14_1,own
+punjab,pathankot district,IND.28.16_1,Punjab,Pathankot,True,name_exact,1.0,0.913,IND.28.16_1,IND.28.16_1,own
+punjab,patiala district,IND.28.17_1,Punjab,Patiala,True,name_exact,1.0,0.921,IND.28.17_1,IND.28.17_1,own
+punjab,rupnagar district,IND.28.18_1,Punjab,Rupnagar,True,name_exact,1.0,0.894,IND.28.18_1,IND.28.18_1,own
+punjab,sangrur district,IND.28.20_1,Punjab,Sangrur,True,name_exact,1.0,0.953,IND.28.20_1,IND.28.20_1,own
+punjab,sas nagar district,IND.28.19_1,Punjab,Sahibzada Ajit Singh Nagar,True,name_alias,1.0,0.874,IND.28.19_1,IND.28.19_1,own
+punjab,shaheed bhagat singh nagar district,IND.28.21_1,Punjab,Shahid Bhagat Singh Nagar,True,name_fuzzy,0.941,0.94,IND.28.21_1,IND.28.21_1,own
+punjab,sri muktsar sahib district,IND.28.15_1,Punjab,Muktsar,True,name_alias,1.0,0.952,IND.28.15_1,IND.28.15_1,own
+punjab,tarn taran district,IND.28.22_1,Punjab,Tarn Taran,True,name_exact,1.0,0.944,IND.28.22_1,IND.28.22_1,own
+rajasthan,ajmer district,IND.29.1_1,Rajasthan,Ajmer,True,name_exact,1.0,0.986,IND.29.1_1,IND.29.1_1,own
+rajasthan,alwar district,IND.29.2_1,Rajasthan,Alwar,True,name_exact,1.0,0.971,IND.29.2_1,IND.29.2_1,own
+rajasthan,balotra district,IND.29.5_1,Rajasthan,Barmer,True,overlap,,0.99,IND.29.5_1,IND.29.5_1,parent
+rajasthan,banswara district,IND.29.3_1,Rajasthan,Banswara,True,name_exact,1.0,0.987,IND.29.3_1,IND.29.3_1,own
+rajasthan,baran district,IND.29.4_1,Rajasthan,Baran,True,name_exact,1.0,0.981,IND.29.4_1,IND.29.4_1,own
+rajasthan,barmer district,IND.29.5_1,Rajasthan,Barmer,True,name_exact,1.0,0.99,IND.29.5_1,IND.29.5_1,own
+rajasthan,beawar district,IND.29.1_1,Rajasthan,Ajmer,True,overlap,,0.986,IND.29.1_1,IND.29.1_1,parent
+rajasthan,bharatpur district,IND.29.6_1,Rajasthan,Bharatpur,True,name_exact,1.0,0.961,IND.29.6_1,IND.29.6_1,own
+rajasthan,bhilwara district,IND.29.7_1,Rajasthan,Bhilwara,True,name_exact,1.0,0.99,IND.29.7_1,IND.29.7_1,own
+rajasthan,bikaner district,IND.29.8_1,Rajasthan,Bikaner,True,name_exact,1.0,0.89,IND.29.8_1,IND.29.8_1,own
+rajasthan,bundi district,IND.29.9_1,Rajasthan,Bundi,True,name_exact,1.0,0.944,IND.29.9_1,IND.29.9_1,own
+rajasthan,chittorgarh district,IND.29.10_1,Rajasthan,Chittaurgarh,True,name_fuzzy,0.87,0.973,IND.29.10_1,IND.29.10_1,own
+rajasthan,churu district,IND.29.11_1,Rajasthan,Churu,True,name_exact,1.0,0.984,IND.29.11_1,IND.29.11_1,own
+rajasthan,dausa district,IND.29.12_1,Rajasthan,Dausa,True,name_exact,1.0,0.953,IND.29.12_1,IND.29.12_1,own
+rajasthan,deedwana kuchaman district,IND.29.25_1,Rajasthan,Nagaur,True,overlap,,0.991,IND.29.25_1,IND.29.25_1,parent
+rajasthan,deeg district,IND.29.6_1,Rajasthan,Bharatpur,True,overlap,,0.961,IND.29.6_1,IND.29.6_1,parent
+rajasthan,dholpur district,IND.29.13_1,Rajasthan,Dhaulpur,True,name_alias,1.0,0.96,IND.29.13_1,IND.29.13_1,own
+rajasthan,dungarpur district,IND.29.14_1,Rajasthan,Dungarpur,True,name_exact,1.0,0.992,IND.29.14_1,IND.29.14_1,own
+rajasthan,hanumangarh district,IND.29.16_1,Rajasthan,Hanumangarh,True,name_exact,1.0,0.874,IND.29.16_1,IND.29.16_1,own
+rajasthan,jaipur district,IND.29.17_1,Rajasthan,Jaipur,True,name_exact,1.0,0.976,IND.29.17_1,IND.29.17_1,own
+rajasthan,jaisalmer district,IND.29.18_1,Rajasthan,Jaisalmer,True,name_exact,1.0,0.994,IND.29.18_1,IND.29.18_1,own
+rajasthan,jalore district,IND.29.19_1,Rajasthan,Jalor,True,name_fuzzy,0.909,0.988,IND.29.19_1,IND.29.19_1,own
+rajasthan,jhalawar district,IND.29.20_1,Rajasthan,Jhalawar,True,name_exact,1.0,0.979,IND.29.20_1,IND.29.20_1,own
+rajasthan,jhunjhunu district,IND.29.21_1,Rajasthan,Jhunjhunun,True,name_fuzzy,0.947,0.981,IND.29.21_1,IND.29.21_1,own
+rajasthan,jodhpur district,IND.29.22_1,Rajasthan,Jodhpur,True,name_exact,1.0,0.994,IND.29.22_1,IND.29.22_1,own
+rajasthan,karauli district,IND.29.23_1,Rajasthan,Karauli,True,name_exact,1.0,0.952,IND.29.23_1,IND.29.23_1,own
+rajasthan,khairthal tijara district,IND.29.2_1,Rajasthan,Alwar,True,overlap,,0.971,IND.29.2_1,IND.29.2_1,parent
+rajasthan,kota district,IND.29.24_1,Rajasthan,Kota,True,name_exact,1.0,0.975,IND.29.24_1,IND.29.24_1,own
+rajasthan,kotputli behror district,IND.29.2_1,Rajasthan,Alwar,True,overlap,,0.971,IND.29.2_1,IND.29.2_1,parent
+rajasthan,nagaur district,IND.29.25_1,Rajasthan,Nagaur,True,name_exact,1.0,0.991,IND.29.25_1,IND.29.25_1,own
+rajasthan,pali district,IND.29.26_1,Rajasthan,Pali,True,name_exact,1.0,0.994,IND.29.26_1,IND.29.26_1,own
+rajasthan,phalodi district,IND.29.22_1,Rajasthan,Jodhpur,True,overlap,,0.994,IND.29.22_1,IND.29.22_1,parent
+rajasthan,pratapgarh district,IND.29.27_1,Rajasthan,Pratapgarh,True,name_exact,1.0,0.961,IND.29.27_1,IND.29.27_1,own
+rajasthan,rajsamand district,IND.29.28_1,Rajasthan,Rajsamand,True,name_exact,1.0,0.927,IND.29.28_1,IND.29.28_1,own
+rajasthan,salumber district,IND.29.33_1,Rajasthan,Udaipur,True,overlap,,0.973,IND.29.33_1,IND.29.33_1,parent
+rajasthan,sawai madhopur district,IND.29.29_1,Rajasthan,Sawai Madhopur,True,name_exact,1.0,0.893,IND.29.29_1,IND.29.29_1,own
+rajasthan,sikar district,IND.29.30_1,Rajasthan,Sikar,True,name_exact,1.0,0.977,IND.29.30_1,IND.29.30_1,own
+rajasthan,sirohi district,IND.29.31_1,Rajasthan,Sirohi,True,name_exact,1.0,0.99,IND.29.31_1,IND.29.31_1,own
+rajasthan,sri ganganagar district,IND.29.15_1,Rajasthan,Ganganagar,True,name_fuzzy,0.87,0.986,IND.29.15_1,IND.29.15_1,own
+rajasthan,tonk district,IND.29.32_1,Rajasthan,Tonk,True,name_exact,1.0,0.98,IND.29.32_1,IND.29.32_1,own
+rajasthan,udaipur district,IND.29.33_1,Rajasthan,Udaipur,True,name_exact,1.0,0.973,IND.29.33_1,IND.29.33_1,own
+sikkim,gangtok district,IND.30.1_1,Sikkim,East Sikkim,True,name_alias,1.0,0.977,IND.30.1_1,IND.30.1_1,own
+sikkim,gyalshing district,IND.30.4_1,Sikkim,West Sikkim,True,name_alias,1.0,0.926,IND.30.4_1,IND.30.4_1,own
+sikkim,mangan district,IND.30.2_1,Sikkim,North Sikkim,True,name_alias,1.0,0.98,IND.30.2_1,IND.30.2_1,own
+sikkim,namchi district,IND.30.3_1,Sikkim,South Sikkim,True,name_alias,1.0,0.946,IND.30.3_1,IND.30.3_1,own
+sikkim,pakyong district,IND.30.1_1,Sikkim,East Sikkim,True,overlap,,0.977,IND.30.1_1,IND.30.1_1,parent
+sikkim,soreng district,IND.30.4_1,Sikkim,West Sikkim,True,overlap,,0.926,IND.30.4_1,IND.30.4_1,parent
+tamil nadu,ariyalur district,IND.31.1_1,Tamil Nadu,Ariyalur,True,name_exact,1.0,0.931,IND.31.1_1,IND.31.1_1,own
+tamil nadu,chengalpattu district,IND.31.8_1,Tamil Nadu,Kancheepuram,True,overlap,,0.942,IND.31.8_1,IND.31.8_1,own
+tamil nadu,chennai district,IND.31.2_1,Tamil Nadu,Chennai,True,name_exact,1.0,0.893,IND.31.2_1,IND.31.2_1,own
+tamil nadu,coimbatore district,IND.31.3_1,Tamil Nadu,Coimbatore,True,name_exact,1.0,0.766,IND.31.3_1,IND.31.3_1,own
+tamil nadu,cuddalore district,IND.31.4_1,Tamil Nadu,Cuddalore,True,name_exact,1.0,0.947,IND.31.4_1,IND.31.4_1,own
+tamil nadu,dharmapuri district,IND.31.5_1,Tamil Nadu,Dharmapuri,True,name_exact,1.0,0.917,IND.31.5_1,IND.31.5_1,own
+tamil nadu,dindigul district,IND.31.6_1,Tamil Nadu,Dindigul,True,name_exact,1.0,0.948,IND.31.6_1,IND.31.6_1,own
+tamil nadu,erode district,IND.31.7_1,Tamil Nadu,Erode,True,name_exact,1.0,0.949,IND.31.7_1,IND.31.7_1,own
+tamil nadu,kallakurichi district,IND.31.31_1,Tamil Nadu,Viluppuram,True,overlap,,0.967,IND.31.31_1,IND.31.31_1,own
+tamil nadu,kancheepuram district,IND.31.8_1,Tamil Nadu,Kancheepuram,True,name_exact,1.0,0.981,IND.31.8_1,IND.31.8_1,own
+tamil nadu,kanniyakumari district,IND.31.9_1,Tamil Nadu,Kanniyakumari,True,name_exact,1.0,0.89,IND.31.9_1,IND.31.9_1,own
+tamil nadu,karur district,IND.31.10_1,Tamil Nadu,Karur,True,name_exact,1.0,0.907,IND.31.10_1,IND.31.10_1,own
+tamil nadu,krishnagiri district,IND.31.11_1,Tamil Nadu,Krishnagiri,True,name_exact,1.0,0.937,IND.31.11_1,IND.31.11_1,own
+tamil nadu,madurai district,IND.31.12_1,Tamil Nadu,Madurai,True,name_exact,1.0,0.93,IND.31.12_1,IND.31.12_1,own
+tamil nadu,mayiladuthurai district,IND.31.13_1,Tamil Nadu,Nagappattinam,True,overlap,,0.969,IND.31.13_1,IND.31.13_1,own
+tamil nadu,nagapattinam district,IND.31.13_1,Tamil Nadu,Nagappattinam,True,name_fuzzy,0.96,0.795,IND.31.13_1,IND.31.13_1,own
+tamil nadu,namakkal district,IND.31.14_1,Tamil Nadu,Namakkal,True,name_exact,1.0,0.938,IND.31.14_1,IND.31.14_1,own
+tamil nadu,perambalur district,IND.31.15_1,Tamil Nadu,Perambalur,True,name_exact,1.0,0.91,IND.31.15_1,IND.31.15_1,own
+tamil nadu,pudukkottai district,IND.31.16_1,Tamil Nadu,Pudukkottai,True,name_exact,1.0,0.929,IND.31.16_1,IND.31.16_1,own
+tamil nadu,ramanathapuram district,IND.31.17_1,Tamil Nadu,Ramanathapuram,True,name_exact,1.0,0.942,IND.31.17_1,IND.31.17_1,own
+tamil nadu,ranipet district,IND.31.30_1,Tamil Nadu,Vellore,True,overlap,,0.915,IND.31.30_1,IND.31.30_1,own
+tamil nadu,salem district,IND.31.18_1,Tamil Nadu,Salem,True,name_exact,1.0,0.937,IND.31.18_1,IND.31.18_1,own
+tamil nadu,sivaganga district,IND.31.19_1,Tamil Nadu,Sivaganga,True,name_exact,1.0,0.87,IND.31.19_1,IND.31.19_1,own
+tamil nadu,tenkasi district,IND.31.27_1,Tamil Nadu,Tirunelveli,True,overlap,,0.945,IND.31.27_1,IND.31.27_1,own
+tamil nadu,thanjavur district,IND.31.20_1,Tamil Nadu,Thanjavur,True,name_exact,1.0,0.896,IND.31.20_1,IND.31.20_1,own
+tamil nadu,the nilgiris district,IND.31.21_1,Tamil Nadu,The Nilgiris,True,name_exact,1.0,0.956,IND.31.21_1,IND.31.21_1,own
+tamil nadu,theni district,IND.31.22_1,Tamil Nadu,Theni,True,name_exact,1.0,0.942,IND.31.22_1,IND.31.22_1,own
+tamil nadu,thoothukudi district,IND.31.25_1,Tamil Nadu,Thoothukkudi,True,name_fuzzy,0.957,0.934,IND.31.25_1,IND.31.25_1,own
+tamil nadu,tiruchirappalli district,IND.31.26_1,Tamil Nadu,Tiruchirappalli,True,name_exact,1.0,0.902,IND.31.26_1,IND.31.26_1,own
+tamil nadu,tirunelveli district,IND.31.27_1,Tamil Nadu,Tirunelveli,True,name_exact,1.0,0.948,IND.31.27_1,IND.31.27_1,own
+tamil nadu,tirupathur district,IND.31.30_1,Tamil Nadu,Vellore,True,overlap,,0.971,IND.31.30_1,IND.31.30_1,own
+tamil nadu,tiruppur district,IND.31.28_1,Tamil Nadu,Tiruppur,True,name_exact,1.0,0.894,IND.31.28_1,IND.31.28_1,own
+tamil nadu,tiruvallur district,IND.31.23_1,Tamil Nadu,Thiruvallur,True,name_fuzzy,0.952,0.893,IND.31.23_1,IND.31.23_1,own
+tamil nadu,tiruvannamalai district,IND.31.29_1,Tamil Nadu,Tiruvannamalai,True,name_exact,1.0,0.947,IND.31.29_1,IND.31.29_1,own
+tamil nadu,tiruvarur district,IND.31.24_1,Tamil Nadu,Thiruvarur,True,name_fuzzy,0.947,0.92,IND.31.24_1,IND.31.24_1,own
+tamil nadu,vellore district,IND.31.30_1,Tamil Nadu,Vellore,True,name_exact,1.0,0.951,IND.31.30_1,IND.31.30_1,own
+tamil nadu,viluppuram district,IND.31.31_1,Tamil Nadu,Viluppuram,True,name_exact,1.0,0.926,IND.31.31_1,IND.31.31_1,own
+tamil nadu,virudhunagar district,IND.31.32_1,Tamil Nadu,Virudunagar,True,name_fuzzy,0.957,0.93,IND.31.32_1,IND.31.32_1,own
+telangana,adilabad district,IND.32.1_1,Telangana,Adilabad,True,name_exact,1.0,0.99,IND.32.1_1,IND.32.1_1,own
+telangana,bhadradri kothagudem district,IND.32.4_1,Telangana,Khammam,True,overlap,,0.975,IND.32.4_1,IND.32.4_1,own
+telangana,hanumakonda district,IND.32.10_1,Telangana,Warangal,True,overlap,,0.845,IND.32.10_1,IND.32.10_1,own
+telangana,hyderabad district,IND.32.2_1,Telangana,Hyderabad,True,name_exact,1.0,0.541,IND.32.2_1,IND.32.2_1,own
+telangana,jagtial district,IND.32.3_1,Telangana,Karimnagar,True,overlap,,0.985,IND.32.3_1,IND.32.3_1,own
+telangana,jangaon district,IND.32.10_1,Telangana,Warangal,True,overlap,,0.877,IND.32.10_1,IND.32.10_1,own
+telangana,jayashankar bhupalpally district,IND.32.3_1,Telangana,Karimnagar,True,overlap,,0.588,IND.32.3_1,IND.32.10_1,own
+telangana,jogulamba gadwal district,IND.32.5_1,Telangana,Mahbubnagar,True,overlap,,0.996,IND.32.5_1,IND.32.5_1,own
+telangana,kamareddy district,IND.32.8_1,Telangana,Nizamabad,True,overlap,,0.989,IND.32.8_1,IND.32.8_1,own
+telangana,karimnagar district,IND.32.3_1,Telangana,Karimnagar,True,name_exact,1.0,0.993,IND.32.3_1,IND.32.3_1,own
+telangana,khammam district,IND.32.4_1,Telangana,Khammam,True,name_exact,1.0,0.976,IND.32.4_1,IND.32.4_1,own
+telangana,kumuram bheem asifabad district,IND.32.1_1,Telangana,Adilabad,True,overlap,,0.982,IND.32.1_1,IND.32.1_1,own
+telangana,mahabubabad district,IND.32.10_1,Telangana,Warangal,True,overlap,,0.858,IND.32.10_1,IND.32.10_1,own
+telangana,mahabubnagar district,IND.32.5_1,Telangana,Mahbubnagar,True,name_fuzzy,0.957,0.89,IND.32.5_1,IND.32.5_1,own
+telangana,mancherial district,IND.32.1_1,Telangana,Adilabad,True,overlap,,0.989,IND.32.1_1,IND.32.1_1,own
+telangana,medak district,IND.32.6_1,Telangana,Medak,True,name_exact,1.0,0.988,IND.32.6_1,IND.32.6_1,own
+telangana,medchal malkajgiri district,IND.32.9_1,Telangana,Ranga Reddy,True,overlap,,0.948,IND.32.9_1,IND.32.9_1,own
+telangana,mulugu district,IND.32.10_1,Telangana,Warangal,True,overlap,,0.968,IND.32.10_1,IND.32.10_1,own
+telangana,nagarkurnool district,IND.32.5_1,Telangana,Mahbubnagar,True,overlap,,0.981,IND.32.5_1,IND.32.5_1,own
+telangana,nalgonda district,IND.32.7_1,Telangana,Nalgonda,True,name_exact,1.0,0.995,IND.32.7_1,IND.32.7_1,own
+telangana,narayanpet district,IND.32.5_1,Telangana,Mahbubnagar,True,overlap,,0.99,IND.32.5_1,IND.32.5_1,own
+telangana,nirmal district,IND.32.1_1,Telangana,Adilabad,True,overlap,,0.993,IND.32.1_1,IND.32.1_1,own
+telangana,nizamabad district,IND.32.8_1,Telangana,Nizamabad,True,name_exact,1.0,0.988,IND.32.8_1,IND.32.8_1,own
+telangana,peddapalli district,IND.32.3_1,Telangana,Karimnagar,True,overlap,,0.984,IND.32.3_1,IND.32.3_1,own
+telangana,rajanna sircilla district,IND.32.3_1,Telangana,Karimnagar,True,overlap,,0.997,IND.32.3_1,IND.32.3_1,own
+telangana,rangareddy district,IND.32.9_1,Telangana,Ranga Reddy,True,name_fuzzy,1.0,0.626,IND.32.9_1,IND.32.9_1,own
+telangana,sangareddy district,IND.32.6_1,Telangana,Medak,True,overlap,,0.986,IND.32.6_1,IND.32.6_1,own
+telangana,siddipet district,IND.32.6_1,Telangana,Medak,True,overlap,,0.675,IND.32.6_1,IND.32.6_1,own
+telangana,suryapet district,IND.32.7_1,Telangana,Nalgonda,True,overlap,,0.961,IND.32.7_1,IND.32.7_1,own
+telangana,vikarabad district,IND.32.9_1,Telangana,Ranga Reddy,True,overlap,,0.79,IND.32.9_1,IND.32.9_1,own
+telangana,wanaparthy district,IND.32.5_1,Telangana,Mahbubnagar,True,overlap,,0.998,IND.32.5_1,IND.32.5_1,own
+telangana,warangal district,IND.32.10_1,Telangana,Warangal,True,name_exact,1.0,1.0,IND.32.10_1,IND.32.10_1,own
+telangana,yadadri bhuvanagiri district,IND.32.7_1,Telangana,Nalgonda,True,overlap,,0.979,IND.32.7_1,IND.32.7_1,own
+tripura,dhalai district,IND.33.1_1,Tripura,Dhalai,True,name_exact,1.0,0.979,IND.33.1_1,IND.33.1_1,own
+tripura,gomati district,IND.33.2_1,Tripura,Gomati,True,name_exact,1.0,0.822,IND.33.2_1,IND.33.2_1,own
+tripura,khowai district,IND.33.3_1,Tripura,Khowai,True,name_exact,1.0,0.944,IND.33.3_1,IND.33.3_1,own
+tripura,north tripura district,IND.33.4_1,Tripura,North Tripura,True,name_exact,1.0,0.929,IND.33.4_1,IND.33.4_1,own
+tripura,sepahijala district,IND.33.5_1,Tripura,Sipahijala,True,name_fuzzy,0.9,0.894,IND.33.5_1,IND.33.5_1,own
+tripura,south tripura district,IND.33.6_1,Tripura,South Tripura,True,name_exact,1.0,0.981,IND.33.6_1,IND.33.6_1,own
+tripura,unakoti district,IND.33.7_1,Tripura,Unokoti,True,name_fuzzy,0.857,0.991,IND.33.7_1,IND.33.7_1,own
+tripura,west tripura district,IND.33.8_1,Tripura,West Tripura,True,name_exact,1.0,0.977,IND.33.8_1,IND.33.8_1,own
+uttar pradesh,agra district,IND.34.1_1,Uttar Pradesh,Agra,True,name_exact,1.0,0.828,IND.34.1_1,IND.34.1_1,own
+uttar pradesh,aligarh district,IND.34.2_1,Uttar Pradesh,Aligarh,True,name_exact,1.0,0.97,IND.34.2_1,IND.34.2_1,own
+uttar pradesh,ambedkar nagar district,IND.34.4_1,Uttar Pradesh,Ambedkar Nagar,True,name_exact,1.0,0.96,IND.34.4_1,IND.34.4_1,own
+uttar pradesh,amethi district,IND.34.5_1,Uttar Pradesh,Amethi,True,name_exact,1.0,0.962,IND.34.5_1,IND.34.5_1,own
+uttar pradesh,amroha district,IND.34.6_1,Uttar Pradesh,Amroha,True,name_exact,1.0,0.943,IND.34.6_1,IND.34.6_1,own
+uttar pradesh,auraiya district,IND.34.7_1,Uttar Pradesh,Auraiya,True,name_exact,1.0,0.956,IND.34.7_1,IND.34.7_1,own
+uttar pradesh,ayodhya district,IND.34.25_1,Uttar Pradesh,Faizabad,True,name_alias,1.0,0.769,IND.34.25_1,IND.34.25_1,own
+uttar pradesh,azamgarh district,IND.34.8_1,Uttar Pradesh,Azamgarh,True,name_exact,1.0,0.862,IND.34.8_1,IND.34.8_1,own
+uttar pradesh,bagpat district,IND.34.9_1,Uttar Pradesh,Baghpat,True,name_fuzzy,0.923,0.945,IND.34.9_1,IND.34.9_1,own
+uttar pradesh,bahraich district,IND.34.10_1,Uttar Pradesh,Bahraich,True,name_exact,1.0,0.726,IND.34.10_1,IND.34.69_1,own
+uttar pradesh,ballia district,IND.34.11_1,Uttar Pradesh,Ballia,True,name_exact,1.0,0.968,IND.34.11_1,IND.34.11_1,own
+uttar pradesh,balrampur district,IND.34.12_1,Uttar Pradesh,Balrampur,True,name_exact,1.0,0.975,IND.34.12_1,IND.34.12_1,own
+uttar pradesh,banda district,IND.34.13_1,Uttar Pradesh,Banda,True,name_exact,1.0,0.95,IND.34.13_1,IND.34.13_1,own
+uttar pradesh,barabanki district,IND.34.14_1,Uttar Pradesh,Barabanki,True,name_exact,1.0,0.974,IND.34.14_1,IND.34.14_1,own
+uttar pradesh,bareilly district,IND.34.15_1,Uttar Pradesh,Bareilly,True,name_exact,1.0,0.953,IND.34.15_1,IND.34.15_1,own
+uttar pradesh,basti district,IND.34.16_1,Uttar Pradesh,Basti,True,name_exact,1.0,0.858,IND.34.16_1,IND.34.16_1,own
+uttar pradesh,bhadohi district,IND.34.66_1,Uttar Pradesh,Sant Ravi Das Nagar,True,name_alias,1.0,0.936,IND.34.66_1,IND.34.66_1,own
+uttar pradesh,bijnor district,IND.34.17_1,Uttar Pradesh,Bijnor,True,name_exact,1.0,0.959,IND.34.17_1,IND.34.17_1,own
+uttar pradesh,budaun district,IND.34.18_1,Uttar Pradesh,Budaun,True,name_exact,1.0,0.964,IND.34.18_1,IND.34.18_1,own
+uttar pradesh,bulandshahr district,IND.34.19_1,Uttar Pradesh,Bulandshahr,True,name_exact,1.0,0.897,IND.34.19_1,IND.34.19_1,own
+uttar pradesh,chandauli district,IND.34.20_1,Uttar Pradesh,Chandauli,True,name_exact,1.0,0.967,IND.34.20_1,IND.34.20_1,own
+uttar pradesh,chitrakoot district,IND.34.21_1,Uttar Pradesh,Chitrakoot,True,name_exact,1.0,0.951,IND.34.21_1,IND.34.21_1,own
+uttar pradesh,deoria district,IND.34.22_1,Uttar Pradesh,Deoria,True,name_exact,1.0,0.963,IND.34.22_1,IND.34.22_1,own
+uttar pradesh,etah district,IND.34.23_1,Uttar Pradesh,Etah,True,name_exact,1.0,0.946,IND.34.23_1,IND.34.23_1,own
+uttar pradesh,etawah district,IND.34.24_1,Uttar Pradesh,Etawah,True,name_exact,1.0,0.871,IND.34.24_1,IND.34.24_1,own
+uttar pradesh,farrukhabad district,IND.34.26_1,Uttar Pradesh,Farrukhabad,True,name_exact,1.0,0.96,IND.34.26_1,IND.34.26_1,own
+uttar pradesh,fatehpur district,IND.34.27_1,Uttar Pradesh,Fatehpur,True,name_exact,1.0,0.973,IND.34.27_1,IND.34.27_1,own
+uttar pradesh,firozabad district,IND.34.28_1,Uttar Pradesh,Firozabad,True,name_exact,1.0,0.932,IND.34.28_1,IND.34.28_1,own
+uttar pradesh,gautambuddha nagar district,IND.34.29_1,Uttar Pradesh,Gautam Buddha Nagar,True,name_fuzzy,1.0,0.938,IND.34.29_1,IND.34.29_1,own
+uttar pradesh,ghaziabad district,IND.34.30_1,Uttar Pradesh,Ghaziabad,True,name_exact,1.0,0.853,IND.34.30_1,IND.34.30_1,own
+uttar pradesh,ghazipur district,IND.34.31_1,Uttar Pradesh,Ghazipur,True,name_exact,1.0,0.974,IND.34.31_1,IND.34.31_1,own
+uttar pradesh,gonda district,IND.34.32_1,Uttar Pradesh,Gonda,True,name_exact,1.0,0.958,IND.34.32_1,IND.34.32_1,own
+uttar pradesh,gorakhpur district,IND.34.33_1,Uttar Pradesh,Gorakhpur,True,name_exact,1.0,0.882,IND.34.33_1,IND.34.33_1,own
+uttar pradesh,hamirpur district,IND.34.34_1,Uttar Pradesh,Hamirpur,True,name_exact,1.0,0.952,IND.34.34_1,IND.34.34_1,own
+uttar pradesh,hapur district,IND.34.35_1,Uttar Pradesh,Hapur,True,name_exact,1.0,0.924,IND.34.35_1,IND.34.35_1,own
+uttar pradesh,hardoi district,IND.34.36_1,Uttar Pradesh,Hardoi,True,name_exact,1.0,0.974,IND.34.36_1,IND.34.36_1,own
+uttar pradesh,hathras district,IND.34.37_1,Uttar Pradesh,Hathras,True,name_exact,1.0,0.877,IND.34.37_1,IND.34.37_1,own
+uttar pradesh,jalaun district,IND.34.38_1,Uttar Pradesh,Jalaun,True,name_exact,1.0,0.972,IND.34.38_1,IND.34.38_1,own
+uttar pradesh,jaunpur district,IND.34.39_1,Uttar Pradesh,Jaunpur,True,name_exact,1.0,0.97,IND.34.39_1,IND.34.39_1,own
+uttar pradesh,jhansi district,IND.34.40_1,Uttar Pradesh,Jhansi,True,name_exact,1.0,0.938,IND.34.40_1,IND.34.40_1,own
+uttar pradesh,kannauj district,IND.34.41_1,Uttar Pradesh,Kannauj,True,name_exact,1.0,0.959,IND.34.41_1,IND.34.41_1,own
+uttar pradesh,kanpur dehat district,IND.34.42_1,Uttar Pradesh,Kanpur Dehat,True,name_exact,1.0,0.958,IND.34.42_1,IND.34.42_1,own
+uttar pradesh,kanpur nagar district,IND.34.43_1,Uttar Pradesh,Kanpur Nagar,True,name_exact,1.0,0.957,IND.34.43_1,IND.34.43_1,own
+uttar pradesh,kasganj district,IND.34.44_1,Uttar Pradesh,Kasganj,True,name_exact,1.0,0.941,IND.34.44_1,IND.34.44_1,own
+uttar pradesh,kaushambi district,IND.34.45_1,Uttar Pradesh,Kaushambi,True,name_exact,1.0,0.971,IND.34.45_1,IND.34.45_1,own
+uttar pradesh,kushinagar district,IND.34.46_1,Uttar Pradesh,Kushinagar,True,name_exact,1.0,0.959,IND.34.46_1,IND.34.46_1,own
+uttar pradesh,lakhimpur kheri district,IND.34.47_1,Uttar Pradesh,Lakhimpur Kheri,True,name_exact,1.0,0.975,IND.34.47_1,IND.34.47_1,own
+uttar pradesh,lalitpur district,IND.34.48_1,Uttar Pradesh,Lalitpur,True,name_exact,1.0,0.976,IND.34.48_1,IND.34.48_1,own
+uttar pradesh,lucknow district,IND.34.49_1,Uttar Pradesh,Lucknow,True,name_exact,1.0,0.962,IND.34.49_1,IND.34.49_1,own
+uttar pradesh,maharajganj district,IND.34.50_1,Uttar Pradesh,Maharajganj,True,name_exact,1.0,0.973,IND.34.50_1,IND.34.50_1,own
+uttar pradesh,mahoba district,IND.34.51_1,Uttar Pradesh,Mahoba,True,name_exact,1.0,0.891,IND.34.51_1,IND.34.51_1,own
+uttar pradesh,mainpuri district,IND.34.52_1,Uttar Pradesh,Mainpuri,True,name_exact,1.0,0.973,IND.34.52_1,IND.34.52_1,own
+uttar pradesh,mathura district,IND.34.53_1,Uttar Pradesh,Mathura,True,name_exact,1.0,0.97,IND.34.53_1,IND.34.53_1,own
+uttar pradesh,mau district,IND.34.54_1,Uttar Pradesh,Mau,True,name_exact,1.0,0.959,IND.34.54_1,IND.34.54_1,own
+uttar pradesh,meerut district,IND.34.55_1,Uttar Pradesh,Meerut,True,name_exact,1.0,0.954,IND.34.55_1,IND.34.55_1,own
+uttar pradesh,mirzapur district,IND.34.56_1,Uttar Pradesh,Mirzapur,True,name_exact,1.0,0.969,IND.34.56_1,IND.34.56_1,own
+uttar pradesh,moradabad district,IND.34.57_1,Uttar Pradesh,Moradabad,True,name_exact,1.0,0.79,IND.34.57_1,IND.34.57_1,own
+uttar pradesh,muzaffarnagar district,IND.34.58_1,Uttar Pradesh,Muzaffarnagar,True,name_exact,1.0,0.953,IND.34.58_1,IND.34.58_1,own
+uttar pradesh,pilibhit district,IND.34.59_1,Uttar Pradesh,Pilibhit,True,name_exact,1.0,0.905,IND.34.59_1,IND.34.59_1,own
+uttar pradesh,pratapgarh district,IND.34.60_1,Uttar Pradesh,Pratapgarh,True,name_exact,1.0,0.967,IND.34.60_1,IND.34.60_1,own
+uttar pradesh,prayagraj district,IND.34.3_1,Uttar Pradesh,Allahabad,True,name_alias,1.0,0.922,IND.34.3_1,IND.34.3_1,own
+uttar pradesh,raebareli district,IND.34.61_1,Uttar Pradesh,Rae Bareli,True,name_fuzzy,1.0,0.799,IND.34.61_1,IND.34.61_1,own
+uttar pradesh,rampur district,IND.34.62_1,Uttar Pradesh,Rampur,True,name_exact,1.0,0.92,IND.34.62_1,IND.34.62_1,own
+uttar pradesh,saharanpur district,IND.34.63_1,Uttar Pradesh,Saharanpur,True,name_exact,1.0,0.957,IND.34.63_1,IND.34.63_1,own
+uttar pradesh,sambhal district,IND.34.64_1,Uttar Pradesh,Sambhal,True,name_exact,1.0,0.821,IND.34.64_1,IND.34.64_1,own
+uttar pradesh,sant kabir nagar district,IND.34.65_1,Uttar Pradesh,Sant Kabir Nagar,True,name_exact,1.0,0.736,IND.34.65_1,IND.34.65_1,own
+uttar pradesh,shahjahanpur district,IND.34.67_1,Uttar Pradesh,Shahjahanpur,True,name_exact,1.0,0.956,IND.34.67_1,IND.34.67_1,own
+uttar pradesh,shamli district,IND.34.68_1,Uttar Pradesh,Shamli,True,name_exact,1.0,0.938,IND.34.68_1,IND.34.68_1,own
+uttar pradesh,shravasti district,IND.34.69_1,Uttar Pradesh,Shravasti,True,name_exact,1.0,0.965,IND.34.69_1,IND.34.69_1,own
+uttar pradesh,siddharthnagar district,IND.34.70_1,Uttar Pradesh,Siddharth Nagar,True,name_fuzzy,1.0,0.965,IND.34.70_1,IND.34.70_1,own
+uttar pradesh,sitapur district,IND.34.71_1,Uttar Pradesh,Sitapur,True,name_exact,1.0,0.972,IND.34.71_1,IND.34.71_1,own
+uttar pradesh,sonbhadra district,IND.34.72_1,Uttar Pradesh,Sonbhadra,True,name_exact,1.0,0.967,IND.34.72_1,IND.34.72_1,own
+uttar pradesh,sultanpur district,IND.34.73_1,Uttar Pradesh,Sultanpur,True,name_exact,1.0,0.962,IND.34.73_1,IND.34.73_1,own
+uttar pradesh,unnao district,IND.34.74_1,Uttar Pradesh,Unnao,True,name_exact,1.0,0.971,IND.34.74_1,IND.34.74_1,own
+uttar pradesh,varanasi district,IND.34.75_1,Uttar Pradesh,Varanasi,True,name_exact,1.0,0.957,IND.34.75_1,IND.34.75_1,own
+uttarakhand,almora district,IND.35.1_1,Uttarakhand,Almora,True,name_exact,1.0,0.948,IND.35.1_1,IND.35.1_1,own
+uttarakhand,bageshwar district,IND.35.2_1,Uttarakhand,Bageshwar,True,name_exact,1.0,0.939,IND.35.2_1,IND.35.2_1,own
+uttarakhand,chamoli district,IND.35.3_1,Uttarakhand,Chamoli,True,name_exact,1.0,0.969,IND.35.3_1,IND.35.3_1,own
+uttarakhand,champawat district,IND.35.4_1,Uttarakhand,Champawat,True,name_exact,1.0,0.907,IND.35.4_1,IND.35.4_1,own
+uttarakhand,dehradun district,IND.35.5_1,Uttarakhand,Dehradun,True,name_exact,1.0,0.928,IND.35.5_1,IND.35.5_1,own
+uttarakhand,haridwar district,IND.35.7_1,Uttarakhand,Hardwar,True,name_fuzzy,0.933,0.964,IND.35.7_1,IND.35.7_1,own
+uttarakhand,nainital district,IND.35.8_1,Uttarakhand,Nainital,True,name_exact,1.0,0.951,IND.35.8_1,IND.35.8_1,own
+uttarakhand,pauri garhwal district,IND.35.6_1,Uttarakhand,Garhwal,True,name_alias,1.0,0.966,IND.35.6_1,IND.35.6_1,own
+uttarakhand,pithoragarh district,IND.35.9_1,Uttarakhand,Pithoragarh,True,name_exact,1.0,0.982,IND.35.9_1,IND.35.9_1,own
+uttarakhand,rudraprayag district,IND.35.10_1,Uttarakhand,Rudraprayag,True,name_exact,1.0,0.596,IND.35.10_1,IND.35.10_1,own
+uttarakhand,tehri garhwal district,IND.35.11_1,Uttarakhand,Tehri Garhwal,True,name_exact,1.0,0.944,IND.35.11_1,IND.35.11_1,own
+uttarakhand,udham singh nagar district,IND.35.12_1,Uttarakhand,Udham Singh Nagar,True,name_exact,1.0,0.926,IND.35.12_1,IND.35.12_1,own
+uttarakhand,uttarkashi district,IND.35.13_1,Uttarakhand,Uttarkashi,True,name_exact,1.0,0.964,IND.35.13_1,IND.35.13_1,own
+west bengal,alipurduar district,IND.36.1_1,West Bengal,Alipurduar,True,name_exact,1.0,0.982,IND.36.1_1,IND.36.1_1,own
+west bengal,bankura district,IND.36.2_1,West Bengal,Bankura,True,name_exact,1.0,0.988,IND.36.2_1,IND.36.2_1,own
+west bengal,birbhum district,IND.36.4_1,West Bengal,Birbhum,True,name_exact,1.0,0.981,IND.36.4_1,IND.36.4_1,own
+west bengal,cooch behar district,IND.36.10_1,West Bengal,Koch Bihar,True,name_alias,1.0,0.979,IND.36.10_1,IND.36.10_1,own
+west bengal,dakshin dinajpur district,IND.36.5_1,West Bengal,Dakshin Dinajpur,True,name_exact,1.0,0.941,IND.36.5_1,IND.36.5_1,own
+west bengal,darjeeling district,IND.36.6_1,West Bengal,Darjiling,True,name_fuzzy,0.842,0.972,IND.36.6_1,IND.36.6_1,own
+west bengal,hooghly district,IND.36.8_1,West Bengal,Hugli,True,name_alias,1.0,0.978,IND.36.8_1,IND.36.8_1,own
+west bengal,howrah district,IND.36.7_1,West Bengal,Haora,True,name_alias,1.0,0.959,IND.36.7_1,IND.36.7_1,own
+west bengal,jalpaiguri district,IND.36.9_1,West Bengal,Jalpaiguri,True,name_exact,1.0,0.979,IND.36.9_1,IND.36.9_1,own
+west bengal,jhargram district,IND.36.16_1,West Bengal,Pashchim Medinipur,True,overlap,,0.985,IND.36.16_1,IND.36.16_1,own
+west bengal,kalimpong district,IND.36.6_1,West Bengal,Darjiling,True,overlap,,0.976,IND.36.6_1,IND.36.6_1,own
+west bengal,kolkata district,IND.36.11_1,West Bengal,Kolkata,True,name_exact,1.0,0.914,IND.36.11_1,IND.36.11_1,own
+west bengal,malda district,IND.36.12_1,West Bengal,Maldah,True,name_fuzzy,0.909,0.988,IND.36.12_1,IND.36.12_1,own
+west bengal,murshidabad district,IND.36.13_1,West Bengal,Murshidabad,True,name_exact,1.0,0.954,IND.36.13_1,IND.36.13_1,own
+west bengal,nadia district,IND.36.14_1,West Bengal,Nadia,True,name_exact,1.0,0.991,IND.36.14_1,IND.36.14_1,own
+west bengal,north twenty four parganas district,IND.36.15_1,West Bengal,North 24 Parganas,True,name_exact,1.0,0.958,IND.36.15_1,IND.36.15_1,own
+west bengal,paschim bardhaman district,IND.36.3_1,West Bengal,Barddhaman,True,overlap,,0.977,IND.36.3_1,IND.36.3_1,own
+west bengal,paschim medinipur district,IND.36.16_1,West Bengal,Pashchim Medinipur,True,name_fuzzy,0.971,0.987,IND.36.16_1,IND.36.16_1,own
+west bengal,purba bardhaman district,IND.36.3_1,West Bengal,Barddhaman,True,overlap,,0.987,IND.36.3_1,IND.36.3_1,own
+west bengal,purba medinipur district,IND.36.17_1,West Bengal,Purba Medinipur,True,name_exact,1.0,0.934,IND.36.17_1,IND.36.17_1,own
+west bengal,purulia district,IND.36.18_1,West Bengal,Puruliya,True,name_fuzzy,0.933,0.986,IND.36.18_1,IND.36.18_1,own
+west bengal,south twenty four parganas district,IND.36.19_1,West Bengal,South 24 Parganas,True,name_exact,1.0,0.57,IND.36.19_1,IND.36.19_1,own
+west bengal,uttar dinajpur district,IND.36.20_1,West Bengal,Uttar Dinajpur,True,name_exact,1.0,0.989,IND.36.20_1,IND.36.20_1,own
