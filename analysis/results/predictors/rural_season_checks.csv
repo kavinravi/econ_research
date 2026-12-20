@@ -1,0 +1,46 @@
+check,period,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+"phones running a speed test, districts of the same state",calendar quarter 1,dy,rural,-0.0455958,0.0341121,-0.114847,0.0236555,0.189963,0.00190841,3505,177,36
+"phones running a speed test, districts of the same state",calendar quarter 2,dy,rural,0.144893,0.0427427,0.058121,0.231666,0.00174551,0.0162118,3508,177,36
+"phones running a speed test, districts of the same state",calendar quarter 3,dy,rural,-0.0147353,0.0284694,-0.0725313,0.0430608,0.608006,0.000231223,3514,178,36
+"phones running a speed test, districts of the same state",calendar quarter 4,dy,rural,-0.0155452,0.0306271,-0.0777216,0.0466312,0.614943,0.000267077,2806,143,36
+transactions on the same district polygons,calendar quarter 1,dy,rural,0.0337029,0.00963119,0.0141505,0.0532553,0.00129116,0.0111708,3670,180,36
+transactions on the same district polygons,calendar quarter 2,dy,rural,0.043349,0.0168946,0.00905102,0.0776469,0.0147327,0.0133577,3670,180,36
+transactions on the same district polygons,calendar quarter 3,dy,rural,-0.0832318,0.0130636,-0.109752,-0.0567113,2.51167e-07,0.0475597,3669,180,36
+transactions on the same district polygons,calendar quarter 4,dy,rural,0.0643695,0.011866,0.0402803,0.0884587,4.42976e-06,0.0340957,2936,144,36
+"states, all transactions",calendar quarter 1,dy,rural,0.0220403,0.0320635,-0.043052,0.0871326,0.496363,0.00531783,180,5,36
+"states, all transactions",calendar quarter 2,dy,rural,0.118612,0.0582839,0.000289835,0.236935,0.0494713,0.0514454,180,5,36
+"states, all transactions",calendar quarter 3,dy,rural,-0.0202558,0.0304944,-0.0821627,0.0416511,0.510885,0.00335877,180,5,36
+"states, all transactions",calendar quarter 4,dy,rural,-0.00883975,0.0533841,-0.117215,0.0995358,0.869434,0.000394166,144,4,36
+"states, person-to-person",calendar quarter 1,dy,rural,0.0308402,0.0349648,-0.0401422,0.101823,0.383775,0.00993298,180,5,36
+"states, person-to-person",calendar quarter 2,dy,rural,0.130114,0.0610575,0.00616059,0.254067,0.0401891,0.0592143,180,5,36
+"states, person-to-person",calendar quarter 3,dy,rural,-0.0300821,0.0313949,-0.0938171,0.0336528,0.344541,0.00746526,180,5,36
+"states, person-to-person",calendar quarter 4,dy,rural,0.000984219,0.0590503,-0.118894,0.120863,0.986797,4.45816e-06,144,4,36
+"states, merchant",calendar quarter 1,dy,rural,0.0283773,0.0404374,-0.053715,0.11047,0.487471,0.00625424,180,5,36
+"states, merchant",calendar quarter 2,dy,rural,0.14563,0.0635948,0.0165261,0.274735,0.0281649,0.0639037,180,5,36
+"states, merchant",calendar quarter 3,dy,rural,-0.0133746,0.0367099,-0.0878997,0.0611505,0.717802,0.000907396,180,5,36
+"states, merchant",calendar quarter 4,dy,rural,-0.00788842,0.0583984,-0.126443,0.110667,0.893323,0.000233957,144,4,36
+"states, recharges and bills",calendar quarter 1,dy,rural,0.0404307,0.0274014,-0.0151971,0.0960585,0.149019,0.0181645,180,5,36
+"states, recharges and bills",calendar quarter 2,dy,rural,0.105227,0.0461279,0.0115822,0.198872,0.0287335,0.051868,180,5,36
+"states, recharges and bills",calendar quarter 3,dy,rural,-0.0334501,0.0273161,-0.0889047,0.0220045,0.228921,0.0184829,180,5,36
+"states, recharges and bills",calendar quarter 4,dy,rural,-0.0252939,0.0376586,-0.101745,0.0511571,0.506207,0.00475291,144,4,36
+"states, all-app UPI by month",calendar month 1,dy,rural,-0.0567676,0.039995,-0.137962,0.0244266,0.164638,0.0333562,108,3,36
+"states, all-app UPI by month",calendar month 2,dy,rural,0.0155413,0.022628,-0.0303959,0.0614786,0.496722,0.00608806,108,3,36
+"states, all-app UPI by month",calendar month 3,dy,rural,0.0578386,0.024772,0.00754881,0.108128,0.0254141,0.0932253,108,3,36
+"states, all-app UPI by month",calendar month 4,dy,rural,0.0663665,0.048393,-0.0318764,0.164609,0.178977,0.0341841,108,3,36
+"states, all-app UPI by month",calendar month 5,dy,rural,0.0461321,0.0346248,-0.02416,0.116424,0.191358,0.00802851,144,4,36
+"states, all-app UPI by month",calendar month 6,dy,rural,-0.00566566,0.0397424,-0.0863471,0.0750158,0.887456,0.00022963,144,4,36
+"states, all-app UPI by month",calendar month 7,dy,rural,-0.0260635,0.0294015,-0.0857517,0.0336247,0.381416,0.0118645,144,4,36
+"states, all-app UPI by month",calendar month 8,dy,rural,-0.0320065,0.0268835,-0.0865829,0.0225698,0.241837,0.0234307,144,4,36
+"states, all-app UPI by month",calendar month 9,dy,rural,-0.0123628,0.0144681,-0.0417345,0.0170089,0.398644,0.00255314,144,4,36
+"states, all-app UPI by month",calendar month 10,dy,rural,-0.0134987,0.0326431,-0.0797677,0.0527702,0.681744,0.00259635,144,4,36
+"states, all-app UPI by month",calendar month 11,dy,rural,0.00931801,0.0405434,-0.0729894,0.0916254,0.819563,0.00103218,108,3,36
+"states, all-app UPI by month",calendar month 12,dy,rural,-0.018877,0.0476991,-0.115711,0.0779573,0.69469,0.00281662,108,3,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 4,dy,rural,0.0121294,0.0219352,-0.0324014,0.0566602,0.583802,0.00198182,548,36,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 5,dy,rural,0.0368288,0.0249886,-0.0139009,0.0875584,0.149468,0.0143783,547,36,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 6,dy,rural,-0.0397625,0.0181616,-0.0766325,-0.00289244,0.0353275,0.0287862,547,36,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 7,dy,rural,-0.0790544,0.0153817,-0.110281,-0.0478278,1.05211e-05,0.0937649,547,36,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 8,dy,rural,-0.0337265,0.0116193,-0.0573149,-0.0101381,0.00636427,0.0324652,547,36,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 9,dy,rural,-0.0136523,0.0130305,-0.0401057,0.0128011,0.301953,0.00486118,547,36,36
+"districts of the same state, all-app UPI by month, 2026",calendar month 10,dy,rural,0.0144993,0.0171134,-0.0202427,0.0492413,0.402612,0.00455759,547,36,36
+"districts of the same state, all-app UPI, 2026",July-September over April-June,dy,rural,-0.120989,0.0213581,-0.164348,-0.0776296,2.1362e-06,0.176865,547,36,36
+"districts of the same state, PhonePe, 2026",July-September over April-June,dy,rural,-0.104533,0.0151891,-0.135369,-0.0736978,5.42569e-08,0.133884,609,36,36

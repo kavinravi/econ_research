@@ -224,6 +224,33 @@ def change(df, col, k=4):
     return df[col] - earlier(df, col, k)[col]
 
 
+def capped_change(df, outcome="log_count", k=4, group="t", cap=3.0, rounds=5):
+    """k-quarter change in `outcome` with erratic movements pulled back to a cap.
+
+    District movements are heavy-tailed: a twentieth of the districts, mostly small ones in the
+    north-east and Jammu and Kashmir, carry half of the unexplained variance, and least squares
+    listens to them most. Here each movement is measured against the place's own average and its
+    group's average that quarter ("t": all places, "state_t": the places of its state). Where
+    that residual is more than `cap` robust standard deviations from zero (1.4826 x the quarter's
+    median absolute residual) the change is moved back to the cap. The averages are then
+    recomputed from the capped values, `rounds` times. Nothing about any predictor is used.
+    """
+    dy = change(df, outcome, k)
+    ok = dy.notna().to_numpy()
+    groups = df.t.astype(str) if group == "t" else df.state + "|" + df.t.astype(str)
+    codes = [pd.factorize(df.unit[ok])[0], pd.factorize(groups[ok])[0]]
+    raw, quarter = dy[ok].to_numpy(float), df.t[ok].to_numpy()
+    capped = raw.copy()
+    for _ in range(rounds):
+        fitted = capped - _absorb(capped, codes)[:, 0]
+        resid = pd.Series(raw - fitted)
+        limit = cap * 1.4826 * resid.abs().groupby(quarter).transform("median")
+        capped = fitted + resid.clip(-limit, limit).to_numpy()
+    out = dy.copy()
+    out[ok] = capped
+    return out
+
+
 def _absorb(M, codes, tol=1e-9):
     """Sweep group means out of each column of M for every set of integer group codes."""
     M = np.array(M, float)
@@ -340,7 +367,7 @@ def growth_tests(df, x, outcomes=OUTCOMES, k=4, shifts=(0, 1, -4), controls=(), 
     return pd.DataFrame(rows)
 
 
-def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025, 2026), k=4, group="t", rows=None, draws=1999, **labels):
+def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025, 2026), k=4, group="t", rows=None, draws=1999, cap=None, window=None, **labels):
     """Does a rule learned in earlier years explain differences between places in a later year?
 
     No past payments enter as a predictor. The outcome is the k-quarter change in log payments
@@ -357,11 +384,13 @@ def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025,
     (unit fixed effects). `corr_oos` is the correlation between predicted and actual relative
     change in the evaluation year: it stays positive when the direction of a link holds but its
     size does not. The pooled interval resamples states. `rows` is an optional mask of the
-    unit-quarters to use, so that several models can share one sample.
+    unit-quarters to use, so that several models can share one sample. `cap` swaps the outcome
+    for `capped_change`, so that a few erratic places do not decide the result. `window` fits the
+    rule on only that many years before the evaluation year, for a relation whose size drifts.
     """
     xs = [xs] if isinstance(xs, str) else list(xs)
     d = df[["unit", "state", "year", "quarter", "t"]].copy()
-    d["dy"] = change(df, outcome, k)
+    d["dy"] = change(df, outcome, k) if cap is None else capped_change(df, outcome, k, group, cap)
     for x in xs:
         d[x] = change(df, x, k)
     if shift:
@@ -373,7 +402,7 @@ def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025,
     y, X = relative.dy.to_numpy(float), relative[xs].to_numpy(float)
     rows, errors = [], []
     for year in years:
-        train, test = (d.year < year).to_numpy(), (d.year == year).to_numpy()
+        train, test = ((d.year < year) & (d.year >= year - (window or 9999))).to_numpy(), (d.year == year).to_numpy()
         if test.sum() == 0 or train.sum() < 50 or np.allclose(X[train], 0):  # no rule can be learned from a series that has not moved yet
             continue
         coef = np.linalg.lstsq(X[train], y[train], rcond=None)[0]
@@ -405,7 +434,61 @@ def holdout_tests(df, xs, outcome="log_count", shift=0, years=(2023, 2024, 2025,
               "states_improved": improved, "states": len(by_state), "p_state_sign": float(stats.binomtest(improved, len(by_state)).pvalue)}
     out = pd.DataFrame([*rows, pooled])
     out["gain_pct"] = 100 * (1 - out.rmse_with_x / out.rmse_baseline)
-    return out.assign(outcome=outcome, regressors="+".join(xs), shift=shift, k=k, compared_within="quarter" if group == "t" else "state and quarter", **labels)
+    return out.assign(outcome=outcome, regressors="+".join(xs), shift=shift, k=k, compared_within="quarter" if group == "t" else "state and quarter",
+                      fitted_on="all earlier years" if window is None else f"the {window} years before", **labels)
+
+
+def screen(df, x, group="t", k=4, outcome="log_count", years=(2023, 2024, 2025, 2026), wild=True, cap=None,
+           periods=(("through 2022", None, 2022), ("2023 to 2024", 2023, 2024), ("2025 onward", 2025, None)), **labels):
+    """One lead against the bar for a usable predictor of transactions, as a table and a verdict.
+
+    Rows of the table: the estimate over all years; the same with the lead measured a quarter
+    earlier and a year later (the timing check: a year-later estimate as large as the main one
+    means a shared trend); the estimate within each period, to see whether the relation still
+    holds in recent years; and the later-years test from `holdout_tests`. `group` is "t" to
+    compare a place with all places that quarter, or "state_t" to compare it with its own state.
+    The verdict passes a lead only if the main estimate is clear of zero, the year-later one is
+    not, the most recent period agrees in sign and is clear of zero at 10%, and the rule fitted
+    on earlier years ranks places better than chance in later ones. `cap` runs every row on
+    `capped_change` in place of the raw change.
+    """
+    d = df[["unit", "state", "year", "quarter", "t"]].copy()
+    d["dy"], d["dx"] = change(df, outcome, k) if cap is None else capped_change(df, outcome, k, group, cap), change(df, x, k)
+    d["st"] = d.state + "|" + d.t.astype(str)
+    d["before"], d["after"] = earlier(d, ["dx"], 1)["dx"], earlier(d, ["dx"], -4)["dx"]
+    absorb = ("unit", "t") if group == "t" else ("unit", "st")
+    rows = []
+
+    def fit(frame, col, test, bootstrap):
+        f = frame.dropna(subset=["dy", col])
+        if len(f) < 60 or f.state.nunique() < 6 or np.isclose(f[col].std(), 0):
+            return
+        rows.append(Within(f, "dy", col, absorb=absorb).row(wild=bootstrap, test=test) | {"term": x, "outcome": outcome})
+
+    fit(d, "dx", "all years", wild)
+    fit(d, "before", "a quarter earlier", False)
+    fit(d, "after", "a year later", False)
+    for label, low, high in periods:
+        fit(d[d.year.ge(low or 0) & d.year.le(high or 9999)], "dx", label, wild and high is None)
+    table = pd.DataFrame(rows).set_index("test")
+    later = holdout_tests(df, x, outcome=outcome, years=years, k=k, group=group, cap=cap)
+    later = later[later.year.eq("pooled")].iloc[0] if len(later) else pd.Series(dtype=float)
+    main, recent = table.loc["all years"], table.iloc[-1]
+    p_main = main.get("p_wild", main.p) if pd.notna(main.get("p_wild", np.nan)) else main.p
+    p_recent = recent.get("p_wild", recent.p) if pd.notna(recent.get("p_wild", np.nan)) else recent.p
+    checks = {"clear of zero": p_main < 0.05,
+              "not a shared trend": "a year later" not in table.index or table.loc["a year later"].p > 0.05 or np.sign(table.loc["a year later"].estimate) != np.sign(main.estimate),
+              "holds in the latest period": np.sign(recent.estimate) == np.sign(main.estimate) and p_recent < 0.10,
+              "ranks places in later years": bool(len(later)) and later.corr_low > 0,
+              "explains later differences": bool(len(later)) and later.r2_low > 0}
+    table = table.assign(k=k, compared_within="quarter" if group == "t" else "state and quarter", outcome_capped_at=cap, **labels)
+    summary = {**labels, "outcome_capped_at": cap, "term": x, "outcome": outcome, "estimate": main.estimate, "ci_low": main.ci_low, "ci_high": main.ci_high, "p": main.p, "p_wild": main.get("p_wild", np.nan),
+               "partial_r2": main.partial_r2, "n": main.n, "clusters": main.clusters,
+               "a_quarter_earlier": table.estimate.get("a quarter earlier", np.nan), "a_year_later": table.estimate.get("a year later", np.nan),
+               "a_year_later_p": table.p.get("a year later", np.nan), "latest_period": table.index[-1], "latest_estimate": recent.estimate, "latest_p": p_recent,
+               **{f"later_{c}": later.get(c, np.nan) for c in ("r2_oos", "r2_low", "r2_high", "corr_oos", "corr_low", "corr_high", "states_improved", "states")},
+               **{f"check: {name}": bool(ok) for name, ok in checks.items()}, "passed": int(sum(checks.values())), "verdict": "passes" if all(checks.values()) else "fails: " + ", ".join(n for n, ok in checks.items() if not ok)}
+    return table.reset_index(), pd.Series(summary)
 
 
 def event_study(df, start, outcome, leads=4, lags=6, wild=False, **kwargs):
