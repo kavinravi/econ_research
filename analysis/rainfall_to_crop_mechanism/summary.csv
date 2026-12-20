@@ -1,0 +1,91 @@
+season,crop,status,n,dry,production_change_pct,p_a,total_count_pct,direct_count_pct,indirect_count_pct,p_joint,indirect_value_pct,value_joint_p
+Kharif,Bajra,tested,380,25,-6.96984,0.55859,-3.30593,-3.25433,-0.05334,0.80078,-0.15410,0.55859
+Kharif,Barley,no dry observations or no usable production,8,0,,,,,,,,
+Kharif,Castorseed,no dry observations or no usable production,31,0,,,,,,,,
+Kharif,Cotton,sparse,239,9,-50.94202,0.07812,0.25936,6.75004,-6.08026,0.07812,-4.23826,0.12500
+Kharif,Gram,no dry observations or no usable production,0,0,,,,,,,,
+Kharif,Groundnut,tested,510,43,10.25131,0.29785,-3.45527,-3.79268,0.35072,0.29785,0.20194,0.42822
+Kharif,Guarseed,no dry observations or no usable production,47,0,,,,,,,,
+Kharif,Jowar,tested,389,29,17.42336,0.48438,-4.26973,-4.06290,-0.21559,0.48438,0.13474,0.65625
+Kharif,Jute,sparse,142,48,8.33759,0.18750,-6.46738,-6.49959,0.03445,0.87500,0.05546,0.50000
+Kharif,Lentil,no dry observations or no usable production,0,0,,,,,,,,
+Kharif,Maize,tested,1236,171,-2.48212,0.58765,-3.10683,-3.14569,0.04012,0.58765,0.03108,0.58765
+Kharif,Mesta,sparse,100,28,-2.21958,0.75000,-6.09171,-5.94658,-0.15431,0.75000,-0.05243,0.75000
+Kharif,Moong,tested,272,26,-9.99338,0.60156,-2.14934,-1.27117,-0.88948,0.60156,-0.39562,0.60156
+Kharif,Nigerseed,sparse,31,1,-13.09319,0.50000,2.37952,23.31057,-16.97426,1.00000,-12.23111,1.00000
+Kharif,Ragi,tested,218,20,4.16898,0.69531,9.01755,8.88140,0.12504,0.69531,0.03651,0.85938
+Kharif,Rapeseed & Mustard,no dry observations or no usable production,0,0,,,,,,,,
+Kharif,Rice,tested,1413,197,-10.03334,0.13435,-2.03031,-2.06421,0.03462,0.84705,-0.03272,0.78745
+Kharif,Sannhemp,no independent deficit variation,42,4,,,,,,,,
+Kharif,Sesamum,tested,249,29,4.67248,0.78125,-0.88662,-0.79057,-0.09681,0.78125,-0.12849,0.78125
+Kharif,Soybean,tested,355,33,-8.74125,0.64062,-1.48333,-1.29772,-0.18805,0.64062,-0.18913,0.64062
+Kharif,Sugarcane,tested,888,138,-1.39671,0.85055,-2.05042,-2.04956,-0.00088,0.96375,-0.00553,0.85055
+Kharif,Sunflower,sparse,21,2,-8.44476,1.00000,-2.97021,-3.20369,0.24120,1.00000,-0.04231,1.00000
+Kharif,Tobacco,sparse,49,7,-32.41070,0.50000,0.05338,2.94338,-2.80737,0.50000,-2.66723,0.50000
+Kharif,Tur,tested,711,67,0.11367,0.98438,-3.92769,-3.92757,-0.00013,0.98438,-0.00198,0.98438
+Kharif,Urad,tested,686,54,5.68642,0.63232,-3.73961,-3.79811,0.06081,0.63232,-0.03649,0.63232
+Rabi,Bajra,no dry observations or no usable production,5,0,,,,,,,,
+Rabi,Barley,tested,554,44,-9.55002,0.07812,0.66351,0.37126,0.29117,0.18359,0.20525,0.25000
+Rabi,Castorseed,no dry observations or no usable production,0,0,,,,,,,,
+Rabi,Cotton,no dry observations or no usable production,18,0,,,,,,,,
+Rabi,Gram,tested,829,77,-6.77836,0.36914,-2.02710,-1.92676,-0.10232,0.36914,-0.00305,0.97656
+Rabi,Groundnut,sparse,66,7,75.41132,0.25000,1.63065,2.39388,-0.74539,0.50000,0.59253,0.50000
+Rabi,Jowar,sparse,64,6,-45.49861,0.25000,-1.35845,-1.39388,0.03592,1.00000,-1.02215,1.00000
+Rabi,Lentil,tested,709,97,-3.19857,0.73438,-0.31831,-0.35358,0.03540,0.73438,0.04558,0.73438
+Rabi,Linseed,sparse,214,22,-2.70188,1.00000,-7.36744,-7.46996,0.11080,1.00000,0.10826,1.00000
+Rabi,Maize,tested,491,87,-27.30399,0.08594,-4.97629,-4.20737,-0.80270,0.12842,-0.46087,0.28906
+Rabi,Moong,sparse,42,7,45.89516,0.75000,-6.55284,-7.69072,1.23268,1.00000,0.25357,1.00000
+Rabi,Nigerseed,no dry observations or no usable production,9,0,,,,,,,,
+Rabi,Ragi,sparse,48,2,-69.18674,0.50000,-14.85650,-15.20010,0.40519,0.50000,-1.14865,0.50000
+Rabi,Rapeseed & Mustard,tested,1080,156,1.39494,0.81519,-1.75814,-1.71729,-0.04156,0.81519,-0.05289,0.81519
+Rabi,Rice,tested,436,90,9.84832,0.14062,-2.46059,-2.75229,0.29995,0.19531,0.09331,0.71875
+Rabi,Safflower,no independent deficit variation,8,1,,,,,,,,
+Rabi,Sesamum,no dry observations or no usable production,18,0,,,,,,,,
+Rabi,Sugarcane,sparse,48,3,-26.30698,1.00000,3.43767,3.58496,-0.14220,1.00000,-0.34039,1.00000
+Rabi,Sunflower,sparse,41,5,79.10403,0.50000,-3.61340,-1.40160,-2.24324,0.50000,-0.69378,0.50000
+Rabi,Tobacco,sparse,41,4,-9.90010,1.00000,-1.37124,-0.37186,-1.00311,1.00000,-0.73436,1.00000
+Rabi,Tur,no independent deficit variation,10,2,,,,,,,,
+Rabi,Urad,sparse,138,35,0.85087,0.75000,5.99841,5.96398,0.03249,0.75000,0.03799,0.75000
+Rabi,Wheat,tested,1246,132,-1.42255,0.54495,-3.68118,-3.64239,-0.04026,0.54495,0.00259,0.94740
+Summer,Bajra,no dry observations or no usable production,22,0,,,,,,,,
+Summer,Barley,no dry observations or no usable production,0,0,,,,,,,,
+Summer,Groundnut,tested,149,11,20.16707,0.25000,19.08209,19.60603,-0.43806,0.62500,-0.31363,0.68750
+Summer,Jowar,no dry observations or no usable production,7,0,,,,,,,,
+Summer,Maize,tested,468,57,-14.02037,0.10156,-4.05865,-4.16404,0.10997,0.25781,-0.04238,0.54688
+Summer,Moong,tested,415,49,3.61982,0.66406,-4.49266,-4.46436,-0.02962,0.66406,-0.02938,0.66406
+Summer,Ragi,sparse,11,1,-16.91569,1.00000,-18.04391,-17.85433,-0.23078,1.00000,-0.68120,1.00000
+Summer,Rice,tested,415,78,17.62553,0.18359,-1.58011,-1.66783,0.08921,0.75586,0.03147,0.90039
+Summer,Sesamum,sparse,29,4,0.31233,1.00000,-30.43011,-30.42449,-0.00808,1.00000,-0.01399,1.00000
+Summer,Soybean,no dry observations or no usable production,4,0,,,,,,,,
+Summer,Sunflower,no dry observations or no usable production,18,0,,,,,,,,
+Summer,Tobacco,no dry observations or no usable production,3,0,,,,,,,,
+Summer,Urad,sparse,152,14,-24.04887,0.75000,-3.52605,-3.19755,-0.33934,0.75000,0.05673,0.75000
+Summer,Wheat,no dry observations or no usable production,0,0,,,,,,,,
+Total,Bajra,tested,385,25,-7.95985,0.59570,-0.11047,-0.05567,-0.05483,0.67773,-0.13253,0.59570
+Total,Barley,tested,563,45,-9.43686,0.01172,-0.31421,-0.76783,0.45713,0.03906,0.21474,0.43359
+Total,Castorseed,no dry observations or no usable production,32,0,,,,,,,,
+Total,Cotton,sparse,242,9,-44.28305,0.17188,3.96994,8.65794,-4.31446,0.17188,-2.83228,0.17188
+Total,Gram,tested,829,77,-4.59397,0.56836,-1.23438,-1.20716,-0.02755,0.69531,0.00466,0.97852
+Total,Groundnut,tested,579,46,9.29657,0.20410,1.11627,0.84156,0.27242,0.29199,0.13584,0.43164
+Total,Guarseed,no dry observations or no usable production,47,0,,,,,,,,
+Total,Jowar,tested,400,31,16.52924,0.46875,-1.74606,-1.44561,-0.30486,0.46875,-0.02829,0.75000
+Total,Jute,sparse,142,48,8.88732,0.37500,-4.53274,-4.50468,-0.02939,0.87500,-0.01598,0.87500
+Total,Lentil,tested,709,97,-2.11333,0.82812,0.28902,0.26378,0.02517,0.82812,0.02038,0.82812
+Total,Linseed,sparse,214,22,-6.91887,0.37500,-4.85154,-5.06903,0.22910,0.37500,0.13179,0.50000
+Total,Maize,tested,1356,188,-7.13351,0.47575,-3.04365,-2.93669,-0.11019,0.47575,-0.04187,0.88375
+Total,Mesta,sparse,100,28,-5.72309,0.75000,-3.55278,-3.25591,-0.30686,0.75000,0.07736,1.00000
+Total,Moong,tested,672,73,0.25757,0.98267,-2.01704,-2.01337,-0.00375,0.98267,-0.00288,0.98267
+Total,Nigerseed,sparse,40,1,-15.75646,0.50000,-1.53141,-4.13507,2.71597,1.00000,2.90904,1.00000
+Total,Ragi,tested,229,20,14.34922,0.61719,4.20548,3.72451,0.46371,0.61719,0.51816,0.61719
+Total,Rapeseed & Mustard,tested,1080,156,6.30123,0.61755,-0.97906,-0.75845,-0.22230,0.61755,-0.24379,0.61755
+Total,Rice,tested,1546,217,-4.08100,0.09555,-1.80850,-1.79744,-0.01125,0.84545,-0.04860,0.39650
+Total,Safflower,no independent deficit variation,8,1,,,,,,,,
+Total,Sannhemp,no independent deficit variation,42,4,,,,,,,,
+Total,Sesamum,tested,299,33,5.65997,0.82031,-4.68516,-4.51882,-0.17421,0.82031,-0.13809,0.82031
+Total,Soybean,tested,355,33,-8.97913,0.63281,-0.17372,-0.22285,0.04924,0.85156,-0.19819,0.63281
+Total,Sugarcane,tested,936,141,-2.75285,0.50285,0.14354,0.13933,0.00421,0.89905,-0.01354,0.73195
+Total,Sunflower,sparse,67,7,-1.35119,1.00000,-0.05460,-0.09429,0.03972,1.00000,0.00790,1.00000
+Total,Tobacco,sparse,86,11,-2.67141,0.50000,-1.31161,-0.99464,-0.32015,0.50000,-0.24955,0.50000
+Total,Tur,tested,718,69,1.52262,0.84668,-2.17550,-2.18303,0.00770,0.84668,-0.02055,0.84668
+Total,Urad,tested,858,89,3.07917,0.49670,-0.05502,-0.02029,-0.03475,0.49670,-0.03509,0.49670
+Total,Wheat,tested,1246,132,-1.54149,0.51565,-2.80907,-2.74881,-0.06196,0.51565,-0.01498,0.68355
