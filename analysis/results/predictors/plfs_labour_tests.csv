@@ -1,0 +1,11 @@
+test,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,k,compared_within,series
+all years,log_count,lfpr_pct,-0.00476361,0.0119909,-0.0297,0.0201728,0.695178,0.00123903,528,22,22,0.875575,4,quarter,"labour-force participation rate, urban, person"
+a quarter earlier,log_count,lfpr_pct,0.00473859,0.00405721,-0.00369883,0.013176,0.255919,0.00121765,484,22,22,,4,quarter,"labour-force participation rate, urban, person"
+a year later,log_count,lfpr_pct,0.00571616,0.00714697,-0.00914677,0.0205791,0.43278,0.00161302,440,22,22,,4,quarter,"labour-force participation rate, urban, person"
+through 2022,log_count,lfpr_pct,-0.00909873,0.0192227,-0.0490745,0.030877,0.640859,0.00307049,330,22,22,,4,quarter,"labour-force participation rate, urban, person"
+2023 to 2024,log_count,lfpr_pct,-0.00151371,0.00235086,-0.00640259,0.00337517,0.526614,0.00570523,176,22,22,,4,quarter,"labour-force participation rate, urban, person"
+all years,log_count,lfpr_pct,0.00129469,0.00786058,-0.0150523,0.0176417,0.87075,0.000190935,528,22,22,0.89958,4,quarter,"labour-force participation rate, urban, female"
+a quarter earlier,log_count,lfpr_pct,0.0065737,0.00369332,-0.00110698,0.0142544,0.0895705,0.00484324,484,22,22,,4,quarter,"labour-force participation rate, urban, female"
+a year later,log_count,lfpr_pct,0.00719931,0.00617543,-0.00564321,0.0200418,0.256767,0.00531196,440,22,22,,4,quarter,"labour-force participation rate, urban, female"
+through 2022,log_count,lfpr_pct,-0.00102135,0.0126579,-0.0273449,0.0253022,0.936453,7.8781e-05,330,22,22,,4,quarter,"labour-force participation rate, urban, female"
+2023 to 2024,log_count,lfpr_pct,-0.000165429,0.00189717,-0.0041108,0.00377994,0.93134,0.000157704,176,22,22,,4,quarter,"labour-force participation rate, urban, female"

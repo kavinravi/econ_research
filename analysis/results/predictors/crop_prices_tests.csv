@@ -1,0 +1,37 @@
+test,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,k,compared_within,compared,sample
+all years,log_count,crop_price_index,-0.0239332,0.0248465,-0.0744838,0.0266173,0.342431,0.000127708,20707,668,34,0.344069,4,quarter,all districts,all
+a quarter earlier,log_count,crop_price_index,-0.0438107,0.0391467,-0.123455,0.0358338,0.27116,0.000432098,20040,668,34,,4,quarter,all districts,all
+a year later,log_count,crop_price_index,0.00441973,0.0574564,-0.112476,0.121316,0.939149,4.22507e-06,18035,668,34,,4,quarter,all districts,all
+through 2022,log_count,crop_price_index,-0.0389843,0.0985969,-0.239581,0.161613,0.695099,0.000155001,10687,668,34,,4,quarter,all districts,all
+2023 to 2024,log_count,crop_price_index,-0.0615758,0.0480226,-0.159278,0.0361268,0.208698,0.0019052,5344,668,34,,4,quarter,all districts,all
+2025 onward,log_count,crop_price_index,-0.103849,0.0297033,-0.164281,-0.0434172,0.00136953,0.0199855,4676,668,34,0.0286057,4,quarter,all districts,all
+all years,log_count,crop_price_index,-0.0128183,0.0373374,-0.0898789,0.0642422,0.734353,5.57852e-05,10354,334,25,,4,quarter,all districts,more farming
+a quarter earlier,log_count,crop_price_index,-0.0237555,0.0385138,-0.103244,0.0557331,0.543171,0.000201195,10020,334,25,,4,quarter,all districts,more farming
+a year later,log_count,crop_price_index,0.0412494,0.0568153,-0.0760116,0.15851,0.474844,0.000583059,9018,334,25,,4,quarter,all districts,more farming
+through 2022,log_count,crop_price_index,-0.0678026,0.129463,-0.335002,0.199396,0.605276,0.000881134,5344,334,25,,4,quarter,all districts,more farming
+2023 to 2024,log_count,crop_price_index,-0.00790272,0.04881,-0.108642,0.0928362,0.872734,2.07813e-05,2672,334,25,,4,quarter,all districts,more farming
+2025 onward,log_count,crop_price_index,-0.0843695,0.0819605,-0.253528,0.0847887,0.313559,0.00567755,2338,334,25,,4,quarter,all districts,more farming
+all years,log_count,crop_price_index,-0.012633,0.0326142,-0.0790658,0.0537999,0.701065,2.88829e-05,10353,334,33,,4,quarter,all districts,less farming
+a quarter earlier,log_count,crop_price_index,-0.043999,0.0602402,-0.166704,0.0787063,0.470464,0.00034745,10020,334,33,,4,quarter,all districts,less farming
+a year later,log_count,crop_price_index,-0.0242247,0.0624155,-0.151361,0.102912,0.700498,0.000100668,9017,334,33,,4,quarter,all districts,less farming
+through 2022,log_count,crop_price_index,0.0222327,0.104287,-0.190192,0.234658,0.832532,3.7702e-05,5343,334,33,,4,quarter,all districts,less farming
+2023 to 2024,log_count,crop_price_index,-0.07262,0.0609072,-0.196684,0.0514439,0.241909,0.00333905,2672,334,33,,4,quarter,all districts,less farming
+2025 onward,log_count,crop_price_index,-0.117209,0.0264758,-0.171138,-0.0632791,0.00010411,0.0345508,2338,334,33,,4,quarter,all districts,less farming
+all years,log_count,crop_price_index,-0.0187809,0.0319575,-0.083799,0.0462371,0.560744,8.47141e-05,20707,668,34,0.754351,4,state and quarter,districts of the same state,all
+a quarter earlier,log_count,crop_price_index,-0.0219237,0.0240481,-0.07085,0.0270025,0.368559,0.000121877,20040,668,34,,4,state and quarter,districts of the same state,all
+a year later,log_count,crop_price_index,0.0413674,0.0275674,-0.0147189,0.0974537,0.142969,0.000410382,18035,668,34,,4,state and quarter,districts of the same state,all
+through 2022,log_count,crop_price_index,-0.0668987,0.0962764,-0.262775,0.128977,0.492007,0.000496431,10687,668,34,,4,state and quarter,districts of the same state,all
+2023 to 2024,log_count,crop_price_index,0.0320824,0.0233356,-0.0153943,0.0795591,0.17845,0.00127242,5344,668,34,,4,state and quarter,districts of the same state,all
+2025 onward,log_count,crop_price_index,-0.00976065,0.0169612,-0.0442685,0.0247472,0.568878,0.000105379,4676,668,34,0.576915,4,state and quarter,districts of the same state,all
+all years,log_count,crop_price_index,0.0151085,0.0176726,-0.021366,0.051583,0.401055,7.21216e-05,10354,334,25,,4,state and quarter,districts of the same state,more farming
+a quarter earlier,log_count,crop_price_index,0.0160695,0.0195908,-0.024364,0.056503,0.420144,8.97895e-05,10020,334,25,,4,state and quarter,districts of the same state,more farming
+a year later,log_count,crop_price_index,0.0587646,0.034498,-0.0124358,0.129965,0.101406,0.00110962,9018,334,25,,4,state and quarter,districts of the same state,more farming
+through 2022,log_count,crop_price_index,-0.00153753,0.0474894,-0.0995508,0.0964758,0.97444,3.86724e-07,5344,334,25,,4,state and quarter,districts of the same state,more farming
+2023 to 2024,log_count,crop_price_index,0.063768,0.0334755,-0.00532212,0.132858,0.0688428,0.00432936,2672,334,25,,4,state and quarter,districts of the same state,more farming
+2025 onward,log_count,crop_price_index,-0.024927,0.0605688,-0.149935,0.100081,0.684323,0.000484983,2338,334,25,,4,state and quarter,districts of the same state,more farming
+all years,log_count,crop_price_index,-0.0411066,0.0478289,-0.138531,0.0563177,0.396485,0.000364732,10353,334,33,,4,state and quarter,districts of the same state,less farming
+a quarter earlier,log_count,crop_price_index,-0.0442923,0.0400589,-0.125889,0.037305,0.277109,0.000438411,10020,334,33,,4,state and quarter,districts of the same state,less farming
+a year later,log_count,crop_price_index,0.0110383,0.0403369,-0.0711253,0.0932019,0.78611,2.59375e-05,9017,334,33,,4,state and quarter,districts of the same state,less farming
+through 2022,log_count,crop_price_index,-0.122301,0.149811,-0.427456,0.182854,0.420326,0.00139611,5343,334,33,,4,state and quarter,districts of the same state,less farming
+2023 to 2024,log_count,crop_price_index,0.00572766,0.019869,-0.0347442,0.0461995,0.774998,4.85235e-05,2672,334,33,,4,state and quarter,districts of the same state,less farming
+2025 onward,log_count,crop_price_index,-0.0104938,0.0180329,-0.0472256,0.026238,0.564693,0.000146276,2338,334,33,,4,state and quarter,districts of the same state,less farming
