@@ -1,0 +1,233 @@
+unit,state,m,month,against_own_average,exposure
+andhra pradesh|tirupati district,andhra pradesh,24314,3,-0.00153097,0
+andhra pradesh|tirupati district,andhra pradesh,24315,4,0.00414125,0
+andhra pradesh|tirupati district,andhra pradesh,24316,5,-0.0330443,0
+andhra pradesh|tirupati district,andhra pradesh,24317,6,-0.0201573,0
+andhra pradesh|tirupati district,andhra pradesh,24318,7,0.0141373,0
+andhra pradesh|tirupati district,andhra pradesh,24319,8,0.0248421,0
+andhra pradesh|tirupati district,andhra pradesh,24320,9,0.0157535,0.3
+andhra pradesh|tirupati district,andhra pradesh,24321,10,-0.00414163,0
+assam|kamrup metropolitan district,assam,24314,3,-0.0436933,0
+assam|kamrup metropolitan district,assam,24315,4,-0.091184,0
+assam|kamrup metropolitan district,assam,24316,5,0.00456243,0
+assam|kamrup metropolitan district,assam,24317,6,0.0436735,0.166667
+assam|kamrup metropolitan district,assam,24318,7,0.0150638,0
+assam|kamrup metropolitan district,assam,24319,8,0.0407586,0
+assam|kamrup metropolitan district,assam,24320,9,0.044973,0
+assam|kamrup metropolitan district,assam,24321,10,-0.0141541,0
+bihar|bhagalpur district,bihar,24314,3,-0.0432558,0
+bihar|bhagalpur district,bihar,24315,4,-0.0386088,0
+bihar|bhagalpur district,bihar,24316,5,-0.0537878,0
+bihar|bhagalpur district,bihar,24317,6,0.00575896,0
+bihar|bhagalpur district,bihar,24318,7,0.0376844,0.0645161
+bihar|bhagalpur district,bihar,24319,8,0.0475705,0.903226
+bihar|bhagalpur district,bihar,24320,9,0.0259929,0
+bihar|bhagalpur district,bihar,24321,10,0.0186456,0
+bihar|nalanda district,bihar,24314,3,-0.0119379,0
+bihar|nalanda district,bihar,24315,4,0.0146755,0
+bihar|nalanda district,bihar,24316,5,-0.00446727,0.483871
+bihar|nalanda district,bihar,24317,6,0.0112694,0.5
+bihar|nalanda district,bihar,24318,7,0.00877225,0
+bihar|nalanda district,bihar,24319,8,0.0223572,0
+bihar|nalanda district,bihar,24320,9,0.0104671,0
+bihar|nalanda district,bihar,24321,10,-0.0511363,0
+gujarat|ahmedabad district,gujarat,24314,3,-0.0216451,0
+gujarat|ahmedabad district,gujarat,24315,4,-0.00072395,0
+gujarat|ahmedabad district,gujarat,24316,5,-0.0227699,0
+gujarat|ahmedabad district,gujarat,24317,6,-0.00983715,0
+gujarat|ahmedabad district,gujarat,24318,7,0.00966147,0.0322581
+gujarat|ahmedabad district,gujarat,24319,8,0.00668323,0
+gujarat|ahmedabad district,gujarat,24320,9,-0.00402539,0
+gujarat|ahmedabad district,gujarat,24321,10,0.0426568,0
+gujarat|banaskantha district,gujarat,24314,3,0.0132628,0
+gujarat|banaskantha district,gujarat,24315,4,0.0187258,0
+gujarat|banaskantha district,gujarat,24316,5,-0.00443185,0
+gujarat|banaskantha district,gujarat,24317,6,-0.0206345,0
+gujarat|banaskantha district,gujarat,24318,7,-0.0149622,0
+gujarat|banaskantha district,gujarat,24319,8,-0.0379701,0
+gujarat|banaskantha district,gujarat,24320,9,0.0406062,0.233333
+gujarat|banaskantha district,gujarat,24321,10,0.0054039,0
+himachal pradesh|chamba district,himachal pradesh,24314,3,-0.0411444,0
+himachal pradesh|chamba district,himachal pradesh,24315,4,-0.026213,0
+himachal pradesh|chamba district,himachal pradesh,24316,5,0.00689136,0
+himachal pradesh|chamba district,himachal pradesh,24317,6,0.0251178,0
+himachal pradesh|chamba district,himachal pradesh,24318,7,0.0186902,0
+himachal pradesh|chamba district,himachal pradesh,24319,8,0.0307482,0
+himachal pradesh|chamba district,himachal pradesh,24320,9,0.025114,0.533333
+himachal pradesh|chamba district,himachal pradesh,24321,10,-0.0392041,0
+jammu and kashmir|anantnag district,jammu and kashmir,24314,3,-0.119295,0
+jammu and kashmir|anantnag district,jammu and kashmir,24315,4,-0.038838,0
+jammu and kashmir|anantnag district,jammu and kashmir,24316,5,0.0110961,0
+jammu and kashmir|anantnag district,jammu and kashmir,24317,6,0.0523239,0
+jammu and kashmir|anantnag district,jammu and kashmir,24318,7,0.0631824,0.935484
+jammu and kashmir|anantnag district,jammu and kashmir,24319,8,0.0338248,0.903226
+jammu and kashmir|anantnag district,jammu and kashmir,24320,9,0.0117698,0
+jammu and kashmir|anantnag district,jammu and kashmir,24321,10,-0.0140635,0
+jammu and kashmir|ganderbal district,jammu and kashmir,24314,3,-0.133269,0
+jammu and kashmir|ganderbal district,jammu and kashmir,24315,4,-0.0557783,0
+jammu and kashmir|ganderbal district,jammu and kashmir,24316,5,0.0103769,0
+jammu and kashmir|ganderbal district,jammu and kashmir,24317,6,0.075615,0
+jammu and kashmir|ganderbal district,jammu and kashmir,24318,7,0.160806,0.935484
+jammu and kashmir|ganderbal district,jammu and kashmir,24319,8,0.0463275,0.903226
+jammu and kashmir|ganderbal district,jammu and kashmir,24320,9,-0.0388927,0
+jammu and kashmir|ganderbal district,jammu and kashmir,24321,10,-0.0651854,0
+jharkhand|deoghar district,jharkhand,24314,3,-0.0828587,0
+jharkhand|deoghar district,jharkhand,24315,4,-0.0761932,0
+jharkhand|deoghar district,jharkhand,24316,5,-0.0492698,0
+jharkhand|deoghar district,jharkhand,24317,6,-0.0117071,0
+jharkhand|deoghar district,jharkhand,24318,7,0.00419098,0.0645161
+jharkhand|deoghar district,jharkhand,24319,8,0.225232,0.903226
+jharkhand|deoghar district,jharkhand,24320,9,-0.000378003,0
+jharkhand|deoghar district,jharkhand,24321,10,-0.00901577,0
+kerala|alappuzha district,kerala,24314,3,0.0106235,0
+kerala|alappuzha district,kerala,24315,4,0.00990001,0
+kerala|alappuzha district,kerala,24316,5,-0.00826681,0
+kerala|alappuzha district,kerala,24317,6,-0.0100138,0
+kerala|alappuzha district,kerala,24318,7,-0.000698648,0
+kerala|alappuzha district,kerala,24319,8,0.0100495,0.0322581
+kerala|alappuzha district,kerala,24320,9,-0.011606,0
+kerala|alappuzha district,kerala,24321,10,1.22771e-05,0
+kerala|thrissur district,kerala,24314,3,-0.00643694,0
+kerala|thrissur district,kerala,24315,4,0.00217066,0.0666667
+kerala|thrissur district,kerala,24316,5,-0.000136732,0
+kerala|thrissur district,kerala,24317,6,-0.008241,0
+kerala|thrissur district,kerala,24318,7,-0.00136138,0
+kerala|thrissur district,kerala,24319,8,0.0128043,0
+kerala|thrissur district,kerala,24320,9,-0.00112069,0
+kerala|thrissur district,kerala,24321,10,0.00232178,0
+madhya pradesh|ujjain district,madhya pradesh,24314,3,-0.0284838,0
+madhya pradesh|ujjain district,madhya pradesh,24315,4,-0.0564219,0
+madhya pradesh|ujjain district,madhya pradesh,24316,5,-0.0269334,0
+madhya pradesh|ujjain district,madhya pradesh,24317,6,0.0160745,0
+madhya pradesh|ujjain district,madhya pradesh,24318,7,0.0195291,0
+madhya pradesh|ujjain district,madhya pradesh,24319,8,0.0750407,0.935484
+madhya pradesh|ujjain district,madhya pradesh,24320,9,0.0156628,0.233333
+madhya pradesh|ujjain district,madhya pradesh,24321,10,-0.0144681,0
+maharashtra|mumbai district,maharashtra,24314,3,-0.11746,0
+maharashtra|mumbai district,maharashtra,24315,4,-0.0391608,0
+maharashtra|mumbai district,maharashtra,24316,5,-0.129412,0
+maharashtra|mumbai district,maharashtra,24317,6,-0.0458582,0
+maharashtra|mumbai district,maharashtra,24318,7,0.0262826,0
+maharashtra|mumbai district,maharashtra,24319,8,0.0951273,0
+maharashtra|mumbai district,maharashtra,24320,9,0.105797,0.4
+maharashtra|mumbai district,maharashtra,24321,10,0.104685,0
+maharashtra|mumbai suburban district,maharashtra,24314,3,-0.0124945,0
+maharashtra|mumbai suburban district,maharashtra,24315,4,-0.032769,0
+maharashtra|mumbai suburban district,maharashtra,24316,5,-0.0738575,0
+maharashtra|mumbai suburban district,maharashtra,24317,6,0.00266188,0
+maharashtra|mumbai suburban district,maharashtra,24318,7,0.0415586,0
+maharashtra|mumbai suburban district,maharashtra,24319,8,0.028307,0
+maharashtra|mumbai suburban district,maharashtra,24320,9,0.00318614,0.4
+maharashtra|mumbai suburban district,maharashtra,24321,10,0.0434073,0
+maharashtra|pune district,maharashtra,24314,3,-0.00572675,0
+maharashtra|pune district,maharashtra,24315,4,-0.0286885,0
+maharashtra|pune district,maharashtra,24316,5,-0.0794778,0
+maharashtra|pune district,maharashtra,24317,6,-0.0116685,0
+maharashtra|pune district,maharashtra,24318,7,0.0056339,0
+maharashtra|pune district,maharashtra,24319,8,0.0453471,0
+maharashtra|pune district,maharashtra,24320,9,0.0242008,0.433333
+maharashtra|pune district,maharashtra,24321,10,0.0503796,0
+maharashtra|solapur district,maharashtra,24314,3,-0.0214123,0
+maharashtra|solapur district,maharashtra,24315,4,-0.0233053,0
+maharashtra|solapur district,maharashtra,24316,5,-0.0118191,0
+maharashtra|solapur district,maharashtra,24317,6,0.00145667,0
+maharashtra|solapur district,maharashtra,24318,7,0.0329232,0.0322581
+maharashtra|solapur district,maharashtra,24319,8,0.0158739,0
+maharashtra|solapur district,maharashtra,24320,9,-0.000144431,0
+maharashtra|solapur district,maharashtra,24321,10,0.00642728,0
+odisha|puri district,odisha,24314,3,0.00234848,0
+odisha|puri district,odisha,24315,4,-0.0279848,0
+odisha|puri district,odisha,24316,5,0.0241877,0
+odisha|puri district,odisha,24317,6,0.0638563,0
+odisha|puri district,odisha,24318,7,0.0503105,0.0322581
+odisha|puri district,odisha,24319,8,0.00774085,0
+odisha|puri district,odisha,24320,9,-0.0619823,0
+odisha|puri district,odisha,24321,10,-0.0584767,0
+punjab|bathinda district,punjab,24314,3,0.00904611,0
+punjab|bathinda district,punjab,24315,4,-0.000795164,0.0666667
+punjab|bathinda district,punjab,24316,5,0.00773271,0
+punjab|bathinda district,punjab,24317,6,0.00951865,0
+punjab|bathinda district,punjab,24318,7,-0.00752554,0
+punjab|bathinda district,punjab,24319,8,-0.010999,0
+punjab|bathinda district,punjab,24320,9,0.000619558,0
+punjab|bathinda district,punjab,24321,10,-0.00759736,0
+rajasthan|jaisalmer district,rajasthan,24314,3,-0.00650077,0
+rajasthan|jaisalmer district,rajasthan,24315,4,-0.087259,0
+rajasthan|jaisalmer district,rajasthan,24316,5,-0.0859979,0
+rajasthan|jaisalmer district,rajasthan,24317,6,-0.0778826,0
+rajasthan|jaisalmer district,rajasthan,24318,7,-0.0323236,0
+rajasthan|jaisalmer district,rajasthan,24319,8,0.0558835,0
+rajasthan|jaisalmer district,rajasthan,24320,9,0.190054,0.3
+rajasthan|jaisalmer district,rajasthan,24321,10,0.0440264,0
+tamil nadu|madurai district,tamil nadu,24314,3,-0.00425927,0
+tamil nadu|madurai district,tamil nadu,24315,4,-0.00336255,0.4
+tamil nadu|madurai district,tamil nadu,24316,5,-0.00579224,0.0322581
+tamil nadu|madurai district,tamil nadu,24317,6,0.00321851,0
+tamil nadu|madurai district,tamil nadu,24318,7,0.00311491,0
+tamil nadu|madurai district,tamil nadu,24319,8,0.00277894,0
+tamil nadu|madurai district,tamil nadu,24320,9,-0.00702777,0
+tamil nadu|madurai district,tamil nadu,24321,10,0.0113295,0
+tamil nadu|nagapattinam district,tamil nadu,24314,3,-0.0360037,0
+tamil nadu|nagapattinam district,tamil nadu,24315,4,0.0012997,0
+tamil nadu|nagapattinam district,tamil nadu,24316,5,0.0429507,0
+tamil nadu|nagapattinam district,tamil nadu,24317,6,0.00433339,0
+tamil nadu|nagapattinam district,tamil nadu,24318,7,-0.0162288,0
+tamil nadu|nagapattinam district,tamil nadu,24319,8,-0.00341312,0.0967742
+tamil nadu|nagapattinam district,tamil nadu,24320,9,0.013022,0.266667
+tamil nadu|nagapattinam district,tamil nadu,24321,10,-0.00596013,0
+tamil nadu|tiruvannamalai district,tamil nadu,24314,3,0.00142271,0
+tamil nadu|tiruvannamalai district,tamil nadu,24315,4,0.0237346,0.0333333
+tamil nadu|tiruvannamalai district,tamil nadu,24316,5,0.0257747,0.0322581
+tamil nadu|tiruvannamalai district,tamil nadu,24317,6,0.0130822,0
+tamil nadu|tiruvannamalai district,tamil nadu,24318,7,0.00336011,0
+tamil nadu|tiruvannamalai district,tamil nadu,24319,8,-5.73862e-07,0
+tamil nadu|tiruvannamalai district,tamil nadu,24320,9,-0.0305065,0
+tamil nadu|tiruvannamalai district,tamil nadu,24321,10,-0.0368673,0
+telangana|hyderabad district,telangana,24314,3,0.0050593,0
+telangana|hyderabad district,telangana,24315,4,-0.00775651,0
+telangana|hyderabad district,telangana,24316,5,-0.056526,0
+telangana|hyderabad district,telangana,24317,6,-0.0438802,0
+telangana|hyderabad district,telangana,24318,7,0.00472562,0.516129
+telangana|hyderabad district,telangana,24319,8,0.0348912,0.419355
+telangana|hyderabad district,telangana,24320,9,0.0480977,0
+telangana|hyderabad district,telangana,24321,10,0.0153888,0
+uttar pradesh|mathura district,uttar pradesh,24314,3,-0.00477687,0
+uttar pradesh|mathura district,uttar pradesh,24315,4,-0.0243091,0
+uttar pradesh|mathura district,uttar pradesh,24316,5,-0.0471276,0.483871
+uttar pradesh|mathura district,uttar pradesh,24317,6,0.011067,0.5
+uttar pradesh|mathura district,uttar pradesh,24318,7,0.0029487,0.0322581
+uttar pradesh|mathura district,uttar pradesh,24319,8,0.0394359,0
+uttar pradesh|mathura district,uttar pradesh,24320,9,0.0431842,0.0333333
+uttar pradesh|mathura district,uttar pradesh,24321,10,-0.0204222,0
+uttar pradesh|varanasi district,uttar pradesh,24314,3,-0.0248052,0
+uttar pradesh|varanasi district,uttar pradesh,24315,4,-0.00977209,0
+uttar pradesh|varanasi district,uttar pradesh,24316,5,-0.0210472,0
+uttar pradesh|varanasi district,uttar pradesh,24317,6,-0.0102644,0
+uttar pradesh|varanasi district,uttar pradesh,24318,7,0.0077774,0
+uttar pradesh|varanasi district,uttar pradesh,24319,8,0.0113391,0.709677
+uttar pradesh|varanasi district,uttar pradesh,24320,9,0.0231935,0
+uttar pradesh|varanasi district,uttar pradesh,24321,10,0.0235789,0
+uttarakhand|chamoli district,uttarakhand,24314,3,-0.171578,0
+uttarakhand|chamoli district,uttarakhand,24315,4,-0.118496,0.266667
+uttarakhand|chamoli district,uttarakhand,24316,5,0.130651,1
+uttarakhand|chamoli district,uttarakhand,24317,6,0.111604,1
+uttarakhand|chamoli district,uttarakhand,24318,7,0.00571713,1
+uttarakhand|chamoli district,uttarakhand,24319,8,-0.0250179,1
+uttarakhand|chamoli district,uttarakhand,24320,9,0.0159851,1
+uttarakhand|chamoli district,uttarakhand,24321,10,0.0511353,1
+uttarakhand|haridwar district,uttarakhand,24314,3,-0.0273184,0
+uttarakhand|haridwar district,uttarakhand,24315,4,-0.0492374,0
+uttarakhand|haridwar district,uttarakhand,24316,5,-0.0432467,0
+uttarakhand|haridwar district,uttarakhand,24317,6,-0.0562126,0
+uttarakhand|haridwar district,uttarakhand,24318,7,0.0206542,0.0645161
+uttarakhand|haridwar district,uttarakhand,24319,8,0.0954066,0.354839
+uttarakhand|haridwar district,uttarakhand,24320,9,0.0425077,0
+uttarakhand|haridwar district,uttarakhand,24321,10,0.0174466,0
+uttarakhand|uttarkashi district,uttarakhand,24314,3,-0.0992679,0
+uttarakhand|uttarkashi district,uttarakhand,24315,4,-0.0423705,0.8
+uttarakhand|uttarkashi district,uttarakhand,24316,5,0.111505,1
+uttarakhand|uttarkashi district,uttarakhand,24317,6,0.00770168,1
+uttarakhand|uttarkashi district,uttarakhand,24318,7,-0.00334113,1
+uttarakhand|uttarkashi district,uttarakhand,24319,8,0.00628393,1
+uttarakhand|uttarkashi district,uttarakhand,24320,9,0.0346734,1
+uttarakhand|uttarkashi district,uttarakhand,24321,10,-0.0151846,1

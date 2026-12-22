@@ -36,6 +36,7 @@ Tables written:
   tally       in how many host-months the host stands above the months either side, with a sign test
               (two gatherings in the same district and main month count once)
   hosts       the list as used, with the district label each host was matched to
+  paths       each host month by month, against the rest of its state and its own eight-month average
 
 Run from the analysis directory:
     ../.venv/bin/python test_gatherings_by_month.py
@@ -190,6 +191,17 @@ def traffic(g, polygon_of):
     return pd.DataFrame(rows)
 
 
+def paths(a, g, e):
+    """Each host month by month: log transactions less the average of its state's other districts, about the host's own average over the eight months."""
+    hosts = set(g[g.in_panel].unit)
+    rest = a[~a.unit.isin(hosts)].groupby(["state", "m"]).log_upi.mean().rename("rest")
+    h = a[a.unit.isin(hosts)].join(rest, on=["state", "m"])
+    h["against_state"] = h.log_upi - h.rest
+    h["against_own_average"] = h.against_state - h.groupby("unit").against_state.transform("mean")
+    h = h.merge(e, on=["unit", "m"], how="left").fillna({"exposure": 0.0})
+    return h[["unit", "state", "m", "month", "against_own_average", "exposure"]].sort_values(["unit", "m"])
+
+
 def tally(each, roads):
     """Hosts above the months either side: counts, a sign test, and where each host ranks among its state's other districts."""
     groups = {"all gatherings on the list": each, "tier 1 gatherings": each[each.tier.eq(1)], "gatherings of at most 16 days": each[each.days.le(16)],
@@ -228,7 +240,7 @@ def main():
     roads = roads.merge(each[["event", "host_district", "bump"]], on=["event", "host_district"], how="left")
     listed = g[["event", "state", "host_district", "unit", "tier", "start_date", "end_date", "days", "main_month", "attendance", "in_panel"]]
     counts = tally(each, roads)
-    save_tests("gatherings_by_month", estimates=estimates, bumps=each, timing=when, leave_out=without, traffic=roads, tally=counts, hosts=listed)
+    save_tests("gatherings_by_month", estimates=estimates, bumps=each, timing=when, leave_out=without, traffic=roads, tally=counts, hosts=listed, paths=paths(a, g, e))
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 48)
     print(listed[~listed.in_panel][["event", "unit"]].to_string(index=False))
