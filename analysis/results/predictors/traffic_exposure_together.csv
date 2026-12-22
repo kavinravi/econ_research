@@ -1,0 +1,11 @@
+term_meaning,change,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+how much the elasticity rises when crossings per transaction double (x 0.693),quarter on quarter,396,dy,dx_by_exposure,0.00540861,0.00771864,-0.0105989,0.0214161,0.490823,0.000753572,6855,397,23,0.4985
+elasticity at the average district,quarter on quarter,396,dy,dx,0.0820678,0.00937095,0.0626336,0.101502,1.27295e-08,0.0535352,6855,397,23,
+"extra transactions per extra crossing, all districts",quarter on quarter,396,growth,extra_crossings,0.507315,0.156962,0.181796,0.832834,0.00383085,0.0105035,6786,397,23,0.00040008
+"extra transactions per extra crossing, with the percent change in crossings held fixed",quarter on quarter,396,growth,extra_crossings,0.0735131,0.140439,-0.217739,0.364766,0.605893,0.000194582,6786,397,23,
+"percent change in crossings, with extra crossings per transaction held fixed",quarter on quarter,396,growth,dx,0.0947422,0.0121615,0.0695207,0.119964,9.14824e-08,0.0401729,6786,397,23,
+how much the elasticity rises when crossings per transaction double (x 0.693),"quarter on quarter, own seasonal pattern removed",396,dy,dx_by_exposure,0.00765889,0.00587158,-0.00451801,0.0198358,0.205579,0.00157612,6855,397,23,0.239848
+elasticity at the average district,"quarter on quarter, own seasonal pattern removed",396,dy,dx,0.046747,0.00874504,0.0286109,0.0648831,2.29143e-05,0.0232987,6855,397,23,
+"extra transactions per extra crossing, all districts","quarter on quarter, own seasonal pattern removed",396,growth,extra_crossings,0.362937,0.224204,-0.102033,0.827907,0.119742,0.00508814,6786,397,23,0.157231
+"extra transactions per extra crossing, with the percent change in crossings held fixed","quarter on quarter, own seasonal pattern removed",396,growth,extra_crossings,0.0820152,0.211131,-0.355844,0.519875,0.701412,0.000216483,6786,397,23,
+"percent change in crossings, with extra crossings per transaction held fixed","quarter on quarter, own seasonal pattern removed",396,growth,dx,0.0511298,0.0124352,0.0253408,0.0769189,0.00045929,0.0137452,6786,397,23,

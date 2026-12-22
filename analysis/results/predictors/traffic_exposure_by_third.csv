@@ -1,0 +1,13 @@
+form,third,change,areas,crossings_per_transaction,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+elasticity (percent per percent),fewest crossings per transaction,quarter on quarter,130,0.00874963,dy,dx,0.0736956,0.0163644,0.0388158,0.108575,0.000420422,0.0563642,2205,267,16
+extra transactions per extra crossing,fewest crossings per transaction,quarter on quarter,130,0.00874963,growth,extra_crossings,7.19688,1.74941,3.46811,10.9257,0.000919976,0.0505099,2182,267,16
+elasticity (percent per percent),middle third,quarter on quarter,128,0.0256938,dy,dx,0.122228,0.0136561,0.0932781,0.151177,1.25529e-07,0.144735,2246,287,17
+extra transactions per extra crossing,middle third,quarter on quarter,128,0.0256938,growth,extra_crossings,3.88567,0.401379,3.03478,4.73656,4.30558e-08,0.0892988,2223,287,17
+elasticity (percent per percent),most crossings per transaction,quarter on quarter,131,0.0939709,dy,dx,0.0586121,0.0209166,0.014482,0.102742,0.012249,0.0219604,2276,307,18
+extra transactions per extra crossing,most crossings per transaction,quarter on quarter,131,0.0939709,growth,extra_crossings,0.238921,0.111625,0.00341187,0.474429,0.0471159,0.00783676,2253,307,18
+elasticity (percent per percent),fewest crossings per transaction,"quarter on quarter, own seasonal pattern removed",130,0.00874963,dy,dx,0.0243296,0.00601468,0.0115096,0.0371496,0.00105791,0.0113325,2205,267,16
+extra transactions per extra crossing,fewest crossings per transaction,"quarter on quarter, own seasonal pattern removed",130,0.00874963,growth,extra_crossings,1.54255,0.724063,-0.000754352,3.08585,0.0500986,0.0039983,2182,267,16
+elasticity (percent per percent),middle third,"quarter on quarter, own seasonal pattern removed",128,0.0256938,dy,dx,0.078407,0.0128383,0.0511911,0.105623,1.51344e-05,0.0789949,2246,287,17
+extra transactions per extra crossing,middle third,"quarter on quarter, own seasonal pattern removed",128,0.0256938,growth,extra_crossings,1.98828,0.500174,0.927958,3.0486,0.00108733,0.0292341,2223,287,17
+elasticity (percent per percent),most crossings per transaction,"quarter on quarter, own seasonal pattern removed",131,0.0939709,dy,dx,0.0449746,0.0148692,0.0136033,0.0763459,0.00764159,0.0140601,2276,307,18
+extra transactions per extra crossing,most crossings per transaction,"quarter on quarter, own seasonal pattern removed",131,0.0939709,growth,extra_crossings,0.259306,0.193325,-0.148574,0.667186,0.19747,0.00712667,2253,307,18
