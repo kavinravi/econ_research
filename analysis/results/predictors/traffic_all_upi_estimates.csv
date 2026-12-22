@@ -1,0 +1,10 @@
+change,vehicles,model,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+"month on month, within state",cars,alone,355,dy,d_cars,0.0304698,0.0133209,0.00276744,0.0581721,0.032654,0.0196359,2469,154,22,0.00320064
+"month on month, within state",cars,beside goods,355,dy,d_cars,0.0682508,0.0102617,0.0469103,0.0895912,1.38883e-06,0.0375785,2469,154,22,0
+"month on month, within state",goods,alone,355,dy,d_goods,0.00529031,0.00681381,-0.00887978,0.0194604,0.446164,0.000678254,2469,154,22,0.454891
+"month on month, within state",goods,beside cars,355,dy,d_goods,-0.0448672,0.00951116,-0.0646468,-0.0250877,0.000117138,0.0189678,2469,154,22,0.00080016
+"month on month, within state, own average growth removed",cars,alone,355,dy,d_cars,0.0302679,0.0138038,0.0015614,0.0589744,0.0397297,0.0191002,2469,154,22,0.005001
+"month on month, within state, own average growth removed",cars,beside goods,355,dy,d_cars,0.0688727,0.0103865,0.0472728,0.0904725,1.45083e-06,0.0383439,2469,154,22,0
+"month on month, within state, own average growth removed",goods,alone,355,dy,d_goods,0.00425168,0.00706285,-0.0104363,0.0189397,0.553633,0.000435221,2469,154,22,0.557512
+"month on month, within state, own average growth removed",goods,beside cars,355,dy,d_goods,-0.0459041,0.00994476,-0.0665854,-0.0252228,0.000149128,0.020045,2469,154,22,0.0010002
+"month on month, within state, payment growth capped at each month's 1st and 99th percentile",cars,beside goods,355,dy,d_cars,0.0625145,0.00863924,0.0445483,0.0804808,3.95816e-07,0.038364,2469,154,22,0
