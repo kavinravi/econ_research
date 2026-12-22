@@ -1,0 +1,17 @@
+districts,moves,change,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+most visited fifth,transactions,quarter on quarter,140,dy,dx,0.166595,0.0588822,0.0457783,0.287411,0.00869339,0.188623,2588,521,28,0
+most visited fifth,transactions,"quarter on quarter, own seasonal pattern removed",140,dy,dx,0.0217809,0.0109682,-0.000724044,0.0442858,0.057294,0.00803958,2588,521,28,0.0608122
+most visited fifth,registered users,quarter on quarter,140,d_users,dx,-0.000396216,0.00132582,-0.00311657,0.00232413,0.767345,1.43492e-05,2588,521,28,0.968794
+most visited fifth,registered users,"quarter on quarter, own seasonal pattern removed",140,d_users,dx,0.000232071,0.000604988,-0.00100926,0.0014734,0.704282,3.29101e-06,2588,521,28,0.703741
+most visited fifth,registered merchants,quarter on quarter,140,d_merchants,dx,0.010071,0.0121596,-0.0148785,0.0350205,0.4148,0.000693702,2588,521,28,0.668734
+most visited fifth,registered merchants,"quarter on quarter, own seasonal pattern removed",140,d_merchants,dx,0.0118794,0.00720429,-0.00290261,0.0266614,0.110751,0.000644717,2588,521,28,0.180236
+most visited fifth,transactions per registered user,quarter on quarter,140,d_per_user,dx,0.166991,0.0592739,0.0453708,0.288611,0.00894736,0.19811,2588,521,28,0
+most visited fifth,transactions per registered user,"quarter on quarter, own seasonal pattern removed",140,d_per_user,dx,0.0215488,0.0110095,-0.00104077,0.0441384,0.0607244,0.00978115,2588,521,28,0.0660132
+the other four fifths,transactions,quarter on quarter,576,dy,dx,0.0212138,0.00793738,0.00492765,0.0375,0.0126064,0.0063299,10718,527,28,0.0122024
+the other four fifths,transactions,"quarter on quarter, own seasonal pattern removed",576,dy,dx,0.00415318,0.00467864,-0.00544658,0.013753,0.382547,0.000384914,10718,527,28,0.390078
+the other four fifths,registered users,quarter on quarter,576,d_users,dx,0.00149339,0.000506308,0.000454528,0.00253224,0.00649955,0.000462114,10718,527,28,0.00580116
+the other four fifths,registered users,"quarter on quarter, own seasonal pattern removed",576,d_users,dx,0.000467065,0.000330887,-0.00021186,0.00114599,0.169502,5.29594e-05,10718,527,28,0.168034
+the other four fifths,registered merchants,quarter on quarter,576,d_merchants,dx,0.00494122,0.00324475,-0.00171646,0.0115989,0.139427,0.00020978,10715,527,28,0.138428
+the other four fifths,registered merchants,"quarter on quarter, own seasonal pattern removed",576,d_merchants,dx,0.0081045,0.00503268,-0.00222171,0.0184307,0.118947,0.000623586,10715,527,28,0.114023
+the other four fifths,transactions per registered user,quarter on quarter,576,d_per_user,dx,0.0197204,0.00762146,0.00408247,0.0353584,0.0153728,0.0060303,10718,527,28,0.0170034
+the other four fifths,transactions per registered user,"quarter on quarter, own seasonal pattern removed",576,d_per_user,dx,0.00368612,0.00457834,-0.00570785,0.0130801,0.427783,0.000339751,10718,527,28,0.434487

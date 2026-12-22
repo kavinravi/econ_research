@@ -13,6 +13,8 @@ plazas. This script asks what moves, how, and where.
   states      One estimate per state with at least five district polygons.
   neighbours  Does traffic at the plazas of adjoining districts stand in for a district's own,
               and does it say anything about districts that have no located plaza?
+  phones      The first question again for the visitors lead: in the most visited fifth of
+              districts, do phones present move transactions per user or the number of users?
 
 Growth is over one quarter on matched plazas and districts are compared within a state and
 quarter, as in `test_fastag_tolls.py`.
@@ -133,9 +135,33 @@ def neighbours(g):
     return pd.DataFrame(rows)
 
 
+def phones(first=2022):
+    """The same question for the visitors lead: in the most visited fifth of districts, what do phones present move?
+
+    Uses every district polygon, not only those with a toll plaza, as `test_visitors.py` does.
+    """
+    d = visitors.districts()
+    d["unit"] = d.state + "|" + d.polygon_name
+    more = d.groupby(["unit", "t"], as_index=False).agg(users=("registered_users", "sum"), merchants=("registered_merchants", lambda s: s.sum(min_count=1)))
+    g = visitors.areas().merge(more, on=["unit", "t"], how="left").sort_values(["unit", "t"], ignore_index=True)
+    g["log_users"], g["log_merchants"] = np.log(g.users.where(g.users > 0)), np.log(g.merchants.where(g.merchants > 0))
+    g["log_per_user"] = g.log_count - g.log_users
+    for name in ("users", "merchants", "per_user"):
+        g[f"d_{name}"] = change(g, f"log_{name}", 1)
+    rows = []
+    for group, part in (("most visited fifth", g[(g["rank"] > 0.8) & (g.year >= first)]), ("the other four fifths", g[(g["rank"] <= 0.8) & (g.year >= first)])):
+        for y, name in OUTCOMES.items():
+            if y == "d_ticket":
+                continue
+            for absorb, how in WAYS:
+                s = usable(part, [y, "dx"])
+                rows.append(Within(s, y, "dx", absorb=absorb).row(wild=True, districts=group, moves=name, change=how, areas=s.unit.nunique()))
+    return pd.DataFrame(rows)
+
+
 def main():
     g = panel()
-    tables = {"outcomes": outcomes(g), "shape": shape(g), "where": where(g), "states": states(g), "neighbours": neighbours(g)}
+    tables = {"outcomes": outcomes(g), "shape": shape(g), "where": where(g), "states": states(g), "neighbours": neighbours(g), "phones": phones()}
     save_tests("traffic_mechanism", **tables)
     show = ["estimate", "ci_low", "ci_high", "p", "p_wild", "n", "clusters"]
     print(tables["outcomes"][["moves", "change"] + show].round(4).to_string(index=False))
@@ -143,14 +169,18 @@ def main():
     print(tables["where"][["split", "group", "change", "estimate", "ci_low", "ci_high", "p", "n", "clusters"]].round(4).to_string(index=False))
     print(tables["states"].round(3).to_string(index=False))
     print(tables["neighbours"][["districts", "traffic", "change"] + show + ["areas"]].round(4).to_string(index=False))
-    o, st = tables["outcomes"], tables["states"]
+    print(tables["phones"][["districts", "moves", "change"] + show + ["areas"]].round(4).to_string(index=False))
+    o, st, ph = tables["outcomes"], tables["states"], tables["phones"]
+    phone = lambda moves: ph[(ph.districts == "most visited fifth") & (ph.moves == moves) & (ph.change == "quarter on quarter")].iloc[0]
     pick = lambda moves: o[(o.moves == moves) & (o.change == "quarter on quarter")].iloc[0]
     users, merchants = pick("registered users"), pick("registered merchants")
     log_idea("traffic_mechanism", "Car traffic raises transactions per registered user, not the number of users or merchants", "358 district polygons with a located toll plaza x quarter", "2022 Q2 to 2026 Q3",
              "elasticity of transactions per registered user to car traffic, quarter on quarter within state and quarter", pick("transactions per registered user").to_dict(), "promising",
              f"registered users {users.estimate:.4f} ({users.ci_low:.4f} to {users.ci_high:.4f}) and registered merchants {merchants.estimate:.4f} ({merchants.ci_low:.4f} to {merchants.ci_high:.4f}) do not move with traffic, nor does "
              f"average payment size; the link holds for rises and for falls, in every year and calendar quarter, and is positive in {(st.elasticity > 0).sum()} of {len(st)} states; adjoining districts' plazas say nothing "
-             "about a district with no plaza of its own")
+             "about a district with no plaza of its own; phones present in the most visited fifth of districts do the same: transactions per registered user "
+             f"{phone('transactions per registered user').estimate:.3f} ({phone('transactions per registered user').ci_low:.3f} to {phone('transactions per registered user').ci_high:.3f}), "
+             f"registered users {phone('registered users').estimate:.4f} ({phone('registered users').ci_low:.4f} to {phone('registered users').ci_high:.4f})")
 
 
 if __name__ == "__main__":
