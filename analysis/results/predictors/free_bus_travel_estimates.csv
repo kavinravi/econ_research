@@ -1,0 +1,16 @@
+outcome_series,visitor_districts,scheme,scheme_states,visitor_districts_in_scheme_states,sample,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,placebo_low,placebo_high,p_placebo
+log_count,most visited fifth,free,7,47,all states,log_count,x,-0.00984702,0.0549,-0.1213,0.101606,0.858687,1.64793e-05,22753,2936,36,0.878976,-0.155341,0.166083,0.914
+log_phones,most visited fifth,free,7,47,all states,log_phones,x,0.0308274,0.0589137,-0.0887738,0.150429,0.604088,0.000133749,21840,2899,36,0.617724,,,
+log_count,top fifth in own state,free,7,41,all states,log_count,x,-0.0404614,0.0471751,-0.136232,0.0553091,0.396901,0.000385782,22753,2936,36,0.566513,,,
+log_phones,top fifth in own state,free,7,41,all states,log_phones,x,0.002662,0.0359665,-0.0703538,0.0756778,0.941421,1.39333e-06,21840,2899,36,0.945789,,,
+log_count,named in the press,free,4,33,all states,log_count,x,-0.0110611,0.0413951,-0.0954869,0.0733647,0.791078,3.00793e-05,19560,2524,32,0.826765,,,
+log_phones,named in the press,free,4,33,all states,log_phones,x,-0.0152055,0.0529972,-0.123294,0.092883,0.776089,4.93052e-05,18710,2487,32,0.843569,,,
+log_count,named with a crowd report,free,4,22,all states,log_count,x,-0.0483443,0.0298088,-0.10914,0.0124512,0.114972,0.00048073,19560,2524,32,0.84797,,,
+log_phones,named with a crowd report,free,4,22,all states,log_phones,x,-0.0141105,0.0893994,-0.196442,0.168221,0.875609,3.54878e-05,18710,2487,32,0.868574,,,
+log_count,most visited fifth,free,6,44,without Punjab (began in the pandemic's second wave),log_count,x,-0.0421666,0.0416784,-0.126867,0.0425341,0.318821,0.000259716,22071,2848,35,0.503501,,,
+log_count,most visited fifth,free,7,47,2022 onward (Punjab's scheme already running),log_count,x,-0.0351208,0.0248181,-0.0855042,0.0152627,0.165868,0.00063022,13945,2936,36,0.322464,,,
+log_count,most visited fifth,free,7,47,without the half-fare states among the comparisons,log_count,x,-0.026246,0.0557111,-0.139726,0.0872337,0.640758,0.000126087,20242,2612,33,0.727345,,,
+log_count,most visited fifth,free,1,11,Karnataka against states with no scheme,log_count,x,-0.0720871,0.0433471,-0.16088,0.0167054,0.107464,0.000589737,17700,2284,29,0.437688,,,
+log_count,named in the press,free,1,17,Karnataka against states with no scheme,log_count,x,-0.0678551,0.00406688,-0.0761857,-0.0595245,4.42962e-16,0.000621166,17700,2284,29,0.670134,,,
+log_count,most visited fifth,half fare,3,24,all states,log_count,x,-0.0773149,0.0857651,-0.251427,0.0967976,0.373499,0.00103097,22753,2936,36,0.620524,,,
+log_phones,most visited fifth,half fare,3,24,all states,log_phones,x,0.0147061,0.0376739,-0.0617759,0.0911881,0.698641,3.07781e-05,21840,2899,36,0.719144,,,
