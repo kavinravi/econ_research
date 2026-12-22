@@ -1,0 +1,7 @@
+gatherings,measure,gatherings_counted,above,p_sign,median_bump,mean_bump,mean_share_of_others_below,correlation_with_payments_bump
+all gatherings on the list,all-app UPI transactions,32,25,0.0021024,0.0159668,0.0354663,0.735328,
+tier 1 gatherings,all-app UPI transactions,10,8,0.109375,0.0603575,0.0686899,0.764051,
+gatherings of at most 16 days,all-app UPI transactions,20,16,0.0118179,0.0128751,0.0189786,0.714119,
+gatherings of more than 16 days,all-app UPI transactions,12,9,0.145996,0.0387764,0.0629457,0.770674,
+hosts with a toll plaza,car crossings at the host's toll plazas,22,13,0.523467,0.0130201,0.0182121,,0.0784867
+hosts with a toll plaza,goods crossings at the host's toll plazas,22,13,0.523467,0.0208916,0.00249198,,-0.233202

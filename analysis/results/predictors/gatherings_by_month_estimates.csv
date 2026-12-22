@@ -1,0 +1,5 @@
+gatherings,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,hosts,host_months_with_a_gathering,stand_in_low,stand_in_high,p_stand_in
+tier 1 gatherings,log_upi,exposure,0.156111,0.0461407,0.0375022,0.274719,0.0196024,0.0422664,1712,214,6,9,27,-0.045156,0.0728581,0
+all gatherings on the list,log_upi,exposure,0.121108,0.0258219,0.0663682,0.175848,0.000245769,0.0306114,4312,539,17,29,55,-0.0327491,0.032613,0
+tier 2 gatherings,log_upi,exposure,0.0990468,0.0141413,0.0687168,0.129377,6.20758e-06,0.0148097,3992,499,15,20,26,-0.0413843,0.0370807,0
+gatherings of at most 16 days,log_upi,exposure,0.15247,0.0543025,0.0329507,0.271989,0.0170359,0.0104079,2928,366,12,19,24,-0.0707472,0.0698563,0

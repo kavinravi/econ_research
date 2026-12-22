@@ -1,0 +1,4 @@
+month,hosts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+months of the gathering,19,log_upi,exposure,0.177152,0.061989,0.0407151,0.313589,0.0155779,0.0137739,2928,366,12
+the month before,19,log_upi,month_before,0.119961,0.0503778,0.00908062,0.230842,0.0364215,0.00627849,2928,366,12
+the month after,19,log_upi,month_after,0.114096,0.0664827,-0.0322314,0.260423,0.114121,0.00568294,2928,366,12

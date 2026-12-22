@@ -1,0 +1,33 @@
+event,state,host_district,tier,main_month,days,attendance,into,out_of,bump,other_districts,share_of_others_below
+"Kanwar Yatra (Kanwar Mela) 2026, Haridwar",Uttarakhand,Haridwar,1,8,13,4.4378e+07,0.0747524,-0.0528989,0.0638257,8,1
+"Rath Yatra 2026, Puri",Odisha,Puri,2,7,1,800000,-0.0135459,-0.0425696,0.0145119,28,0.821429
+Amarnath Yatra 2026 (Pahalgam route and cave shrine),Jammu and Kashmir,Anantnag,2,7,57,480000,0.0108584,-0.0293576,0.020108,18,0.833333
+Amarnath Yatra 2026 (Baltal route),Jammu and Kashmir,Ganderbal,2,7,57,,0.0851911,-0.114479,0.0998349,18,1
+"Shravani Mela 2026, Baidyanath Dham, Deoghar",Jharkhand,Deoghar,1,8,30,5.5e+06,0.221041,-0.22561,0.223325,23,0.956522
+"Shravani Mela 2026, Sultanganj (Ajgaibinath)",Bihar,Bhagalpur,2,8,30,,0.00988616,-0.0215776,0.0157319,36,0.888889
+Pandharpur Ashadhi Wari 2026 (Ashadhi Ekadashi),Maharashtra,Solapur,2,7,1,,0.0314666,-0.0170493,0.0242579,32,0.84375
+"Ambubachi Mela 2026, Kamakhya Temple, Guwahati",Assam,Kamrup Metropolitan,2,6,5,796777,0.0391111,-0.0286097,0.0338604,33,0.969697
+Badrinath Yatra season 2026,Uttarakhand,Chamoli,1,5,208,2.3e+06,0.249147,-0.0190468,0.134097,8,1
+Gangotri Yatra season 2026,Uttarakhand,Uttarkashi,1,5,196,737629,0.153876,-0.103804,0.12884,8,1
+Yamunotri Yatra season 2026,Uttarakhand,Uttarkashi,1,5,196,662347,0.153876,-0.103804,0.12884,8,1
+Thrissur Pooram 2026,Kerala,Thrissur,2,4,2,,0.0086076,-0.00230739,0.0054575,12,0.666667
+"Chithirai festival 2026, Madurai (Meenakshi wedding and Kallazhagar's entry into the Vaigai)",Tamil Nadu,Madurai,1,4,13,1e+06,0.000896721,-0.00242969,0.00166321,35,0.6
+"Ganesh festival (Ganeshotsav) 2026, Mumbai",Maharashtra,Mumbai City,2,9,12,,0.0106692,-0.00111183,0.00589052,32,0.8125
+"Ganesh festival (Ganeshotsav) 2026, Mumbai",Maharashtra,Mumbai Suburban,2,9,12,,-0.0251209,0.0402211,-0.032671,32,0.09375
+"Ganesh festival (Ganeshotsav) 2026, Pune",Maharashtra,Pune,2,9,13,,-0.0211464,0.0261788,-0.0236626,32,0.3125
+Tirumala Salakatla (annual) Brahmotsavam 2026,Andhra Pradesh,Tirupati,2,9,9,576000,-0.00908859,-0.0198952,0.00540329,25,0.68
+Velankanni feast 2026 (Our Lady of Good Health),Tamil Nadu,Nagapattinam,2,9,11,,0.0164351,-0.0189821,0.0177086,35,1
+Manimahesh Yatra 2026,Himachal Pradesh,Chamba,2,9,16,,-0.00563418,-0.0643181,0.029342,9,1
+"Baisakhi Mela 2026, Takht Sri Damdama Sahib, Talwandi Sabo",Punjab,Bathinda,2,4,2,,-0.00984128,0.00852787,-0.00918457,22,0.363636
+"Mahakal Sawari 2026 (Shravan-Bhadrapada Monday processions), Ujjain",Madhya Pradesh,Ujjain,2,8,36,,0.0555116,-0.0593779,0.0574447,54,1
+"Sawan Mondays 2026, Kashi Vishwanath Temple, Varanasi",Uttar Pradesh,Varanasi,2,8,22,400000,0.00356168,0.0118544,-0.00414635,73,0.410959
+"Krishna Janmashtami 2026, Mathura-Vrindavan",Uttar Pradesh,Mathura,2,9,1,500000,0.00374823,-0.0636064,0.0336773,73,0.931507
+"Bonalu 2026, Hyderabad (Golconda, Secunderabad, Old City)",Telangana,Hyderabad,2,7,29,,0.0486058,0.0301655,0.00922013,32,0.8125
+Rajgir Malmas (Purushottam Maas) Mela 2026,Bihar,Nalanda,1,5,30,2.19e+07,-0.0191428,0.0157367,-0.0174397,36,0.25
+Baba Ramdev (Ramdevra) fair 2026,Rajasthan,Jaisalmer,2,9,9,,0.134171,-0.146028,0.140099,40,1
+"Bhadarvi Poonam fair 2026, Ambaji",Gujarat,Banaskantha,1,9,7,3.4e+06,0.0785763,-0.0352023,0.0568893,30,0.966667
+"Jagannath Rath Yatra 2026 (149th), Ahmedabad",Gujarat,Ahmedabad,2,7,1,,0.0194986,-0.00297823,0.0112384,30,0.533333
+"Mudiya Purnima (Guru Purnima) fair 2026, Govardhan",Uttar Pradesh,Mathura,2,7,1,,-0.00811829,0.0364872,-0.0223028,73,0.0821918
+"Purushottam (Adhik) Maas parikrama season 2026, Braj (Govardhan, Barsana, Mathura-Vrindavan)",Uttar Pradesh,Mathura,1,5,30,6.5e+07,-0.0228186,0.0581946,-0.0405066,73,0.0958904
+"Chitra Pournami girivalam 2026, Tiruvannamalai",Tamil Nadu,Tiruvannamalai,1,5,2,2e+06,0.00204011,-0.0126925,0.00736632,35,0.771429
+"Nehru Trophy Boat Race 2026 (72nd), Punnamada Lake",Kerala,Alappuzha,2,8,1,,0.0107481,-0.0216554,0.0162018,12,0.833333
