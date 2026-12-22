@@ -1,0 +1,25 @@
+source,change,lens,vehicles,model,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+"PhonePe, by quarter, 2022-2026",quarter on quarter,across states,cars,alone,dy,cars_growth,0.0867215,0.0870152,-0.0954035,0.268846,0.331471,0.0197586,359,18,20,0.610922
+"PhonePe, by quarter, 2022-2026",quarter on quarter,across states,cars,beside goods,dy,cars_growth,-0.00191633,0.0820179,-0.173582,0.169749,0.981603,1.07471e-05,359,18,20,0.985197
+"PhonePe, by quarter, 2022-2026",quarter on quarter,across states,goods,beside cars,dy,goods_growth,0.304928,0.0379211,0.225558,0.384298,1.55295e-07,0.180064,359,18,20,0
+"PhonePe, by quarter, 2022-2026",quarter on quarter,own seasonal pattern removed,cars,alone,dy,cars_growth,-0.0352649,0.0522385,-0.144601,0.0740716,0.507761,0.00351598,359,18,20,0.572515
+"PhonePe, by quarter, 2022-2026",quarter on quarter,own seasonal pattern removed,cars,beside goods,dy,cars_growth,-0.0712447,0.0490872,-0.173985,0.031496,0.162983,0.0129393,359,18,20,0.280456
+"PhonePe, by quarter, 2022-2026",quarter on quarter,own seasonal pattern removed,goods,beside cars,dy,goods_growth,0.12689,0.0637443,-0.00652861,0.260308,0.0611059,0.0281636,359,18,20,0.0488098
+"PhonePe, by quarter, 2022-2026",year on year,across states,cars,alone,dy,cars_growth,-0.0826513,0.0767592,-0.24331,0.0780076,0.29507,0.00341613,298,15,20,0.320664
+"PhonePe, by quarter, 2022-2026",year on year,across states,cars,beside goods,dy,cars_growth,-0.112621,0.084364,-0.289197,0.0639547,0.197671,0.00542237,298,15,20,0.228246
+"PhonePe, by quarter, 2022-2026",year on year,across states,goods,beside cars,dy,goods_growth,0.083944,0.14853,-0.226934,0.394822,0.578575,0.00264386,298,15,20,0.593119
+"PhonePe, by quarter, 2022-2026",year on year,own average growth removed,cars,alone,dy,cars_growth,-0.0845408,0.0476601,-0.184294,0.0152129,0.09212,0.00884297,298,15,20,0.0870174
+"PhonePe, by quarter, 2022-2026",year on year,own average growth removed,cars,beside goods,dy,cars_growth,-0.0965696,0.0522991,-0.206033,0.0128937,0.080459,0.00988703,298,15,20,0.0736147
+"PhonePe, by quarter, 2022-2026",year on year,own average growth removed,goods,beside cars,dy,goods_growth,0.0352057,0.0572896,-0.0847029,0.155114,0.54616,0.00108118,298,15,20,0.531506
+"all UPI apps (NPCI), by month, April 2023-October 2026",month on month,across states,cars,alone,dy,cars_growth,0.032593,0.0265083,-0.0228895,0.0880755,0.233878,0.0056106,840,42,20,0.297059
+"all UPI apps (NPCI), by month, April 2023-October 2026",month on month,across states,cars,beside goods,dy,cars_growth,0.00640739,0.0269188,-0.0499343,0.062749,0.814408,0.000198746,840,42,20,0.819964
+"all UPI apps (NPCI), by month, April 2023-October 2026",month on month,across states,goods,beside cars,dy,goods_growth,0.117743,0.0377396,0.0387532,0.196733,0.00563941,0.028266,840,42,20,0.00940188
+"all UPI apps (NPCI), by month, April 2023-October 2026",month on month,own seasonal pattern removed,cars,alone,dy,cars_growth,0.0321143,0.0353364,-0.0418457,0.106074,0.374832,0.00328731,840,42,20,0.538308
+"all UPI apps (NPCI), by month, April 2023-October 2026",month on month,own seasonal pattern removed,cars,beside goods,dy,cars_growth,0.00533266,0.0322759,-0.0622216,0.0728869,0.870515,7.55246e-05,840,42,20,0.883177
+"all UPI apps (NPCI), by month, April 2023-October 2026",month on month,own seasonal pattern removed,goods,beside cars,dy,goods_growth,0.0813607,0.0292672,0.0201038,0.142618,0.0119337,0.0105748,840,42,20,0.045009
+"all UPI apps (NPCI), by month, April 2023-October 2026",year on year,across states,cars,alone,dy,cars_growth,-0.0266766,0.0726253,-0.178683,0.12533,0.717441,0.000451901,619,31,20,0.734947
+"all UPI apps (NPCI), by month, April 2023-October 2026",year on year,across states,cars,beside goods,dy,cars_growth,0.00933273,0.0761278,-0.150005,0.16867,0.903717,4.43338e-05,619,31,20,0.915983
+"all UPI apps (NPCI), by month, April 2023-October 2026",year on year,across states,goods,beside cars,dy,goods_growth,-0.10183,0.0956083,-0.301941,0.0982802,0.300189,0.00326678,619,31,20,0.302661
+"all UPI apps (NPCI), by month, April 2023-October 2026",year on year,own average growth removed,cars,alone,dy,cars_growth,0.0098187,0.053909,-0.103014,0.122651,0.857406,0.000103175,619,31,20,0.861172
+"all UPI apps (NPCI), by month, April 2023-October 2026",year on year,own average growth removed,cars,beside goods,dy,cars_growth,0.0197996,0.0690816,-0.12479,0.164389,0.777512,0.000331631,619,31,20,0.794359
+"all UPI apps (NPCI), by month, April 2023-October 2026",year on year,own average growth removed,goods,beside cars,dy,goods_growth,-0.0284712,0.0876622,-0.21195,0.155008,0.748894,0.000401875,619,31,20,0.761752
