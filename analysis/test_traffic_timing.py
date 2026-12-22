@@ -14,6 +14,8 @@ figures came out two months after the quarter (2026 Q3 was posted on 30 November
                    months, say anything about the next quarter's payments?
   real_time_rule   The later-years test for a rule that could be run before the quarter ends:
                    the rural season and the first two months of car traffic.
+  year_ahead       Does traffic in the same calendar quarter a year earlier, which is known a
+                   year ahead, tell this year's payments?
 
 Districts are compared within a state and quarter, as in `test_fastag_tolls.py`.
 """
@@ -111,10 +113,34 @@ def real_time_rule():
     return pd.concat([holdout_tests(d, xs, k=1, group="state_t", years=(2024, 2025, 2026), window=2, rows=complete, rule=name) for name, xs in rules], ignore_index=True)
 
 
+def year_ahead(g):
+    """Does a district's traffic in the same calendar quarter a year earlier tell this year's payments, a rule known a year ahead?
+
+    In the fitted years it does, because a district's traffic season and its payment season repeat
+    together. Scored on later years beside the rural season, it adds nothing.
+    """
+    g = g.assign(cars_year_ago=g.groupby("unit").cars_1.shift(4))
+    rows = []
+    for name, xs, absorb in (("car traffic a year earlier, alone", ["cars_year_ago"], ("st",)), ("car traffic a year earlier, beside this quarter's", ["cars_year_ago", "cars_1"], ("st",)),
+                             ("car traffic a year earlier, own seasonal pattern removed", ["cars_year_ago"], ("st", "us"))):
+        rows.append(Within(usable(g, ["dy", *xs]), "dy", xs, absorb=absorb, cluster="state").row(wild=False, test=name))
+    d = tolls.with_traffic(seasonal_panel(), tolls.plaza_quarters(by="census area")).sort_values(["unit", "t"], ignore_index=True)
+    d["log_toll_cars_year_ago"] = d.groupby("unit").log_toll_cars.shift(4)
+    complete = pd.concat([change(d, c, 1) for c in ("log_count", "log_toll_cars", "log_toll_cars_year_ago")], axis=1).notna().all(axis=1)
+    rules = (("rural share x calendar quarter", SEASON), ("car traffic a year earlier", ["log_toll_cars_year_ago"]), ("rural share x calendar quarter, and car traffic a year earlier", SEASON + ["log_toll_cars_year_ago"]))
+    scored = pd.concat([holdout_tests(d, xs, k=1, group="state_t", years=(2025, 2026), window=2, rows=complete, rule=name) for name, xs in rules], ignore_index=True)
+    scored = scored[scored.year.astype(str).eq("pooled")]
+    for r in scored.itertuples():
+        rows.append({"test": f"later years (2025-2026), rule: {r.rule}", "estimate": r.r2_oos, "ci_low": r.r2_low, "ci_high": r.r2_high, "n": r.n_test, "measure": "share of within-state growth differences explained"})
+    return pd.DataFrame(rows)
+
+
 def main():
     g, m = tolls.panel(), monthly_cars()
     tables = {"lags": lags(g), "partial_quarter": partial_quarter(g, m), "momentum": momentum(g, m), "real_time_rule": real_time_rule()}
-    save_tests("traffic_timing", **tables)
+    ahead = year_ahead(g)
+    save_tests("traffic_timing", year_ahead=ahead, **tables)
+    print(ahead[["test", "estimate", "ci_low", "ci_high", "n"]].round(4).to_string(index=False))
     show = ["traffic", "change", "estimate", "ci_low", "ci_high", "p", "p_wild", "partial_r2", "n"]
     rule = tables.pop("real_time_rule")
     print(rule[["rule", "year", "n_test", "r2_oos", "r2_low", "r2_high", "corr_oos", "corr_low", "corr_high"]].round(4).to_string(index=False))
@@ -130,7 +156,8 @@ def main():
              "elasticity of the quarter's transactions to car traffic in its first two months, within state and quarter", two.to_dict(), "promising",
              f"the first two months give {two.share_of_full_quarter_fit:.0%} of the full quarter's fit; their toll reports are out about when the quarter ends, some two months before PhonePe publishes it; "
              f"traffic a quarter earlier adds nothing beside the same quarter ({earlier.estimate:.3f}, {earlier.ci_low:.3f} to {earlier.ci_high:.3f}), so this is a nowcast, not a forecast; "
-             f"with the rural season, a rule fitted on the two years before explains {pooled.r2_oos:.1%} of 2024-2026 growth differences within a state ({pooled.r2_low:.1%} to {pooled.r2_high:.1%})", holdout_r2=pooled.r2_oos)
+             f"with the rural season, a rule fitted on the two years before explains {pooled.r2_oos:.1%} of 2024-2026 growth differences within a state ({pooled.r2_low:.1%} to {pooled.r2_high:.1%}); "
+             f"traffic in the same quarter a year earlier, known a year ahead, adds nothing to the rural season in later years ({ahead.estimate.iloc[-1]:.1%} against {ahead.estimate.iloc[-3]:.1%})", holdout_r2=pooled.r2_oos)
 
 
 if __name__ == "__main__":

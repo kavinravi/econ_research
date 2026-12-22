@@ -1,0 +1,7 @@
+test,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,measure
+"car traffic a year earlier, alone",dy,cars_year_ago,0.0414736,0.0092591,0.0222714,0.0606758,0.000187129,0.0158656,4813,308,23,
+"car traffic a year earlier, beside this quarter's",dy,cars_year_ago,0.0211158,0.00676082,0.00705592,0.0351757,0.0051398,0.00397666,4801,307,22,
+"car traffic a year earlier, own seasonal pattern removed",dy,cars_year_ago,-0.0181071,0.00507303,-0.0286279,-0.00758624,0.00171369,0.00435267,4813,308,23,
+"later years (2025-2026), rule: rural share x calendar quarter",,,0.0741056,,0.034453,0.110728,,,1981,,,share of within-state growth differences explained
+"later years (2025-2026), rule: car traffic a year earlier",,,-0.00252045,,-0.0374545,0.0437834,,,1981,,,share of within-state growth differences explained
+"later years (2025-2026), rule: rural share x calendar quarter, and car traffic a year earlier",,,0.0715536,,0.0438399,0.1073,,,1981,,,share of within-state growth differences explained
