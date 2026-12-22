@@ -27,7 +27,7 @@ yardstick is a placebo: the seven start dates given to seven other states, 500 t
 
 Tables written: estimates, paths, states, placebo.
 
-Run from the analysis directory (about 25 minutes, most of it the bootstrap and the placebo):
+Run from the analysis directory (about ten minutes, most of it the bootstrap and the placebo):
     ../.venv/bin/python test_free_bus_travel.py
 """
 import numpy as np

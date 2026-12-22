@@ -1,0 +1,396 @@
+stretch_id,state,district,town,role,expected,evidence,source_says,new_road_in_same_district,basis
+agra_northern_bypass_1,Uttar Pradesh,Mathura,"Raipura Jat (NH-19, Farah side)",served,unclear,geometry,,,geometry only
+agra_northern_bypass_1,Uttar Pradesh,Hathras,"Midawali, Sadabad (Yamuna Expressway)",served,unclear,geometry,,,geometry only
+agra_northern_bypass_1,Uttar Pradesh,Agra,"Agra city (NH-19, Sikandra - Etmadpur)",bypassed,unclear,source,traffic,no,"Amar Ujala, 17 January 2026: six weeks after the bypass opened heavy vehicles were still passing through the city, so through traffic in Agra had not fallen as intended https://www.amarujala.com/uttar-pradesh/agra/400-crore-northern-bypass-fails-to-divert-heavy-vehicles-in-agra-2026-01-17"
+ahmedabad_dholera_expressway_1,Gujarat,Ahmedabad,"Sarkhej, Sindhrej, Vejalka, Pipli, Dholera",terminal,up,geometry,,,geometry only
+ahmedabad_dholera_expressway_1,Gujarat,Bhavnagar,Adhelai (NH-751),terminal,up,source,traffic,,"Paraphrase: motorists using the expressway cut Ahmedabad-Bhavnagar travel to about 2.5 hours (DeshGujarat, 9 Dec 2025; a travel-time report, not a trade figure) https://deshgujarat.com/2025/12/09/ahmedabad-bhavnagar-travel-cut-to-2-5-hours-as-motorists-use-dholera-expressway-unofficially"
+ajay_river_bridge_1,West Bengal,Birbhum,Joydeb Kenduli,terminal,up,geometry,,,geometry only
+ajay_river_bridge_1,West Bengal,Paschim Bardhaman,"Shibpur, Kanksa",terminal,up,geometry,,,geometry only
+amritsar_jamnagar_expressway_1,Rajasthan,Hanumangarh,"Sangaria / Jakhrawali, Kolha (Hanumangarh), Rawatsar road",served,up,geometry,,,geometry only
+amritsar_jamnagar_expressway_1,Rajasthan,Bikaner,"Lunkaransar-Kalu, Norangdesar (NH-11), Deshnok-Rasisar (NH-62)",served,up,geometry,,,geometry only
+amritsar_jamnagar_expressway_1,Rajasthan,Phalodi,Chadi (SH-19 Phalodi-Nagaur road; Jodhpur district until 2023),served,up,geometry,,,geometry only; interchange not confirmed
+amritsar_jamnagar_expressway_1,Rajasthan,Jodhpur,"Bhikamkor - Osian (SH-61), Deogarh / Agolai",served,up,geometry,,,geometry only
+amritsar_jamnagar_expressway_1,Rajasthan,Balotra,"Patau (NH-25), Pachpadra, Balotra, Padru (Barmer district until 2023)",served,up,geometry,,,geometry only
+amritsar_jamnagar_expressway_1,Rajasthan,Jalore,"Bagoda, Khetlawas / Sanchore",served,up,geometry,,,geometry only
+amritsar_jamnagar_expressway_2,Rajasthan,Jalore,Sanchore,served,up,geometry,,,geometry only; interchange not confirmed
+anandapuram_pendurthi_anakapalle_six_lane_nh_1,Andhra Pradesh,Visakhapatnam,"Anandapuram, Pendurthi (interchanges not confirmed)",served,unclear,geometry,,,geometry only
+anandapuram_pendurthi_anakapalle_six_lane_nh_1,Andhra Pradesh,Anakapalli,"Sabbavaram, Anakapalle (interchanges not confirmed)",served,unclear,geometry,,,geometry only
+anandapuram_pendurthi_anakapalle_six_lane_nh_1,Andhra Pradesh,Visakhapatnam,"Visakhapatnam city (old NH-16 through Gajuwaka, NAD and Madhurawada)",bypassed,unclear,geometry,,,geometry only
+goa_atal_setu_mandovi_1,Goa,North Goa,"Panaji, Porvorim",served,unclear,geometry,,,geometry only
+atal_tunnel_1,Himachal Pradesh,Lahaul and Spiti,"Sissu, Keylong, Jispa",terminal,up,source,trade,,"Read in search-result text only: tourist arrivals in Lahaul-Spiti rose from 132,983 in 2019 to 960,952 in 2021, a rise of 622 per cent (the end of Covid curbs also played a part). https://www.tribuneindia.com/news/himachal/atal-tunnel-jacks-up-tourist-inflow-to-lahaul-spiti-by-622-367957 ; another report gives 1.72 lakh (2018) against 10.55 lakh (2024): https://www.etvbharat.com/en/state/atal-tunnel-has-made-life-easy-for-people-of-lahaul-spiti-but-environmental-concerns-galore-enn25111304934"
+atal_tunnel_1,Himachal Pradesh,Kullu,Manali,terminal,up,geometry,,,geometry only
+atal_tunnel_1,Himachal Pradesh,Kullu,Rohtang Pass road above Manali (Marhi and other halts; the source does not name Marhi),bypassed,down,source,traffic,,'volume of traffic towards Rohtang Pass had decreased manifold after construction of the Atal Tunnel' https://www.tribuneindia.com/news/himachal/tourist-vehicles-allowed-to-rohtang-on-tuesdays-396626
+aunta_simaria_six_lane_ganga_bridge_1,Bihar,Patna,"Aunta, Mokama",terminal,up,source,routing,,"Read in search-result text only: heavy vehicles, kept off the old Rajendra Setu and sent on a detour of about 100 km, can cross here again. https://www.business-standard.com/india-news/pm-modi-aunta-simaria-bridge-bihar-connectivity-details-begusarai-125082200879_1.html"
+aunta_simaria_six_lane_ganga_bridge_1,Bihar,Begusarai,Simaria,terminal,up,source,routing,,"Read in search-result text only: heavy vehicles, kept off the old Rajendra Setu and sent on a detour of about 100 km, can cross here again. https://www.business-standard.com/india-news/pm-modi-aunta-simaria-bridge-bihar-connectivity-details-begusarai-125082200879_1.html"
+bakhtiyarpur_mokama_greenfield_four_lane_1,Bihar,Patna,"Bakhtiyarpur, Mokama",served,unclear,geometry,,,geometry only; interchange not confirmed
+bakhtiyarpur_mokama_greenfield_four_lane_1,Bihar,Patna,"Athmalgola, Barh, Pandarak and Mokama town on the old two-lane NH-31",bypassed,down,geometry,,,geometry only
+bandikui_jaipur_1,Rajasthan,Dausa,"Bandikui, Khuri interchange",served,unclear,geometry,,,geometry only
+bandikui_jaipur_1,Rajasthan,Jaipur,"Jaipur (Bagrana, ring road at Agra Road)",terminal,up,geometry,,,geometry only
+bandikui_jaipur_1,Rajasthan,Dausa,Dausa town and the old Jaipur-Agra NH-21,bypassed,down,source,routing,,"Routing statement, not a measured fall: the link lets vehicles 'bypass the congested Jaipur-Agra highway through Dausa' (The Tribune, 4 Jul 2025) https://www.tribuneindia.com/news/delhi/now-travel-from-jaipur-to-delhi-in-3-hours-with-new-link-road-to-e-way"
+banihal_bypass_1,Jammu and Kashmir,Ramban,,served,unclear,geometry,,,geometry only
+banihal_bypass_1,Jammu and Kashmir,Ramban,Banihal town market,bypassed,down,source,trade,,'Since the construction of this new Bypass we have been rendered jobless'; one roadside eatery went from eight workers to one. https://kashmirlife.net/bypassed-banihal-vol-16-issue-45-381415/
+banihal_qazigund_road_tunnel_1,Jammu and Kashmir,Ramban,Banihal,terminal,unclear,geometry,,,geometry only
+banihal_qazigund_road_tunnel_1,Jammu and Kashmir,Anantnag,Qazigund (news reports sometimes place it under Kulgam),terminal,unclear,geometry,,,geometry only
+bengaluru_satellite_town_ring_road_1,Karnataka,Bengaluru North,"Doddaballapur, Devanahalli, Hoskote (district was named Bengaluru Rural until 2025)",served,up,geometry,,,geometry only
+bengaluru_satellite_town_ring_road_1,Karnataka,Bengaluru Urban,Bengaluru city (through trucks between NH-44 and NH-75),bypassed,unclear,geometry,,no,geometry only
+bengaluru_satellite_town_ring_road_2,Karnataka,Bengaluru North,"Dobbaspet (Nelamangala taluk), Doddaballapur (district was named Bengaluru Rural until 2025)",served,up,geometry,,,geometry only
+bengaluru_satellite_town_ring_road_2,Karnataka,Bengaluru Urban,Bengaluru city (through trucks between Tumakuru Road NH-48 and Old Madras Road NH-75),bypassed,unclear,geometry,,no,geometry only
+bengaluru_chennai_expressway_1,Karnataka,Bengaluru North,Hoskote (district was named Bengaluru Rural until 2025),terminal,up,geometry,,,geometry only
+bengaluru_chennai_expressway_1,Karnataka,Kolar,"Malur, Bangarapet, Bethamangala (KGF) exits",served,up,geometry,,,geometry only
+bengaluru_chennai_expressway_1,Karnataka,Kolar,Kolar town and Mulbagal on the old NH-75,bypassed,unclear,geometry,,,geometry only
+bengaluru_chennai_expressway_2,Andhra Pradesh,Chittoor,Baireddipalle (exit and toll plaza; temporary east end),served,up,source,traffic,,"'the newly opened section has witnessed encouraging traffic volumes'; Baireddipalle toll plaza about Rs 2.2 lakh a day; after exiting, motorists use 'connecting district roads and national highways' - https://www.thehansindia.com/karnataka/100-km-of-bengaluruchennai-expressway-now-open-to-traffic-1091562"
+bengaluru_chennai_expressway_2,Karnataka,Kolar,Bethamangala (end of the expressway from December 2024 until this opening),served,unclear,geometry,,,geometry only
+bengaluru_mysuru_1,Karnataka,Ramanagara,"Bidadi, Ramanagara, Channapatna",bypassed,down,source,trade,yes,"Channapatna toy sellers: 'earlier, he earned around Rs 4,000-5,000 a day, but barely manages to earn Rs 500 now'; idli restaurants near Bidadi 'facing heavy losses due to a fall in diners' (The Federal, 4 Nov 2022) https://thefederal.com/states/south/karnataka/bengaluru-mysuru-expressway-bypasses-toy-town-of-channapatna-crippling-livelihoods ; vendors across Ramanagara, Channapatna, Maddur and Mandya say incomes fell 'by at least 60%' (Deccan Herald, read in search-result text; the site refused automated reading) https://www.deccanherald.com/india/karnataka/bengaluru-mysuru-highway-bypasses-livelihoods-1189352.html"
+bengaluru_mysuru_2,Karnataka,Mandya,Maddur,bypassed,down,source,trade,yes,"Maddur vada sellers 'complain of losses due to a lack of buyers' (The Federal, 4 Nov 2022, before the bypass was complete) https://thefederal.com/states/south/karnataka/bengaluru-mysuru-expressway-bypasses-toy-town-of-channapatna-crippling-livelihoods ; vendors across Ramanagara, Channapatna, Maddur and Mandya say incomes fell 'by at least 60%' (Deccan Herald, read in search-result text) https://www.deccanherald.com/india/karnataka/bengaluru-mysuru-highway-bypasses-livelihoods-1189352.html"
+bengaluru_mysuru_3,Karnataka,Mandya,Mandya,bypassed,down,source,trade,yes,"Mandya: a hotel owner 'said business is down by 80 per cent', petrol bunks and bars down about 70 per cent after buses moved to the bypass (Deccan Herald, read in search-result text; the site refused automated reading) https://www.deccanherald.com/india/karnataka/gloomy-future-for-business-as-vehicles-take-expressway-bypass-mandya-1186184.html"
+bengaluru_mysuru_4,Karnataka,Mandya,Srirangapatna,bypassed,down,geometry,,yes,geometry only
+bengaluru_mysuru_5,Karnataka,Bengaluru Urban,Bengaluru (Kengeri),terminal,unclear,geometry,,,geometry only
+bengaluru_mysuru_5,Karnataka,Mysuru,Mysuru,terminal,up,source,trade,,"'Completion of the Bengaluru-Mysuru expressway ... [has] played a role in the increase in tourist arrivals' to Mysuru, which crossed 40 lakh palace tickets in 2023-24 (The Hindu as carried by an aggregator, read in search-result text) https://webjosh.com/article/tourist-arrivals-to-mysuru-cross-40-lakh-completing-recovery-from-covid-pandemic-setback-but-new-challenges-emerge-premium-1720161717-3849"
+bengaluru_mysuru_5,Karnataka,Ramanagara,,served,down,source,trade,,The road runs through the district with few exits to its towns; trade on the old road fell (see the bypass rows) https://thefederal.com/states/south/karnataka/bengaluru-mysuru-expressway-bypasses-toy-town-of-channapatna-crippling-livelihoods
+bengaluru_mysuru_5,Karnataka,Mandya,,served,down,source,trade,,The road runs through the district; trade on the old road fell (see the bypass rows) https://www.deccanherald.com/india/karnataka/gloomy-future-for-business-as-vehicles-take-expressway-bypass-mandya-1186184.html
+bhandara_bypass_1,Maharashtra,Bhandara,Bhandara city,bypassed,down,source,traffic,yes,"The bypass 'has eased heavy traffic inside Bhandara city by diverting vehicles toward the Nagpur-Raipur corridor' (NBM&CW, 14 January 2026) https://www.nbmcw.com/news/bhandara-bypass-on-nh-53-boosts-connectivity-and-cuts-city-congestion-in-maharashtra.html"
+bundelkhand_expressway_1,Uttar Pradesh,Chitrakoot,Bharatkoop (NH-35),terminal,up,geometry,,,geometry only
+bundelkhand_expressway_1,Uttar Pradesh,Banda,passes north of Banda town,served,up,geometry,,,geometry only; interchange not confirmed
+bundelkhand_expressway_1,Uttar Pradesh,Mahoba,,served,unclear,geometry,,,geometry only; interchange not confirmed
+bundelkhand_expressway_1,Uttar Pradesh,Hamirpur,passes south of Maudaha and north of Rath,served,up,geometry,,,geometry only; interchange not confirmed
+bundelkhand_expressway_1,Uttar Pradesh,Jalaun,passes south-west of Orai,served,up,geometry,,,geometry only; interchange not confirmed
+bundelkhand_expressway_1,Uttar Pradesh,Auraiya,passes west of Auraiya town,served,up,geometry,,,geometry only; interchange not confirmed
+bundelkhand_expressway_1,Uttar Pradesh,Etawah,Kudrail (junction with the Agra-Lucknow Expressway),terminal,up,geometry,,,geometry only
+chennai_outer_ring_road_1,Tamil Nadu,Tiruvallur,"Nemilichery, Red Hills, Minjur",served,up,source,routing,,"""heavy vehicles can now reach Tiruvallur district's port without even entering the city"" - https://www.thenewsminute.com/tamil-nadu/second-phase-chennais-outer-ring-road-now-open-public-143070"
+chennai_outer_ring_road_1,Tamil Nadu,Chennai,Chennai city,bypassed,unclear,source,routing,no,port-bound heavy vehicles no longer need to enter the city - https://www.thenewsminute.com/tamil-nadu/second-phase-chennais-outer-ring-road-now-open-public-143070
+chhatrapati_sambhajinagar_1,Maharashtra,Chhatrapati Sambhajinagar,Aurangabad city (Beed Bypass road),bypassed,down,source,traffic,yes,"Officials said the new road acts as a bypass and cuts heavy traffic entering the city; trucks and commercial vehicles were diverted away from the Beed Bypass road (Lokmat Times, December 2021, search-result text) https://www.lokmattimes.com/aurangabad/nh-52-opens-for-traffic-karodi-toll-plaza-gets-activated"
+chittoor_thatchur_expressway_1,Andhra Pradesh,Chittoor,Chittoor (west end at Keenatampalli),terminal,up,source,traffic,,"92 km opened to traffic on a trial basis, linking 'Uthukottai on SH-50 to Chittoor in Andhra Pradesh', with 'approximately 5,000 vehicles utilizing the route each day' - https://constrofacilitator.com/chittoor-thatchur-national-highway-92-km-stretch-opens-for-trial/"
+chittoor_thatchur_expressway_1,Tamil Nadu,Tiruvallur,"Uthukkottai (Pondavakkam exit; temporary east end at SH-50), Pallipattu",terminal,unclear,source,routing,,NHAI 'partially opened the Chittoor-Thatchur Expressway (CTE) between Chittoor and Uthukkottai on a trial basis' - https://www.dtnext.in/news/tamilnadu/chittoor-thatchur-eway-open-for-trial-till-uthukottai-toll-from-may-1
+chittoor_thatchur_expressway_1,Andhra Pradesh,Chittoor,"Nagari (interchange named in press, not confirmed open)",served,unclear,geometry,,,geometry only
+dalkhola_bypass_1,West Bengal,Uttar Dinajpur,,served,unclear,geometry,,,geometry only
+dalkhola_bypass_1,West Bengal,Uttar Dinajpur,Dalkhola town,bypassed,down,geometry,,,geometry only
+delhi_amritsar_katra_expressway_1,Haryana,Jhajjar,"Nilauthi, Bahadurgarh (KMP junction)",terminal,up,geometry,,,geometry only
+delhi_amritsar_katra_expressway_1,Haryana,Rohtak,Hassangarh (NH-334B),served,up,geometry,,,geometry only
+delhi_amritsar_katra_expressway_1,Haryana,Sonipat,"Kharkhoda, Gohana",served,up,geometry,,,geometry only
+delhi_amritsar_katra_expressway_1,Haryana,Jind,"Pillukhera / Jamni, Alewa, Pegan",served,up,geometry,,,geometry only
+delhi_amritsar_katra_expressway_1,Haryana,Karnal,Assandh area,served,unclear,geometry,,,geometry only; interchange not confirmed
+delhi_amritsar_katra_expressway_1,Haryana,Kaithal,"Kalayat, Kharak Pandwa, Barta",served,up,geometry,,,geometry only
+delhi_amritsar_katra_expressway_2,Punjab,Patiala,"Patran, Ghagga",served,up,geometry,,,geometry only
+delhi_amritsar_katra_expressway_2,Punjab,Sangrur,Bhawanigarh (NH-7),terminal,up,geometry,,,geometry only
+delhi_dehradun_expressway_1,Delhi,East Delhi,"Delhi (Akshardham, Geeta Colony entry)",terminal,up,geometry,,,geometry only
+delhi_dehradun_expressway_1,Delhi,North East Delhi,"Shastri Park, Khajuri Khas",served,up,geometry,,,geometry only; interchange not confirmed
+delhi_dehradun_expressway_1,Uttar Pradesh,Ghaziabad,"Loni, Mandola",served,up,geometry,,,geometry only
+delhi_dehradun_expressway_1,Uttar Pradesh,Baghpat,Khekra (interchange with the Eastern Peripheral Expressway),served,up,geometry,,,geometry only
+delhi_dehradun_expressway_2,Uttar Pradesh,Saharanpur,"Saharanpur bypass, Gagalheri, Chhutmalpur, Ganeshpur",served,up,geometry,,,geometry only
+delhi_dehradun_expressway_2,Uttar Pradesh,Saharanpur,Roadside strip Gagalheri - Chhutmalpur - Sundarpur,bypassed,down,source,trade,,"Amar Ujala, 10 March 2026: more than 50 dhabas and restaurants stood on about 25 km of the Dehradun road from Gagalheri to Sundarpur; with the expressway's railings and flyovers customers stopped coming and most dhabas are locked https://www.amarujala.com/uttar-pradesh/saharanpur/expressway-picks-up-pace-restaurant-business-hit-by-recession-saharanpur-news-c-30-1-smrt1014-170905-2026-03-10"
+delhi_dehradun_expressway_2,Uttarakhand,Dehradun,Dehradun (Asharodi),terminal,up,geometry,,,geometry only
+delhi_dehradun_expressway_3,Uttar Pradesh,Baghpat,"Khekra, Baraut (Lohadda)",served,up,geometry,,,geometry only
+delhi_dehradun_expressway_3,Uttar Pradesh,Shamli,Thana Bhawan (Gogwan Jalalpur interchange),served,up,geometry,,,geometry only
+delhi_dehradun_expressway_3,Uttar Pradesh,Saharanpur,"Saharanpur (Halgoya, Lakhnaur on the east bypass)",served,up,geometry,,,geometry only
+delhi_dehradun_expressway_3,Delhi,East Delhi,Delhi (Akshardham),terminal,up,geometry,,,geometry only
+delhi_dehradun_expressway_3,Uttarakhand,Dehradun,"Dehradun, Mussoorie",terminal,up,source,traffic,,"Daily Jagran, 20 April 2026: 'vehicles traveling directly from Delhi to Dehradun and Mussoorie are shifting to the new highway' https://www.thedailyjagran.com/lite/india/delhi-meerut-expressway-and-roorkee-highway-see-7-per-cent-reduction-in-weekend-traffic-reason-delhi-dehradun-expressway-10308677"
+delhi_dehradun_expressway_3,Uttar Pradesh,Meerut,"NH-58 strip: Partapur, Modipuram, Daurala",bypassed,down,source,trade,no,"Amar Ujala, 13 May 2026: the hotel association says the Dehradun road via Baghpat cut passenger numbers on NH-58; takings of 220+ dhabas and hotels fell from about 17 crore to about 4 crore rupees over two months, the association puts the drop at about 45% https://www.amarujala.com/uttar-pradesh/meerut/meerut-passengers-decreased-on-nh-58-220-hotels-on-the-highway-business-reduced-2026-05-13 ; Daily Jagran, 20 April 2026: about 7% fewer vehicles at the Sivaya toll plaza https://www.thedailyjagran.com/lite/india/delhi-meerut-expressway-and-roorkee-highway-see-7-per-cent-reduction-in-weekend-traffic-reason-delhi-dehradun-expressway-10308677"
+delhi_dehradun_expressway_3,Uttarakhand,Haridwar,Haridwar; Roorkee (old NH-58 route),bypassed,down,source,trade,no,"Curly Tales, 5 May 2026, citing News9Live and the Haridwar Travel Association: about 40% (480) of nearly 1,200 Haridwar hotels empty, travel business down 60%, vehicles leaving Haridwar daily down from 600-700 to 250-300, highway dhabas deserted, because travellers 'bypass the city and head straight to Dehradun' https://curlytales.com/india/trending/delhi-dehradun-expressway-hits-haridwar-tourism-hotels-empty-dhabas-deserted/"
+delhi_dehradun_expressway_3,Uttar Pradesh,Muzaffarnagar,"Khatauli, Muzaffarnagar (old NH-58 route)",bypassed,down,geometry,,no,geometry only
+delhi_dehradun_expressway_3,Uttar Pradesh,Baghpat,"Baghpat, Baraut (old Delhi-Saharanpur road)",bypassed,down,geometry,,,geometry only
+delhi_meerut_expressway_1,Uttar Pradesh,Ghaziabad,"Dasna, Masuri",served,up,geometry,,,geometry only
+delhi_meerut_expressway_1,Uttar Pradesh,Hapur,Hapur,terminal,up,geometry,,,geometry only
+delhi_meerut_expressway_1,Uttar Pradesh,Hapur,Pilkhuwa,bypassed,down,source,routing,,"Hindustan Times headline of 19 July 2019: '5-km elevated section of Delhi-Meerut expressway opened, helps bypass Pilkhuwa' (read as search-result text; it says through traffic now passes over the town, it does not report trade) https://www.inkl.com/news/5-km-elevated-section-of-delhi-meerut-expressway-opened-helps-bypass-pilkhuwa"
+delhi_meerut_expressway_2,Uttar Pradesh,Ghaziabad,Dasna,served,up,geometry,,,geometry only
+delhi_meerut_expressway_2,Uttar Pradesh,Meerut,Meerut (Partapur),terminal,up,geometry,,,geometry only
+delhi_meerut_expressway_2,Uttar Pradesh,Ghaziabad,"Muradnagar, Modinagar (old NH-58)",bypassed,down,geometry,,,geometry only
+delhi_meerut_expressway_3,Uttar Pradesh,Ghaziabad,"Ghaziabad city (Lal Kuan, Dasna)",served,up,geometry,,,geometry only
+delhi_meerut_expressway_3,Delhi,East Delhi,Delhi (reached over the Nizamuddin - UP Gate phase opened in 2018),terminal,up,geometry,,,geometry only
+delhi_mumbai_1,Haryana,Gurugram,Sohna (Alipur),terminal,up,geometry,,,geometry only
+delhi_mumbai_1,Haryana,Nuh,"KMP Khalilpur, Ferozepur Jhirka interchanges",served,unclear,source,trade,,"Mixed: villagers opened dhabas 'on their fields' beside the expressway and land money funded new businesses in Golpuri, but villages along it are 'losing both business and a good night's sleep' (ThePrint, 3 Jun 2025) https://theprint.in/ground-reports/india-expressways-truck-drivers-secret-dhabas/2645379/"
+delhi_mumbai_1,Haryana,Nuh,Nuh town and the old Gurugram-Nuh-Alwar road,bypassed,down,source,trade,,"'There is a 70 per cent decline, multiple dhaba owners say, in their orders since the Expressway came up' (old Alwar road ahead of Nuh); a Nuh truck park: 'We used to get 200-250 trucks ... now barely 100' (ThePrint, 3 Jun 2025) https://theprint.in/ground-reports/india-expressways-truck-drivers-secret-dhabas/2645379/"
+delhi_mumbai_1,Haryana,Palwal,,served,unclear,geometry,,,geometry only; interchange not confirmed
+delhi_mumbai_1,Rajasthan,Alwar,"Sheetal / Baroda Meo, Laxmangarh, Pinan interchanges",served,up,geometry,,,geometry only
+delhi_mumbai_1,Rajasthan,Dausa,"Bandikui, Bhandarej (NH-21), Lalsot interchanges",served,up,source,trade,,"Truckers stop at village dhabas beside the expressway and at the rest stop at Dausa (ThePrint, 3 Jun 2025) https://theprint.in/ground-reports/india-expressways-truck-drivers-secret-dhabas/2645379/ ; Delhi-Jaipur traffic left here for NH-21 until July 2025"
+delhi_mumbai_1,Rajasthan,Kotputli-Behror,"Behror, Kotputli, Neemrana (old NH-48; in Alwar and Jaipur districts until 2023)",bypassed,down,source,trade,no,"Corridor-level statement, town not named: on the old Delhi-Jaipur highway 'the traffic of Marutis has significantly decreased' and a dhaba owner 'has watched dhaba after dhaba shut shop along the route' (ThePrint, 3 Jun 2025) https://theprint.in/ground-reports/india-expressways-truck-drivers-secret-dhabas/2645379/ ; the town lies on that old NH-48 route"
+delhi_mumbai_1,Haryana,Rewari,"Dharuhera, Bawal (old NH-48)",bypassed,down,source,trade,no,"Corridor-level statement, town not named: on the old Delhi-Jaipur highway 'the traffic of Marutis has significantly decreased' and a dhaba owner 'has watched dhaba after dhaba shut shop along the route' (ThePrint, 3 Jun 2025) https://theprint.in/ground-reports/india-expressways-truck-drivers-secret-dhabas/2645379/ ; the town lies on that old NH-48 route"
+delhi_mumbai_1,Rajasthan,Jaipur,"Shahpura, Chandwaji (old NH-48)",bypassed,down,source,trade,no,"Corridor-level statement, town not named: on the old Delhi-Jaipur highway 'the traffic of Marutis has significantly decreased' and a dhaba owner 'has watched dhaba after dhaba shut shop along the route' (ThePrint, 3 Jun 2025) https://theprint.in/ground-reports/india-expressways-truck-drivers-secret-dhabas/2645379/ ; the town lies on that old NH-48 route"
+delhi_mumbai_2,Rajasthan,Kota,Chechat / Modak (Ramganj Mandi area),served,up,geometry,,,geometry only
+delhi_mumbai_2,Madhya Pradesh,Mandsaur,"Bhanpura, Garoth, Sitamau interchanges",served,up,geometry,,,geometry only
+delhi_mumbai_2,Madhya Pradesh,Ratlam,"Jaora, Namli, Ratlam (Dhamnod) interchanges",served,up,geometry,,,geometry only
+delhi_mumbai_2,Madhya Pradesh,Jhabua,Thandla / Timarwani,served,up,geometry,,,geometry only
+delhi_mumbai_3,Gujarat,Vadodara,"Vadodara (Fajalpur, Samiyala / Padra)",terminal,up,geometry,,,geometry only
+delhi_mumbai_3,Gujarat,Bharuch,"Dehgam (Dahej road), Manubar",terminal,up,geometry,,,geometry only
+delhi_mumbai_4,Rajasthan,Kota,"Kota city (Karariya NH-27, Mandana NH-52, Gopalpura)",terminal,up,geometry,,,geometry only
+delhi_mumbai_4,Rajasthan,Bundi,Laban,served,up,geometry,,,geometry only
+delhi_mumbai_5,Gujarat,Surat,"Kim (Moti Naroli), Ena (Palsana)",served,up,geometry,,,geometry only
+delhi_mumbai_6,Gujarat,Bharuch,"Bharuch, Ankleshwar (Pungam)",served,up,geometry,,,geometry only
+delhi_mumbai_7,Gujarat,Bharuch,Ankleshwar,served,up,geometry,,,geometry only
+delhi_mumbai_7,Gujarat,Surat,Kim,served,up,geometry,,,geometry only
+delhi_mumbai_8,Gujarat,Surat,Ena,served,up,geometry,,,geometry only
+delhi_mumbai_8,Gujarat,Navsari,Kharel / Gandeva,terminal,up,geometry,,,geometry only
+delhi_mumbai_9,Rajasthan,Bundi,"Laban, Lakheri, Indragarh",served,up,geometry,,,geometry only
+delhi_mumbai_9,Rajasthan,Sawai Madhopur,Kushtala,served,up,geometry,,,geometry only
+delhi_mumbai_10,Gujarat,Vadodara,Dodka (NE-1 junction),terminal,up,geometry,,,geometry only
+delhi_mumbai_10,Gujarat,Panchmahal,"Kalol, Godhra (Bhamaiya, NH-47)",served,up,geometry,,,geometry only
+delhi_mumbai_11,Rajasthan,Kota,Gopalpura - Chechat (Mukundra Hills),served,up,geometry,,,geometry only
+delhi_mumbai_12,Gujarat,Panchmahal,Godhra (Bhamaiya),served,up,geometry,,,geometry only
+delhi_mumbai_12,Gujarat,Dahod,Limkheda (Hathidara),terminal,up,geometry,,,geometry only
+delhi_mumbai_dnd_kmp_link_1,Haryana,Faridabad,Sector 65 / Kail Gaon (Ballabhgarh),terminal,up,geometry,,,geometry only
+delhi_mumbai_dnd_kmp_link_1,Haryana,Palwal,toll plaza named as Kherli Jita by Amar Ujala,served,unclear,geometry,,,geometry only; interchange not confirmed
+delhi_mumbai_dnd_kmp_link_1,Haryana,Gurugram,Hajipur (NH-919) per Wikipedia,served,unclear,geometry,,,geometry only; interchange not confirmed
+delhi_mumbai_dnd_kmp_link_1,Haryana,Nuh,"Kiranj toll plaza, Khalilpur (KMP junction)",terminal,up,geometry,,,geometry only
+delhi_mumbai_dnd_kmp_link_2,Delhi,South East Delhi,Mithapur / Jaitpur,terminal,unclear,geometry,,,geometry only
+delhi_mumbai_dnd_kmp_link_2,Haryana,Faridabad,"Faridabad bypass road, Sectors 37-65",served,up,geometry,,,geometry only
+delhi_mumbai_dnd_kmp_link_3,Delhi,South East Delhi,"Maharani Bagh (DND), Kalindi Kunj, Jaitpur",served,unclear,geometry,,,geometry only
+delhi_mumbai_dnd_kmp_link_3,Haryana,Faridabad,Faridabad (reached over the sections opened earlier),terminal,up,geometry,,,geometry only
+dibrugarh_bypass_1,Assam,Dibrugarh,,served,unclear,geometry,,,geometry only
+dibrugarh_bypass_1,Assam,Dibrugarh,Dibrugarh town,bypassed,unclear,geometry,,,geometry only
+dwarka_expressway_1,Haryana,Gurugram,"Gurugram (Basai, Kherki Daula)",served,up,geometry,,,geometry only
+dwarka_expressway_2,Delhi,South West Delhi,Dwarka Sector 21,served,up,geometry,,,geometry only
+dwarka_expressway_2,Delhi,New Delhi,"Mahipalpur (Shiv Murti), airport tunnel",terminal,up,geometry,,,geometry only
+dwarka_expressway_2,Haryana,Gurugram,Gurugram,terminal,up,geometry,,,geometry only
+erode_outer_ring_road_1,Tamil Nadu,Namakkal,Kokkarayanpet,terminal,unclear,geometry,,,geometry only
+erode_outer_ring_road_1,Tamil Nadu,Erode,"Thindal Chinnamedu, Anaikkalpalayam, Parisalthurai",served,unclear,geometry,,,geometry only
+erode_outer_ring_road_1,Tamil Nadu,Erode,Erode city,bypassed,unclear,source,routing,,"'The road is expected to divert around 2200 trucks and buses away from the city roads' (a forecast made before opening) - https://en.wikipedia.org/wiki/Outer_Ring_Road,_Erode"
+farakka_four_lane_ganga_bridge_1,West Bengal,Murshidabad,Farakka,terminal,unclear,geometry,,,geometry only
+farakka_four_lane_ganga_bridge_1,West Bengal,Malda,PTS Township More,terminal,unclear,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Meerut,Bijauli (on the Meerut-Hapur road NH-334),terminal,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Hapur,Hapur-Garhmukteshwar road interchange,served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Bulandshahr,Bulandshahr-Garhmukteshwar road interchange (SH-65),served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Amroha,Hasanpur-Anupshahr road interchange,served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Sambhal,Babrala-Chandausi road interchange (NH-509),served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Budaun,Chandausi-Budaun and Budaun-Bareilly road interchanges,served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Shahjahanpur,Farrukhabad-Shahjahanpur road interchange (SH-29),served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Hardoi,Farrukhabad-Shahabad and Kannauj-Hardoi road interchanges,served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Unnao,Agra-Lucknow Expressway and Kanpur-Lucknow road (NH-27) interchanges,served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Raebareli,Lalganj-Raebareli and Raebareli-Unchahar road interchanges,served,up,geometry,,,geometry only
+ganga_expressway_1,Uttar Pradesh,Pratapgarh,,served,unclear,geometry,,,geometry only; interchange not confirmed
+ganga_expressway_1,Uttar Pradesh,Prayagraj,Judapur Dandu (NH-19 bypass),terminal,up,geometry,,,geometry only
+garhwa_bypass_1,Jharkhand,Garhwa,,served,unclear,geometry,,,geometry only
+garhwa_bypass_1,Jharkhand,Garhwa,Garhwa town,bypassed,down,geometry,,,geometry only
+ghazipur_ballia_manjhi_ghat_greenfield_highw_1,Uttar Pradesh,Ghazipur,"Ghazipur (Hridaypur), Lathudih",served,up,geometry,,,geometry only
+gorakhpur_link_expressway_1,Uttar Pradesh,Gorakhpur,"Gorakhpur (Jaitpur, NH-27); exits at Khajni, Sikriganj, Belghat",terminal,up,geometry,,,geometry only
+gorakhpur_link_expressway_1,Uttar Pradesh,Sant Kabir Nagar,,served,unclear,geometry,,,geometry only; interchange not confirmed
+gorakhpur_link_expressway_1,Uttar Pradesh,Ambedkar Nagar,Rajesultanpur / Tanda road exits,served,up,geometry,,,geometry only
+gorakhpur_link_expressway_1,Uttar Pradesh,Azamgarh,Atraulia exit; Salarpur junction with the Purvanchal Expressway,served,up,geometry,,,geometry only
+gundugolanu_devarapalli_kovvuru_four_lane_nh_1,Andhra Pradesh,Eluru,Gundugolanu (west end; interchange not confirmed),served,unclear,geometry,,,geometry only
+gundugolanu_devarapalli_kovvuru_four_lane_nh_1,Andhra Pradesh,East Godavari,"Nallajerla, Devarapalli, Kovvuru (interchanges not confirmed)",served,up,geometry,,,geometry only
+gundugolanu_devarapalli_kovvuru_four_lane_nh_1,Andhra Pradesh,West Godavari,"Tadepalligudem, Tanuku (old NH-16, now NH-216A)",bypassed,down,geometry,,no,geometry only
+gundugolanu_devarapalli_kovvuru_four_lane_nh_1,Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,"Ravulapalem (old NH-16, now NH-216A)",bypassed,down,geometry,,no,geometry only
+mohali_kurali_1,Punjab,Sahibzada Ajit Singh Nagar,"IT City (Mohali), Kurali end",served,unclear,geometry,,,geometry only
+mohali_kurali_1,Punjab,Sahibzada Ajit Singh Nagar,"Kharar, Kurali, Mohali Airport Road",bypassed,down,source,routing,,"Paraphrase: the new road lets through traffic avoid Mohali's Airport Road and the congested Kharar and Kurali stretches, cutting about 45 minutes (News24, Dec 2025; routing statement, not a measured fall) https://news24online.com/india/rs-1525-3-crore-mohali-it-kurali-city-expressway-now-open-reduces-commute-by-45-minutes-but/693021/"
+islampur_bypass_1,West Bengal,Uttar Dinajpur,,served,unclear,geometry,,,geometry only
+islampur_bypass_1,West Bengal,Uttar Dinajpur,Islampur town,bypassed,down,geometry,,,geometry only
+jp_ganga_path_1,Bihar,Patna,Patna (Digha to Gandhi Maidan riverfront),served,up,geometry,,,geometry only
+jp_ganga_path_2,Bihar,Patna,Patna (PMCH to Gaighat),served,up,geometry,,,geometry only
+jp_ganga_path_3,Bihar,Patna,Patna City (Gaighat to Kangan Ghat),served,up,geometry,,,geometry only
+jp_ganga_path_4,Bihar,Patna,Patna City (Kangan Ghat to Didarganj),served,up,source,routing,,"A forecast, not a measurement: the road is 'expected to revitalise business activities in nearly half a dozen ancient markets of Patna City' and likely to reduce vehicle pressure on the Gandhi Setu. https://www.thedailyjagran.com/lite/bihar/bihar-news-new-205-km-jp-ganga-path-eases-traffic-boosts-connectivity-and-business-in-patna-10229784"
+jaipur_ring_road_1,Rajasthan,Jaipur,ring road alignment south of Jaipur,served,unclear,geometry,,,geometry only
+jaipur_ring_road_1,Rajasthan,Jaipur,Jaipur city streets,bypassed,unclear,geometry,,,geometry only
+jaipur_ring_road_2,Rajasthan,Jaipur,ring road alignment south of Jaipur,served,unclear,geometry,,,geometry only
+jaipur_ring_road_2,Rajasthan,Jaipur,Jaipur city streets,bypassed,unclear,geometry,,,geometry only
+jalgaon_bypass_1,Maharashtra,Jalgaon,Jalgaon city (through traffic back in the city from August 2026 after a bridge on the bypass collapsed),bypassed,down,source,traffic,yes,"After the bridge collapse of early August 2026 'traffic on the bypass has been stopped, and vehicles have been diverted through Jalgaon city', adding pressure on city roads 'resulting in heavy congestion' (Free Press Journal, 7 Aug 2026): so the bypass had been carrying the through traffic until then, and the effect reverses from August 2026 https://www.freepressjournal.in/pune/jalgaon-nitin-gadkari-orders-probe-contractor-to-be-blacklisted-over-bypass-bridge-collapse"
+jammu_ring_road_1,Jammu and Kashmir,Jammu,"Kangrail, Kot Bhalwal (outskirts of Jammu)",served,unclear,geometry,,,geometry only
+jammu_ring_road_2,Jammu and Kashmir,Samba,Raya Morh,terminal,unclear,geometry,,,geometry only
+jammu_ring_road_2,Jammu and Kashmir,Jammu,"Dondpur toll plaza, Akhnoor Road (outskirts of Jammu)",served,unclear,geometry,,,geometry only; interchange not confirmed
+jind_gohana_greenfield_highway_1,Haryana,Jind,Jind,terminal,up,geometry,,,geometry only
+jind_gohana_greenfield_highway_1,Haryana,Sonipat,Gohana,terminal,up,geometry,,,geometry only
+jodhpur_ring_road_1,Rajasthan,Jodhpur,ring road alignment,served,unclear,geometry,,,geometry only
+jodhpur_ring_road_1,Rajasthan,Jodhpur,Jodhpur city streets,bypassed,unclear,geometry,,,geometry only
+jodhpur_ring_road_2,Rajasthan,Jodhpur,ring road alignment,served,unclear,geometry,,,geometry only
+jodhpur_ring_road_2,Rajasthan,Jodhpur,Jodhpur city streets,bypassed,unclear,geometry,,,geometry only
+kacchi_dargah_bidupur_six_lane_ganga_bridge_1,Bihar,Patna,Kacchi Dargah,terminal,up,geometry,,,geometry only
+kacchi_dargah_bidupur_six_lane_ganga_bridge_1,Bihar,Vaishali,Raghopur Diara (river island),terminal,up,geometry,,,geometry only
+kacchi_dargah_bidupur_six_lane_ganga_bridge_2,Bihar,Vaishali,"Raghopur, Bidupur",terminal,up,geometry,,,geometry only
+kacchi_dargah_bidupur_six_lane_ganga_bridge_2,Bihar,Patna,Kacchi Dargah (south end of the now complete Patna-Vaishali crossing),terminal,up,geometry,,,geometry only
+kamhariya_ghat_bridge_over_the_ghaghra_1,Uttar Pradesh,Gorakhpur,Kamhariya Ghat (south of the district),served,up,geometry,,,geometry only
+kamhariya_ghat_bridge_over_the_ghaghra_1,Uttar Pradesh,Ambedkar Nagar,,served,up,geometry,,,geometry only
+kangra_bypass_1,Himachal Pradesh,Kangra,,served,unclear,geometry,,,geometry only
+kangra_bypass_1,Himachal Pradesh,Kangra,Kangra town (weak: rests on the project being named a bypass; the page read does not say traffic leaves the town),bypassed,unclear,geometry,,,geometry only
+kanpur_lucknow_1,Uttar Pradesh,Lucknow,"Lucknow (Shaheed Path, Bani)",terminal,up,geometry,,,geometry only
+kanpur_lucknow_1,Uttar Pradesh,Unnao,"Kantha, Amarsas, Azad Marg",served,up,geometry,,,geometry only
+kanpur_lucknow_1,Uttar Pradesh,Kanpur Nagar,Kanpur,terminal,up,geometry,,,geometry only
+kanpur_lucknow_1,Uttar Pradesh,Unnao,"Nawabganj, Unnao (old NH-27)",bypassed,down,geometry,,,geometry only
+kashedi_tunnel_1,Maharashtra,Raigad,Poladpur,served,unclear,geometry,,,geometry only
+kashedi_tunnel_1,Maharashtra,Ratnagiri,Khed,served,unclear,geometry,,,geometry only
+kashedi_tunnel_2,Maharashtra,Raigad,Poladpur,served,unclear,geometry,,,geometry only
+kashedi_tunnel_2,Maharashtra,Ratnagiri,Khed,served,unclear,geometry,,,geometry only
+khamgaon_bypass_1,Maharashtra,Buldhana,Khamgaon,bypassed,down,source,routing,yes,"The 14 km greenfield bypass 'eased congestion in Khamgaon city' (Construction World, June 2023, search-result text) https://constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/gadkari-inaugurates-rs-816-crore-shelad-nandura-highway-project/41651"
+khammam_devarapalli_greenfield_highway_1,Telangana,Khammam,"Wyra (temporary west entry), VM Banjar, Sathupalli area exits",served,unclear,source,routing,,"'Traffic is permitted from Wyra in Telangana to Ponguturu in Andhra Pradesh, covering around 116 km' - https://www.deccanchronicle.com/southern-states/telangana/nhai-partially-opens-telanganas-first-greenfield-highway-for-traffic-1952311"
+khammam_devarapalli_greenfield_highway_1,Andhra Pradesh,Eluru,"Ponguturu (temporary east end), Jangareddygudem, Chintalapudi area",served,unclear,source,routing,,"'Traffic is permitted from Wyra in Telangana to Ponguturu in Andhra Pradesh, covering around 116 km' - https://www.deccanchronicle.com/southern-states/telangana/nhai-partially-opens-telanganas-first-greenfield-highway-for-traffic-1952311"
+khammam_devarapalli_greenfield_highway_1,Telangana,Khammam,"Thallada, Kallur, Sathupalli (old NH-365BB)",bypassed,down,geometry,,,geometry only
+khammam_devarapalli_greenfield_highway_1,Telangana,Bhadradri Kothagudem,Aswaraopeta (old NH-365BB),bypassed,down,geometry,,unsure,geometry only
+khammam_devarapalli_greenfield_highway_1,Andhra Pradesh,Eluru,"Jeelugumilli, Jangareddygudem town (old highway)",bypassed,down,geometry,,,geometry only
+khammam_devarapalli_greenfield_highway_2,Telangana,Khammam,"Tallampadu (west end, joins the Suryapet - Khammam NH-365BB), Wyra",terminal,unclear,source,routing,,"'The stretch from Tallampadu village in Khammam district to Devarapalli in Andhra Pradesh has been thrown open' (unofficially, Sunday 2 August) - https://www.siasat.com/1st-greenfield-highway-connecting-telangana-ap-to-open-in-a-week-3517807/"
+khammam_devarapalli_greenfield_highway_2,Andhra Pradesh,East Godavari,"Devarapalli (east end, joins NH-16 Gundugolanu - Kovvuru towards Rajahmundry)",terminal,up,source,routing,,'The stretch from Tallampadu village in Khammam district to Devarapalli in Andhra Pradesh has been thrown open' - https://www.siasat.com/1st-greenfield-highway-connecting-telangana-ap-to-open-in-a-week-3517807/
+khammam_devarapalli_greenfield_highway_2,Andhra Pradesh,Eluru,Koyyalagudem - Gurvaigudem section (interchange not confirmed),served,unclear,geometry,,,geometry only
+khammam_devarapalli_greenfield_highway_2,Telangana,Khammam,"Wyra town, Thallada, Kallur, Sathupalli (old NH-365BB); Khammam city",bypassed,down,geometry,,,"geometry only || second line for this district (Khammam city; expected unclear): With the Tallampadu entry open, the corridor lets vehicles bypass Khammam city entirely (paraphrase) - https://www.siasat.com/1st-greenfield-highway-connecting-telangana-ap-to-open-in-a-week-3517807/"
+khammam_devarapalli_greenfield_highway_2,Telangana,Bhadradri Kothagudem,Aswaraopeta (old NH-365BB),bypassed,down,geometry,,unsure,geometry only
+khammam_devarapalli_greenfield_highway_2,Andhra Pradesh,Eluru,"Jeelugumilli, Jangareddygudem town, Koyyalagudem (old highway)",bypassed,down,geometry,,,geometry only
+kiratpur_manali_four_lane_1,Himachal Pradesh,Mandi,,served,unclear,geometry,,,geometry only
+kiratpur_manali_four_lane_1,Himachal Pradesh,Mandi,Mandi town,bypassed,down,source,routing,,"A forecast made on opening day, not a measurement: 'heavy vehicular traffic in the city would decrease significantly'. https://www.tribuneindia.com/news/himachal/mandi-bypass-on-kiratpur-manali-highway-thrown-open-to-traffic-trials/"
+kiratpur_nerchowk_greenfield_four_lane_1,Punjab,Rupnagar,Kiratpur Sahib,terminal,unclear,geometry,,,geometry only
+kiratpur_nerchowk_greenfield_four_lane_1,Himachal Pradesh,Bilaspur,"Bilaspur, Baloh toll plaza",served,unclear,geometry,,,geometry only; interchange not confirmed
+kiratpur_nerchowk_greenfield_four_lane_1,Himachal Pradesh,Mandi,Ner Chowk,terminal,up,geometry,,,geometry only
+kiratpur_nerchowk_greenfield_four_lane_1,Himachal Pradesh,Bilaspur,Swarghat and 8 to 10 panchayats on the old Kiratpur-Swarghat-Bilaspur highway,bypassed,down,source,traffic,,"Paraphrase of a Hindi report (5 Aug 2026): since the four-lane opened most buses run on it and no longer use the old highway, which has hurt Swarghat and 8 to 10 panchayats. The report is about bus services, not shops. https://www.amarujala.com/himachal-pradesh/bilaspur/bus-route-effected-in-bls-bilaspur-news-c-92-1-bls1001-164929-2026-08-05"
+kumar_bhaskar_varma_setu_1,Assam,Kamrup Metropolitan,Guwahati,terminal,unclear,geometry,,,geometry only
+kumar_bhaskar_varma_setu_1,Assam,Kamrup,North Guwahati (part of this area may be counted under Kamrup Metropolitan),terminal,up,geometry,,,geometry only
+lucknow_outer_ring_road_1,Uttar Pradesh,Lucknow,Lucknow (east side),served,unclear,geometry,,,geometry only
+lucknow_outer_ring_road_2,Uttar Pradesh,Lucknow,"Lucknow outskirts (Sultanpur, Sitapur, Kursi and Faizabad roads)",served,up,geometry,,,geometry only
+lucknow_outer_ring_road_2,Uttar Pradesh,Lucknow,Lucknow city roads,bypassed,unclear,source,routing,,"Amar Ujala, 10 March 2024 (an expectation written the day before opening, not an observed fall): people from more than ten districts will be able to pass without entering the city, and city jams will ease once traffic starts on the ring road https://www.amarujala.com/lucknow/lucknow-outer-ring-road-will-be-inaugurated-tomorrow-pm-modi-will-do-virtual-inauguration-2024-03-10"
+lucknow_sultanpur_highway_1,Uttar Pradesh,Lucknow,Lucknow,terminal,up,geometry,,,geometry only
+lucknow_sultanpur_highway_1,Uttar Pradesh,Barabanki,Haidergarh,served,unclear,geometry,,,geometry only; interchange not confirmed
+lucknow_sultanpur_highway_1,Uttar Pradesh,Amethi,"Jagdishpur, Musafirkhana",bypassed,down,geometry,,yes,geometry only
+lucknow_sultanpur_highway_1,Uttar Pradesh,Sultanpur,Sultanpur,terminal,up,geometry,,,geometry only
+madurai_ring_road_1,Tamil Nadu,Madurai,"Vadipatti, Alanganallur (Ilavankulam toll plaza), Thamaraipatti",served,up,source,routing,,"property prices 'likely to rise' at Vadipatti; Alanganallur and Thamaraipatti gain direct highway access (a forecast, not a measured rise) - https://tradebrains.in/money/madurais-1024-crore-ring-road-opens-to-improve-connectivity-across-southern-tamil-nadu-areas-that-will-benefit/"
+madurai_ring_road_1,Tamil Nadu,Madurai,Madurai city,bypassed,unclear,source,routing,,"""Vehicles moving between Dindigul and Trichy no longer need to cross through Madurai's city core"" - https://tradebrains.in/money/madurais-1024-crore-ring-road-opens-to-improve-connectivity-across-southern-tamil-nadu-areas-that-will-benefit/"
+main_central_road_1,Kerala,Pathanamthitta,"Thiruvalla (Mazhuvangad, Ramanchira)",served,unclear,geometry,,,geometry only
+main_central_road_1,Kerala,Pathanamthitta,Thiruvalla town centre,bypassed,down,geometry,,,geometry only
+manohar_parrikar_canacona_bypass_1,Goa,South Goa,Canacona (Chaudi) town,bypassed,down,geometry,,yes,geometry only
+margao_western_bypass_1,Goa,South Goa,"Margao city, Navelim",bypassed,unclear,source,traffic,yes,"Bypass reported 'underutilised' for lack of signboards and 'no relief for Navelkars from heavy traffic' after the opening (The Goan, 2025) https://www.thegoan.net/goa-news/despite-western-bypass-being-opened-no-relief-for-navelkars-from-heavy-traffic/124698.html"
+mopa_airport_link_road_1,Goa,North Goa,"Dhargal, Mopa (Pernem taluka)",served,unclear,geometry,,,geometry only
+mumbai_coastal_road_1,Maharashtra,Mumbai City,"Worli, Haji Ali, Marine Drive",terminal,unclear,geometry,,,geometry only
+mumbai_coastal_road_2,Maharashtra,Mumbai City,"Marine Drive, Haji Ali",terminal,unclear,geometry,,,geometry only
+mumbai_coastal_road_3,Maharashtra,Mumbai City,"Haji Ali, Worli",terminal,unclear,geometry,,,geometry only
+mumbai_coastal_road_4,Maharashtra,Mumbai City,Worli end of the Sea Link,terminal,unclear,geometry,,,geometry only
+mumbai_coastal_road_4,Maharashtra,Mumbai Suburban,Bandra (via the Sea Link),terminal,unclear,geometry,,,geometry only
+mumbai_coastal_road_5,Maharashtra,Mumbai City,Worli end of the Sea Link,terminal,unclear,geometry,,,geometry only
+mumbai_coastal_road_5,Maharashtra,Mumbai Suburban,Bandra (via the Sea Link),terminal,unclear,geometry,,,geometry only
+mumbai_trans_harbour_link_1,Maharashtra,Mumbai City,Sewri,terminal,unclear,geometry,,,geometry only
+mumbai_trans_harbour_link_1,Maharashtra,Raigad,Shivaji Nagar / Ulwe interchange (Panvel taluka) and Chirle (Uran taluka),served,up,geometry,,,geometry only
+mumbai_pune_expressway_missing_link_1,Maharashtra,Raigad,Khopoli end (Khalapur taluka),served,unclear,geometry,,,geometry only
+mumbai_pune_expressway_missing_link_1,Maharashtra,Pune,"Kusgaon end (Lonavala, Maval taluka)",served,unclear,geometry,,,geometry only
+mumbai_pune_expressway_missing_link_1,Maharashtra,Pune,Khandala - Lonavala (old ghat section of the expressway),bypassed,unclear,source,trade,,"No report of lost trade found; an October 2026 holiday-weekend report says the tourist rush in Lonavala 'benefited hotels, restaurants, roadside vendors' https://www.punekarnews.in/?p=246289"
+nh_544_kuthiran_tunnel_1,Kerala,Thrissur,Kuthiran,served,unclear,geometry,,,geometry only
+nh_544_kuthiran_tunnel_2,Kerala,Thrissur,Kuthiran,served,unclear,geometry,,,geometry only
+nh_66_alappuzha_bypass_1,Kerala,Alappuzha,"Kommady, Kalarcode",served,unclear,geometry,,,geometry only
+nh_66_alappuzha_bypass_1,Kerala,Alappuzha,Alappuzha town,bypassed,down,source,routing,,"'There is no need to pass through the town now, which means we can save at least half an hour' (commuter quoted by The News Minute, 29 Jan 2021) https://www.thenewsminute.com/article/alappuzha-bypass-kerala-opened-traffic-much-commuters-relief-142365"
+nh_66_karwar_tunnels_1,Karnataka,Uttara Kannada,"Karwar, Binaga",served,unclear,geometry,,,geometry only
+nh_66_karwar_tunnels_2,Karnataka,Uttara Kannada,"Karwar, Binaga",served,unclear,geometry,,,geometry only
+nh_66_kollam_bypass_1,Kerala,Kollam,"Kollam bypass junctions (Mevaram, Ayathil, Kallumthazham, Kavanad)",served,unclear,geometry,,,geometry only
+nh_66_kollam_bypass_1,Kerala,Kollam,Kollam city centre,bypassed,down,geometry,,,geometry only
+nh_66_thalassery_mahe_bypass_1,Kerala,Kozhikode,Azhiyur,terminal,unclear,geometry,,,geometry only
+nh_66_thalassery_mahe_bypass_1,Kerala,Kannur,"Muzhappilangad, Kolassery (toll plaza)",served,unclear,geometry,,,geometry only
+nh_66_thalassery_mahe_bypass_1,Puducherry,Mahe,Pallur (bypass section and its service roads),served,up,source,trade,,"Fuel sales falling in Mahe town 'are being captured by the pumps that opened on the bypass'; 14 pumps coming up within one km of the bypass at Pallur, six already running (Malayala Manorama, 10 Sep 2025, translated) https://www.manoramaonline.com/district-news/kannur/2025/09/10/petrol-price-in-mahe.html"
+nh_66_thalassery_mahe_bypass_1,Kerala,Kannur,Thalassery,bypassed,down,geometry,,,geometry only
+nh_66_thalassery_mahe_bypass_1,Puducherry,Mahe,Mahe town,bypassed,down,source,trade,,"'The rise in bypass pumps has effectively affected sales at pumps in Mahe'; pump owners report that sales in the town have been cut by half (Malayala Manorama, 10 Sep 2025, translated) https://www.manoramaonline.com/district-news/kannur/2025/09/10/petrol-price-in-mahe.html"
+nh_66_thiruvananthapuram_bypass_1,Kerala,Thiruvananthapuram,"Kazhakkoottam, Kovalam, Mukkola",served,unclear,geometry,,,geometry only
+nh_66_thiruvananthapuram_bypass_2,Kerala,Thiruvananthapuram,"Mukkola, Karode",served,unclear,geometry,,,geometry only
+nh_66_thiruvananthapuram_bypass_2,Kerala,Thiruvananthapuram,Balaramapuram; Neyyattinkara; Parassala,bypassed,down,geometry,,,geometry only || second line for this district (Neyyattinkara; expected down): geometry only || second line for this district (Parassala; expected down): geometry only
+nh_66_valanchery_bypass_1,Kerala,Malappuram,"Valanchery (Vattappara, Mukkilapeedika)",served,unclear,geometry,,,geometry only
+nh_66_valanchery_bypass_1,Kerala,Malappuram,Valanchery town,bypassed,down,source,traffic,,"Vehicles bound for Thrissur and Kozhikode pass over the viaduct instead of the town (Malayala Manorama, 25 Nov 2025; this sentence read in search-result text, translated) https://www.manoramaonline.com/district-news/malappuram/2025/11/25/valanchery-vattappara-viaduct-accident.html"
+nh_67_ballari_bypass_1,Karnataka,Ballari,"Veniveerapura, Hagari",served,unclear,geometry,,,geometry only
+nh_67_ballari_bypass_1,Karnataka,Ballari,Ballari city (old Sudha Cross bypass road),bypassed,down,source,routing,,"The new stretch would ease congestion caused by the earlier ""unscientific"" Sudha Cross bypass, ""where heavy vehicles had long troubled daily commuters"" (hospet.online, 1 Dec 2025; a forecast at the opening, not a measurement) https://hospet.online/ballari-mp-rolls-out-major-projects-with-bypass-and-mri-centre-inaugurations/"
+nandura_bypass_1,Maharashtra,Buldhana,Nandura,bypassed,unclear,geometry,,yes,geometry only
+new_zuari_bridge_1,Goa,North Goa,Agassaim / Bambolim (Tiswadi taluka),served,unclear,geometry,,,geometry only
+new_zuari_bridge_1,Goa,South Goa,Cortalim / Verna (Mormugao taluka),served,unclear,geometry,,,geometry only
+new_zuari_bridge_2,Goa,North Goa,Agassaim / Bambolim (Tiswadi taluka),served,unclear,geometry,,,geometry only
+new_zuari_bridge_2,Goa,South Goa,Cortalim / Verna (Mormugao taluka),served,unclear,geometry,,,geometry only
+parwanoo_solan_four_lane_1,Himachal Pradesh,Solan,Solan,served,unclear,geometry,,,geometry only
+parwanoo_solan_four_lane_1,Himachal Pradesh,Solan,"Parwanoo, Dharampur bazaar, Kumarhatti, Barog",bypassed,down,source,routing,,"Paraphrase: the four-lane lets motorists skip the old towns of Parwanoo, Kumarhatti and Barog and the Dharampur and Barog bazaars, so old roadside landmarks are no longer passed. https://ianslive.in/parwanoo-shimla-highway-bypasses-colonial-era-landmarks--20260209153518"
+pataudi_bypass_1,Haryana,Gurugram,Pataudi,bypassed,down,source,traffic,yes,"Paraphrase: since the bypass opened for trial most vehicles have shifted to it, easing traffic in Pataudi town (Swarajya, 11 Sep 2026) https://swarajyamag.com/news-brief/nineteen-of-23-flyovers-now-open-on-gurugram-rewari-pataudi-highway-as-nhai-adds-three-more"
+patna_gaya_dobhi_four_lane_1,Bihar,Patna,"Patna (Saristabad), Punpun",terminal,up,geometry,,,geometry only
+patna_gaya_dobhi_four_lane_1,Bihar,Jehanabad,,served,unclear,geometry,,,geometry only; interchange not confirmed
+patna_gaya_dobhi_four_lane_1,Bihar,Gaya,"Gaya, Bodh Gaya, Dobhi",terminal,up,geometry,,,geometry only
+patna_gaya_dobhi_four_lane_1,Bihar,Patna,Masaurhi (and Punpun) on the old Patna-Gaya road,bypassed,down,geometry,,,geometry only
+patna_gaya_dobhi_four_lane_1,Bihar,Jehanabad,Jehanabad and Makhdumpur on the old Patna-Gaya road,bypassed,down,geometry,,,geometry only
+patna_gaya_dobhi_four_lane_1,Bihar,Gaya,Gaya city (the highway now passes on a Gaya bypass),bypassed,unclear,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Lucknow,"Lucknow (Chand Saray, on the Sultanpur road NH-731)",terminal,up,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Barabanki,"Haidergarh (SH-13 interchange, km 37)",served,up,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Amethi,"Inhauna road interchange (SH-31, km 58)",served,up,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Sultanpur,Sultanpur-Ayodhya road interchange (km 122); Sultanpur-Akbarpur road (km 138),served,up,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Ayodhya,,served,unclear,geometry,,,geometry only; interchange not confirmed (the Raebareli-Faizabad road interchange at km 82 may lie in this district)
+purvanchal_expressway_1,Uttar Pradesh,Ambedkar Nagar,Akbarpur roads (interchanges at km 161 and km 182),served,up,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Azamgarh,"Azamgarh (Tanda road km 235, Mau road km 254); Salarpur junction",served,up,geometry,,,geometry only
+purvanchal_expressway_1,Uttar Pradesh,Mau,"Mau-Ghazipur road interchange (SH-34, km 294)",served,up,geometry,,,geometry only; interchange not confirmed (district of the km 294 interchange not checked)
+purvanchal_expressway_1,Uttar Pradesh,Ghazipur,"Haydaria (NH-31, east of Ghazipur town)",terminal,up,geometry,,,geometry only
+ramban_viaduct_1,Jammu and Kashmir,Ramban,,served,unclear,geometry,,,geometry only
+ramban_viaduct_1,Jammu and Kashmir,Ramban,Ramban bazaar,bypassed,down,geometry,,,geometry only
+ranchi_ring_road_1,Jharkhand,Ranchi,"Kathitand, Karma (outskirts)",served,unclear,geometry,,,geometry only
+ranchi_ring_road_1,Jharkhand,Ranchi,Ranchi city,bypassed,unclear,source,routing,,"Read in search-result text only: the arm links the Ranchi-Daltonganj highway to NH-33 so that heavy vehicles need not enter the city. The Telegraph, 22 Feb 2019, listed by the search as https://obeta.ttef.in/jharkhand/jharkhand-chief-minister-raghubar-das-opens-ranchi-ring-road-arm/cid/1685241 (page did not load)"
+rewa_sidhi_road_1,Madhya Pradesh,Sidhi,Sidhi,served,up,geometry,,,geometry only
+rewa_sidhi_road_1,Madhya Pradesh,Rewa,Rewa,terminal,up,geometry,,,geometry only
+rewa_sidhi_road_1,Madhya Pradesh,Sidhi,Churhat and the old Mohania ghat road,bypassed,down,geometry,,,geometry only
+rewari_bypass_1,Haryana,Rewari,bypass alignment,served,unclear,geometry,,,geometry only
+rewari_bypass_1,Haryana,Rewari,Rewari city,bypassed,down,source,routing,,"Paraphrase: the bypass diverts trucks and long-distance traffic away from Rewari city roads (NBM&CW, 15 Apr 2025; a statement of purpose, not a measured fall) https://www.nbmcw.com/news/pm-inaugurates-rs1-070-cr-rewari-bypass-project.html"
+roorkee_bypass_1,Uttarakhand,Haridwar,Roorkee,bypassed,down,source,routing,,"Rajya Sameeksha, 2 February 2021: Haridwar-Delhi travellers no longer have to bear the pressure of Roorkee city traffic; the route is about 15 km shorter and saves 40-50 minutes https://www.rajyasameeksha.com/uttarakhand/15672-haridwar-roorkee-mangalore-bypass-open"
+roorkee_bypass_1,Uttarakhand,Haridwar,Haridwar,served,up,geometry,,,geometry only
+rudraprayag_bypass_1,Uttarakhand,Rudraprayag,Rudraprayag,bypassed,down,source,routing,,"Daily Jagran, 28 October 2026: vehicles 'can now bypass Rudraprayag town completely' (it reports the diversion, not trade) https://www.thedailyjagran.com/india/news/uttarakhand-rudraprayag-bypass-opens-to-public-after-22-years-benefit-traffic-relief-for-char-dham-yatra-pilgrims-10334273"
+rudraprayag_bypass_1,Uttarakhand,Rudraprayag,Kedarnath road beyond the town,served,unclear,geometry,,,geometry only
+samruddhi_1,Maharashtra,Nagpur,Nagpur (Shivmadka terminus; MIDC Butibori interchange),terminal,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Ahilyanagar,Shirdi / Kopargaon (Kokamthan interchange),terminal,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Wardha,"Seldoh, Yelakeli (Wardha city), Virul (Arvi-Pulgaon) interchanges",served,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Amravati,"Dhamangaon, Shivni (Yavatmal-Amravati road) interchanges",served,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Washim,"Karanja Lad, Shelu Bazar, Malegaon interchanges",served,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Buldhana,"Mehkar, Dusarbid, Sindkhed Raja interchanges",served,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Jalna,Nidhona (Jalna city) interchange,served,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Chhatrapati Sambhajinagar,"Shendra MIDC, Sawangi (city), Maliwada (Ellora), Hadas Pimpalgaon (Lasur), Vaijapur interchanges",served,up,geometry,,,geometry only
+samruddhi_1,Maharashtra,Wardha,Pulgaon and other towns on the old Wardha - Karanja road (NH-753C),bypassed,unclear,geometry,,,geometry only
+samruddhi_1,Maharashtra,Washim,"Karanja Lad, Malegaon on the old Nagpur - Aurangabad road (NH-753C)",bypassed,unclear,geometry,,,geometry only
+samruddhi_1,Maharashtra,Buldhana,"Mehkar, Sindkhed Raja on the old Nagpur - Aurangabad road (NH-753C)",bypassed,unclear,geometry,,,geometry only
+samruddhi_1,Maharashtra,Jalna,Jalna city on the old Nagpur - Aurangabad road,bypassed,unclear,geometry,,,geometry only
+samruddhi_2,Maharashtra,Ahilyanagar,Kokamthan (Shirdi) interchange; 11 km in Kopargaon taluka,served,up,geometry,,,geometry only
+samruddhi_2,Maharashtra,Nashik,Sinnar and Bharvir Khurd interchanges,served,up,geometry,,,geometry only
+samruddhi_3,Maharashtra,Nashik,Igatpuri interchange,served,up,geometry,,,geometry only
+samruddhi_4,Maharashtra,Thane,Shahapur interchange; Amane (Bhiwandi) terminus at the Mumbai Metropolitan Region end,terminal,up,geometry,,,geometry only
+samruddhi_4,Maharashtra,Nashik,Igatpuri interchange (start of the stretch),served,up,geometry,,,geometry only
+samruddhi_4,Maharashtra,Thane,Kasara Ghat - Shahapur - Padgha stretch of the old Mumbai-Nashik highway (NH-160),bypassed,down,source,traffic,,"Samruddhi has 'diverted significant vehicular traffic from the Old Mumbai-Nashik Highway', mainly freight and long-distance private vehicles (Urban Acres, 4 August 2025) https://urbanacres.in/?p=69970"
+sattarghat_bridge_over_the_gandak_1,Bihar,Gopalganj,Faizullahpur,terminal,up,geometry,,,geometry only
+sattarghat_bridge_over_the_gandak_1,Bihar,Purbi Champaran,Kesaria (district also written East Champaran),terminal,up,geometry,,,geometry only
+sela_tunnel_1,Arunachal Pradesh,Tawang,Tawang,terminal,up,source,trade,,Read in search-result text only: 'Arunachal sees increased tourist footfall as snow covered Sela Tunnel draws attention' (March 2025). https://www.indiatodayne.in/arunachal-pradesh/video/arunachal-sees-increased-tourist-footfall-as-snow-covered-sela-tunnel-draws-attention-1190422-2025-03-28
+sela_tunnel_1,Arunachal Pradesh,West Kameng,Dirang,terminal,up,source,trade,,"Read in search-result text only: tourism footfall in this frontier region is described as at an all-time high after the 2024 tunnel opening, with a large new hotel planned at Dirang. https://snu.edu.in/centres/centre-of-excellence-for-himalayan-studies/research/road-to-sela-old-frontiers-new-responsibilities/"
+shri_krishna_setu_1,Bihar,Munger,"Munger, Jamalpur",terminal,up,geometry,,,geometry only
+shri_krishna_setu_1,Bihar,Begusarai,Sahebpur Kamal,terminal,up,geometry,,,geometry only
+shri_krishna_setu_1,Bihar,Khagaria,Khagaria (named with Begusarai in the opening reports),served,up,geometry,,,geometry only; interchange not confirmed
+sigandur_bridge_over_the_sharavathi_backwate_1,Karnataka,Shivamogga,"Sagara, Tumari, Sigandur",served,up,source,trade,,"'thousands of visitors from across Karnataka flock daily to the scenic bridge and the famous Sigandur Chowdeshwari Temple'; at weekends 'vehicles line up for kilometres' (The Hans India, 25 July 2025) https://www.thehansindia.com/karnataka/sigandur-bridge-boosts-pilgrimage-but-throws-up-a-host-of-issues-990871"
+sisseri_river_bridge_1,Arunachal Pradesh,East Siang,Pasighat,terminal,up,geometry,,,geometry only
+sisseri_river_bridge_1,Arunachal Pradesh,Lower Dibang Valley,Roing,terminal,up,geometry,,,geometry only
+sohna_elevated_corridor_1,Haryana,Gurugram,"Badshahpur, Bhondsi, Sohna",served,unclear,geometry,,,geometry only
+sohna_elevated_corridor_2,Haryana,Gurugram,"Rajiv Chowk, Subhash Chowk, Badshahpur",served,unclear,geometry,,,geometry only
+solapur_vijayapura_four_lane_tollway_1,Maharashtra,Solapur,"Solapur city, Takli, Nandani",bypassed,unclear,geometry,,yes,geometry only
+solapur_vijayapura_four_lane_tollway_1,Karnataka,Vijayapura,"Zalki, Horti, Vijayapura city",bypassed,unclear,geometry,,yes,geometry only
+sonamarg_1,Jammu and Kashmir,Ganderbal,Sonamarg,served,up,source,trade,,Read in search-result text only: 'Sonamarg transforms into year-round tourist destination'; the resort used to be shut to visitors in winter. https://www.tribuneindia.com/news/j-k/sonamarg-transforms-into-year-round-tourist-destination
+sudarshan_setu_1,Gujarat,Devbhumi Dwarka,"Okha, Beyt Dwarka",terminal,up,geometry,,,geometry only
+suryapet_khammam_four_lane_1,Telangana,Khammam,Khammam (east end at Tallampadu),terminal,up,source,routing,,Opening 'has come as a big relief to those traveling to Hyderabad from Khammam'; 'we can reach Hyderabad within three hours instead of four hours earlier' - https://deccanchronicle.com/nation/in-other-news/081022/khammam-rejoices-with-365-bb-road-journey.html
+suryapet_khammam_four_lane_1,Telangana,Suryapet,"Tekumatla (junction with NH-65), Mothe (toll plaza area)",served,unclear,source,routing,,New road 'will start at Thallampadu and end at Tekumatla' and 'connects to the Vijayawada and Hyderabad highway'; NHAI 'allowed traffic as part of a technical trial' - https://deccanchronicle.com/nation/in-other-news/081022/khammam-rejoices-with-365-bb-road-journey.html
+suryapet_khammam_four_lane_1,Telangana,Suryapet,Suryapet town,bypassed,down,source,routing,,The new road 'will not touch Suryapet and connects to the Vijayawada and Hyderabad highway' - https://deccanchronicle.com/nation/in-other-news/081022/khammam-rejoices-with-365-bb-road-journey.html
+suryapet_khammam_four_lane_1,Telangana,Khammam,"Kusumanchi, Palair, Nayakangudem, Jellacheruvu (old road)",bypassed,down,source,routing,,"'Villages like Jellacheruvu, Kusumanchi, Palair and Nayakanguden have been excluded from the new road's reach. A bypass road was built to divert the traffic from these villages' - https://deccanchronicle.com/nation/in-other-news/081022/khammam-rejoices-with-365-bb-road-journey.html"
+t_setu_over_the_mahanadi_1,Odisha,Cuttack,"Badamba, Banki (both banks are in Cuttack district)",served,up,geometry,,,geometry only
+tirumangalam_rajapalayam_four_lane_highway_1,Tamil Nadu,Virudhunagar,"Krishnankoil, Srivilliputhur, Rajapalayam (Nathampatti toll plaza)",served,unclear,geometry,,,geometry only
+tirumangalam_rajapalayam_four_lane_highway_1,Tamil Nadu,Virudhunagar,Srivilliputhur,bypassed,unclear,source,routing,,"NHAI post: 'bypasses at Srivilliputhur, Rajapalayam and Sivakasi will help ease urban congestion' (read only in search-result text; no report of lost trade read) - https://x.com/NHAI_Official/status/2109225957701906701"
+trans_haryana_152d_1,Haryana,Kurukshetra,"Gangheri, Pehowa",terminal,up,geometry,,,geometry only
+trans_haryana_152d_1,Haryana,Kaithal,"Kaul / Dhand, Pundri",served,up,geometry,,,geometry only
+trans_haryana_152d_1,Haryana,Karnal,,served,unclear,geometry,,,geometry only; interchange not confirmed
+trans_haryana_152d_1,Haryana,Jind,"Jamni / Pillukhera, Julana (Kila Zafargarh)",served,up,geometry,,,geometry only
+trans_haryana_152d_1,Haryana,Rohtak,"Meham (Kharkara, NH-9), Kalanaur",served,up,geometry,,,geometry only
+trans_haryana_152d_1,Haryana,Bhiwani,,served,up,geometry,,,geometry only; interchange not confirmed
+trans_haryana_152d_1,Haryana,Charkhi Dadri,Charkhi Dadri,served,up,geometry,,,geometry only; interchange not confirmed
+trans_haryana_152d_1,Haryana,Mahendragarh,"Narnaul (Surana, Narnaul bypass)",terminal,up,geometry,,,geometry only
+udaipur_bypass_1,Rajasthan,Udaipur,"Debari, Kaya",served,unclear,geometry,,,geometry only
+udaipur_bypass_1,Rajasthan,Udaipur,Udaipur city,bypassed,unclear,source,routing,,"Paraphrase: travellers from Gujarat to Nathdwara no longer need to enter Udaipur city and can use the new Debari-Kaya bypass (DeshGujarat, 11 Nov 2023; routing statement, not a measured fall) https://deshgujarat.com/2023/11/11/good-news-for-those-travelling-from-gujarat-to-nathdwara-shrinathji-by-road/"
+ujjain_garoth_greenfield_four_lane_1,Madhya Pradesh,Ujjain,Mahidpur tehsil,served,up,geometry,,,geometry only; interchange not confirmed
+ujjain_garoth_greenfield_four_lane_1,Madhya Pradesh,Agar Malwa,Barod tehsil,served,up,geometry,,,geometry only; interchange not confirmed
+ujjain_garoth_greenfield_four_lane_1,Rajasthan,Jhalawar,Dag and Gangdhar tehsils (which package crosses Rajasthan was not confirmed),served,unclear,geometry,,,geometry only; interchange not confirmed
+delhi_uer2_1,Delhi,South West Delhi,"Najafgarh, Dwarka Sector 24",served,up,geometry,,,geometry only
+delhi_uer2_2,Haryana,Sonipat,"Barwasni, Jhinjholi toll plaza",terminal,up,geometry,,,geometry only
+delhi_uer2_2,Delhi,North West Delhi,Bawana,terminal,unclear,geometry,,,geometry only
+delhi_uer2_3,Delhi,North Delhi,Alipur (NH-44),terminal,up,geometry,,,geometry only
+delhi_uer2_3,Delhi,North West Delhi,"Bawana, Kanjhawala",served,up,geometry,,,geometry only; interchange not confirmed
+delhi_uer2_3,Delhi,West Delhi,"Mundka, Nangloi",served,up,geometry,,,geometry only; interchange not confirmed
+delhi_uer2_3,Delhi,South West Delhi,"Dichaon Kalan, Najafgarh",served,up,geometry,,,geometry only
+delhi_uer2_3,Haryana,Jhajjar,"Bahadurgarh (bypass, end of the 7.3 km spur)",terminal,up,geometry,,,geometry only
+valiyazheekkal_bridge_1,Kerala,Alappuzha,Valiyazheekkal (Arattupuzha),served,unclear,geometry,,,geometry only
+valiyazheekkal_bridge_1,Kerala,Kollam,Azheekkal (Alappad),served,unclear,geometry,,,geometry only
+varanasi_ring_road_1,Uttar Pradesh,Varanasi,"Rajatalab (NH-19), Harhua",served,up,geometry,,,geometry only
+varanasi_ring_road_1,Uttar Pradesh,Varanasi,Varanasi city roads,bypassed,unclear,geometry,,,geometry only
+varanasi_ring_road_2,Uttar Pradesh,Varanasi,Sandaha,served,unclear,geometry,,,geometry only; interchange not confirmed
+varanasi_ring_road_2,Uttar Pradesh,Chandauli,Rewasa (NH-19),terminal,unclear,geometry,,,geometry only
+vijayawada_west_bypass_1,Andhra Pradesh,Krishna,"Chinna Avutapalli (east end, joins NH-16 towards Eluru)",served,unclear,source,routing,,Stretch 'opened for all categories of vehicles since November'; Eluru-bound vehicles rejoin the highway at Chinna Avutapalli - https://www.thehansindia.com/andhra-pradesh/vijayawada-west-bypass-to-become-operational-from-sankranti-1037141
+vijayawada_west_bypass_1,Andhra Pradesh,NTR,"Gollapudi (west end, junction with NH-65 from Hyderabad)",served,unclear,source,routing,,'vehicles have been permitted to use the stretch since November'; cars and other vehicles from Eluru and Gollapudi use the bypass - https://newsmeter.in/regional/andhra-pradesh/vijayawada-andhra-to-open-one-side-of-kaja-gollapudi-west-bypass-to-ease-sankranti-traffic-rush-760785
+vijayawada_west_bypass_1,Andhra Pradesh,NTR,Vijayawada city,bypassed,down,source,routing,,Vehicles can head toward Eluru via Gollapudi and Chinna Avutapalli 'without entering Vijayawada city limits' - https://www.thehansindia.com/andhra-pradesh/vijayawada-west-bypass-to-become-operational-from-sankranti-1037141
+vijayawada_west_bypass_1,Andhra Pradesh,Krishna,Gannavaram (old NH-16 between Vijayawada and Chinna Avutapalli),bypassed,down,geometry,,,geometry only
+vijayawada_west_bypass_2,Andhra Pradesh,Guntur,"Kaza / Chinnakakani (south end on NH-16), Venkatapalem (Amaravati side)",served,unclear,source,routing,,'one carriageway of the bypass from Kaja village in Mangalagiri mandal' opened on Thursday; 'all categories of vehicles are permitted to use the road' - https://www.deccanchronicle.com/southern-states/andhra-pradesh/vijayawada-west-bypass-opens-partially-provides-major-relief-1930824
+vijayawada_west_bypass_2,Andhra Pradesh,NTR,Gollapudi (junction with NH-65),served,unclear,source,routing,,One side 'has already been opened for vehicles travelling towards Eluru without entering Vijayawada city' - https://www.oneindia.com/hyderabad/vijayawada-west-bypass-nears-full-completion-no-toll-fee-until-both-sides-are-fully-operational-7969743.html
+vijayawada_west_bypass_2,Andhra Pradesh,NTR,Vijayawada city,bypassed,down,source,routing,,Vehicles from Chennai towards Kolkata or Hyderabad can 'bypass Vijayawada city entirely by using this road' (one direction only at this date) - https://www.deccanchronicle.com/southern-states/andhra-pradesh/vijayawada-west-bypass-opens-partially-provides-major-relief-1930824
+vijayawada_west_bypass_2,Andhra Pradesh,Guntur,Mangalagiri - Tadepalli (old NH-16 between Kaza and the Krishna bridge),bypassed,down,geometry,,,geometry only
+vijayawada_west_bypass_2,Andhra Pradesh,Krishna,Gannavaram (old NH-16 between Vijayawada and Chinna Avutapalli),bypassed,down,geometry,,yes,geometry only
+vikravandi_thanjavur_four_lane_highway_1,Tamil Nadu,Thanjavur,"Thanjavur, Papanasam (Vembukudi toll plaza), Cholapuram",served,unclear,geometry,,,geometry only
+vikravandi_thanjavur_four_lane_highway_1,Tamil Nadu,Thanjavur,Kumbakonam,bypassed,unclear,source,routing,,"the new road is reported as a bypass 'covering Panruti, Neyveli Archgate, Vadalur, Sethiathoppu and Kumbakonam'; no report of lost trade read - https://www.dtnext.in/news/tamilnadu/thanjavur-cholapuram-bypass-opens-for-traffic-nhai-commences-collection-of-toll-820471"
+vikravandi_thanjavur_four_lane_highway_2,Tamil Nadu,Cuddalore,Sethiyathope,served,unclear,geometry,,,geometry only
+vikravandi_thanjavur_four_lane_highway_2,Tamil Nadu,Ariyalur,Meensurutti,served,unclear,geometry,,,geometry only
+vikravandi_thanjavur_four_lane_highway_2,Tamil Nadu,Thanjavur,"Anaikkarai, Cholapuram (Manambadi toll plaza)",served,unclear,geometry,,,geometry only
+villupuram_nagapattinam_four_lane_highway_1,Tamil Nadu,Cuddalore,"Poondiyankuppam, Kothattai (toll plaza), Chidambaram",served,unclear,geometry,,,geometry only
+villupuram_nagapattinam_four_lane_highway_1,Tamil Nadu,Mayiladuthurai,"Kollidam, Sirkazhi, Sattanathapuram",served,unclear,geometry,,,geometry only
+villupuram_nagapattinam_four_lane_highway_1,Tamil Nadu,Cuddalore,Chidambaram,bypassed,unclear,geometry,,,geometry only
+villupuram_nagapattinam_four_lane_highway_1,Tamil Nadu,Mayiladuthurai,Sirkazhi,bypassed,unclear,geometry,,,geometry only

@@ -1,0 +1,159 @@
+stretch_id,road,stretch,opened,terminal,served,bypassed,polygons,groups_of_touching_polygons
+nh_66_kollam_bypass_1,NH-66 Kollam bypass,Mevaram - Kavanad (whole bypass; final Kallumthazham - Kavanad part),2019-01-15,0,1,1,1,1
+goa_atal_setu_mandovi_1,"Atal Setu (third Mandovi bridge, NH-66)",Merces / Panaji - Porvorim,2019-02-05,0,1,0,1,1
+ranchi_ring_road_1,Ranchi Ring Road,"Kathitand (NH-75) - Karma (NH-33), Phase VII",2019-02-22,0,1,1,1,1
+jaipur_ring_road_1,"Jaipur Ring Road, southern corridor (NH-148C)",Ajmer Road (NH-48) - Tonk Road (NH-52),2019-03-15,0,1,1,1,1
+lucknow_outer_ring_road_1,"Lucknow Outer Ring Road (Kisan Path, NH-230)",Faizabad Road - Sultanpur Road (eastern stretch),2019-03-15,0,1,0,1,1
+lucknow_sultanpur_highway_1,Lucknow-Sultanpur highway (NH-731) four-laning,"Lucknow - Sultanpur, with Jagdishpur and Musafirkhana bypasses",2019-07-03,2,1,1,4,1
+delhi_meerut_expressway_1,Delhi-Meerut Expressway,Dasna - Hapur (Package 3),2019-09-02,1,1,1,2,1
+sisseri_river_bridge_1,Sisseri River bridge (Jonai-Pasighat-Ranaghat-Roing road),Pasighat side - Roing side,2019-11-15,2,0,0,2,1
+manohar_parrikar_canacona_bypass_1,Manohar Parrikar Canacona bypass (NH-66),Char Rasta - Maxem,2019-11-29,0,0,1,1,1
+sattarghat_bridge_over_the_gandak_1,Sattarghat bridge over the Gandak,"Faizullahpur, Gopalganj - Sattarghat, Kesaria",2020-06-16,2,0,0,2,1
+jammu_ring_road_1,Jammu Ring Road,"Akhnoor Road (Kangrail) - Kot Bhalwal, Phase I",2020-08-21,0,1,0,1,1
+atal_tunnel_1,"Atal Tunnel, Rohtang (Manali-Leh highway)",South portal near Manali - North portal near Sissu,2020-10-03,2,0,1,2,1
+nh_66_thiruvananthapuram_bypass_1,NH-66 Thiruvananthapuram bypass (Kazhakkoottam - Karode),"Kazhakkoottam - Mukkola (Reach I, four-laning of the existing bypass)",2020-10-13,0,1,0,1,1
+jaipur_ring_road_2,"Jaipur Ring Road, southern corridor (NH-148C)","Tonk Road (NH-52) - Agra Road (NH-21, Bagrana)",2020-11-15,0,1,1,1,1
+dibrugarh_bypass_1,Dibrugarh bypass (NH-37 realignment),Bogibeel Junction - Bakul,2020-11-18,0,1,1,1,1
+nh_66_alappuzha_bypass_1,NH-66 Alappuzha bypass,Kommady - Kalarcode,2021-01-28,0,1,1,1,1
+roorkee_bypass_1,"Roorkee bypass (Delhi-Haridwar highway, old NH-58)",Roorkee - Manglaur bypass,2021-01-30,0,1,1,1,1
+chennai_outer_ring_road_1,"Chennai Outer Ring Road (SH-234), phase 2",Nemilichery - Minjur,2021-02-08,0,1,1,2,1
+main_central_road_1,Main Central Road (state highway) Thiruvalla bypass,Mazhuvangad - Ramanchira,2021-02-14,0,1,1,1,1
+erode_outer_ring_road_1,Erode Outer Ring Road,Kokkarayanpet - Thindal Chinnamedu,2021-02-15,1,1,1,2,1
+islampur_bypass_1,"Islampur bypass (NH-27, old NH-31)",around Islampur town,2021-02-15,0,1,1,1,1
+delhi_meerut_expressway_2,Delhi-Meerut Expressway,Dasna - Meerut (Package 4),2021-04-01,1,1,1,2,1
+delhi_meerut_expressway_3,Delhi-Meerut Expressway,UP Gate - Dasna (Package 2),2021-04-01,1,1,0,2,1
+parwanoo_solan_four_lane_1,"Parwanoo-Solan four-lane (NH-5, Kalka-Shimla highway)","Parwanoo - Solan (with Parwanoo, Dharampur, Kumarhatti and Barog bypass sections)",2021-06-24,0,1,1,1,1
+nh_544_kuthiran_tunnel_1,NH-544 Kuthiran tunnel,First tube (Palakkad to Thrissur direction),2021-07-31,0,1,0,1,1
+banihal_qazigund_road_tunnel_1,Banihal-Qazigund road tunnel (NH-44),Banihal - Qazigund,2021-08-04,2,0,0,2,1
+varanasi_ring_road_1,Varanasi Ring Road,Phase 2 Package 1: Rajatalab - Harhua,2021-10-25,0,1,1,1,1
+anandapuram_pendurthi_anakapalle_six_lane_nh_1,Anandapuram - Pendurthi - Anakapalle six-lane NH-16 (Visakhapatnam bypass),Anandapuram - Anakapalle,2021-11-08,0,2,1,1,1
+purvanchal_expressway_1,Purvanchal Expressway,Chand Saray (Lucknow) - Haydaria (Ghazipur),2021-11-16,2,7,0,9,1
+t_setu_over_the_mahanadi_1,T-Setu over the Mahanadi,"Gopinathpur, Badamba - Singhanath - Baideswar, Banki",2021-12-20,0,1,0,1,1
+chhatrapati_sambhajinagar_1,Chhatrapati Sambhajinagar (Aurangabad) bypass of NH-52 (Solapur-Dhule highway),Nipani - Karodi,2021-12-24,0,0,1,1,1
+nh_544_kuthiran_tunnel_2,NH-544 Kuthiran tunnel,"Second tube (Thrissur to Palakkad direction), partial opening",2022-01-20,0,1,0,1,1
+shri_krishna_setu_1,"Shri Krishna Setu, Munger (Ganga rail-cum-road bridge, NH-333B)",Munger - Sahebpur Kamal side (road deck and approaches),2022-02-11,2,1,0,3,1
+valiyazheekkal_bridge_1,Valiyazheekkal bridge (coastal road over the Kayamkulam estuary),Valiyazheekkal (Arattupuzha) - Azheekkal (Alappad),2022-03-10,0,2,0,2,1
+dalkhola_bypass_1,"Dalkhola bypass (NH-12, old NH-34)",around Dalkhola town,2022-03-15,0,1,1,1,1
+sohna_elevated_corridor_1,Sohna Elevated Corridor (NH-248A),"Badshahpur - Sohna (Gurugram district), package 2",2022-04-01,0,1,0,1,1
+solapur_vijayapura_four_lane_tollway_1,Solapur - Vijayapura four-lane tollway (NH-52) with Solapur and Vijayapura bypasses,Solapur - Vijayapura,2022-04-15,0,0,2,2,1
+jp_ganga_path_1,JP Ganga Path (Patna Marine Drive),Digha - PMCH / Gandhi Maidan (Phase 1),2022-06-24,0,1,0,1,1
+sohna_elevated_corridor_2,Sohna Elevated Corridor (NH-248A),"Rajiv Chowk (Gurugram) - Badshahpur, package 1",2022-07-11,0,1,0,1,1
+bundelkhand_expressway_1,Bundelkhand Expressway,Gonda village near Bharatkoop (Chitrakoot) - Kudrail (Etawah),2022-07-16,2,5,0,7,1
+trans_haryana_152d_1,Trans-Haryana Expressway / Ambala-Narnaul (NH-152D),"Gangheri (Kurukshetra, NH-152) - Surana on the Narnaul bypass (Mahendragarh)",2022-08-01,2,6,0,7,1
+kamhariya_ghat_bridge_over_the_ghaghra_1,Kamhariya Ghat bridge over the Ghaghra (Saryu),Kamhariya Ghat (Gorakhpur) - Ambedkar Nagar side,2022-08-18,0,2,0,2,1
+bengaluru_mysuru_1,Bengaluru-Mysuru Expressway (NH-275),"Bidadi bypass (7 km) and Ramanagara-Channapatna bypass (22 km), on the Bengaluru-Nidaghatta section",2022-09-01,0,0,1,1,1
+gundugolanu_devarapalli_kovvuru_four_lane_nh_1,Gundugolanu - Devarapalli - Kovvuru four-lane NH-16 (new main alignment),Gundugolanu - Kovvuru,2022-09-30,0,2,2,2,1
+suryapet_khammam_four_lane_1,Suryapet - Khammam four-lane (NH-365BB),Tekumatla (NH-65 near Suryapet) - Tallampadu (Khammam),2022-10-07,1,1,2,2,1
+bengaluru_mysuru_2,Bengaluru-Mysuru Expressway (NH-275),Maddur bypass,2022-12-07,0,0,1,1,1
+rewa_sidhi_road_1,Rewa-Sidhi road (NH-39): Churhat bypass and Mohania tunnel,Mohania ghat (Rewa side) - Churhat bypass end (Sidhi),2022-12-10,1,1,1,2,1
+samruddhi_1,Samruddhi Mahamarg (Mumbai-Nagpur Expressway),Nagpur (Shivmadka) - Shirdi (Kokamthan),2022-12-11,2,6,4,8,1
+new_zuari_bridge_1,New Zuari Bridge (NH-66),"Agassaim (North Goa) - Cortalim (South Goa), first four-lane arm",2022-12-30,0,2,0,2,1
+nh_66_karwar_tunnels_1,NH-66 Karwar tunnels,"London Bridge (Karwar) - Binaga, first tunnel",2023-01-06,0,1,0,1,1
+bengaluru_mysuru_3,Bengaluru-Mysuru Expressway (NH-275),Mandya bypass,2023-01-25,0,0,1,1,1
+bengaluru_mysuru_4,Bengaluru-Mysuru Expressway (NH-275),Srirangapatna bypass,2023-01-28,0,0,1,1,1
+delhi_mumbai_1,Delhi-Mumbai Expressway (NE-4),"Sohna (Alipur, Gurugram) - Dausa - Lalsot",2023-02-14,1,4,4,7,1
+bengaluru_mysuru_5,Bengaluru-Mysuru Expressway (NH-275),"Bengaluru (Kengeri) - Mysuru, whole road: formal opening",2023-03-12,2,2,0,4,1
+delhi_mumbai_dnd_kmp_link_1,"Delhi-Mumbai Expressway, DND-Faridabad-KMP link (NH-148NA)","Faridabad Sector 65 (Kail Gaon, NH-19 Ballabhgarh) - KMP Expressway at Khalilpur (Nuh), package 3",2023-05-15,2,2,0,4,1
+nh_66_thiruvananthapuram_bypass_2,NH-66 Thiruvananthapuram bypass (Kazhakkoottam - Karode),"Mukkola - Karode (Reach II, new concrete road)",2023-05-15,0,1,1,1,1
+samruddhi_2,Samruddhi Mahamarg (Mumbai-Nagpur Expressway),Shirdi (Kokamthan) - Bharvir Khurd,2023-05-26,0,2,0,2,1
+nh_66_karwar_tunnels_2,NH-66 Karwar tunnels,"London Bridge (Karwar) - Binaga, second tunnel",2023-06-05,0,1,0,1,1
+khamgaon_bypass_1,"Khamgaon bypass (NH-53, Shelad - Nandura four-laning)",Shelad - Nandura incl. 14 km Khamgaon greenfield bypass,2023-06-15,0,0,1,1,1
+amritsar_jamnagar_expressway_1,Amritsar-Jamnagar Expressway (NH-754K),"Jakhrawali (Hanumangarh) - Khetlawas (Jalore), Rajasthan section",2023-07-08,0,6,0,5,1
+ramban_viaduct_1,Ramban viaduct / town bypass (NH-44),around Ramban bazaar,2023-07-15,0,1,1,1,1
+kiratpur_nerchowk_greenfield_four_lane_1,Kiratpur-Nerchowk greenfield four-lane (Kiratpur-Manali highway),Kiratpur - Ner Chowk,2023-08-06,2,1,1,3,1
+jp_ganga_path_2,JP Ganga Path (Patna Marine Drive),PMCH - Gaighat (Phase 2),2023-08-14,0,1,0,1,1
+nandura_bypass_1,"Nandura bypass (NH-53, Nandura - Chikhli four-laning)",Nandura - Chikhli incl. 6 km Nandura greenfield bypass,2023-08-15,0,0,1,1,1
+kashedi_tunnel_1,Kashedi tunnel (NH-66 Mumbai-Goa highway),"Poladpur (Raigad) - Khed (Ratnagiri), first tube",2023-09-15,0,2,0,2,1
+delhi_mumbai_2,Delhi-Mumbai Expressway (NE-4),"Chechat / Modak (Kota, Rajasthan) - Garoth - Ratlam - Thandla / Timarwani (Jhabua, Madhya Pradesh)",2023-09-20,0,4,0,4,1
+udaipur_bypass_1,"Udaipur bypass (NH-48, Debari - Kaya)","Debari - Kaya, six-lane greenfield bypass east of Udaipur",2023-11-15,0,1,1,1,1
+bengaluru_satellite_town_ring_road_1,Bengaluru Satellite Town Ring Road (NH-648),Doddaballapur bypass - Devanahalli - Hoskote,2023-11-17,0,1,1,2,1
+new_zuari_bridge_2,New Zuari Bridge (NH-66),"Agassaim (North Goa) - Cortalim (South Goa), second four-lane arm",2023-12-24,0,2,0,2,1
+mumbai_trans_harbour_link_1,Mumbai Trans Harbour Link (Atal Setu),"Sewri (Mumbai) - Chirle (Uran taluka, Raigad)",2024-01-13,1,1,0,2,2
+delhi_mumbai_3,Delhi-Mumbai Expressway (NE-4),"Vadodara (Fajalpur NH-48 / Samiyala) - Bharuch (Dehgam / Manubar), packages 1-3 of Vadodara-Mumbai",2024-02-22,2,0,0,2,1
+sudarshan_setu_1,Sudarshan Setu (Okha - Beyt Dwarka bridge),Okha - Beyt Dwarka island (Devbhumi Dwarka district),2024-02-25,1,0,0,1,1
+samruddhi_3,Samruddhi Mahamarg (Mumbai-Nagpur Expressway),Bharvir Khurd - Igatpuri,2024-03-04,0,1,0,1,1
+sela_tunnel_1,Sela Tunnel (Balipara-Charduar-Tawang road),"Dirang side, West Kameng - Tawang side",2024-03-09,2,0,0,2,1
+bengaluru_satellite_town_ring_road_2,Bengaluru Satellite Town Ring Road (NH-648),Dobbaspet - Doddaballapur bypass,2024-03-11,0,1,1,2,1
+dwarka_expressway_1,Dwarka Expressway (NH-248BB),Delhi-Haryana border - Kherki Daula (Haryana section),2024-03-11,0,1,0,1,1
+lucknow_outer_ring_road_2,"Lucknow Outer Ring Road (Kisan Path, NH-230)",Full ring (dedicated as complete),2024-03-11,0,1,1,1,1
+nh_66_thalassery_mahe_bypass_1,NH-66 Thalassery-Mahe bypass,Muzhappilangad - Azhiyur,2024-03-11,1,2,2,3,1
+delhi_uer2_1,Urban Extension Road-II (UER-II),Nangloi-Najafgarh Road - Dwarka Sector 24 (Package 3),2024-03-11,0,1,0,1,1
+mumbai_coastal_road_1,Mumbai Coastal Road (Dharmaveer Sambhaji Maharaj Coastal Road),"Worli - Marine Drive, southbound carriageway",2024-03-12,1,0,0,1,1
+mumbai_coastal_road_2,Mumbai Coastal Road (Dharmaveer Sambhaji Maharaj Coastal Road),"Marine Drive - Haji Ali, northbound carriageway",2024-06-10,1,0,0,1,1
+jammu_ring_road_2,Jammu Ring Road,Raya Morh (NH-44) - Akhnoor Road,2024-06-15,1,1,0,2,1
+jp_ganga_path_3,JP Ganga Path (Patna Marine Drive),Gaighat - Kangan Ghat,2024-07-10,0,1,0,1,1
+mopa_airport_link_road_1,Mopa airport link road (NH-166S),"Dhargal (NH-66) - Manohar International Airport, Mopa",2024-07-11,0,1,0,1,1
+mumbai_coastal_road_3,Mumbai Coastal Road (Dharmaveer Sambhaji Maharaj Coastal Road),"Haji Ali - Worli (Khan Abdul Gaffar Khan Road), northbound carriageway",2024-07-11,1,0,0,1,1
+mumbai_coastal_road_4,Mumbai Coastal Road (Dharmaveer Sambhaji Maharaj Coastal Road),"Coastal Road - Bandra-Worli Sea Link connector (bow-string bridge), first arm",2024-09-13,2,0,0,2,1
+kiratpur_manali_four_lane_1,Kiratpur-Manali four-lane: Mandi bypass,around Mandi town (four tunnels),2024-09-30,0,1,1,1,1
+ujjain_garoth_greenfield_four_lane_1,Ujjain-Garoth greenfield four-lane (NH-148NG),Kheda Khajuria - Suhagadi (Package II),2024-10-15,0,3,0,3,1
+delhi_mumbai_dnd_kmp_link_2,"Delhi-Mumbai Expressway, DND-Faridabad-KMP link (NH-148NA)","Mithapur / Jaitpur (Delhi border) - Faridabad Sector 65, package 2",2024-11-12,1,1,0,2,1
+delhi_amritsar_katra_expressway_1,Delhi-Amritsar-Katra Expressway (NE-5),"KMP Expressway at Nilauthi (Jhajjar) - Haryana/Punjab border (Kaithal), Haryana section",2024-11-15,1,5,0,6,1
+bengaluru_chennai_expressway_1,Bengaluru-Chennai Expressway (NE-7),"Hoskote - Bethamangala (KGF), Karnataka section",2024-12-09,1,1,1,2,1
+delhi_uer2_2,Urban Extension Road-II (UER-II),Sonipat spur (NH-344P): Bawana (North West Delhi) - Barwasni on NH-352A (Sonipat),2024-12-12,2,0,0,2,1
+delhi_mumbai_4,Delhi-Mumbai Expressway (NE-4),"Kota (Gopalpura / Mandana, NH-52) - Laban (Bundi)",2024-12-16,1,1,0,2,1
+amritsar_jamnagar_expressway_2,Amritsar-Jamnagar Expressway (NH-754K),"27.1 km package of the Deogarh - Rajasthan/Gujarat border section (Jalore district, towards Sanchore)",2024-12-17,0,1,0,1,1
+jodhpur_ring_road_1,Jodhpur Ring Road,"Dangiyawas - Jajiwal, package I",2024-12-17,0,1,1,1,1
+margao_western_bypass_1,Margao western bypass (NH-66),"Benaulim - Seraulim (final section, completes Verna - Navelim)",2024-12-23,0,0,1,1,1
+villupuram_nagapattinam_four_lane_highway_1,"Villupuram - Nagapattinam four-lane highway (NH-32, old NH-45A)",Poondiyankuppam - Sattanathapuram,2024-12-23,0,2,2,2,1
+banihal_bypass_1,Banihal bypass (NH-44),around Banihal town,2025-01-05,0,1,1,1,1
+sonamarg_1,Sonamarg (Z-Morh) Tunnel (NH-1),Gagangir - Sonamarg,2025-01-13,0,1,0,1,1
+vikravandi_thanjavur_four_lane_highway_1,"Vikravandi - Thanjavur four-lane highway (NH-36, old NH-45C)",Cholapuram - Thanjavur,2025-01-24,0,1,1,1,1
+mumbai_coastal_road_5,Mumbai Coastal Road (Dharmaveer Sambhaji Maharaj Coastal Road),"Coastal Road - Bandra-Worli Sea Link connector (bow-string bridge), second arm",2025-01-27,2,0,0,2,1
+jp_ganga_path_4,JP Ganga Path (Patna Marine Drive),Kangan Ghat - Didarganj,2025-04-10,0,1,0,1,1
+rewari_bypass_1,Rewari bypass (NH-11),Rewari bypass around Rewari town,2025-04-14,0,1,1,1,1
+nh_66_valanchery_bypass_1,NH-66 Valanchery bypass (Vattappara viaduct),Vattappara - Mukkilapeedika,2025-05-02,0,1,1,1,1
+kashedi_tunnel_2,Kashedi tunnel (NH-66 Mumbai-Goa highway),"Poladpur (Raigad) - Khed (Ratnagiri), second tube (both directions)",2025-05-15,0,2,0,2,1
+patna_gaya_dobhi_four_lane_1,"Patna-Gaya-Dobhi four-lane (NH-22, old NH-83)","Saristabad, Patna - Dobhi",2025-05-30,2,1,3,3,1
+varanasi_ring_road_2,Varanasi Ring Road,"Phase 2 Package 2: Sandaha - Rewasa (Chandauli), with Ganga bridge",2025-06-01,1,1,0,2,1
+samruddhi_4,Samruddhi Mahamarg (Mumbai-Nagpur Expressway),Igatpuri - Amane (Bhiwandi),2025-06-05,1,1,1,2,1
+vikravandi_thanjavur_four_lane_highway_2,"Vikravandi - Thanjavur four-lane highway (NH-36, old NH-45C)",Sethiyathope - Cholapuram,2025-06-12,0,3,0,3,1
+gorakhpur_link_expressway_1,Gorakhpur Link Expressway,Jaitpur (Gorakhpur) - Salarpur (Azamgarh),2025-06-20,1,3,0,4,1
+kacchi_dargah_bidupur_six_lane_ganga_bridge_1,Kacchi Dargah-Bidupur six-lane Ganga bridge (Nitish Setu),"Kacchi Dargah (NH-31, Patna) - Raghopur Diara (Phase 1)",2025-06-23,2,0,0,2,1
+bandikui_jaipur_1,"Bandikui-Jaipur Expressway (NE-4C, spur of the Delhi-Mumbai Expressway)","Bandikui (Dausa) - Bagrana, Jaipur Ring Road at Agra Road",2025-07-02,1,1,1,2,1
+garhwa_bypass_1,"Garhwa bypass (NH-39, old NH-75)",Shankha - Khajuri,2025-07-03,0,1,1,1,1
+bhandara_bypass_1,Bhandara bypass (NH-53),Bhandara bypass incl. Wainganga bridge,2025-07-05,0,0,1,1,1
+delhi_mumbai_5,Delhi-Mumbai Expressway (NE-4),"Kim (Moti Naroli, NH-48) - Ena (NH-53), Surat district, package 6",2025-07-10,0,1,0,1,1
+sigandur_bridge_over_the_sharavathi_backwate_1,Sigandur bridge over the Sharavathi backwaters,Ambaragodlu - Kalasavalli,2025-07-14,0,1,0,1,1
+ajay_river_bridge_1,Ajay river bridge (Joydeb Setu),"Joydeb Kenduli, Birbhum - Shibpur, Kanksa",2025-07-29,2,0,0,2,1
+jalgaon_bypass_1,Jalgaon bypass (NH-53),Paldhi - Tarsod,2025-08-15,0,0,1,1,1
+dwarka_expressway_2,Dwarka Expressway (NH-248BB),Shiv Murti (Mahipalpur) - Delhi-Haryana border (Delhi section),2025-08-17,2,1,0,3,1
+delhi_uer2_3,Urban Extension Road-II (UER-II),"Alipur (NH-44) - Dichaon Kalan, with the Bahadurgarh spur",2025-08-17,2,3,0,5,1
+aunta_simaria_six_lane_ganga_bridge_1,Aunta-Simaria six-lane Ganga bridge (NH-31),"Aunta, Mokama - Simaria, Begusarai",2025-08-22,2,0,0,2,1
+bakhtiyarpur_mokama_greenfield_four_lane_1,Bakhtiyarpur-Mokama greenfield four-lane (NH-31),Bakhtiyarpur - Mokama,2025-08-22,0,1,1,1,1
+delhi_mumbai_6,Delhi-Mumbai Expressway (NE-4),"Manubar / Dehgam - Pungam (Ankleshwar), incl. the Narmada bridge, Bharuch district, package 4",2025-09-15,0,1,0,1,1
+vijayawada_west_bypass_1,Vijayawada West Bypass (NH-16),Chinna Avutapalli - Gollapudi (Package III),2025-11-15,0,2,2,1,1
+nh_67_ballari_bypass_1,NH-67 Ballari bypass,Veniveerapura - Hagari,2025-11-28,0,1,1,1,1
+delhi_dehradun_expressway_1,Delhi-Dehradun Expressway,Akshardham (Delhi) - EPE interchange near Khekra (Baghpat),2025-12-01,1,3,0,4,1
+agra_northern_bypass_1,Agra Northern Bypass,Raipura Jat (NH-19) - Midawali (Yamuna Expressway),2025-12-04,0,2,1,3,1
+mohali_kurali_1,"IT City (Mohali) - Kurali greenfield road, part of the Ambala-Chandigarh greenfield corridor","IT City Chowk, Mohali - Kurali (SAS Nagar district)",2025-12-22,0,1,1,1,1
+delhi_mumbai_7,Delhi-Mumbai Expressway (NE-4),"Ankleshwar (Pungam) - Kim, package 5",2026-01-10,0,2,0,2,1
+delhi_mumbai_8,Delhi-Mumbai Expressway (NE-4),"Ena (Surat) - Gandeva / Kharel (Navsari), package 7",2026-01-11,1,1,0,2,1
+delhi_dehradun_expressway_2,Delhi-Dehradun Expressway,Saharanpur bypass - Ganeshpur - Asharodi (Dehradun),2026-01-15,1,1,1,2,1
+vijayawada_west_bypass_2,Vijayawada West Bypass (NH-16),Gollapudi - Kaza (Chinnakakani) with Krishna river bridge (Package IV): first carriageway,2026-01-15,0,2,3,2,1
+ahmedabad_dholera_expressway_1,Ahmedabad-Dholera Expressway (NE-8),"Sarkhej (Sardar Patel Ring Road, Ahmedabad) - Dholera - Adhelai (Bhavnagar)",2026-02-15,2,0,0,2,1
+delhi_mumbai_9,Delhi-Mumbai Expressway (NE-4),"Laban (Bundi) - Kushtala (Sawai Madhopur), packages 10-11",2026-02-15,0,2,0,2,1
+kumar_bhaskar_varma_setu_1,Kumar Bhaskar Varma Setu (Guwahati-North Guwahati Brahmaputra bridge),Guwahati - North Guwahati,2026-03-08,2,0,0,2,1
+delhi_mumbai_10,Delhi-Mumbai Expressway (NE-4),"Vadodara (Dodka, NE-1) - Godhra (Bhamaiya, NH-47), packages 29-31",2026-04-13,1,1,0,2,1
+delhi_dehradun_expressway_3,Delhi-Dehradun Expressway,EPE interchange near Khekra (Baghpat) - Saharanpur bypass,2026-04-14,2,3,4,8,2
+chittoor_thatchur_expressway_1,Chittoor - Thatchur Expressway (NH-716B),Chittoor (Andhra Pradesh) - Uthukkottai (Tamil Nadu),2026-04-15,2,1,0,2,1
+khammam_devarapalli_greenfield_highway_1,Khammam - Devarapalli greenfield highway (NH-365BG),Wyra - Ponguturu (partial opening),2026-04-15,0,2,3,3,1
+ganga_expressway_1,Ganga Expressway,Bijauli (Meerut) - Judapur Dandu (Prayagraj),2026-04-29,2,10,0,12,1
+mumbai_pune_expressway_missing_link_1,Mumbai-Pune Expressway Missing Link,Khopoli (Raigad) - Kusgaon near Lonavala (Pune),2026-05-01,0,2,1,2,1
+bengaluru_chennai_expressway_2,Bengaluru-Chennai Expressway (NE-7),"Bethamangala - Baireddipalle (Phase II Package I, first Andhra Pradesh section)",2026-06-15,0,2,0,2,1
+tirumangalam_rajapalayam_four_lane_highway_1,"Tirumangalam - Rajapalayam four-lane highway (NH-744), package II",Vadugapatti - Therkuvenganallur (Rajapalayam),2026-06-15,0,1,1,1,1
+jodhpur_ring_road_2,Jodhpur Ring Road,Karwar - Dangiyawas (NH-125A),2026-07-04,0,1,1,1,1
+kanpur_lucknow_1,"Kanpur-Lucknow Expressway (Awadh Expressway, NE-6)","Shaheed Path, Lucknow - Azad Marg near Kanpur",2026-07-13,2,1,1,3,1
+madurai_ring_road_1,Madurai Ring Road (NH-744A),Vadipatti - Thamaraipatti,2026-07-15,0,1,1,1,1
+delhi_amritsar_katra_expressway_2,Delhi-Amritsar-Katra Expressway (NE-5),"Ghagga (Patiala) - Bhawanigarh (Sangrur), Punjab package 6",2026-07-17,1,1,0,2,1
+jind_gohana_greenfield_highway_1,Jind-Gohana greenfield highway (NH-352A),Jind - Gohana (Sonipat district),2026-07-17,2,0,0,2,1
+delhi_mumbai_11,Delhi-Mumbai Expressway (NE-4),"Mukundra Hills tunnel section, Gopalpura - Chechat (Kota), package 15",2026-07-27,0,1,0,1,1
+khammam_devarapalli_greenfield_highway_2,Khammam - Devarapalli greenfield highway (NH-365BG),"Tallampadu - Wyra and Ponguturu - Devarapalli (remaining sections, whole corridor open)",2026-08-02,2,1,3,4,1
+delhi_mumbai_12,Delhi-Mumbai Expressway (NE-4),"Godhra (Bhamaiya) - Limkheda (Hathidara, Dahod), packages 27-28",2026-08-15,1,1,0,2,1
+pataudi_bypass_1,Pataudi bypass (NH-352W Gurugram-Pataudi-Rewari),Pataudi bypass (Gurugram district),2026-08-15,0,0,1,1,1
+delhi_mumbai_dnd_kmp_link_3,"Delhi-Mumbai Expressway, DND-Faridabad-KMP link (NH-148NA)","DND Flyway (Maharani Bagh) - Jaitpur, Delhi, package 1",2026-08-22,1,1,0,2,1
+ghazipur_ballia_manjhi_ghat_greenfield_highw_1,Ghazipur-Ballia-Manjhi Ghat greenfield highway (NH-31),Package 1: Hridaypur (Ghazipur) - Lathudih Pradhanpur,2026-10-01,0,1,0,1,1
+rudraprayag_bypass_1,"Rudraprayag bypass (Char Dham road, NH-7 to NH-107)",Rudraprayag bypass: Alaknanda bridge and 900 m tunnel,2026-10-27,0,1,1,1,1
+kangra_bypass_1,"Kangra bypass (Shimla-Mataur four-lane, NH-88)","Kangra bypass stretch, Package V",2026-11-15,0,1,1,1,1
+kacchi_dargah_bidupur_six_lane_ganga_bridge_2,Kacchi Dargah-Bidupur six-lane Ganga bridge (Nitish Setu),Raghopur Diara - Bidupur (rest of the 19.76 km corridor),2026-11-21,2,0,0,2,1
+farakka_four_lane_ganga_bridge_1,Farakka four-lane Ganga bridge (NH-12),"Farakka College More, Murshidabad - PTS Township More, Malda",2026-11-26,2,0,0,2,1

@@ -1,0 +1,61 @@
+outcome,districts,measure,estimate,ci_low,ci_high,stand_in_low,stand_in_high,p_stand_in,n_districts,states,share_positive,median
+transactions,"served or at the end of a new road, expected to gain",year after the opening,-0.00287509,-0.0305106,0.0245176,-0.0179507,0.0211053,0.7885,92,19,0.48913,-0.00619505
+transactions,"served or at the end of a new road, expected to gain",year before the opening,-0.00523317,-0.0372799,0.0320758,-0.0186412,0.0207904,0.5825,86,19,0.383721,-0.0123448
+transactions,"served or at the end of a new road, expected to gain",year after less year before,0.00564943,-0.0170344,0.0302645,-0.0152202,0.0163934,0.472,86,19,0.593023,0.0105044
+transactions,"served by a greenfield expressway, expected to gain",year after the opening,-0.00163415,-0.0263912,0.0150402,-0.0157727,0.015399,0.8505,63,10,0.492063,-0.00632607
+transactions,"served by a greenfield expressway, expected to gain",year before the opening,-0.00363252,-0.0244912,0.0265423,-0.0181435,0.0179842,0.7035,61,10,0.42623,-0.0077726
+transactions,"served by a greenfield expressway, expected to gain",year after less year before,-0.00104602,-0.0265631,0.0191267,-0.014761,0.0148498,0.8875,61,10,0.590164,0.0117944
+transactions,"at the end of a new road, expected to gain",year after the opening,-0.00223266,-0.0551864,0.044734,-0.0324927,0.038945,0.897,44,13,0.454545,-0.0101742
+transactions,"at the end of a new road, expected to gain",year before the opening,0.0162261,-0.0383771,0.076457,-0.0295778,0.03774,0.304,39,13,0.333333,-0.0174281
+transactions,"at the end of a new road, expected to gain",year after less year before,-0.0112662,-0.0294483,0.00615483,-0.0223614,0.0238498,0.362,39,13,0.615385,0.0052882
+transactions,"bypassed, expected to lose",year after the opening,0.0101698,-0.010712,0.0334055,-0.0195976,0.021104,0.345,38,16,0.473684,-0.00187547
+transactions,"bypassed, expected to lose",year before the opening,-0.00649311,-0.0476495,0.0337379,-0.0301894,0.0298652,0.6765,35,16,0.457143,-0.0124918
+transactions,"bypassed, expected to lose",year after less year before,0.010933,-0.0252556,0.0512194,-0.0267546,0.028807,0.4445,35,16,0.571429,0.0116231
+transactions,"bypassed, a source reports lost trade or traffic",year after the opening,-0.0137839,-0.0450574,0.0281001,-0.0260649,0.0275629,0.321,15,8,0.333333,-0.0138696
+transactions,"bypassed, a source reports lost trade or traffic",year before the opening,-0.0239754,-0.0575985,0.0207199,-0.0324565,0.0331731,0.1545,15,8,0.333333,-0.0412782
+transactions,"bypassed, a source reports lost trade or traffic",year after less year before,0.0101915,-0.027039,0.0512391,-0.0263649,0.0275865,0.4805,15,8,0.6,0.016178
+transactions,"bypassed, the new road leaves the district",year after the opening,-0.0742522,-0.15634,-0.0149039,-0.0622665,0.0640238,0.0205,4,4,0,-0.0544214
+transactions,"bypassed, the new road leaves the district",year before the opening,-0.172253,-0.404629,-0.0206877,-0.139158,0.0785014,0.001,4,4,0,-0.0742523
+transactions,"bypassed, the new road leaves the district",year after less year before,0.0980012,-0.107091,0.375333,-0.0742842,0.12763,0.088,4,4,0.75,0.034017
+transactions,bypassed by a bypass or ring road,year after the opening,0.0069399,-0.0136074,0.0318651,-0.0199156,0.0193226,0.501,46,18,0.456522,-0.00286441
+transactions,bypassed by a bypass or ring road,year before the opening,-0.024092,-0.0641125,0.0127262,-0.0281115,0.0272074,0.0895,42,18,0.404762,-0.01168
+transactions,bypassed by a bypass or ring road,year after less year before,0.0179343,-0.015273,0.0563946,-0.0257251,0.0301425,0.1935,42,18,0.52381,0.00252508
+phones present,"served or at the end of a new road, expected to gain",year after the opening,-0.0107789,-0.0354504,0.0168471,-0.0266695,0.0259985,0.4065,84,18,0.440476,-0.0219129
+phones present,"served or at the end of a new road, expected to gain",year before the opening,0.0154597,-0.0226296,0.0490323,-0.0254804,0.0254879,0.2305,81,18,0.493827,-0.00447964
+phones present,"served or at the end of a new road, expected to gain",year after less year before,-0.031101,-0.0765206,0.0248745,-0.0391538,0.0387373,0.1145,81,18,0.419753,-0.017747
+phones present,"served by a greenfield expressway, expected to gain",year after the opening,-0.0240421,-0.0495911,0.00408774,-0.0274688,0.0283094,0.092,61,10,0.42623,-0.0327483
+phones present,"served by a greenfield expressway, expected to gain",year before the opening,0.0227451,-0.0166344,0.0655409,-0.0261475,0.0264257,0.0905,61,10,0.540984,0.0122745
+phones present,"served by a greenfield expressway, expected to gain",year after less year before,-0.0467872,-0.0923398,0.00773563,-0.0420184,0.0385276,0.024,61,10,0.393443,-0.0392287
+phones present,"at the end of a new road, expected to gain",year after the opening,-0.0106817,-0.0474856,0.0497844,-0.035971,0.0367255,0.565,38,13,0.315789,-0.0360472
+phones present,"at the end of a new road, expected to gain",year before the opening,0.0168098,-0.0272926,0.0617647,-0.0382802,0.0365735,0.3765,35,13,0.457143,-0.0114429
+phones present,"at the end of a new road, expected to gain",year after less year before,-0.0387361,-0.0949531,0.036921,-0.0543498,0.0556512,0.182,35,13,0.314286,-0.0381623
+phones present,"bypassed, expected to lose",year after the opening,-0.0222798,-0.0738058,0.0261159,-0.0368257,0.0398819,0.2725,34,15,0.411765,-0.0624146
+phones present,"bypassed, expected to lose",year before the opening,0.0187676,-0.0395452,0.0887938,-0.0504637,0.0495277,0.4715,33,15,0.575758,0.0194191
+phones present,"bypassed, expected to lose",year after less year before,-0.0532951,-0.145043,0.0216225,-0.0683991,0.066658,0.114,33,15,0.393939,-0.0464356
+phones present,"bypassed, a source reports lost trade or traffic",year after the opening,0.0426414,-0.0457961,0.169278,-0.0638495,0.0627857,0.2,14,7,0.642857,0.0239205
+phones present,"bypassed, a source reports lost trade or traffic",year before the opening,-0.0168194,-0.092393,0.0691294,-0.0570896,0.059179,0.568,13,7,0.538462,0.00381481
+phones present,"bypassed, a source reports lost trade or traffic",year after less year before,0.0331891,-0.10007,0.183445,-0.0919114,0.0810896,0.461,13,7,0.615385,0.0487562
+phones present,"bypassed, the new road leaves the district",year after the opening,-0.00896821,-0.0959612,0.126082,-0.101463,0.0996465,0.8705,4,4,0.25,-0.0627943
+phones present,"bypassed, the new road leaves the district",year before the opening,-0.122088,-0.345526,0.0654889,-0.138518,0.112634,0.0645,4,4,0.25,-0.120987
+phones present,"bypassed, the new road leaves the district",year after less year before,0.11312,-0.0741051,0.300345,-0.169524,0.176848,0.2245,4,4,0.75,0.166068
+phones present,bypassed by a bypass or ring road,year after the opening,-0.0324295,-0.0581843,-0.0147401,-0.032623,0.0354512,0.061,41,17,0.439024,-0.0225598
+phones present,bypassed by a bypass or ring road,year before the opening,0.0170885,-0.0294201,0.0729319,-0.0416671,0.0444743,0.418,41,17,0.585366,0.0300179
+phones present,bypassed by a bypass or ring road,year after less year before,-0.0494624,-0.11392,0.000802846,-0.0594089,0.0553352,0.087,41,17,0.390244,-0.0464356
+car traffic at toll plazas,"served or at the end of a new road, expected to gain",year after the opening,-0.0146505,-0.0606359,0.0347784,-0.0303071,0.0258485,0.2835,32,8,0.53125,0.00706408
+car traffic at toll plazas,"served or at the end of a new road, expected to gain",year before the opening,0.010717,-0.00721665,0.0324927,-0.0432835,0.048367,0.66,14,8,0.571429,0.00196571
+car traffic at toll plazas,"served or at the end of a new road, expected to gain",year after less year before,-0.0736193,-0.209987,0.00497087,-0.0680683,0.0551341,0.02,14,8,0.5,-0.00260049
+car traffic at toll plazas,"served by a greenfield expressway, expected to gain",year after the opening,-0.0323644,-0.0945826,0.0166319,-0.0347116,0.0268393,0.0395,27,7,0.444444,-0.00443236
+car traffic at toll plazas,"served by a greenfield expressway, expected to gain",year before the opening,-0.0194941,-0.0707851,0.0224471,-0.0474083,0.0496691,0.4305,11,7,0.545455,0.00164691
+car traffic at toll plazas,"served by a greenfield expressway, expected to gain",year after less year before,-0.0723002,-0.238673,0.0344683,-0.0884549,0.065936,0.063,11,7,0.545455,0.000878289
+car traffic at toll plazas,"at the end of a new road, expected to gain",year after the opening,-0.0422252,-0.107605,0.0331785,-0.0476893,0.0360267,0.0405,18,9,0.444444,-0.00607532
+car traffic at toll plazas,"at the end of a new road, expected to gain",year before the opening,0.0114734,-0.0215744,0.0382576,-0.0525808,0.0522822,0.6655,12,8,0.5,-0.000242035
+car traffic at toll plazas,"at the end of a new road, expected to gain",year after less year before,-0.0819922,-0.226538,0.0156165,-0.0854096,0.0675696,0.0365,12,8,0.416667,-0.014704
+car traffic at toll plazas,"bypassed, expected to lose",year after the opening,-0.0499659,-0.130551,0.038599,-0.0728328,0.0401378,0.081,11,7,0.545455,0.0160927
+car traffic at toll plazas,"bypassed, expected to lose",year before the opening,0.0211484,0.00273706,0.0298886,-0.0797908,0.0687606,0.5665,5,3,1,0.0196088
+car traffic at toll plazas,"bypassed, expected to lose",year after less year before,-0.161291,-0.222601,-0.0649061,-0.173336,0.120172,0.036,5,3,0.4,-0.0526303
+car traffic at toll plazas,"bypassed, a source reports lost trade or traffic",year after the opening,-0.0671896,-0.15489,0.0437556,-0.0947569,0.0490543,0.0805,8,5,0.5,-0.00349291
+car traffic at toll plazas,"bypassed, a source reports lost trade or traffic",year before the opening,0.0311728,0.0298886,0.0350251,-0.104425,0.0795929,0.504,4,2,0.75,0.0152009
+car traffic at toll plazas,"bypassed, a source reports lost trade or traffic",year after less year before,-0.176414,-0.222601,-0.037852,-0.210962,0.147777,0.0535,4,2,0.5,0.000941921
+car traffic at toll plazas,bypassed by a bypass or ring road,year after the opening,0.00877514,-0.0223325,0.0372322,-0.037696,0.0389478,0.656,12,9,0.666667,0.0231921
+car traffic at toll plazas,bypassed by a bypass or ring road,year before the opening,0.0262084,-0.0109524,0.0659256,-0.050788,0.0576432,0.3335,8,7,0.75,0.0229292
+car traffic at toll plazas,bypassed by a bypass or ring road,year after less year before,-0.0246979,-0.0888568,0.022763,-0.0698492,0.0717527,0.4885,8,7,0.5,-0.000383966
