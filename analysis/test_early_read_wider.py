@@ -161,7 +161,7 @@ def main():
     log_idea("early_read_wider", "two-wheeler registrations and phones present, which exist for every district, sharpen the early read of which districts grow faster than their state",
              f"{d.unit.nunique()} district areas x quarter", f"2024 Q1-{last // 4} Q{last % 4 + 1}, each rule fitted on the eight quarters before",
              "gain in the share of differences in growth between districts of a state explained, wider rule (rural season, two months of car traffic, two months of two-wheelers, phones present) less the rule on record; states resampled",
-             row, "promising" if main_gain.p_no_gain < 0.05 else "no signal",
+             row, "promising" if main_gain.p_no_gain < 0.05 else "weak" if main_gain.p_no_gain < 0.10 else "no signal",
              f"all areas {s[(ON_RECORD, 'all')]:.1%} to {s[(WIDEST, 'all')]:.1%}; areas with no plaza {s[('rural season only', 'without a toll plaza that quarter')]:.1%} to {s[(WIDEST, 'without a toll plaza that quarter')]:.1%} "
              f"(gain {none.gain_in_share_explained:.1%}, {none.gain_low:.1%} to {none.gain_high:.1%}); two-wheelers alone add {bikes.gain_in_share_explained:.1%} ({bikes.gain_low:.1%} to {bikes.gain_high:.1%}); "
              f"phones only in the most visited fifth (added after the first run): {s[(VISITED, 'all')]:.1%}, gain {visited.gain_in_share_explained:.1%} ({visited.gain_low:.1%} to {visited.gain_high:.1%}); "
