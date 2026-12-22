@@ -1,0 +1,10 @@
+share,days,hosts,gatherings,stand_in_low,stand_in_high,p_stand_in,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+100 km or more from home,inside the gathering,9,9,-0.0664104,0.0890898,0,far,during,0.157631,0.0524737,0.0292324,0.28603,0.0238847,0.0032598,21528,234,7
+100 km or more from home,the seven days after,9,9,-0.0505127,0.046467,0.325,far,after,0.0238094,0.0293426,-0.0479894,0.0956083,0.448105,5.77693e-05,21528,234,7
+100 km or more from home,the seven days before,9,9,-0.061835,0.081801,0.02,far,before,0.095098,0.0847095,-0.112179,0.302375,0.304496,0.000701832,21528,234,7
+at home,inside the gathering,9,9,-0.193872,0.284847,0.084,home,during,-0.201476,0.091885,-0.426311,0.0233584,0.070811,0.000772291,21528,234,7
+at home,the seven days after,9,9,,,,home,after,-0.0555605,0.065342,-0.215446,0.104326,0.427779,4.55071e-05,21528,234,7
+at home,the seven days before,9,9,,,,home,before,-0.358761,0.072623,-0.536463,-0.181058,0.00260383,0.00144385,21528,234,7
+10 to 100 km from home,inside the gathering,9,9,-0.184097,0.186369,0,mid,during,0.344906,0.13116,0.02397,0.665842,0.0390771,0.0033704,21528,234,7
+10 to 100 km from home,the seven days after,9,9,,,,mid,after,0.0235548,0.0383458,-0.070274,0.117384,0.561589,1.22123e-05,21528,234,7
+10 to 100 km from home,the seven days before,9,9,,,,mid,before,0.293722,0.0999651,0.0491158,0.538327,0.026007,0.00144497,21528,234,7
