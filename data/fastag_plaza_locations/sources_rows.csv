@@ -1,0 +1,3 @@
+source_file,retrieved,source_url,snapshot_form,bytes,sha256
+fastag_plaza_locations/raw/ihmcl/Plaza-Master-for-IHMCL.xlsx,2026-12-22,https://ihmcl.co.in/wp-content/uploads/2023/03/Plaza-Master-for-IHMCL.xlsx,"original workbook, plaza master with coordinates, last changed February 2023",139778,2d291af52ac6cd481d3ce98ee29a27ed3cdc2e000948dcf0a9ecc05243763114
+fastag_plaza_locations/raw/ihmcl/NH-Fee-Plaza.pdf,2026-12-22,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"original PDF, list of national highway fee plazas with districts, September 2025",542911,1417321c8c1830bf9ac4c39393ee64daf25f9ac1431273ab6b8cb9c582d0de9e

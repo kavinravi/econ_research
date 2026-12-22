@@ -1,0 +1,4 @@
+# The two IHMCL files under raw/ are not kept in the repository: the publisher's site says "All Rights
+# Reserved". analysis/fetch_fastag_plaza_locations.py downloads them again, and sources_rows.csv lists each
+# address and hash. Every table built from them is here.
+raw/

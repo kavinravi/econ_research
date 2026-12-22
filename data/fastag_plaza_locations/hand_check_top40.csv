@@ -1,0 +1,41 @@
+rank,plaza_id,piu,transactions_total,latitude,longitude,polygon_name,confidence,list_highway,list_district,km_to_osm_toll_booth,on_the_highway_under_that_unit,remark
+1,devanahalli toll plaza,Bangalore,137402340,13.1935464,77.6475256,Bangalore,high,7,Bagalore Rural,0.24,yes,NH 44 (old NH 7) Bengaluru-Devanahalli airport road at Sadahalli; the point is in the polygon called Bangalore while the list says Bangalore Rural: the plaza stands at the edge of the two
+2,electronic city phase 1,Bangalore ; PIU-Bengaluru (Expressway) ; Mysuru ; Ramanagara,86955982,12.84615,77.671765,Bangalore,high,7,Bangalore Urban,0.0,yes,"Hosur Road elevated tollway, NH 44 (old NH 7), Silk Board-Electronic City"
+3,kulumapalya toll plaza,Tumkur ; Chitradurga,69899139,13.114638,77.37463,Bangalore Rural,high,4,Bangalore Rural,0.02,yes,"NH 48 (old NH 4) Nelamangala-Tumkur, the Nelamangala end"
+4,kaza toll plaza mangalgiri,Amravati - BZA,63895172,16.3856,80.53367,Guntur,high,,,0.06,yes,"NH 16 at Kaza near Mangalagiri, between Vijayawada and Guntur"
+5,gadpuri toll plaza,Mathura,62329633,28.24923826096969,77.29142358676597,Palwal,high,2,Palwal,0.06,yes,"NH 19 (old NH 2) Delhi-Agra, north of Palwal"
+6,chokkenahalli toll plaza,Tumkur ; Chitradurga,60307618,13.302065,77.161956,Tumkur,high,4,Tumkur,0.01,yes,"NH 48 (old NH 4) Nelamangala-Tumkur, the Tumkur end"
+7,ghamroj sohna road toll plaza,Rewari,53388233,28.3336041,77.0673886,Gurgaon,high,248A,Gurugram,0.02,yes,NH 248A Gurugram-Sohna road
+8,karman toll plaza,Mathura,51351650,27.85546,77.40264,Palwal,high,2,Palwal (Hodal),0.01,yes,NH 19 (old NH 2) Delhi-Agra at the Haryana-Uttar Pradesh line near Hodal
+9,sivaya toll plaza,Meerut,50586524,29.095601,77.710995,Meerut,high,58,Meerut,0.01,yes,"NH 58 Meerut-Muzaffarnagar, north of Meerut"
+10,kozhinjiipatti plaza,Madurai,41158322,10.194334,77.909215,Dindigul,medium,7,Thrissur,0.01,yes,NH 44 (old NH 7) Dindigul-Madurai; the list's district column (Thrissur) is wrong for this row
+11,nellore plaza (nh- 16),Nellore,40023434,14.312218,79.916296,Sri Potti Sriramulu Nellore,high,5,Nellore,0.01,yes,"NH 16 (old NH 5) Tada-Nellore, south of Nellore"
+12,sakapur toll plaza,Mahabubnagar ; Hyderabad,39856069,16.5356759,77.9444736,Mahabubnagar,high,44,Mahabubnagar,0.01,yes,"NH 44 Jadcherla-Kothakota, south of Mahabubnagar"
+13,nashik sinner tollways limited,Morth MH ; Mumbai,39793923,19.9119216,73.9006299,Nashik,high,60,Nashik,0.23,yes,"NH 60 Nashik-Sinnar, south-east edge of Nashik"
+14,bandalo/manguli toll plaza,Bhubaneswar,39155262,20.540387,85.96387,Cuttack,high,5,CUTTACK,0.05,yes,"NH 16 (old NH 5) north of Cuttack, Bhubaneswar-Chandikhol"
+15,kashi plaza dme km 5823,Ghaziabad,38097294,28.896616,77.64537,Meerut,high,334,Meerut,0.0,yes,"Delhi-Meerut Expressway, the Meerut end"
+16,tangatur toll plaza,Ongole ; Nellore,37971927,15.358166,80.040105,Prakasam,high,5,Prakasam,0.01,yes,NH 16 (old NH 5) south of Ongole
+17,idtl toll plaza-a,Indore,35096058,22.822692,75.938208,Indore,high,52,Indore,0.22,yes,"Indore-Dewas road, NH 52, the Indore end"
+18,sonway toll plaza,Indore,33410858,22.6118196,75.7764414,Indore,high,52,Indore,0.04,yes,"NH 52 Indore-Khalghat, south of Indore"
+19,sardewadi plaza,Pune,33356219,18.096508,75.0661222,Pune,high,9,Pune,0.1,yes,"NH 65 (old NH 9) Pune-Solapur near Indapur; the workbook's town column (Raigad) is wrong, its coordinates are not"
+20,tarapoungi plaza,Raipur 1,26200222,21.48295722,81.69098972,Raipur,high,30,Raipur,0.28,yes,"NH 30 Raipur-Simga, north of Raipur"
+21,undvariya toll plaza,Palanpur,26019235,24.633564,72.907054,Sirohi,high,27,Sirohi,0.01,yes,"NH 27 Abu Road-Palanpur section, on the Rajasthan side (Sirohi) under the Palanpur unit"
+22,didarganj,Patna,25979612,25.5721918,85.2400643,Patna,high,922,Patna,0.06,yes,Patna-Bakhtiyarpur road at the east edge of Patna
+23,sayyad mazra toll plaza,Roorkee,25952246,30.00376,77.710907,Saharanpur,high,73 & 72A,Saharanpur,0.01,yes,Roorkee-Chhutmalpur road in Saharanpur district
+24,jamli toll pllaza,Indore,25393189,21.75667,75.156824,Barwani,high,52,Barwani,0.04,yes,NH 52 (old NH 3) Khalghat-Maharashtra border near Sendhwa
+25,veeravalli toll plaza,Rajahmundry,25262905,16.997034,81.491183,West Godavari,low,16,East Godavari,2.07,yes,"NH 16 Gundugolanu-Devarapalli-Kovvuru, near Anantapalli; the nearest mapped booth is 2.07 km away; the polygon is the West Godavari of before 2022, the list gives the East Godavari of after it, so confidence stays low by rule"
+26,nagpur bypass check toll plaza,Nagpur,24960312,,,Nagpur,low,7,Nagpur,,no,"no point: the workbook's coordinates fall near Warora, off NH 44 (old NH 7), and were rejected by hand; only the list's district (Nagpur) is kept"
+27,kaichachkoot toll plaza,Srinagar,22818404,33.874607,75.043232,Pulwama,high,1A (New NH-44),Srinagar,0.02,yes,"NH 44 Srinagar-Qazigund, south of Awantipora in Pulwama district"
+28,bhagada narayanpur toll plaza,Balasore ; Chandikhole,22550749,20.944516,86.327633,Bhadrak,high,5,BHADRAK,0.15,yes,NH 16 (old NH 5) Chandikhol-Bhadrak
+29,elliyarpathy,Tuticorin,22267784,9.78299,78.094492,Madurai,high,45B,Virudhunagar,0.01,yes,"Madurai-Thoothukudi road (old NH 45B) about 17 km south of Madurai; in the Madurai polygon near its edge, the list says Virudhunagar"
+30,pondicherry tindivanam toll p,Puducherry ; Vellupuram,21696013,11.983278,79.78836,Viluppuram,high,32/NH-66,Viluppuram,0.01,yes,"Puducherry-Tindivanam road just outside Puducherry, in Viluppuram district"
+31,18th mile toll plaza,Malda,20501108,24.82246724101024,87.9669623136514,Maldah,high,12 (Old NH -34),Malda,0.01,yes,"NH 12 (old NH 34) Farakka-Raiganj, north of Farakka in Malda district"
+32,ait toll plaza,Jhansi,20138471,25.87995,79.210312,Jalaun,medium,25 new 27,"Auraiya, Etawah, and Kanpur",0.01,yes,"NH 27 (old NH 25) Jhansi-Orai at Ait; the list's district column (Auraiya, Etawah and Kanpur) is wrong for this row"
+33,davaluru,Vijayawada,20016022,16.4125284,80.7880218,Krishna,high,65 (Old NH-9),Krishna,0.01,yes,NH 65 Vijayawada-Machilipatnam near Kankipadu
+34,thimmalapura,Chitradurga,19880438,15.05737,76.3569,Bellary,high,50 (Old NH-13),Vijayangara,0.01,yes,NH 50 (old NH 13) Hospet-Chitradurga; the polygon is the Bellary of before Vijayanagara district was split off
+35,idtl toll plaza-b,Indore,19248543,22.959586,76.084165,Dewas,high,52,Indore,0.02,yes,"Indore-Dewas road, NH 52, the Dewas end; in the Dewas polygon, the list says Indore"
+36,vanagiri,Hospet,18662448,15.819341,76.174865,Koppal,high,13,Koppal,0.0,yes,"NH 50 (old NH 13) Hungund-Hospet, in Koppal district"
+37,chaukiman toll plaza,Ludhiana,17758417,30.82474,75.59007,Ludhiana,high,5 (new-95),Ludhiana,0.02,yes,Ludhiana-Jagraon-Talwandi road (old NH 95)
+38,nalluru devanahalli,Bangalore,17705169,13.2072523,77.7622608,Bangalore Rural,medium,648,Bangalore Rual,0.0,yes,"NH 648 Doddaballapur bypass-Hoskote, east of Devanahalli; the point is a mapped toll booth beside the village Nalluru"
+39,marripalem toll plaza,Vishakhapatnam,17031181,17.747445,83.069029,Visakhapatnam,high,16,Anakapalli,0.0,yes,"NH 16 Anakapalli-Anandapuram six-lane section, north-east of Anakapalle"
+40,bhadbhid fee plaza,Bhavnagar,16767635,21.985168,72.09187,Bhavnagar,high,751,Bhavnagar,0.02,yes,"NH 751 Pipli-Bhavnagar, north of Bhavnagar"

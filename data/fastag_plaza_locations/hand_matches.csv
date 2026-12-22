@@ -1,0 +1,11 @@
+plaza_id,action,key,evidence_url,note
+kaichachkoot toll plaza,same_as_list_serial,326,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Kachkoot (code 318006), the only plaza of the Srinagar unit on NH 44 Srinagar-Qazigund"
+ahmednagar bypass toll plaza,same_as_list_serial,976,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Ahilyanagar (Ahmednagar) Bypass Toll Plaza, same unit"
+6 ml toll plaza,same_as_list_serial,477,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Six ml (Hanumangarh), same unit"
+jawrtoll plaza,same_as_list_serial,1063,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Jawar Toll Plaza, same unit (Agra)"
+roll toll plaza,same_as_list_serial,973,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Rolla Toll Plaza, same unit (Anantpur)"
+newada toll plaza,same_as_list_serial,1130,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Newada kanthi, same unit (Kannauj), NH 91 Aligarh-Kanpur"
+umred,same_as_list_serial,558,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the list writes Urmed (two letters swapped), same unit (Yavatmal)"
+kiratpur fee plaza,district,uttar pradesh|Aligarh,https://www.goodreturns.in/kiratpur-toll-plaza-tp929.html,"page for plaza code 340058: unit PIU-Aligarh, nearest police station and hospital at Akrabad (a town of Aligarh district), km 167.3 of the Aligarh-Kanpur section; the list's district column says Lucknow"
+olavanna fee plaza,district,kerala|Kozhikode,https://www.onmanorama.com/news/kerala/2026/01/11/olavanna-toll-plaza-in-kozhikode-to-start-operation-soon.html,"Onmanorama, 11 January 2026, datelined Kozhikode: 'Pantheerankavu toll plaza - officially designated as the Olavanna toll plaza'; toll rates notified for the Vengalam-Ramanattukara stretch of NH 66"
+nagpur bypass check toll plaza,reject_master_point,,https://ihmcl.co.in/wp-content/uploads/2025/09/NH-Fee-Plaza.pdf,"the workbook's point (20.230, 79.013) is near Warora in Chandrapur district, about 25 km east of NH 7 (now NH 44), the highway the list gives for this plaza, and 3.7 km from any mapped toll booth; only the list's district (Nagpur) is kept"

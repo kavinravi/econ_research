@@ -1,0 +1,25 @@
+plazas,change,model,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+as before,quarter on quarter,cars alone,358,dy,cars_1,0.0750263,0.00887439,0.0566219,0.0934306,2.3318e-08,0.0489866,6221,396,23,0
+as before,quarter on quarter,cars beside goods,358,dy,cars_1,0.0708639,0.0105335,0.0490188,0.092709,9.22114e-07,0.0379233,6221,396,23,
+as before,"quarter on quarter, own seasonal pattern removed",cars alone,358,dy,cars_1,0.0419692,0.00887166,0.0235705,0.0603679,0.000101328,0.0207734,6221,396,23,0
+as before,"quarter on quarter, own seasonal pattern removed",cars beside goods,358,dy,cars_1,0.0415572,0.0102849,0.0202277,0.0628867,0.000546279,0.0171488,6221,396,23,
+as before,year on year,cars alone,353,dy4,cars_4,0.0409747,0.0165179,0.00662383,0.0753255,0.0216653,0.00860763,5155,329,22,0.00760152
+as before,year on year,cars beside goods,353,dy4,cars_4,0.0361225,0.0190921,-0.00358175,0.0758268,0.0723599,0.00539039,5155,329,22,
+with the new plazas,quarter on quarter,cars alone,396,dy,cars_1,0.0803494,0.00802294,0.0637109,0.096988,1.17476e-09,0.0530488,6855,397,23,0
+with the new plazas,quarter on quarter,cars beside goods,396,dy,cars_1,0.0749245,0.00949663,0.0552297,0.0946193,7.42939e-08,0.0399758,6855,397,23,
+with the new plazas,"quarter on quarter, own seasonal pattern removed",cars alone,396,dy,cars_1,0.0446491,0.00880401,0.0263907,0.0629075,4.43208e-05,0.021918,6855,397,23,0
+with the new plazas,"quarter on quarter, own seasonal pattern removed",cars beside goods,396,dy,cars_1,0.0440038,0.010403,0.0224293,0.0655784,0.000344108,0.0179522,6855,397,23,
+with the new plazas,year on year,cars alone,390,dy4,cars_4,0.0441065,0.0156562,0.0115478,0.0766653,0.0103233,0.00980192,5676,330,22,0.0060012
+with the new plazas,year on year,cars beside goods,390,dy4,cars_4,0.0371333,0.0180283,-0.000358604,0.0746253,0.0520354,0.00579804,5676,330,22,
+"with the new plazas, and 34 earlier placements corrected",quarter on quarter,cars alone,398,dy,cars_1,0.0745778,0.00995337,0.0539357,0.0952198,1.72087e-07,0.0486681,6876,395,23,0
+"with the new plazas, and 34 earlier placements corrected",quarter on quarter,cars beside goods,398,dy,cars_1,0.070038,0.0110522,0.0471171,0.092959,2.23574e-06,0.0365542,6876,395,23,
+"with the new plazas, and 34 earlier placements corrected","quarter on quarter, own seasonal pattern removed",cars alone,398,dy,cars_1,0.0390011,0.00989175,0.0184868,0.0595153,0.000693352,0.0182037,6876,395,23,0
+"with the new plazas, and 34 earlier placements corrected","quarter on quarter, own seasonal pattern removed",cars beside goods,398,dy,cars_1,0.038865,0.011056,0.0159363,0.0617937,0.00195116,0.0147646,6876,395,23,
+"with the new plazas, and 34 earlier placements corrected",year on year,cars alone,391,dy4,cars_4,0.0418173,0.0147125,0.0112209,0.0724136,0.00975691,0.00907779,5689,325,22,0.00220044
+"with the new plazas, and 34 earlier placements corrected",year on year,cars beside goods,391,dy4,cars_4,0.0357283,0.0170939,0.000179587,0.0712769,0.0489541,0.00543952,5689,325,22,
+only districts with no plaza before,quarter on quarter,cars alone,30,dy,cars_1,0.0896779,0.0116739,0.0627578,0.116598,5.84099e-05,0.0691043,465,142,9,0.029806
+only districts with no plaza before,quarter on quarter,cars beside goods,30,dy,cars_1,0.0836768,0.019307,0.0391547,0.128199,0.00249846,0.0532437,465,142,9,
+only districts with no plaza before,"quarter on quarter, own seasonal pattern removed",cars alone,30,dy,cars_1,0.0451764,0.0109104,0.020017,0.0703358,0.00325037,0.025832,465,142,9,0.156031
+only districts with no plaza before,"quarter on quarter, own seasonal pattern removed",cars beside goods,30,dy,cars_1,0.0477546,0.0126757,0.0185245,0.0769848,0.00548576,0.0256834,465,142,9,
+only districts with no plaza before,year on year,cars alone,30,dy4,cars_4,0.0967425,0.0236964,0.0420984,0.151387,0.00352158,0.0890619,375,115,9,0.0196039
+only districts with no plaza before,year on year,cars beside goods,30,dy4,cars_4,0.0860569,0.0175526,0.0455804,0.126533,0.00118957,0.0530241,375,115,9,

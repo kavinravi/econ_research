@@ -1,0 +1,22 @@
+compared,measure,value
+all already-placed plazas found under one name,plaza master point: plazas compared,649.0
+all already-placed plazas found under one name,plaza master point: share within 1 km of the earlier point,0.8074
+all already-placed plazas found under one name,plaza master point: share within 10 km,0.8921
+all already-placed plazas found under one name,plaza master point: share in the same district polygon,0.9122
+all already-placed plazas found under one name,fee plaza list district: plazas compared,662.0
+all already-placed plazas found under one name,fee plaza list district: share naming the polygon of the earlier point,0.7613
+of which placed from the highway authority's list by the same name,plaza master point: plazas compared,469.0
+of which placed from the highway authority's list by the same name,plaza master point: share within 1 km of the earlier point,0.8316
+of which placed from the highway authority's list by the same name,plaza master point: share within 10 km,0.9147
+of which placed from the highway authority's list by the same name,plaza master point: share in the same district polygon,0.9424
+of which placed from the highway authority's list by the same name,fee plaza list district: plazas compared,443.0
+of which placed from the highway authority's list by the same name,fee plaza list district: share naming the polygon of the earlier point,0.7788
+plazas where the plaza master and the earlier point lie within 1 km of each other,fee plaza list district: plazas compared,480.0
+plazas where the plaza master and the earlier point lie within 1 km of each other,fee plaza list district: share naming that polygon,0.8146
+already-placed plazas found in both lists,plazas compared,587.0
+already-placed plazas found in both lists,share where master point and list district both name the earlier point's polygon,0.753
+already-placed plazas found in both lists,share where only the master point does,0.1652
+already-placed plazas found in both lists,share where only the list district does,0.0256
+already-placed plazas found in both lists,share where neither does,0.0562
+all plazas the two lists share a code for,plazas compared,837.0
+all plazas the two lists share a code for,share where the master point lies in the district the list names,0.7921

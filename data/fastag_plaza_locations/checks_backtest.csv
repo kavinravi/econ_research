@@ -1,0 +1,11 @@
+compared,confidence,placed_as,plazas,share_in_same_district_polygon,share_within_10_km
+all 776 already-placed plazas,high,point,632,0.9462,0.9335
+all 776 already-placed plazas,low,district only,28,0.1429,
+all 776 already-placed plazas,low,point,13,0.6923,0.6154
+all 776 already-placed plazas,medium,point,87,0.8046,0.7816
+all 776 already-placed plazas,not placed,nothing,16,,
+of which placed earlier from the highway authority's list by the same name,high,point,439,0.9704,0.9499
+of which placed earlier from the highway authority's list by the same name,low,district only,3,0.6667,
+of which placed earlier from the highway authority's list by the same name,low,point,13,0.6923,0.6154
+of which placed earlier from the highway authority's list by the same name,medium,point,36,0.7778,0.6944
+of which placed earlier from the highway authority's list by the same name,not placed,nothing,5,,

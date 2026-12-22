@@ -1,0 +1,13 @@
+year,n_train,n_test,rmse_baseline,rmse_with_x,r2_oos,r2_train,r2_oos_main,corr_oos,coef_log_toll_cars,main_coef_log_toll_cars,r2_low,r2_high,corr_low,corr_high,states_improved,states,p_state_sign,gain_pct,outcome,regressors,shift,k,compared_within,fitted_on,plazas
+2024,2377,1385,0.0320726,0.0309489,0.068843,0.0378339,0.069549,0.268215,0.0747721,0.0771476,,,,,,,,3.50353,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,as before
+2025,2756,1401,0.0341959,0.0336249,0.0331215,0.0540158,0.028978,0.226654,0.088114,0.0916584,,,,,,,,1.67002,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,as before
+2026,2786,1055,0.0412042,0.0401903,0.0486085,0.056875,0.0490964,0.244712,0.0667252,0.0678441,,,,,,,,2.4607,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,as before
+pooled,,3841,0.0355495,0.0346617,0.0493204,,0.0483092,0.224086,,,0.0195433,0.08254,0.156183,0.289169,12,23,1,2.4972,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,as before
+2024,2596,1543,0.0331796,0.0320631,0.0661673,0.0389959,0.0668751,0.263513,0.0778153,0.080291,,,,,,,,3.36498,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,with the new plazas
+2025,3058,1548,0.0345833,0.0337116,0.0497774,0.052111,0.0458718,0.252697,0.091988,0.0958156,,,,,,,,2.52064,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,with the new plazas
+2026,3091,1165,0.0408297,0.0397362,0.0528472,0.063265,0.0531974,0.253097,0.0730286,0.0738556,,,,,,,,2.67822,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,with the new plazas
+pooled,,4256,0.035923,0.034904,0.0559321,,0.0549583,0.237515,,,0.0257134,0.0881756,0.171429,0.29843,14,23,0.404873,2.83684,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,with the new plazas
+2024,2605,1547,0.0330309,0.032067,0.0575118,0.0289155,0.059086,0.257655,0.061146,0.0644241,,,,,,,,2.91817,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,"with the new plazas, and 34 earlier placements corrected"
+2025,3068,1551,0.034347,0.0333587,0.0567203,0.0455422,0.0542516,0.254361,0.0846957,0.0878717,,,,,,,,2.87741,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,"with the new plazas, and 34 earlier placements corrected"
+2026,3098,1170,0.0404569,0.0393718,0.0529214,0.0627274,0.0533287,0.252255,0.0723172,0.0732831,,,,,,,,2.68204,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,"with the new plazas, and 34 earlier placements corrected"
+pooled,,4268,0.0356773,0.0346707,0.0556271,,0.0554283,0.235855,,,0.0268508,0.0871459,0.169039,0.297401,15,23,0.21004,2.82115,log_count,log_toll_cars,0,1,state and quarter,the 2 years before,"with the new plazas, and 34 earlier placements corrected"
