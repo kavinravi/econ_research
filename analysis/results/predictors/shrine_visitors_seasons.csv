@@ -1,0 +1,33 @@
+site,host,year,quarters,visitors,visitors_before,dx,dy
+Kedarnath,uttarakhand|rudraprayag district,2019,Q2 Q3 Q4,1000021,731991,0.312008,0.0511428
+Kedarnath,uttarakhand|rudraprayag district,2020,Q2 Q3 Q4,135349,1000021,-1.99992,0.321331
+Kedarnath,uttarakhand|rudraprayag district,2021,Q2 Q3 Q4,243012,135349,0.585254,-0.336954
+Kedarnath,uttarakhand|rudraprayag district,2022,Q2 Q3 Q4,1564248,243012,1.86205,0.212543
+Kedarnath,uttarakhand|rudraprayag district,2023,Q2 Q3 Q4,1958863,1564248,0.224959,0.25149
+Kedarnath,uttarakhand|rudraprayag district,2024,Q2 Q3 Q4,1653581,1958863,-0.169421,-0.217751
+Kedarnath,uttarakhand|rudraprayag district,2025,Q2 Q3 Q4,1770274,1653581,0.0681911,-0.0300665
+Badrinath,uttarakhand|chamoli district,2019,Q2 Q3 Q4,1244993,1048051,0.172198,0.0696239
+Badrinath,uttarakhand|chamoli district,2020,Q2 Q3 Q4,155055,1244993,-2.08311,0.323471
+Badrinath,uttarakhand|chamoli district,2021,Q2 Q3 Q4,199409,155055,0.251578,-0.302634
+Badrinath,uttarakhand|chamoli district,2022,Q2 Q3 Q4,1763578,199409,2.17974,-0.00294827
+Badrinath,uttarakhand|chamoli district,2023,Q2 Q3 Q4,1780429,1763578,0.00950965,0.0559019
+Badrinath,uttarakhand|chamoli district,2024,Q2 Q3 Q4,1774264,1780429,-0.00346866,-0.123321
+Badrinath,uttarakhand|chamoli district,2025,Q2 Q3 Q4,1778298,1774264,0.00227104,-0.00440765
+Amarnath Yatra,jammu and kashmir|anantnag district,2019,Q3,343587,285006,0.18693,-0.208871
+Amarnath Yatra,jammu and kashmir|anantnag district,2023,Q3,445338,303502,0.383445,-0.0094185
+Amarnath Yatra,jammu and kashmir|anantnag district,2024,Q3,512000,445338,0.139491,0.0129007
+Amarnath Yatra,jammu and kashmir|anantnag district,2025,Q3,414311,512000,-0.211708,0.0422118
+Amarnath Yatra,jammu and kashmir|anantnag district,2026,Q3,480000,414311,0.147169,0.0059578
+Sabarimala,kerala|pathanamthitta district,2023,Q4,5006412,4416219,0.125436,0.0701139
+Sabarimala,kerala|pathanamthitta district,2024,Q4,5309906,5006412,0.0588546,0.056413
+Sabarimala,kerala|pathanamthitta district,2025,Q4,5210596,5309906,-0.0188799,0.00537242
+Taj Mahal,uttar pradesh|agra district,2022,Q2 Q3 Q4 Q1+1,5396000,3328000,0.483286,-0.0342263
+Taj Mahal,uttar pradesh|agra district,2023,Q2 Q3 Q4 Q1+1,6780215,5396000,0.228351,-0.017807
+Taj Mahal,uttar pradesh|agra district,2024,Q2 Q3 Q4 Q1+1,6909000,6780215,0.0188161,0.00831403
+Taj Mahal,uttar pradesh|agra district,2025,Q2 Q3 Q4 Q1+1,5899414,6909000,-0.157972,-0.000594717
+Mysuru Zoo,karnataka|mysuru district,2021,Q2 Q3 Q4 Q1+1,1134000,743000,0.42281,0.0566286
+Mysuru Zoo,karnataka|mysuru district,2022,Q2 Q3 Q4 Q1+1,3074000,1134000,0.997228,0.0320486
+Mysuru Zoo,karnataka|mysuru district,2023,Q2 Q3 Q4 Q1+1,3909000,3074000,0.240302,-0.00388428
+Mysuru Zoo,karnataka|mysuru district,2024,Q2 Q3 Q4 Q1+1,3484000,3909000,-0.115101,0.01972
+Kashi Vishwanath Dham,uttar pradesh|varanasi district,2023,Q1 Q2 Q3 Q4,57310104,71147210,-0.216274,-0.0586836
+Kashi Vishwanath Dham,uttar pradesh|varanasi district,2024,Q1 Q2 Q3 Q4,62390302,57310104,0.0849329,-0.0646632

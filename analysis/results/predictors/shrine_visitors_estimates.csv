@@ -1,0 +1,20 @@
+source,change,period,sites,elasticity,se_newey_west,ci_low,ci_high,correlation,stand_in_low,stand_in_high,p_stand_in,share_of_stand_ins_below,pairings,n,hosts
+"PhonePe, by quarter",year on year,all years,both,0.144774,0.0357773,0.0746508,0.214898,0.33307,-0.096123,0.0724055,0,1,475,55,2
+"PhonePe, by quarter",year on year,2023 onward,both,0.248889,0.0348608,0.180562,0.317216,0.691533,-0.151175,0.0864508,0,1,475,30,2
+"PhonePe, by quarter",quarter on quarter,all years,both,0.0718232,0.0178021,0.0369311,0.106715,0.163439,-0.0453547,0.0557398,0.00210526,0.997895,475,60,2
+"PhonePe, by quarter",quarter on quarter,2023 onward,both,0.0572934,0.0410945,-0.0232518,0.137839,0.217968,-0.172915,0.0954046,0.28,0.926316,475,30,2
+"PhonePe, by quarter","quarter on quarter, own seasonal pattern removed",all years,both,0.0615444,0.0252948,0.0119667,0.111122,0.139512,-0.0466871,0.0611518,0.0294737,0.974737,475,60,2
+"PhonePe, by quarter","quarter on quarter, own seasonal pattern removed",2023 onward,both,0.234934,0.0242496,0.187405,0.282463,0.607283,-0.127228,0.185094,0,1,475,30,2
+"PhonePe, by quarter",year on year,all years,Tirumala,0.0773306,0.0205167,0.0371178,0.117543,0.604669,-0.0887457,0.0976593,0.2,0.88,25,26,1
+"PhonePe, by quarter",year on year,all years,Vaishno Devi,0.169881,0.041738,0.0880742,0.251687,0.337622,-0.108852,0.0891542,0,1,19,29,1
+"PhonePe, by quarter",year on year,2023 onward,Tirumala,0.0649504,0.0496878,-0.0324377,0.162338,0.141942,-0.10078,0.105141,0.28,0.84,25,15,1
+"PhonePe, by quarter",year on year,2023 onward,Vaishno Devi,0.281065,0.023756,0.234504,0.327627,0.82678,-0.170551,0.0915438,0,1,19,15,1
+"PhonePe, by quarter",quarter on quarter,all years,Tirumala,0.0585144,0.00208238,0.0544329,0.0625959,0.744551,-0.0588906,0.0905218,0.16,0.88,25,28,1
+"PhonePe, by quarter",quarter on quarter,all years,Vaishno Devi,0.0903087,0.0359755,0.0197967,0.160821,0.134212,-0.0399076,0.0391365,0,1,19,32,1
+"PhonePe, by quarter",quarter on quarter,2023 onward,Tirumala,-0.0310275,0.0895601,-0.206565,0.14451,-0.0392905,-0.279785,0.185061,0.6,0.4,25,15,1
+"PhonePe, by quarter",quarter on quarter,2023 onward,Vaishno Devi,0.0601291,0.0420634,-0.0223152,0.142573,0.265512,-0.13627,0.0811297,0.263158,0.947368,19,15,1
+"PhonePe, by quarter","quarter on quarter, own seasonal pattern removed",all years,Tirumala,0.0522347,0.00379868,0.0447892,0.0596801,0.740429,-0.061948,0.0841284,0.16,0.88,25,28,1
+"PhonePe, by quarter","quarter on quarter, own seasonal pattern removed",all years,Vaishno Devi,0.0739391,0.061676,-0.0469459,0.194824,0.110583,-0.053976,0.0529867,0,1,19,32,1
+"PhonePe, by quarter","quarter on quarter, own seasonal pattern removed",2023 onward,Tirumala,0.0109039,0.0893411,-0.164205,0.186012,0.006986,-0.174061,0.20418,0.92,0.44,25,15,1
+"PhonePe, by quarter","quarter on quarter, own seasonal pattern removed",2023 onward,Vaishno Devi,0.240914,0.0235822,0.194693,0.287135,0.809221,-0.128534,0.141048,0,1,19,15,1
+"all UPI apps (NPCI), by month, 2026",month on month,April to October 2026,both,0.158123,0.043825,0.0722259,0.24402,0.686177,-0.0574282,0.144988,0.00210526,0.997895,475,14,2

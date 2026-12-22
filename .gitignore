@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Uttarakhand tourism PDFs: downloaded again by analysis/fetch_shrine_visitors.py
+data/shrine_visitors/raw/*.pdf
