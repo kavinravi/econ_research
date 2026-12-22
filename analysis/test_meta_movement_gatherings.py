@@ -29,6 +29,8 @@ Tables written:
   estimates   the three terms for each of the three shares, with stand-in ranges
   hosts       each gathering: the host's share during it and in the week after, against its other
               days and the rest of its state
+  paths       each host by day: its share 100 km or more from home, and the same less the mean of
+              its state that day
 
 Run from the analysis directory:
     ../.venv/bin/python test_meta_movement_gatherings.py
@@ -131,7 +133,10 @@ def main():
                      "days_in_window": int(during.sum()), "share_far_other_days": own[~near].far.mean(), "during_less_other_days_against_state": own[during].far_gap.mean() - own[~near].far_gap.mean(),
                      "week_after_less_other_days_against_state": own[after].far_gap.mean() - own[~near].far_gap.mean() if after.any() else np.nan})
     each = pd.DataFrame(each)
-    save_tests("meta_movement_gatherings", estimates=e, hosts=each)
+    label = used.drop_duplicates("gadm_id").set_index("gadm_id").host_district
+    paths = gap[gap.gadm_id.isin(hosts)].assign(host_district=lambda x: x.gadm_id.map(label), day=lambda x: x.day.dt.date)[["gadm_id", "host_district", "state", "day", "far", "far_gap"]]
+    paths = paths.rename(columns={"far": "share_far", "far_gap": "share_far_against_state"}).sort_values(["gadm_id", "day"])
+    save_tests("meta_movement_gatherings", estimates=e, hosts=each, paths=paths)
     pd.set_option("display.width", 250)
     print(g[["event", "host_district", "start_date", "end_date", "gadm_id"]].to_string(index=False))
     print(e[["share", "days", "estimate", "ci_low", "ci_high", "p", "stand_in_low", "stand_in_high", "p_stand_in", "n", "hosts", "clusters"]].round(4).to_string(index=False))

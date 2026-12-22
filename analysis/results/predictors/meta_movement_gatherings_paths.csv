@@ -1,0 +1,829 @@
+gadm_id,host_district,state,day,share_far,share_far_against_state
+IND.11.5_1,Banaskantha,gujarat,2026-09-01,1.73528,0.774346
+IND.11.5_1,Banaskantha,gujarat,2026-09-02,1.75101,0.706439
+IND.11.5_1,Banaskantha,gujarat,2026-09-03,2.09108,0.980002
+IND.11.5_1,Banaskantha,gujarat,2026-09-04,1.67156,0.742728
+IND.11.5_1,Banaskantha,gujarat,2026-09-05,1.87625,0.774494
+IND.11.5_1,Banaskantha,gujarat,2026-09-06,2.07757,0.86825
+IND.11.5_1,Banaskantha,gujarat,2026-09-07,1.86757,0.859174
+IND.11.5_1,Banaskantha,gujarat,2026-09-08,1.69528,0.716807
+IND.11.5_1,Banaskantha,gujarat,2026-09-09,1.60609,0.63684
+IND.11.5_1,Banaskantha,gujarat,2026-09-10,1.79299,0.75722
+IND.11.5_1,Banaskantha,gujarat,2026-09-11,2.03252,0.963353
+IND.11.5_1,Banaskantha,gujarat,2026-09-12,2.15279,1.09581
+IND.11.5_1,Banaskantha,gujarat,2026-09-13,2.11665,1.07393
+IND.11.5_1,Banaskantha,gujarat,2026-09-14,1.83896,0.947978
+IND.11.5_1,Banaskantha,gujarat,2026-09-15,1.78128,0.892669
+IND.11.5_1,Banaskantha,gujarat,2026-09-16,1.57974,0.677434
+IND.11.5_1,Banaskantha,gujarat,2026-09-17,1.69671,0.780569
+IND.11.5_1,Banaskantha,gujarat,2026-09-18,1.71434,0.746653
+IND.11.5_1,Banaskantha,gujarat,2026-09-19,2.0318,0.992384
+IND.11.5_1,Banaskantha,gujarat,2026-09-20,2.11812,1.04536
+IND.11.5_1,Banaskantha,gujarat,2026-09-21,1.9205,0.969255
+IND.11.5_1,Banaskantha,gujarat,2026-09-22,2.19132,1.26687
+IND.11.5_1,Banaskantha,gujarat,2026-09-23,1.98006,1.0559
+IND.11.5_1,Banaskantha,gujarat,2026-09-24,1.9258,1.00052
+IND.11.5_1,Banaskantha,gujarat,2026-09-25,2.16182,1.08639
+IND.11.5_1,Banaskantha,gujarat,2026-09-26,2.33812,1.26403
+IND.11.5_1,Banaskantha,gujarat,2026-09-27,1.91061,0.847627
+IND.11.5_1,Banaskantha,gujarat,2026-09-28,1.87298,0.942262
+IND.11.5_1,Banaskantha,gujarat,2026-09-29,1.68844,0.786626
+IND.11.5_1,Banaskantha,gujarat,2026-09-30,1.69394,0.752539
+IND.11.5_1,Banaskantha,gujarat,2026-10-01,1.79103,0.801716
+IND.11.5_1,Banaskantha,gujarat,2026-10-02,1.6948,0.743645
+IND.11.5_1,Banaskantha,gujarat,2026-10-03,1.80014,0.796259
+IND.11.5_1,Banaskantha,gujarat,2026-10-04,1.6991,0.612368
+IND.11.5_1,Banaskantha,gujarat,2026-10-05,1.65914,0.775886
+IND.11.5_1,Banaskantha,gujarat,2026-10-06,1.54641,0.629004
+IND.11.5_1,Banaskantha,gujarat,2026-10-07,1.47875,0.579465
+IND.11.5_1,Banaskantha,gujarat,2026-10-08,1.65769,0.700657
+IND.11.5_1,Banaskantha,gujarat,2026-10-09,1.57719,0.552044
+IND.11.5_1,Banaskantha,gujarat,2026-10-10,2.06282,1.00655
+IND.11.5_1,Banaskantha,gujarat,2026-10-11,2.01237,0.98322
+IND.11.5_1,Banaskantha,gujarat,2026-10-12,1.94102,1.05552
+IND.11.5_1,Banaskantha,gujarat,2026-10-13,1.76819,0.929679
+IND.11.5_1,Banaskantha,gujarat,2026-10-14,1.58587,0.73354
+IND.11.5_1,Banaskantha,gujarat,2026-10-15,1.50532,0.677804
+IND.11.5_1,Banaskantha,gujarat,2026-10-16,1.73113,0.848763
+IND.11.5_1,Banaskantha,gujarat,2026-10-17,1.97229,0.986941
+IND.11.5_1,Banaskantha,gujarat,2026-10-18,1.79731,0.903287
+IND.11.5_1,Banaskantha,gujarat,2026-10-19,1.53865,0.735839
+IND.11.5_1,Banaskantha,gujarat,2026-10-20,1.61775,0.745193
+IND.11.5_1,Banaskantha,gujarat,2026-10-21,1.45061,0.579747
+IND.11.5_1,Banaskantha,gujarat,2026-10-22,1.64835,0.778194
+IND.11.5_1,Banaskantha,gujarat,2026-10-23,1.96086,1.01347
+IND.11.5_1,Banaskantha,gujarat,2026-10-24,1.83192,0.835798
+IND.11.5_1,Banaskantha,gujarat,2026-10-25,1.88542,0.788986
+IND.11.5_1,Banaskantha,gujarat,2026-10-26,1.70579,0.794538
+IND.11.5_1,Banaskantha,gujarat,2026-10-27,1.78331,0.862942
+IND.11.5_1,Banaskantha,gujarat,2026-10-28,1.49785,0.636128
+IND.11.5_1,Banaskantha,gujarat,2026-10-29,1.53714,0.658128
+IND.11.5_1,Banaskantha,gujarat,2026-10-30,1.68348,0.761565
+IND.11.5_1,Banaskantha,gujarat,2026-10-31,1.74795,0.755171
+IND.11.5_1,Banaskantha,gujarat,2026-11-01,1.90266,0.843436
+IND.11.5_1,Banaskantha,gujarat,2026-11-02,1.89115,0.993188
+IND.11.5_1,Banaskantha,gujarat,2026-11-03,1.63433,0.702136
+IND.11.5_1,Banaskantha,gujarat,2026-11-04,1.76511,0.7667
+IND.11.5_1,Banaskantha,gujarat,2026-11-05,1.86498,0.786899
+IND.11.5_1,Banaskantha,gujarat,2026-11-06,1.83852,0.74735
+IND.11.5_1,Banaskantha,gujarat,2026-11-07,1.87837,0.858558
+IND.11.5_1,Banaskantha,gujarat,2026-11-08,1.26102,0.558639
+IND.11.5_1,Banaskantha,gujarat,2026-11-09,1.43804,0.602727
+IND.11.5_1,Banaskantha,gujarat,2026-11-10,2.36953,1.22688
+IND.11.5_1,Banaskantha,gujarat,2026-11-11,2.39756,1.11962
+IND.11.5_1,Banaskantha,gujarat,2026-11-12,2.25944,1.04193
+IND.11.5_1,Banaskantha,gujarat,2026-11-13,2.18268,0.90443
+IND.11.5_1,Banaskantha,gujarat,2026-11-14,2.21474,0.974163
+IND.11.5_1,Banaskantha,gujarat,2026-11-15,2.31624,0.961935
+IND.11.5_1,Banaskantha,gujarat,2026-11-16,2.0787,0.908836
+IND.11.5_1,Banaskantha,gujarat,2026-11-17,2.0455,0.862551
+IND.11.5_1,Banaskantha,gujarat,2026-11-18,2.04969,0.892478
+IND.11.5_1,Banaskantha,gujarat,2026-11-19,2.12825,0.929343
+IND.11.5_1,Banaskantha,gujarat,2026-11-20,2.1075,0.871432
+IND.11.5_1,Banaskantha,gujarat,2026-11-21,2.2432,0.969992
+IND.11.5_1,Banaskantha,gujarat,2026-11-22,2.20431,0.919721
+IND.11.5_1,Banaskantha,gujarat,2026-11-23,2.18333,0.938676
+IND.11.5_1,Banaskantha,gujarat,2026-11-24,2.01382,0.788815
+IND.11.5_1,Banaskantha,gujarat,2026-11-25,1.7838,0.705647
+IND.11.5_1,Banaskantha,gujarat,2026-11-26,1.9895,0.891079
+IND.11.5_1,Banaskantha,gujarat,2026-11-27,2.12095,1.00996
+IND.11.5_1,Banaskantha,gujarat,2026-11-28,1.91928,0.795848
+IND.11.5_1,Banaskantha,gujarat,2026-11-29,1.89783,0.725472
+IND.11.5_1,Banaskantha,gujarat,2026-11-30,1.85827,0.851595
+IND.11.5_1,Banaskantha,gujarat,2026-12-01,1.70246,0.695761
+IND.13.2_1,Chamba,himachal pradesh,2026-09-01,0.134031,-0.144664
+IND.13.2_1,Chamba,himachal pradesh,2026-09-02,0.302312,-0.000105978
+IND.13.2_1,Chamba,himachal pradesh,2026-09-03,0.298273,-0.0633783
+IND.13.2_1,Chamba,himachal pradesh,2026-09-04,0.212117,-0.0795871
+IND.13.2_1,Chamba,himachal pradesh,2026-09-05,0.324542,-0.0413596
+IND.13.2_1,Chamba,himachal pradesh,2026-09-06,0.143377,-0.213839
+IND.13.2_1,Chamba,himachal pradesh,2026-09-07,0.279485,-0.0284813
+IND.13.2_1,Chamba,himachal pradesh,2026-09-08,0.182206,-0.0827387
+IND.13.2_1,Chamba,himachal pradesh,2026-09-09,0.204532,-0.0532505
+IND.13.2_1,Chamba,himachal pradesh,2026-09-10,0.277081,-0.00940383
+IND.13.2_1,Chamba,himachal pradesh,2026-09-11,0.318649,-0.03319
+IND.13.2_1,Chamba,himachal pradesh,2026-09-12,0.327881,-0.0443059
+IND.13.2_1,Chamba,himachal pradesh,2026-09-13,0.347215,-0.0452895
+IND.13.2_1,Chamba,himachal pradesh,2026-09-14,0.27753,-0.0133901
+IND.13.2_1,Chamba,himachal pradesh,2026-09-15,0.24925,-0.0604304
+IND.13.2_1,Chamba,himachal pradesh,2026-09-16,0.237084,-0.0579254
+IND.13.2_1,Chamba,himachal pradesh,2026-09-17,0.219711,-0.0492387
+IND.13.2_1,Chamba,himachal pradesh,2026-09-18,0.291633,-0.040108
+IND.13.2_1,Chamba,himachal pradesh,2026-09-19,0.401272,-0.0145777
+IND.13.2_1,Chamba,himachal pradesh,2026-09-20,0.281167,-0.0885817
+IND.13.2_1,Chamba,himachal pradesh,2026-09-21,0.127864,-0.186448
+IND.13.2_1,Chamba,himachal pradesh,2026-09-22,0.14331,-0.162486
+IND.13.2_1,Chamba,himachal pradesh,2026-09-23,0.20774,-0.078241
+IND.13.2_1,Chamba,himachal pradesh,2026-09-24,0.262842,-0.0312134
+IND.13.2_1,Chamba,himachal pradesh,2026-09-25,0.218953,-0.119288
+IND.13.2_1,Chamba,himachal pradesh,2026-09-26,0.238272,-0.136587
+IND.13.2_1,Chamba,himachal pradesh,2026-09-27,0.296985,-0.0453112
+IND.13.2_1,Chamba,himachal pradesh,2026-09-28,0.222635,-0.0367908
+IND.13.2_1,Chamba,himachal pradesh,2026-09-29,0.225875,-0.0393908
+IND.13.2_1,Chamba,himachal pradesh,2026-09-30,0.216386,-0.113773
+IND.13.2_1,Chamba,himachal pradesh,2026-10-01,0.270807,-0.175859
+IND.13.2_1,Chamba,himachal pradesh,2026-10-02,0.247007,-0.0877261
+IND.13.2_1,Chamba,himachal pradesh,2026-10-03,0.323721,-0.0478199
+IND.13.2_1,Chamba,himachal pradesh,2026-10-04,0.22517,-0.263169
+IND.13.2_1,Chamba,himachal pradesh,2026-10-05,0.226198,-0.0926951
+IND.13.2_1,Chamba,himachal pradesh,2026-10-06,0.124126,-0.151852
+IND.13.2_1,Chamba,himachal pradesh,2026-10-07,0.205078,-0.0797415
+IND.13.2_1,Chamba,himachal pradesh,2026-10-08,0.151671,-0.156338
+IND.13.2_1,Chamba,himachal pradesh,2026-10-09,0.220665,-0.155247
+IND.13.2_1,Chamba,himachal pradesh,2026-10-10,0.285718,-0.106154
+IND.13.2_1,Chamba,himachal pradesh,2026-10-11,0.21844,-0.153591
+IND.13.2_1,Chamba,himachal pradesh,2026-10-12,0.192566,-0.10178
+IND.13.2_1,Chamba,himachal pradesh,2026-10-13,0.208718,-0.0715407
+IND.13.2_1,Chamba,himachal pradesh,2026-10-14,0.23293,-0.0821264
+IND.13.2_1,Chamba,himachal pradesh,2026-10-15,0.15304,-0.150647
+IND.13.2_1,Chamba,himachal pradesh,2026-10-16,0.20602,-0.161841
+IND.13.2_1,Chamba,himachal pradesh,2026-10-17,0.142154,-0.239721
+IND.13.2_1,Chamba,himachal pradesh,2026-10-18,0.233622,-0.0925176
+IND.13.2_1,Chamba,himachal pradesh,2026-10-19,0.195058,-0.0974987
+IND.13.2_1,Chamba,himachal pradesh,2026-10-20,0.151882,-0.160087
+IND.13.2_1,Chamba,himachal pradesh,2026-10-21,0.181532,-0.0817327
+IND.13.2_1,Chamba,himachal pradesh,2026-10-22,0.13574,-0.137033
+IND.13.2_1,Chamba,himachal pradesh,2026-10-23,0.161384,-0.213238
+IND.13.2_1,Chamba,himachal pradesh,2026-10-24,0.245047,-0.118641
+IND.13.2_1,Chamba,himachal pradesh,2026-10-25,0.252802,-0.125666
+IND.13.2_1,Chamba,himachal pradesh,2026-10-26,0.157331,-0.158442
+IND.13.2_1,Chamba,himachal pradesh,2026-10-27,0.173761,-0.0997362
+IND.13.2_1,Chamba,himachal pradesh,2026-10-28,0.233631,-0.0583063
+IND.13.2_1,Chamba,himachal pradesh,2026-10-29,0.144757,-0.0712339
+IND.13.2_1,Chamba,himachal pradesh,2026-10-30,0.169794,-0.137755
+IND.13.2_1,Chamba,himachal pradesh,2026-10-31,0.163578,-0.18821
+IND.13.2_1,Chamba,himachal pradesh,2026-11-01,0.085938,-0.278263
+IND.13.2_1,Chamba,himachal pradesh,2026-11-02,0.119991,-0.171741
+IND.13.2_1,Chamba,himachal pradesh,2026-11-03,0.190337,-0.075146
+IND.13.2_1,Chamba,himachal pradesh,2026-11-04,0.18317,-0.138357
+IND.13.2_1,Chamba,himachal pradesh,2026-11-05,0.215571,-0.0888747
+IND.13.2_1,Chamba,himachal pradesh,2026-11-06,0.267909,-0.149151
+IND.13.2_1,Chamba,himachal pradesh,2026-11-07,0.379913,-0.0370583
+IND.13.2_1,Chamba,himachal pradesh,2026-11-08,0.0928793,-0.0547985
+IND.13.2_1,Chamba,himachal pradesh,2026-11-09,0.202205,-0.140573
+IND.13.2_1,Chamba,himachal pradesh,2026-11-10,0.219843,-0.15266
+IND.13.2_1,Chamba,himachal pradesh,2026-11-11,0.262018,-0.145058
+IND.13.2_1,Chamba,himachal pradesh,2026-11-12,0.213936,-0.113176
+IND.13.2_1,Chamba,himachal pradesh,2026-11-13,0.272119,-0.112711
+IND.13.2_1,Chamba,himachal pradesh,2026-11-14,0.258637,-0.115294
+IND.13.2_1,Chamba,himachal pradesh,2026-11-15,0.285524,-0.172504
+IND.13.2_1,Chamba,himachal pradesh,2026-11-16,0.223936,-0.0552396
+IND.13.2_1,Chamba,himachal pradesh,2026-11-17,0.163654,-0.117139
+IND.13.2_1,Chamba,himachal pradesh,2026-11-18,0.167012,-0.123445
+IND.13.2_1,Chamba,himachal pradesh,2026-11-19,0.214536,-0.071779
+IND.13.2_1,Chamba,himachal pradesh,2026-11-20,0.226995,-0.0873298
+IND.13.2_1,Chamba,himachal pradesh,2026-11-21,0.278657,-0.0617091
+IND.13.2_1,Chamba,himachal pradesh,2026-11-22,0.140258,-0.198576
+IND.13.2_1,Chamba,himachal pradesh,2026-11-23,0.148766,-0.177475
+IND.13.2_1,Chamba,himachal pradesh,2026-11-24,0.162061,-0.114915
+IND.13.2_1,Chamba,himachal pradesh,2026-11-25,0.174579,-0.0939828
+IND.13.2_1,Chamba,himachal pradesh,2026-11-26,0.133707,-0.161384
+IND.13.2_1,Chamba,himachal pradesh,2026-11-27,0.208067,-0.116747
+IND.13.2_1,Chamba,himachal pradesh,2026-11-28,0.215727,-0.0864096
+IND.13.2_1,Chamba,himachal pradesh,2026-11-29,0.271258,-0.0806534
+IND.13.2_1,Chamba,himachal pradesh,2026-11-30,0.158211,-0.127439
+IND.13.2_1,Chamba,himachal pradesh,2026-12-01,0.0955131,-0.145106
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-01,1.89636,0.196653
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-02,1.77972,0.0920797
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-03,1.84375,0.10696
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-04,1.93195,0.183324
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-05,1.97895,0.189747
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-06,2.11752,0.183627
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-07,1.9154,0.184618
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-08,1.7739,0.0333539
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-09,1.87919,0.152812
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-10,1.83019,0.136967
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-11,1.99462,0.0466337
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-12,2.25763,0.368119
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-13,1.82927,0.301674
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-14,1.91568,0.278507
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-15,1.71566,0.11405
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-16,1.7733,0.148969
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-17,1.66896,0.0528826
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-18,1.89117,0.246706
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-19,1.92456,0.211896
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-20,2.04595,0.216048
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-21,1.96835,0.276463
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-22,1.75552,0.0838493
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-23,1.93973,0.353663
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-24,1.9022,0.346484
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-25,1.9998,0.368525
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-26,1.92759,0.201223
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-27,1.96771,0.16638
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-28,1.89511,0.174777
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-29,1.79362,0.127212
+IND.2.2_1,Tirupati,andhra pradesh,2026-09-30,1.94238,0.258128
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-01,2.07582,0.232429
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-02,1.77645,0.0635292
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-03,1.776,-0.0145294
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-04,2.09672,0.214099
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-05,1.92957,0.115106
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-06,1.89332,0.160437
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-07,1.79311,0.0623709
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-08,1.66759,-0.0602199
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-09,1.97975,0.0957426
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-10,1.84591,-0.0160305
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-11,1.85069,-0.141146
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-12,1.95642,0.00951611
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-13,1.8576,-0.0570207
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-14,1.88286,-0.026181
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-15,1.70067,-0.13137
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-16,1.96043,0.0107009
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-17,1.90425,-0.0513844
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-18,1.85779,0.164073
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-19,1.87536,0.271173
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-20,1.83169,0.149508
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-21,1.8652,0.0995219
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-22,1.62391,-0.0378918
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-23,1.86988,0.12983
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-24,1.92487,0.053266
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-25,2.12705,0.196149
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-26,1.80781,0.0570668
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-27,1.80218,0.120486
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-28,1.68023,0.0879044
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-29,1.61646,0.172885
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-30,1.72892,-0.0669873
+IND.2.2_1,Tirupati,andhra pradesh,2026-10-31,1.87067,0.0221567
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-01,2.01743,0.0540024
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-02,1.7504,-0.089686
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-03,1.92953,-0.0205407
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-04,1.85806,-0.0911872
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-05,1.70393,-0.19548
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-06,1.79861,-0.0335989
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-07,1.85155,0.123189
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-08,1.76118,0.215089
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-09,2.09773,0.251704
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-10,2.13541,0.237848
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-11,1.96575,0.126902
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-12,1.88133,0.137319
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-13,1.99097,0.0787872
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-14,2.02491,0.0307663
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-15,2.12504,0.00231083
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-16,2.0182,0.174282
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-17,1.84037,0.0831066
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-18,2.04631,0.224485
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-19,2.04443,0.303756
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-20,1.96209,0.0978492
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-21,2.0634,0.147209
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-22,2.17563,0.157498
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-23,1.91967,0.0993232
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-24,1.99597,0.150763
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-25,2.09923,0.135178
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-26,1.97129,0.0556264
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-27,2.12379,0.141179
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-28,2.21446,0.226691
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-29,2.33856,0.168104
+IND.2.2_1,Tirupati,andhra pradesh,2026-11-30,2.09575,0.210321
+IND.2.2_1,Tirupati,andhra pradesh,2026-12-01,2.01741,0.0423026
+IND.20.17_1,Mumbai City,maharashtra,2026-09-01,0.378487,-0.760873
+IND.20.17_1,Mumbai City,maharashtra,2026-09-02,0.36468,-0.777113
+IND.20.17_1,Mumbai City,maharashtra,2026-09-03,0.352612,-0.821277
+IND.20.17_1,Mumbai City,maharashtra,2026-09-04,0.346731,-0.779746
+IND.20.17_1,Mumbai City,maharashtra,2026-09-05,0.339355,-0.879741
+IND.20.17_1,Mumbai City,maharashtra,2026-09-06,0.423058,-0.888454
+IND.20.17_1,Mumbai City,maharashtra,2026-09-07,0.364691,-0.783235
+IND.20.17_1,Mumbai City,maharashtra,2026-09-08,0.337378,-0.807056
+IND.20.17_1,Mumbai City,maharashtra,2026-09-09,0.35113,-0.797828
+IND.20.17_1,Mumbai City,maharashtra,2026-09-10,0.373683,-0.757231
+IND.20.17_1,Mumbai City,maharashtra,2026-09-11,0.423068,-0.828813
+IND.20.17_1,Mumbai City,maharashtra,2026-09-12,0.423559,-0.926192
+IND.20.17_1,Mumbai City,maharashtra,2026-09-13,0.382291,-0.790476
+IND.20.17_1,Mumbai City,maharashtra,2026-09-14,0.46492,-0.609056
+IND.20.17_1,Mumbai City,maharashtra,2026-09-15,0.465775,-0.599686
+IND.20.17_1,Mumbai City,maharashtra,2026-09-16,0.469895,-0.629458
+IND.20.17_1,Mumbai City,maharashtra,2026-09-17,0.466906,-0.596498
+IND.20.17_1,Mumbai City,maharashtra,2026-09-18,0.456247,-0.5659
+IND.20.17_1,Mumbai City,maharashtra,2026-09-19,0.478644,-0.713665
+IND.20.17_1,Mumbai City,maharashtra,2026-09-20,0.518618,-0.86156
+IND.20.17_1,Mumbai City,maharashtra,2026-09-21,0.466444,-0.672277
+IND.20.17_1,Mumbai City,maharashtra,2026-09-22,0.44079,-0.664462
+IND.20.17_1,Mumbai City,maharashtra,2026-09-23,0.402037,-0.687243
+IND.20.17_1,Mumbai City,maharashtra,2026-09-24,0.379894,-0.688219
+IND.20.17_1,Mumbai City,maharashtra,2026-09-25,0.333228,-0.709183
+IND.20.17_1,Mumbai City,maharashtra,2026-09-26,0.382043,-0.784624
+IND.20.17_1,Mumbai City,maharashtra,2026-09-27,0.429875,-0.89237
+IND.20.17_1,Mumbai City,maharashtra,2026-09-28,0.376276,-0.719494
+IND.20.17_1,Mumbai City,maharashtra,2026-09-29,0.396238,-0.677394
+IND.20.17_1,Mumbai City,maharashtra,2026-09-30,0.393403,-0.724412
+IND.20.17_1,Mumbai City,maharashtra,2026-10-01,0.422806,-0.810042
+IND.20.17_1,Mumbai City,maharashtra,2026-10-02,0.383848,-0.758301
+IND.20.17_1,Mumbai City,maharashtra,2026-10-03,0.401228,-0.728601
+IND.20.17_1,Mumbai City,maharashtra,2026-10-04,0.472931,-0.829056
+IND.20.17_1,Mumbai City,maharashtra,2026-10-05,0.364769,-0.740569
+IND.20.17_1,Mumbai City,maharashtra,2026-10-06,0.389469,-0.716069
+IND.20.17_1,Mumbai City,maharashtra,2026-10-07,0.388772,-0.700482
+IND.20.17_1,Mumbai City,maharashtra,2026-10-08,0.402173,-0.720012
+IND.20.17_1,Mumbai City,maharashtra,2026-10-09,0.42003,-0.799569
+IND.20.17_1,Mumbai City,maharashtra,2026-10-10,0.388358,-0.757106
+IND.20.17_1,Mumbai City,maharashtra,2026-10-11,0.443528,-0.754446
+IND.20.17_1,Mumbai City,maharashtra,2026-10-12,0.384812,-0.702174
+IND.20.17_1,Mumbai City,maharashtra,2026-10-13,0.406896,-0.671481
+IND.20.17_1,Mumbai City,maharashtra,2026-10-14,0.385042,-0.710122
+IND.20.17_1,Mumbai City,maharashtra,2026-10-15,0.366916,-0.69131
+IND.20.17_1,Mumbai City,maharashtra,2026-10-16,0.398003,-0.762971
+IND.20.17_1,Mumbai City,maharashtra,2026-10-17,0.352523,-0.860222
+IND.20.17_1,Mumbai City,maharashtra,2026-10-18,0.404756,-0.743333
+IND.20.17_1,Mumbai City,maharashtra,2026-10-19,0.356111,-0.623079
+IND.20.17_1,Mumbai City,maharashtra,2026-10-20,0.40315,-0.576048
+IND.20.17_1,Mumbai City,maharashtra,2026-10-21,0.374744,-0.665162
+IND.20.17_1,Mumbai City,maharashtra,2026-10-22,0.385003,-0.683847
+IND.20.17_1,Mumbai City,maharashtra,2026-10-23,0.416467,-0.760648
+IND.20.17_1,Mumbai City,maharashtra,2026-10-24,0.40919,-0.769647
+IND.20.17_1,Mumbai City,maharashtra,2026-10-25,0.431168,-0.857516
+IND.20.17_1,Mumbai City,maharashtra,2026-10-26,0.378752,-0.74243
+IND.20.17_1,Mumbai City,maharashtra,2026-10-27,0.381449,-0.701342
+IND.20.17_1,Mumbai City,maharashtra,2026-10-28,0.401954,-0.704666
+IND.20.17_1,Mumbai City,maharashtra,2026-10-29,0.389534,-0.706621
+IND.20.17_1,Mumbai City,maharashtra,2026-10-30,0.398172,-0.727676
+IND.20.17_1,Mumbai City,maharashtra,2026-10-31,0.412467,-0.770031
+IND.20.17_1,Mumbai City,maharashtra,2026-11-01,0.486095,-0.875481
+IND.20.17_1,Mumbai City,maharashtra,2026-11-02,0.401319,-0.745793
+IND.20.17_1,Mumbai City,maharashtra,2026-11-03,0.411811,-0.70584
+IND.20.17_1,Mumbai City,maharashtra,2026-11-04,0.390889,-0.772926
+IND.20.17_1,Mumbai City,maharashtra,2026-11-05,0.407513,-0.794414
+IND.20.17_1,Mumbai City,maharashtra,2026-11-06,0.432671,-0.748548
+IND.20.17_1,Mumbai City,maharashtra,2026-11-07,0.431012,-0.699364
+IND.20.17_1,Mumbai City,maharashtra,2026-11-08,0.409598,-0.466419
+IND.20.17_1,Mumbai City,maharashtra,2026-11-09,0.496339,-0.602229
+IND.20.17_1,Mumbai City,maharashtra,2026-11-10,0.519019,-0.672569
+IND.20.17_1,Mumbai City,maharashtra,2026-11-11,0.526789,-0.819728
+IND.20.17_1,Mumbai City,maharashtra,2026-11-12,0.480071,-0.887507
+IND.20.17_1,Mumbai City,maharashtra,2026-11-13,0.510799,-0.907175
+IND.20.17_1,Mumbai City,maharashtra,2026-11-14,0.485938,-0.969919
+IND.20.17_1,Mumbai City,maharashtra,2026-11-15,0.509008,-1.12543
+IND.20.17_1,Mumbai City,maharashtra,2026-11-16,0.483368,-0.87838
+IND.20.17_1,Mumbai City,maharashtra,2026-11-17,0.449574,-0.869582
+IND.20.17_1,Mumbai City,maharashtra,2026-11-18,0.459783,-0.845475
+IND.20.17_1,Mumbai City,maharashtra,2026-11-19,0.436105,-0.850677
+IND.20.17_1,Mumbai City,maharashtra,2026-11-20,0.483211,-0.833609
+IND.20.17_1,Mumbai City,maharashtra,2026-11-21,0.491209,-0.888926
+IND.20.17_1,Mumbai City,maharashtra,2026-11-22,0.510172,-0.944453
+IND.20.17_1,Mumbai City,maharashtra,2026-11-23,0.446625,-0.861592
+IND.20.17_1,Mumbai City,maharashtra,2026-11-24,0.460736,-0.874254
+IND.20.17_1,Mumbai City,maharashtra,2026-11-25,0.481506,-0.814567
+IND.20.17_1,Mumbai City,maharashtra,2026-11-26,0.468653,-0.816066
+IND.20.17_1,Mumbai City,maharashtra,2026-11-27,0.473292,-0.826098
+IND.20.17_1,Mumbai City,maharashtra,2026-11-28,0.438428,-0.890263
+IND.20.17_1,Mumbai City,maharashtra,2026-11-29,0.503288,-0.946934
+IND.20.17_1,Mumbai City,maharashtra,2026-11-30,0.443579,-0.83896
+IND.20.17_1,Mumbai City,maharashtra,2026-12-01,0.44211,-0.791705
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-01,0.334175,-0.805185
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-02,0.352255,-0.789537
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-03,0.359015,-0.814873
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-04,0.380074,-0.746403
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-05,0.368607,-0.850488
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-06,0.410708,-0.900805
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-07,0.350866,-0.79706
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-08,0.348939,-0.795495
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-09,0.369046,-0.779912
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-10,0.374782,-0.756132
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-11,0.443832,-0.808049
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-12,0.434095,-0.915656
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-13,0.35216,-0.820607
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-14,0.392942,-0.681035
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-15,0.371718,-0.693743
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-16,0.396017,-0.703337
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-17,0.412391,-0.651013
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-18,0.406556,-0.615591
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-19,0.411974,-0.780335
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-20,0.459236,-0.920942
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-21,0.394733,-0.743988
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-22,0.367257,-0.737995
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-23,0.362183,-0.727097
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-24,0.383155,-0.684958
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-25,0.340812,-0.701599
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-26,0.378937,-0.787729
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-27,0.436309,-0.885937
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-28,0.367869,-0.727901
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-29,0.370334,-0.703299
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-09-30,0.38921,-0.728604
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-01,0.406016,-0.826833
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-02,0.367771,-0.774377
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-03,0.393902,-0.735928
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-04,0.453436,-0.848551
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-05,0.369606,-0.735732
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-06,0.35208,-0.753458
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-07,0.390512,-0.698742
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-08,0.381183,-0.741002
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-09,0.424179,-0.79542
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-10,0.428361,-0.717104
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-11,0.421269,-0.776705
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-12,0.380328,-0.706657
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-13,0.35371,-0.724666
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-14,0.371091,-0.724073
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-15,0.384679,-0.673547
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-16,0.38661,-0.774364
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-17,0.372149,-0.840596
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-18,0.372795,-0.775295
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-19,0.310249,-0.668941
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-20,0.365883,-0.613315
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-21,0.363812,-0.676094
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-22,0.373913,-0.694937
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-23,0.427041,-0.750075
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-24,0.421882,-0.756954
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-25,0.45616,-0.832524
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-26,0.395918,-0.725264
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-27,0.39128,-0.691511
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-28,0.40822,-0.698401
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-29,0.386943,-0.709212
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-30,0.392203,-0.733644
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-10-31,0.420218,-0.762279
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-01,0.477059,-0.884517
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-02,0.377494,-0.769618
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-03,0.38108,-0.73657
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-04,0.399373,-0.764442
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-05,0.405603,-0.796324
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-06,0.407215,-0.774004
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-07,0.418291,-0.712085
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-08,0.341938,-0.534079
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-09,0.390327,-0.708241
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-10,0.43748,-0.754108
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-11,0.47532,-0.871197
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-12,0.463958,-0.90362
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-13,0.493231,-0.924743
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-14,0.496811,-0.959046
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-15,0.534944,-1.0995
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-16,0.451021,-0.910727
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-17,0.453745,-0.865411
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-18,0.46238,-0.842878
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-19,0.458166,-0.828615
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-20,0.500964,-0.815855
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-21,0.524471,-0.855663
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-22,0.527419,-0.927206
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-23,0.457959,-0.850258
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-24,0.467331,-0.867659
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-25,0.461041,-0.835032
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-26,0.48886,-0.795859
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-27,0.494136,-0.805254
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-28,0.5022,-0.826491
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-29,0.51356,-0.936662
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-11-30,0.44048,-0.84206
+IND.20.18_1,Mumbai Suburban,maharashtra,2026-12-01,0.418856,-0.814959
+IND.20.26_1,Pune,maharashtra,2026-09-01,0.571896,-0.567464
+IND.20.26_1,Pune,maharashtra,2026-09-02,0.581073,-0.560719
+IND.20.26_1,Pune,maharashtra,2026-09-03,0.59193,-0.581959
+IND.20.26_1,Pune,maharashtra,2026-09-04,0.621417,-0.50506
+IND.20.26_1,Pune,maharashtra,2026-09-05,0.601146,-0.61795
+IND.20.26_1,Pune,maharashtra,2026-09-06,0.726308,-0.585204
+IND.20.26_1,Pune,maharashtra,2026-09-07,0.59009,-0.557836
+IND.20.26_1,Pune,maharashtra,2026-09-08,0.590928,-0.553506
+IND.20.26_1,Pune,maharashtra,2026-09-09,0.612267,-0.53669
+IND.20.26_1,Pune,maharashtra,2026-09-10,0.58687,-0.544044
+IND.20.26_1,Pune,maharashtra,2026-09-11,0.703145,-0.548737
+IND.20.26_1,Pune,maharashtra,2026-09-12,0.728203,-0.621548
+IND.20.26_1,Pune,maharashtra,2026-09-13,0.553699,-0.619068
+IND.20.26_1,Pune,maharashtra,2026-09-14,0.553701,-0.520275
+IND.20.26_1,Pune,maharashtra,2026-09-15,0.573712,-0.49175
+IND.20.26_1,Pune,maharashtra,2026-09-16,0.618092,-0.481262
+IND.20.26_1,Pune,maharashtra,2026-09-17,0.595727,-0.467678
+IND.20.26_1,Pune,maharashtra,2026-09-18,0.584699,-0.437448
+IND.20.26_1,Pune,maharashtra,2026-09-19,0.61723,-0.575078
+IND.20.26_1,Pune,maharashtra,2026-09-20,0.756861,-0.623317
+IND.20.26_1,Pune,maharashtra,2026-09-21,0.592689,-0.546032
+IND.20.26_1,Pune,maharashtra,2026-09-22,0.581751,-0.5235
+IND.20.26_1,Pune,maharashtra,2026-09-23,0.574236,-0.515044
+IND.20.26_1,Pune,maharashtra,2026-09-24,0.60407,-0.464043
+IND.20.26_1,Pune,maharashtra,2026-09-25,0.500134,-0.542277
+IND.20.26_1,Pune,maharashtra,2026-09-26,0.607526,-0.559141
+IND.20.26_1,Pune,maharashtra,2026-09-27,0.717365,-0.60488
+IND.20.26_1,Pune,maharashtra,2026-09-28,0.575523,-0.520247
+IND.20.26_1,Pune,maharashtra,2026-09-29,0.566433,-0.507199
+IND.20.26_1,Pune,maharashtra,2026-09-30,0.616229,-0.501586
+IND.20.26_1,Pune,maharashtra,2026-10-01,0.672401,-0.560448
+IND.20.26_1,Pune,maharashtra,2026-10-02,0.575025,-0.567124
+IND.20.26_1,Pune,maharashtra,2026-10-03,0.611811,-0.518019
+IND.20.26_1,Pune,maharashtra,2026-10-04,0.746848,-0.555138
+IND.20.26_1,Pune,maharashtra,2026-10-05,0.559007,-0.546331
+IND.20.26_1,Pune,maharashtra,2026-10-06,0.579796,-0.525742
+IND.20.26_1,Pune,maharashtra,2026-10-07,0.587436,-0.501818
+IND.20.26_1,Pune,maharashtra,2026-10-08,0.595555,-0.52663
+IND.20.26_1,Pune,maharashtra,2026-10-09,0.660083,-0.559515
+IND.20.26_1,Pune,maharashtra,2026-10-10,0.581767,-0.563698
+IND.20.26_1,Pune,maharashtra,2026-10-11,0.637694,-0.560281
+IND.20.26_1,Pune,maharashtra,2026-10-12,0.562816,-0.52417
+IND.20.26_1,Pune,maharashtra,2026-10-13,0.537794,-0.540583
+IND.20.26_1,Pune,maharashtra,2026-10-14,0.592159,-0.503005
+IND.20.26_1,Pune,maharashtra,2026-10-15,0.597039,-0.461188
+IND.20.26_1,Pune,maharashtra,2026-10-16,0.657135,-0.50384
+IND.20.26_1,Pune,maharashtra,2026-10-17,0.661031,-0.551713
+IND.20.26_1,Pune,maharashtra,2026-10-18,0.603546,-0.544543
+IND.20.26_1,Pune,maharashtra,2026-10-19,0.484215,-0.494975
+IND.20.26_1,Pune,maharashtra,2026-10-20,0.515184,-0.464014
+IND.20.26_1,Pune,maharashtra,2026-10-21,0.565512,-0.474395
+IND.20.26_1,Pune,maharashtra,2026-10-22,0.593121,-0.475729
+IND.20.26_1,Pune,maharashtra,2026-10-23,0.664641,-0.512475
+IND.20.26_1,Pune,maharashtra,2026-10-24,0.654628,-0.524209
+IND.20.26_1,Pune,maharashtra,2026-10-25,0.697211,-0.591473
+IND.20.26_1,Pune,maharashtra,2026-10-26,0.569229,-0.551953
+IND.20.26_1,Pune,maharashtra,2026-10-27,0.576453,-0.506338
+IND.20.26_1,Pune,maharashtra,2026-10-28,0.582457,-0.524163
+IND.20.26_1,Pune,maharashtra,2026-10-29,0.579669,-0.516486
+IND.20.26_1,Pune,maharashtra,2026-10-30,0.621197,-0.50465
+IND.20.26_1,Pune,maharashtra,2026-10-31,0.6277,-0.554797
+IND.20.26_1,Pune,maharashtra,2026-11-01,0.717583,-0.643993
+IND.20.26_1,Pune,maharashtra,2026-11-02,0.582201,-0.564911
+IND.20.26_1,Pune,maharashtra,2026-11-03,0.602862,-0.514789
+IND.20.26_1,Pune,maharashtra,2026-11-04,0.652547,-0.511268
+IND.20.26_1,Pune,maharashtra,2026-11-05,0.701504,-0.500423
+IND.20.26_1,Pune,maharashtra,2026-11-06,0.781661,-0.399558
+IND.20.26_1,Pune,maharashtra,2026-11-07,0.718156,-0.412221
+IND.20.26_1,Pune,maharashtra,2026-11-08,0.636714,-0.239303
+IND.20.26_1,Pune,maharashtra,2026-11-09,0.707395,-0.391173
+IND.20.26_1,Pune,maharashtra,2026-11-10,0.802727,-0.388861
+IND.20.26_1,Pune,maharashtra,2026-11-11,0.912368,-0.434149
+IND.20.26_1,Pune,maharashtra,2026-11-12,0.88513,-0.482448
+IND.20.26_1,Pune,maharashtra,2026-11-13,0.886801,-0.531172
+IND.20.26_1,Pune,maharashtra,2026-11-14,0.91827,-0.537587
+IND.20.26_1,Pune,maharashtra,2026-11-15,1.06242,-0.572019
+IND.20.26_1,Pune,maharashtra,2026-11-16,0.758314,-0.603434
+IND.20.26_1,Pune,maharashtra,2026-11-17,0.726004,-0.593152
+IND.20.26_1,Pune,maharashtra,2026-11-18,0.698491,-0.606767
+IND.20.26_1,Pune,maharashtra,2026-11-19,0.701226,-0.585556
+IND.20.26_1,Pune,maharashtra,2026-11-20,0.778637,-0.538183
+IND.20.26_1,Pune,maharashtra,2026-11-21,0.738809,-0.641325
+IND.20.26_1,Pune,maharashtra,2026-11-22,0.821959,-0.632666
+IND.20.26_1,Pune,maharashtra,2026-11-23,0.674517,-0.6337
+IND.20.26_1,Pune,maharashtra,2026-11-24,0.713983,-0.621007
+IND.20.26_1,Pune,maharashtra,2026-11-25,0.742273,-0.553801
+IND.20.26_1,Pune,maharashtra,2026-11-26,0.710161,-0.574559
+IND.20.26_1,Pune,maharashtra,2026-11-27,0.745158,-0.554232
+IND.20.26_1,Pune,maharashtra,2026-11-28,0.722727,-0.605963
+IND.20.26_1,Pune,maharashtra,2026-11-29,0.811288,-0.638935
+IND.20.26_1,Pune,maharashtra,2026-11-30,0.640427,-0.642113
+IND.20.26_1,Pune,maharashtra,2026-12-01,0.61687,-0.616944
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-01,2.26389,0.819549
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-02,2.19543,0.766615
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-03,2.38912,0.899304
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-04,2.3769,1.08833
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-05,2.15787,0.658598
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-06,2.38149,0.720498
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-07,2.18877,0.773253
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-08,1.95458,0.528619
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-09,1.97879,0.616781
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-10,2.03194,0.547046
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-11,2.37925,0.802234
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-12,3.75331,2.04408
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-13,2.7449,1.07642
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-14,1.94528,0.540131
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-15,2.11923,0.724549
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-16,2.03721,0.656355
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-17,2.20824,0.771352
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-18,2.15848,0.601771
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-19,2.37141,0.724136
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-20,2.37087,0.774256
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-21,1.94748,0.42554
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-22,1.69305,0.201113
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-23,1.88699,0.461553
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-24,1.88479,0.489288
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-25,1.89773,0.371184
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-26,1.74557,0.267661
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-27,1.51351,0.0245528
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-28,1.43601,0.131655
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-29,1.36269,0.062847
+IND.29.18_1,Jaisalmer,rajasthan,2026-09-30,1.37013,0.0575588
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-01,1.59993,0.111458
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-02,1.50576,0.146432
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-03,1.71732,0.328865
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-04,1.30519,-0.171593
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-05,1.42736,0.10067
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-06,1.36045,0.0755505
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-07,1.07594,-0.19563
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-08,1.28032,0.00843749
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-09,1.11741,-0.300924
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-10,1.51615,0.126872
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-11,3.31324,1.81184
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-12,2.07655,0.750434
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-13,1.51924,0.250123
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-14,1.49098,0.23192
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-15,1.40301,0.122607
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-16,1.52789,0.147811
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-17,1.85267,0.328571
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-18,1.69366,0.333375
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-19,1.92796,0.653042
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-20,1.69716,0.293654
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-21,1.62956,0.286843
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-22,1.32943,0.0467862
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-23,1.73085,0.275909
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-24,1.61463,0.189004
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-25,1.71466,0.178304
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-26,1.57812,0.257709
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-27,1.54049,0.206095
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-28,1.25243,-0.000569014
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-29,1.05553,-0.0477319
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-30,1.40228,0.133545
+IND.29.18_1,Jaisalmer,rajasthan,2026-10-31,1.57056,0.113832
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-01,1.78125,0.237311
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-02,1.33167,0.0185238
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-03,1.55058,0.219639
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-04,1.55599,0.126977
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-05,1.34011,-0.0271216
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-06,1.38267,-0.109456
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-07,1.1521,-0.131897
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-08,1.11545,0.385271
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-09,1.79588,0.642713
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-10,3.77239,2.32708
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-11,3.49505,1.88401
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-12,2.96972,1.4222
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-13,2.63985,1.07845
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-14,2.43852,0.861638
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-15,2.34658,0.648025
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-16,2.07751,0.597306
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-17,2.2746,0.710976
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-18,2.28568,0.767683
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-19,2.10084,0.494875
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-20,1.89967,0.318388
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-21,2.19249,0.548628
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-22,2.05654,0.392072
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-23,1.98397,0.469336
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-24,1.84824,0.269338
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-25,1.75388,0.301477
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-26,1.66,0.208363
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-27,1.98152,0.475827
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-28,1.9871,0.488082
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-29,1.74164,0.170843
+IND.29.18_1,Jaisalmer,rajasthan,2026-11-30,1.53719,0.0723786
+IND.29.18_1,Jaisalmer,rajasthan,2026-12-01,1.66065,0.247944
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-01,1.35801,0.140556
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-02,1.47151,0.25708
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-03,1.66998,0.33104
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-04,1.72002,0.368188
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-05,2.12439,0.632232
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-06,2.02593,0.35827
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-07,1.80907,0.466695
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-08,1.80556,0.57257
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-09,1.4546,0.222662
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-10,1.2784,-0.00364404
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-11,1.83262,0.29201
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-12,1.89244,0.172576
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-13,1.62966,0.167741
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-14,1.61392,0.173153
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-15,1.39572,0.112722
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-16,1.27978,-0.112284
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-17,1.17817,-0.172032
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-18,1.34025,-0.00226535
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-19,1.54393,0.148241
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-20,1.7425,0.172928
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-21,1.08049,-0.131263
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-22,1.18021,0.0322518
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-23,1.23702,0.0588869
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-24,1.23967,0.0110104
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-25,1.79585,0.1311
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-26,1.83429,0.217762
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-27,1.91013,0.233264
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-28,1.3565,0.00474193
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-29,1.41694,0.111723
+IND.31.13_1,Nagapattinam,tamil nadu,2026-09-30,1.46464,0.0723992
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-01,1.89975,0.199318
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-02,1.64769,0.14504
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-03,1.72363,0.231243
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-04,1.82399,0.0916107
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-05,1.28717,0.0673262
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-06,1.21327,0.0232904
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-07,1.07669,-0.122614
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-08,1.27222,0.0914867
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-09,1.54665,0.0519497
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-10,1.71805,0.303009
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-11,1.6703,0.156955
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-12,1.28116,0.0669463
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-13,1.2756,0.0578062
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-14,1.14765,-0.0952346
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-15,1.4542,0.237974
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-16,1.44825,0.0536397
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-17,1.66123,0.148578
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-18,1.5072,0.169224
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-19,1.40036,0.109734
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-20,1.53579,0.0836511
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-21,1.27541,-0.0409585
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-22,1.27432,0.0503373
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-23,1.50621,0.14093
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-24,1.46416,-0.0302804
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-25,1.58659,-0.182964
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-26,1.31058,0.1015
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-27,1.18074,0.0502497
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-28,1.00951,-0.131017
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-29,1.09275,-0.0527978
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-30,1.63028,0.324288
+IND.31.13_1,Nagapattinam,tamil nadu,2026-10-31,1.54276,0.200457
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-01,1.54197,0.00800188
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-02,1.24809,0.116446
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-03,1.2054,0.10034
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-04,1.02631,-0.103431
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-05,1.24542,0.0269189
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-06,1.58626,0.0299528
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-07,1.05572,-0.121365
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-08,0.933349,-0.0864046
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-09,1.52606,-0.00236185
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-10,1.53109,-0.00495039
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-11,1.39187,-0.0171176
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-12,1.3693,0.070175
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-13,1.5648,0.0979358
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-14,1.58199,0.0704746
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-15,1.50293,-0.273669
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-16,1.3582,0.00647565
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-17,1.34149,0.0726149
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-18,1.1803,-0.154816
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-19,1.24007,-0.204943
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-20,1.5702,0.0210617
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-21,1.6582,0.0516763
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-22,1.71019,-0.0555325
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-23,1.28182,-0.178187
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-24,1.157,-0.397019
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-25,1.10769,-0.2638
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-26,1.1858,-0.177966
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-27,1.3881,-0.184261
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-28,1.70234,0.0422704
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-29,1.67403,-0.0949584
+IND.31.13_1,Nagapattinam,tamil nadu,2026-11-30,1.20276,-0.164601
+IND.31.13_1,Nagapattinam,tamil nadu,2026-12-01,1.20248,-0.146858
+IND.34.53_1,Mathura,uttar pradesh,2026-09-01,2.18529,1.01861
+IND.34.53_1,Mathura,uttar pradesh,2026-09-02,2.35134,1.19097
+IND.34.53_1,Mathura,uttar pradesh,2026-09-03,2.64937,1.46068
+IND.34.53_1,Mathura,uttar pradesh,2026-09-04,2.49172,1.48089
+IND.34.53_1,Mathura,uttar pradesh,2026-09-05,2.48706,1.33882
+IND.34.53_1,Mathura,uttar pradesh,2026-09-06,2.44069,1.17267
+IND.34.53_1,Mathura,uttar pradesh,2026-09-07,2.22968,1.05908
+IND.34.53_1,Mathura,uttar pradesh,2026-09-08,2.20166,1.05383
+IND.34.53_1,Mathura,uttar pradesh,2026-09-09,2.16292,1.03896
+IND.34.53_1,Mathura,uttar pradesh,2026-09-10,2.19719,1.0133
+IND.34.53_1,Mathura,uttar pradesh,2026-09-11,2.58667,1.35416
+IND.34.53_1,Mathura,uttar pradesh,2026-09-12,2.6023,1.39625
+IND.34.53_1,Mathura,uttar pradesh,2026-09-13,2.45639,1.22267
+IND.34.53_1,Mathura,uttar pradesh,2026-09-14,2.04962,0.929674
+IND.34.53_1,Mathura,uttar pradesh,2026-09-15,2.04592,0.917683
+IND.34.53_1,Mathura,uttar pradesh,2026-09-16,2.20225,1.07261
+IND.34.53_1,Mathura,uttar pradesh,2026-09-17,2.27864,1.17579
+IND.34.53_1,Mathura,uttar pradesh,2026-09-18,2.83194,1.63311
+IND.34.53_1,Mathura,uttar pradesh,2026-09-19,2.98357,1.75137
+IND.34.53_1,Mathura,uttar pradesh,2026-09-20,2.72534,1.41883
+IND.34.53_1,Mathura,uttar pradesh,2026-09-21,2.37259,1.1836
+IND.34.53_1,Mathura,uttar pradesh,2026-09-22,2.24994,1.11968
+IND.34.53_1,Mathura,uttar pradesh,2026-09-23,2.37354,1.20316
+IND.34.53_1,Mathura,uttar pradesh,2026-09-24,2.38338,1.23545
+IND.34.53_1,Mathura,uttar pradesh,2026-09-25,2.76845,1.57113
+IND.34.53_1,Mathura,uttar pradesh,2026-09-26,2.70931,1.5308
+IND.34.53_1,Mathura,uttar pradesh,2026-09-27,2.15422,0.970686
+IND.34.53_1,Mathura,uttar pradesh,2026-09-28,2.14414,1.0283
+IND.34.53_1,Mathura,uttar pradesh,2026-09-29,2.06464,0.949151
+IND.34.53_1,Mathura,uttar pradesh,2026-09-30,2.15958,0.989162
+IND.34.53_1,Mathura,uttar pradesh,2026-10-01,2.76951,1.47493
+IND.34.53_1,Mathura,uttar pradesh,2026-10-02,2.33944,1.17368
+IND.34.53_1,Mathura,uttar pradesh,2026-10-03,2.34834,1.17685
+IND.34.53_1,Mathura,uttar pradesh,2026-10-04,2.41504,1.07101
+IND.34.53_1,Mathura,uttar pradesh,2026-10-05,2.07782,0.847891
+IND.34.53_1,Mathura,uttar pradesh,2026-10-06,2.11841,0.914427
+IND.34.53_1,Mathura,uttar pradesh,2026-10-07,2.02806,0.839254
+IND.34.53_1,Mathura,uttar pradesh,2026-10-08,2.14082,0.935616
+IND.34.53_1,Mathura,uttar pradesh,2026-10-09,2.53518,1.22552
+IND.34.53_1,Mathura,uttar pradesh,2026-10-10,2.62461,1.39275
+IND.34.53_1,Mathura,uttar pradesh,2026-10-11,2.07327,0.800022
+IND.34.53_1,Mathura,uttar pradesh,2026-10-12,2.14245,0.945752
+IND.34.53_1,Mathura,uttar pradesh,2026-10-13,2.05851,0.894991
+IND.34.53_1,Mathura,uttar pradesh,2026-10-14,1.93383,0.740878
+IND.34.53_1,Mathura,uttar pradesh,2026-10-15,1.94542,0.762947
+IND.34.53_1,Mathura,uttar pradesh,2026-10-16,2.19336,0.924223
+IND.34.53_1,Mathura,uttar pradesh,2026-10-17,2.39987,1.09667
+IND.34.53_1,Mathura,uttar pradesh,2026-10-18,2.00367,0.885027
+IND.34.53_1,Mathura,uttar pradesh,2026-10-19,2.00781,0.954362
+IND.34.53_1,Mathura,uttar pradesh,2026-10-20,2.18026,1.07919
+IND.34.53_1,Mathura,uttar pradesh,2026-10-21,2.0673,0.939456
+IND.34.53_1,Mathura,uttar pradesh,2026-10-22,2.17713,1.02283
+IND.34.53_1,Mathura,uttar pradesh,2026-10-23,2.55858,1.31839
+IND.34.53_1,Mathura,uttar pradesh,2026-10-24,3.03046,1.64438
+IND.34.53_1,Mathura,uttar pradesh,2026-10-25,2.88898,1.47205
+IND.34.53_1,Mathura,uttar pradesh,2026-10-26,2.22246,0.974317
+IND.34.53_1,Mathura,uttar pradesh,2026-10-27,2.07255,0.87426
+IND.34.53_1,Mathura,uttar pradesh,2026-10-28,2.2216,0.964735
+IND.34.53_1,Mathura,uttar pradesh,2026-10-29,1.63957,0.527893
+IND.34.53_1,Mathura,uttar pradesh,2026-10-30,2.22961,0.893455
+IND.34.53_1,Mathura,uttar pradesh,2026-10-31,2.52038,1.16879
+IND.34.53_1,Mathura,uttar pradesh,2026-11-01,2.57851,1.07741
+IND.34.53_1,Mathura,uttar pradesh,2026-11-02,2.09726,0.825796
+IND.34.53_1,Mathura,uttar pradesh,2026-11-03,2.07396,0.83228
+IND.34.53_1,Mathura,uttar pradesh,2026-11-04,2.12027,0.86358
+IND.34.53_1,Mathura,uttar pradesh,2026-11-05,2.28385,0.937751
+IND.34.53_1,Mathura,uttar pradesh,2026-11-06,3.05112,1.51031
+IND.34.53_1,Mathura,uttar pradesh,2026-11-07,3.25893,1.62056
+IND.34.53_1,Mathura,uttar pradesh,2026-11-08,1.29591,0.490751
+IND.34.53_1,Mathura,uttar pradesh,2026-11-09,2.63664,1.49602
+IND.34.53_1,Mathura,uttar pradesh,2026-11-10,2.47017,1.19859
+IND.34.53_1,Mathura,uttar pradesh,2026-11-11,2.99437,1.49635
+IND.34.53_1,Mathura,uttar pradesh,2026-11-12,2.49117,1.09845
+IND.34.53_1,Mathura,uttar pradesh,2026-11-13,2.79006,1.39715
+IND.34.53_1,Mathura,uttar pradesh,2026-11-14,2.81624,1.54582
+IND.34.53_1,Mathura,uttar pradesh,2026-11-15,2.83134,1.52289
+IND.34.53_1,Mathura,uttar pradesh,2026-11-16,2.51871,1.22068
+IND.34.53_1,Mathura,uttar pradesh,2026-11-17,2.41244,1.07562
+IND.34.53_1,Mathura,uttar pradesh,2026-11-18,2.54515,1.19006
+IND.34.53_1,Mathura,uttar pradesh,2026-11-19,2.38781,1.04359
+IND.34.53_1,Mathura,uttar pradesh,2026-11-20,2.68967,1.31446
+IND.34.53_1,Mathura,uttar pradesh,2026-11-21,2.89113,1.4779
+IND.34.53_1,Mathura,uttar pradesh,2026-11-22,3.01105,1.56164
+IND.34.53_1,Mathura,uttar pradesh,2026-11-23,2.84194,1.49535
+IND.34.53_1,Mathura,uttar pradesh,2026-11-24,2.72019,1.37263
+IND.34.53_1,Mathura,uttar pradesh,2026-11-25,2.23663,0.907876
+IND.34.53_1,Mathura,uttar pradesh,2026-11-26,2.3327,1.02071
+IND.34.53_1,Mathura,uttar pradesh,2026-11-27,2.47165,1.14175
+IND.34.53_1,Mathura,uttar pradesh,2026-11-28,2.49936,1.16628
+IND.34.53_1,Mathura,uttar pradesh,2026-11-29,2.58777,1.17667
+IND.34.53_1,Mathura,uttar pradesh,2026-11-30,2.38817,1.07321
+IND.34.53_1,Mathura,uttar pradesh,2026-12-01,2.28396,0.980879
