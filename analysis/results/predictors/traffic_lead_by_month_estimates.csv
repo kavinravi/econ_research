@@ -1,0 +1,7 @@
+car_traffic_of,change,areas,months,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+this month,within state and month,353,7,dy,cars_this_month,0.0715984,0.0113527,0.0479892,0.0952075,2.96768e-06,0.0388109,2465,154,22,0
+the month before,within state and month,353,7,dy,cars_the_month_before,-0.00796448,0.0107756,-0.0303736,0.0144447,0.468016,0.000522215,2465,154,22,0.510102
+the month after,within state and month,353,7,dy,cars_the_month_after,0.0228221,0.00839985,0.00535364,0.0402905,0.0129144,0.00451535,2465,154,22,0.0408082
+this month,"within state and month, own average growth removed",353,7,dy,cars_this_month,0.0733674,0.0116339,0.0491733,0.0975614,2.97035e-06,0.0390497,2465,154,22,0
+the month before,"within state and month, own average growth removed",353,7,dy,cars_the_month_before,-0.0064404,0.0104862,-0.0282477,0.0153669,0.545695,0.00032612,2465,154,22,0.577716
+the month after,"within state and month, own average growth removed",353,7,dy,cars_the_month_after,0.0243052,0.00875008,0.0061084,0.042502,0.0112788,0.00494813,2465,154,22,0.0308062
