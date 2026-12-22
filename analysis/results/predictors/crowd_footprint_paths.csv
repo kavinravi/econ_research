@@ -1,0 +1,85 @@
+event,district,year,quarter,series,quarters_after,level_against_quiet_years,quiet_years
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,transactions,0,0.0837474,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,transactions,1,0.163545,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,transactions,2,0.212205,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,transactions,3,0.145406,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered users,0,-0.00761042,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered users,1,-0.00268816,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered users,2,-0.00695108,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered users,3,-0.00084262,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered merchants,0,0.822308,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered merchants,1,0.860123,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered merchants,2,0.813781,6
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,registered merchants,3,0.812743,6
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,transactions,0,0.0225457,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,transactions,1,0.0503854,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,transactions,2,0.101219,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,transactions,3,0.0715078,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered users,0,0.0123323,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered users,1,0.0217098,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered users,2,0.0286895,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered users,3,0.0351028,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered merchants,0,-0.0916402,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered merchants,1,-0.109185,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered merchants,2,-0.0223365,7
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,registered merchants,3,0.00836067,7
+Maha Kumbh 2025,prayagraj district,2025,1,transactions,0,0.16289,6
+Maha Kumbh 2025,prayagraj district,2025,1,transactions,1,0.104539,6
+Maha Kumbh 2025,prayagraj district,2025,1,transactions,2,0.0433882,6
+Maha Kumbh 2025,prayagraj district,2025,1,transactions,3,0.0603778,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered users,0,0.00585732,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered users,1,0.014086,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered users,2,0.0165717,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered users,3,0.0277881,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered merchants,0,0.0580324,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered merchants,1,0.0786506,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered merchants,2,0.0936782,6
+Maha Kumbh 2025,prayagraj district,2025,1,registered merchants,3,0.153828,6
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,transactions,0,0.200691,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,transactions,1,0.235033,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,transactions,2,0.213559,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,transactions,3,0.165324,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered users,0,0.0144669,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered users,1,0.018733,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered users,2,0.0244562,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered users,3,0.0250238,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered merchants,0,0.321253,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered merchants,1,0.348346,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered merchants,2,0.208137,4
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,registered merchants,3,0.300085,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,transactions,0,0.100428,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,transactions,1,-0.0292154,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,transactions,2,-0.0329294,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,transactions,3,-0.0520361,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered users,0,0.00175606,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered users,1,-0.0016451,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered users,2,-0.00442393,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered users,3,-0.00773286,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered merchants,0,-0.165814,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered merchants,1,-0.099945,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered merchants,2,-0.015155,4
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,registered merchants,3,0.021694,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,transactions,0,0.145145,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,transactions,1,0.007913,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,transactions,2,0.00411727,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,transactions,3,0.00057923,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered users,0,0.0016165,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered users,1,-0.000774082,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered users,2,-0.000766874,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered users,3,-0.00295874,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered merchants,0,-0.109969,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered merchants,1,-0.068382,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered merchants,2,-0.0647124,4
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,registered merchants,3,-0.0473397,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,transactions,0,0.15058,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,transactions,1,-0.00590977,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,transactions,2,-0.00387516,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,transactions,3,,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered users,0,0.00119621,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered users,1,-0.0179954,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered users,2,-0.0363448,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered users,3,,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered merchants,0,-0.151079,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered merchants,1,-0.114584,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered merchants,2,-0.0937304,4
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,registered merchants,3,,4

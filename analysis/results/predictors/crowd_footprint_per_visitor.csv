@@ -1,0 +1,8 @@
+event,district,year,quarter,reported_attendance,attendance_basis,transactions_in_the_quarter,lift_in_logs,extra_transactions,extra_transactions_per_100_attendees
+Kumbh Mela 2019 (Ardh Kumbh),prayagraj district,2019,1,2.295e+08,official claim,2.95157e+06,0.0837474,237119,0.10332
+Haridwar Kumbh Mela 2021,haridwar district,2021,2,9.15873e+06,official claim,5.58369e+06,0.0225457,124479,1.35913
+Maha Kumbh 2025,prayagraj district,2025,1,6.6e+08,official claim,9.88946e+07,0.16289,1.48654e+07,2.25233
+Medaram Sammakka Saralamma Jatara 2020,mulugu district,2020,1,1.5e+07,press estimate,561427,0.200691,102087,0.680579
+Medaram Sammakka Saralamma Jatara 2022,mulugu district,2022,1,1.35e+07,official claim,3.28064e+06,0.100428,313466,2.32197
+Medaram Sammakka Saralamma Jatara 2024,mulugu district,2024,1,1.45e+07,official claim,8.35298e+06,0.145145,1.12852e+06,7.78286
+Medaram Sammakka Saralamma Jatara 2026,mulugu district,2026,1,1.5e+07,official claim,1.49746e+07,0.15058,2.09333e+06,13.9555
