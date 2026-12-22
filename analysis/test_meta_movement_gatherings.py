@@ -36,7 +36,16 @@ it has lorries at toll plazas:
               log UPI transactions across all apps beside it as its size; state effects
   expected    positive, and from lorries more than from cars
 
+A third check, also fixed before its run. If visitors who stay the night are counted, weekends
+should raise the share more where visitors go than elsewhere:
+  outcome     the daily share, as in the first check
+  term        a weekend night (the days Meta dates Friday and Saturday, since its day runs about
+              13:00 to 13:00 in India) in a district of the most visitor-dependent fifth by
+              places to stay per resident (`test_visitors.areas`); district and state-by-day effects
+  expected    positive
+
 Tables written:
+  weekends    the weekend term for each share, with the most visited fifth and with the rank
   through_traffic  the level of the share on lorry and car crossings, size held fixed
   estimates   the three terms for each of the three shares, with stand-in ranges
   hosts       each gathering: the host's share during it and in the week after, against its other
@@ -54,6 +63,7 @@ import pandas as pd
 
 from predictors import DATA, Within, log_idea, save_tests
 from test_traffic_all_upi import CLASSES, districts, monthly
+from test_visitors import areas
 
 SHARES = {"100+": "far", "[10, 100)": "mid", "0": "home"}
 NAMES = {"far": "100 km or more from home", "mid": "10 to 100 km from home", "home": "at home"}
@@ -138,9 +148,29 @@ def through_traffic():
     return pd.DataFrame(rows)
 
 
+def weekends(d):
+    """Does a weekend night raise the share more in districts that live on visitors?"""
+    u, _ = districts()
+    cross = pd.read_csv(DATA / "meta_movement" / "district_crosswalk.csv")
+    cross = cross[cross.has_data][["state", "district", "gadm_id"]].rename(columns={"district": "pulse_district"})
+    u = u.merge(cross, on=["state", "pulse_district"], how="left").dropna(subset=["gadm_id", "polygon_name"])
+    rank = areas().drop_duplicates("unit").set_index("unit")["rank"]
+    link = u.assign(unit=u.state + "|" + u.polygon_name)[["gadm_id", "unit"]].drop_duplicates()
+    d = d.assign(rank=d.gadm_id.map(link.assign(rank=link.unit.map(rank)).groupby("gadm_id")["rank"].mean())).dropna(subset=["rank", "far", "mid", "home"])
+    weekend = d.day.dt.dayofweek.isin([4, 5]).astype(float)
+    d = d.assign(weekend_top=weekend * (d["rank"] > 0.8), weekend_rank=weekend * (d["rank"] - 0.5))
+    d = d[d.groupby("sd").gadm_id.transform("size") > 1]
+    rows = []
+    for outcome in ("far", "mid", "home"):
+        for term, name in (("weekend_top", "weekend night in the most visited fifth of districts"), ("weekend_rank", "weekend night x rank by places to stay per resident")):
+            rows.append(Within(d, outcome, term, absorb=("gadm_id", "sd"), cluster="state").row(share=NAMES[outcome], weekend_term=name, districts=d.gadm_id.nunique(), days=d.day.nunique()))
+    return pd.DataFrame(rows)
+
+
 def main():
     road = through_traffic()
     d, g = daily(), events()
+    week = weekends(d)
     used = g.dropna(subset=["gadm_id"])
     hosts = sorted(used.gadm_id.unique())
     d = d[d.state.isin(d[d.gadm_id.isin(hosts)].state.unique())]
@@ -180,13 +210,15 @@ def main():
     label = used.drop_duplicates("gadm_id").set_index("gadm_id").host_district
     paths = gap[gap.gadm_id.isin(hosts)].assign(host_district=lambda x: x.gadm_id.map(label), day=lambda x: x.day.dt.date)[["gadm_id", "host_district", "state", "day", "far", "far_gap"]]
     paths = paths.rename(columns={"far": "share_far", "far_gap": "share_far_against_state"}).sort_values(["gadm_id", "day"])
-    save_tests("meta_movement_gatherings", estimates=e, hosts=each, paths=paths, through_traffic=road)
+    save_tests("meta_movement_gatherings", estimates=e, hosts=each, paths=paths, through_traffic=road, weekends=week)
     pd.set_option("display.width", 250)
     print(g[["event", "host_district", "start_date", "end_date", "gadm_id"]].to_string(index=False))
     print(e[["share", "days", "estimate", "ci_low", "ci_high", "p", "stand_in_low", "stand_in_high", "p_stand_in", "n", "hosts", "clusters"]].round(4).to_string(index=False))
     print(each.round(3).to_string(index=False))
     print(road[["share", "crossings", "model", "estimate", "ci_low", "ci_high", "p", "partial_r2", "n", "clusters"]].round(4).to_string(index=False))
     lorries = road[road.share.eq(NAMES["far"]) & road.crossings.eq("lorry crossings")].set_index("model")
+    print(week[["share", "weekend_term", "estimate", "ci_low", "ci_high", "p", "n", "districts", "clusters"]].round(4).to_string(index=False))
+    top = week[week.weekend_term.str.contains("fifth")].set_index("share")
     far = e[e.share.eq(NAMES["far"])].set_index("days")
     during, after, before = far.loc[TERMS["during"]], far.loc[TERMS["after"]], far.loc[TERMS["before"]]
     best = min(during.p_stand_in, after.p_stand_in)
@@ -198,7 +230,10 @@ def main():
              f"the share at home during a gathering {e[e.share.eq(NAMES['home']) & e.days.eq(TERMS['during'])].estimate.iloc[0]:.3f}; a district's share on an ordinary day is about {each.share_far_other_days.median():.2f} points; "
              f"second check: the September level of the share rises {lorries.loc['alone'].estimate:.3f} points per log point of lorry crossings at the district's toll plazas with its UPI transactions held fixed "
              f"({lorries.loc['alone'].ci_low:.3f} to {lorries.loc['alone'].ci_high:.3f}; {int(lorries.loc['alone'].n)} districts), and {lorries.loc['lorries and cars together'].estimate:.3f} with car crossings beside it, "
-             "so the share counts long-distance travellers present in a district")
+             "so the share counts long-distance travellers present in a district; "
+             f"third check, no signal: a weekend night raises the share in the most visited fifth of districts by {top.loc[NAMES['far']].estimate:.3f} more than elsewhere "
+             f"({top.loc[NAMES['far']].ci_low:.3f} to {top.loc[NAMES['far']].ci_high:.3f}), while the share 10 to 100 km from home rises {top.loc[NAMES['mid']].estimate:.3f} "
+             f"({top.loc[NAMES['mid']].ci_low:.3f} to {top.loc[NAMES['mid']].ci_high:.3f})")
 
 
 if __name__ == "__main__":

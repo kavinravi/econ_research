@@ -1,0 +1,7 @@
+share,weekend_term,districts,days,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+100 km or more from home,weekend night in the most visited fifth of districts,639,92,far,weekend_top,0.00590216,0.00944474,-0.0133866,0.0251909,0.536751,4.02595e-05,58788,639,31
+100 km or more from home,weekend night x rank by places to stay per resident,639,92,far,weekend_rank,0.0199167,0.0133228,-0.00729213,0.0471255,0.145378,0.000202006,58788,639,31
+10 to 100 km from home,weekend night in the most visited fifth of districts,639,92,mid,weekend_top,0.048192,0.0134325,0.0207591,0.0756249,0.00116899,0.000492812,58788,639,31
+10 to 100 km from home,weekend night x rank by places to stay per resident,639,92,mid,weekend_rank,0.0995626,0.0198261,0.0590723,0.140053,2.19063e-05,0.000926847,58788,639,31
+at home,weekend night in the most visited fifth of districts,639,92,home,weekend_top,-0.017443,0.0201862,-0.0586688,0.0237828,0.394388,2.63649e-05,58788,639,31
+at home,weekend night x rank by places to stay per resident,639,92,home,weekend_rank,-0.0713992,0.0280806,-0.128747,-0.014051,0.016399,0.00019465,58788,639,31
