@@ -1,0 +1,9 @@
+check,term_shown,districts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+beside the rural share in every month,two-wheelers registered,607,dy,d_bikes,0.0555551,0.0128177,0.0292992,0.0818111,0.000170511,0.0778488,3013,144,29
+more rural half of each state,two-wheelers registered,314,dy,d_bikes,0.0588151,0.0184615,0.0206246,0.0970056,0.00411566,0.0878264,1548,115,24
+less rural half of each state,two-wheelers registered,282,dy,d_bikes,0.048711,0.00901027,0.0299159,0.0675061,2.72172e-05,0.0600416,1405,103,21
+"months either side, all three together",this month's registrations,603,dy,d_bikes,0.0869646,0.0138618,0.0585699,0.115359,8.79112e-07,0.147623,1800,86,29
+"months either side, all three together",the month before's,603,dy,d_bikes_before,0.0357093,0.00778773,0.0197569,0.0516618,8.611e-05,0.0342809,1800,86,29
+"months either side, all three together",the month after's,603,dy,d_bikes_after,0.0194057,0.00762673,0.00378307,0.0350284,0.0167451,0.00806581,1800,86,29
+beside car traffic at the district's toll plazas,two-wheelers registered,346,dy,d_bikes,0.0552011,0.0152643,0.0232525,0.0871498,0.00183877,0.096548,1719,97,20
+beside car traffic at the district's toll plazas,car traffic,346,dy,d_cars,0.0208425,0.0111892,-0.00257678,0.0442617,0.0780358,0.0125157,1719,97,20

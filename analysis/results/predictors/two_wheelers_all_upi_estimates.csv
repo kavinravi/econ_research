@@ -1,0 +1,4 @@
+registered,model,districts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+two-wheelers,alone,607,dy,d_bikes,0.0598446,0.0137455,0.0316882,0.088001,0.000161713,0.0887668,3013,144,29,0.00020004
+two-wheelers,beside cars registered,478,dy,d_bikes,0.0636964,0.0176944,0.0274511,0.0999417,0.00121488,0.0794752,2316,142,29,
+cars,beside two-wheelers registered,478,dy,d_cars_registered,-0.00155862,0.00695357,-0.0158024,0.0126851,0.82427,4.52616e-05,2316,142,29,
