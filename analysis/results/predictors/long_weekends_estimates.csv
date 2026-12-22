@@ -1,0 +1,9 @@
+period,outcome,districts,estimate,placebo_low,placebo_high,p,n,clusters
+2019 to 2026,transactions,most visited fifth,-0.00600984,-0.0142691,0.0146976,0.407407,22691,34
+2019 to 2026,transactions,most visited twentieth,-0.00303522,-0.011682,0.0121616,0.612613,22691,34
+2019 to 2026,phones present,most visited fifth,-0.00247844,-0.0214313,0.0222594,0.843844,20965,34
+2019 to 2026,phones present,most visited twentieth,-0.010176,-0.0231796,0.0247567,0.417417,20965,34
+2022 to 2026,transactions,most visited fifth,-0.00139801,-0.00508718,0.0053534,0.654655,13907,34
+2022 to 2026,transactions,most visited twentieth,0.00565991,-0.00837245,0.00769349,0.187187,13907,34
+2022 to 2026,phones present,most visited fifth,-0.0063448,-0.0259739,0.0311823,0.711712,13398,34
+2022 to 2026,phones present,most visited twentieth,-0.00994994,-0.0248253,0.0281527,0.494494,13398,34

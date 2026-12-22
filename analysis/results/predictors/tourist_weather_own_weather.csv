@@ -1,0 +1,9 @@
+period,weather,moves,compared,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+2019 to 2026,a quarter one standard deviation wetter than normal,transactions,most visited fifth against the rest of the state,732,dy,x,-0.00491118,0.00361013,-0.0122561,0.00243369,0.182928,0.00038153,22691,1054,34,0.192639
+2019 to 2026,a quarter one standard deviation wetter than normal,phones present,most visited fifth against the rest of the state,721,dx,x,-0.000946976,0.00412934,-0.00934818,0.00745423,0.820029,5.47033e-06,20940,987,34,0.813963
+2019 to 2026,a quarter one degree hotter than usual,transactions,most visited fifth against the rest of the state,729,dy,x,0.0130864,0.00301614,0.00694274,0.0192301,0.000134021,0.00226733,22598,1023,33,0
+2019 to 2026,a quarter one degree hotter than usual,phones present,most visited fifth against the rest of the state,719,dx,x,0.0143922,0.00386037,0.00652887,0.0222555,0.000746647,0.00105462,20916,975,33,0.00440088
+2022 to 2026,a quarter one standard deviation wetter than normal,transactions,most visited fifth against the rest of the state,732,dy,x,-0.0012864,0.00196592,-0.00528609,0.0027133,0.517422,0.000127265,13907,646,34,0.529306
+2022 to 2026,a quarter one standard deviation wetter than normal,phones present,most visited fifth against the rest of the state,720,dx,x,0.00407279,0.00523641,-0.00658077,0.0147264,0.442238,9.51694e-05,13389,637,34,0.458292
+2022 to 2026,a quarter one degree hotter than usual,transactions,most visited fifth against the rest of the state,729,dy,x,0.00345953,0.00130647,0.000798332,0.00612072,0.0124649,0.000916756,13850,627,33,0.00940188
+2022 to 2026,a quarter one degree hotter than usual,phones present,most visited fifth against the rest of the state,718,dx,x,0.00777387,0.00408933,-0.000555824,0.0161036,0.066339,0.00034208,13365,625,33,0.0886177
