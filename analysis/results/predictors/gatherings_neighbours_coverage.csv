@@ -1,0 +1,9 @@
+gatherings,ring,districts_near,district_months_near,districts_in_sample,hosts
+tier 1,up to 150 km,142,358,660,9
+tier 1,up to 75 km,39,82,660,9
+tier 1,75 to 150 km,114,289,660,9
+tier 1,150 to 300 km,264,844,660,9
+all gatherings,up to 150 km,316,722,660,30
+all gatherings,up to 75 km,107,194,660,30
+all gatherings,75 to 150 km,247,573,660,30
+all gatherings,150 to 300 km,484,1366,660,30
