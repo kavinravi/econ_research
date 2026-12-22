@@ -33,7 +33,8 @@ Tables written:
   estimates   the lift for tier 1, all, tier 2 and short gatherings, with stand-in ranges
   bumps       each gathering: the host in its main month against the months either side
   timing, leave_out, traffic   the three checks
-  tally       in how many gatherings the host stands above the months either side, with a sign test
+  tally       in how many host-months the host stands above the months either side, with a sign test
+              (two gatherings in the same district and main month count once)
   hosts       the list as used, with the district label each host was matched to
 
 Run from the analysis directory:
@@ -115,13 +116,20 @@ def stand_ins(a, e, hosts, others, rng):
     return np.array(out)
 
 
+def host_months(g):
+    """One row for each host district and main month: two gatherings in the same district and month are one observation."""
+    return g[g.in_panel].groupby(["unit", "main_month"], as_index=False, sort=False).agg(
+        event=("event", " and ".join), state=("state", "first"), state_key=("state_key", "first"), host_district=("host_district", "first"), tier=("tier", "min"), days=("days", "max"),
+        attendance=("attendance", lambda x: x.sum(min_count=1)))
+
+
 def bumps(a, g):
     """Each gathering's main month against the two months either side, host less the average of its state's other districts."""
     wide = a.pivot(index="unit", columns="m", values="log_upi")
     state = a.drop_duplicates("unit").set_index("unit").state
     hosts = set(g.unit)
     rows = []
-    for r in g[g.in_panel].itertuples():
+    for r in host_months(g).itertuples():
         m = 2026 * 12 + r.main_month - 1
         if m - 1 not in wide or m + 1 not in wide:
             continue
@@ -168,7 +176,7 @@ def traffic(g, polygon_of):
     t["state"] = t.unit.str.split("|").str[0]
     host_polygons = {polygon_of[x] for x in g[g.in_panel].unit if x in polygon_of}
     rows = []
-    for r in g[g.in_panel].itertuples():
+    for r in host_months(g).itertuples():
         unit, m = polygon_of.get(r.unit), 2026 * 12 + r.main_month - 1
         row = {"event": r.event, "state": r.state, "host_district": r.host_district, "tier": r.tier, "main_month": r.main_month, "days": r.days}
         into, out = (t[t.m == month] for month in (m, m + 1))
@@ -186,10 +194,10 @@ def tally(each, roads):
     """Hosts above the months either side: counts, a sign test, and where each host ranks among its state's other districts."""
     groups = {"all gatherings on the list": each, "tier 1 gatherings": each[each.tier.eq(1)], "gatherings of at most 16 days": each[each.days.le(16)],
               "gatherings of more than 16 days": each[each.days.gt(16)]}
-    rows = [{"gatherings": name, "measure": "all-app UPI transactions", "gatherings_counted": len(x), "above": int((x.bump > 0).sum()), "p_sign": binomtest(int((x.bump > 0).sum()), len(x)).pvalue, "median_bump": x.bump.median(),
+    rows = [{"gatherings": name, "measure": "all-app UPI transactions", "host_months": len(x), "above": int((x.bump > 0).sum()), "p_sign": binomtest(int((x.bump > 0).sum()), len(x)).pvalue, "median_bump": x.bump.median(),
              "mean_bump": x.bump.mean(), "mean_share_of_others_below": x.share_of_others_below.mean()} for name, x in groups.items()]
     for column, measure in (("cars_bump", "car crossings at the host's toll plazas"), ("goods_bump", "goods crossings at the host's toll plazas")):
-        rows.append({"gatherings": "hosts with a toll plaza", "measure": measure, "gatherings_counted": len(roads), "above": int((roads[column] > 0).sum()), "p_sign": binomtest(int((roads[column] > 0).sum()), len(roads)).pvalue,
+        rows.append({"gatherings": "hosts with a toll plaza", "measure": measure, "host_months": len(roads), "above": int((roads[column] > 0).sum()), "p_sign": binomtest(int((roads[column] > 0).sum()), len(roads)).pvalue,
                      "median_bump": roads[column].median(), "mean_bump": roads[column].mean(), "correlation_with_payments_bump": roads[column].corr(roads.bump, method="spearman")})
     return pd.DataFrame(rows)
 
@@ -236,7 +244,7 @@ def main():
              f"{int(main_row.hosts)} host districts of tier 1 gatherings ({int(every_row.hosts)} of all listed), against the other districts of their states", "April-October 2026, by month",
              "log all-app UPI transactions on the share of the month inside a tier 1 gathering, district and state-by-month effects; other districts of the state standing in for the hosts",
              {**main_row.to_dict(), "p": main_row.p_stand_in}, "promising" if main_row.p_stand_in < 0.05 and main_row.estimate > 0 else "weak" if main_row.p_stand_in < 0.10 and main_row.estimate > 0 else "no signal",
-             f"all {int(every_row.hosts)} hosts {every_row.estimate:.3f} (stand-in p {every_row.p_stand_in:.3f}); {int((each.bump > 0).sum())} of {len(each)} gatherings with the host above the two months either side "
+             f"all {int(every_row.hosts)} hosts {every_row.estimate:.3f} (stand-in p {every_row.p_stand_in:.3f}); in {int((each.bump > 0).sum())} of {len(each)} host-months the host stands above the two months either side "
              f"(median {each.bump.median():.3f}), {int((short.bump > 0).sum())} of {len(short)} for gatherings of at most 16 days; with each host left out in turn the tier 1 estimate stays between "
              f"{without[without.gatherings.eq('tier 1 gatherings')].estimate.min():.3f} and {without[without.gatherings.eq('tier 1 gatherings')].estimate.max():.3f}; car crossings at the host's plazas rose in "
              f"{int((roads.cars_bump > 0).sum())} of {len(roads)} main months (median {roads.cars_bump.median():.3f}) and goods crossings in {int((roads.goods_bump > 0).sum())} (median {roads.goods_bump.median():.3f}); "
