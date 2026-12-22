@@ -1,0 +1,5 @@
+# The downloads (raw/, about 1.7 GB: Wikipedia table dumps, Wikidata records and page-view replies) are not kept
+# in the repository: analysis/fetch_wikipedia_pageviews.py downloads them again, and sources_rows.csv lists each
+# address and hash. Every table built from them is here, so the test runs from a clone.
+raw/
+*.part

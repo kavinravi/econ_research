@@ -1,0 +1,37 @@
+polygons,change,page_views,views_measured,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+all polygons,quarter on quarter,all articles,same period,726,dy,views_all_1,0.0141832,0.00666367,0.000625875,0.0277406,0.0408561,0.000709515,24679,1156,34,0.0256051
+all polygons,quarter on quarter,all articles,a quarter earlier,726,dy,earlier,-0.00583712,0.0049645,-0.0159375,0.00426324,0.248099,0.000121036,23955,1122,34,0.282857
+all polygons,quarter on quarter,all articles,the following period,726,dy,later,-0.00131069,0.00356647,-0.00856671,0.00594534,0.71559,5.99525e-06,23953,1122,34,0.709142
+all polygons,quarter on quarter,destination articles,same period,570,dy,views_dest_1,0.0157063,0.00612021,0.00325466,0.028158,0.0150043,0.00124193,19376,1156,34,0.0060012
+all polygons,quarter on quarter,destination articles,a quarter earlier,570,dy,earlier,-0.00544502,0.00471169,-0.015031,0.00414099,0.256127,0.000149955,18807,1122,34,0.286857
+all polygons,quarter on quarter,destination articles,the following period,570,dy,later,-0.0006289,0.00403058,-0.00882918,0.00757138,0.876958,1.95882e-06,18806,1122,34,0.884377
+all polygons,year on year,all articles,same period,726,dy4,views_all_4,0.0224124,0.00820287,0.00572352,0.0391013,0.0100251,0.00131647,22502,1054,34,0.00340068
+all polygons,year on year,all articles,a quarter earlier,726,dy4,earlier,0.0166978,0.00595718,0.00457782,0.0288178,0.00841255,0.000772819,21778,1020,34,0.00120024
+all polygons,year on year,all articles,the following period,726,dy4,later,0.000487122,0.00422002,-0.00809858,0.00907282,0.908803,5.81101e-07,19598,918,34,0.909982
+all polygons,year on year,destination articles,same period,570,dy4,views_dest_4,0.0178277,0.00618564,0.00524288,0.0304124,0.00689688,0.00128114,17667,1054,34,0.00160032
+all polygons,year on year,destination articles,a quarter earlier,570,dy4,earlier,0.010859,0.0038416,0.00304322,0.0186748,0.00792829,0.000495874,17098,1020,34,0.0090018
+all polygons,year on year,destination articles,the following period,570,dy4,later,-0.00144397,0.0049837,-0.0115834,0.00869545,0.773829,7.78124e-06,15387,918,34,0.780556
+most visitor-dependent fifth,quarter on quarter,all articles,same period,142,dy,views_all_1,0.037105,0.0199513,-0.00383177,0.0780417,0.0738457,0.00378729,4825,952,28,0.111622
+most visitor-dependent fifth,quarter on quarter,all articles,a quarter earlier,142,dy,earlier,-0.0192711,0.0173546,-0.0548797,0.0163375,0.276604,0.0010237,4684,924,28,0.356071
+most visitor-dependent fifth,quarter on quarter,all articles,the following period,142,dy,later,-0.0201398,0.00803922,-0.0366349,-0.00364472,0.0185727,0.00111583,4683,924,28,0.0266053
+most visitor-dependent fifth,quarter on quarter,destination articles,same period,140,dy,views_dest_1,0.0205116,0.011132,-0.00237044,0.0433937,0.0768208,0.0021434,4757,918,27,0.134227
+most visitor-dependent fifth,quarter on quarter,destination articles,a quarter earlier,140,dy,earlier,-0.0134979,0.0150108,-0.044353,0.0173572,0.376791,0.000956975,4618,891,27,0.486897
+most visitor-dependent fifth,quarter on quarter,destination articles,the following period,140,dy,later,-0.00697352,0.00862321,-0.0246988,0.0107517,0.426031,0.000244832,4617,891,27,0.464093
+most visitor-dependent fifth,year on year,all articles,same period,142,dy4,views_all_4,0.0360374,0.0207445,-0.0065268,0.0786016,0.0937483,0.00271332,4400,868,28,0.106621
+most visitor-dependent fifth,year on year,all articles,a quarter earlier,142,dy4,earlier,0.0273627,0.0212939,-0.0163286,0.0710541,0.209705,0.00159744,4259,840,28,0.243849
+most visitor-dependent fifth,year on year,all articles,the following period,142,dy4,later,0.00584354,0.0142123,-0.0233178,0.0350049,0.684201,6.65092e-05,3832,756,28,0.732947
+most visitor-dependent fifth,year on year,destination articles,same period,140,dy4,views_dest_4,0.0215381,0.00927151,0.00248022,0.0405959,0.028267,0.00227389,4338,837,27,0.0418084
+most visitor-dependent fifth,year on year,destination articles,a quarter earlier,140,dy4,earlier,0.00798329,0.00878108,-0.0100665,0.0260331,0.371624,0.000321443,4199,810,27,0.381676
+most visitor-dependent fifth,year on year,destination articles,the following period,140,dy4,later,0.00784935,0.0105458,-0.0138279,0.0295266,0.463364,0.000275419,3778,729,27,0.513703
+the other four fifths,quarter on quarter,all articles,same period,580,dy,views_all_1,0.00755076,0.00823327,-0.00931434,0.0244159,0.366921,0.000230315,19718,986,29,0.514103
+the other four fifths,quarter on quarter,all articles,a quarter earlier,580,dy,earlier,-0.00278164,0.00552235,-0.0140937,0.00853038,0.618409,3.18564e-05,19139,957,29,0.774955
+the other four fifths,quarter on quarter,all articles,the following period,580,dy,later,0.00245453,0.00314434,-0.00398636,0.00889543,0.441577,2.39915e-05,19138,957,29,0.440888
+the other four fifths,quarter on quarter,destination articles,same period,425,dy,views_dest_1,0.011841,0.00871432,-0.00600947,0.0296915,0.185057,0.000785948,14449,986,29,0.158032
+the other four fifths,quarter on quarter,destination articles,a quarter earlier,425,dy,earlier,-0.00257074,0.00516725,-0.0131554,0.00801389,0.622716,3.75012e-05,14024,957,29,0.721744
+the other four fifths,quarter on quarter,destination articles,the following period,425,dy,later,0.0045187,0.0055894,-0.00693067,0.0159681,0.425653,0.000112394,14024,957,29,0.539508
+the other four fifths,year on year,all articles,same period,580,dy4,views_all_4,0.0154583,0.00829691,-0.00153717,0.0324537,0.072964,0.000723952,17978,899,29,0.0966193
+the other four fifths,year on year,all articles,a quarter earlier,580,dy4,earlier,0.0104934,0.00657812,-0.00298124,0.0239681,0.121894,0.00035682,17399,870,29,0.0960192
+the other four fifths,year on year,all articles,the following period,580,dy4,later,0.00149012,0.00359101,-0.00586574,0.00884598,0.681335,6.292e-06,15658,783,29,0.687137
+the other four fifths,year on year,destination articles,same period,425,dy4,views_dest_4,0.0117172,0.00613256,-0.000844748,0.0242792,0.0663376,0.000580446,13174,899,29,0.080216
+the other four fifths,year on year,destination articles,a quarter earlier,425,dy4,earlier,0.00715979,0.00514332,-0.00337584,0.0176954,0.174865,0.000228465,12749,870,29,0.222444
+the other four fifths,year on year,destination articles,the following period,425,dy4,later,-0.00252186,0.00419091,-0.0111065,0.00606282,0.552185,2.52317e-05,11474,783,29,0.541908

@@ -1,0 +1,65 @@
+measure,value
+Pulse districts,785
+district polygons,734
+Pulse districts with a district article,784
+Pulse districts with a headquarters article,780
+polygons with at least one destination chosen,730
+polygons with six destinations chosen,654
+destination articles chosen,4196
+destinations that Wikidata places (P131) in: one of the polygon's districts,2646
+destinations that Wikidata places (P131) in: another unit,1421
+destinations that Wikidata places (P131) in: nothing,129
+headquarters that Wikidata places (P131) in: one of the polygon's districts,616
+headquarters that Wikidata places (P131) in: another unit,160
+headquarters that Wikidata places (P131) in: nothing,4
+articles in the list (distinct Wikidata items),5747
+articles with a Hindi title,5028
+English titles to fetch,5747
+English titles fetched,1461
+English district articles fetched,72
+English headquarters articles fetched,780
+"English destination articles fetched, rank 1",619
+"English destination articles fetched, rank 2",0
+"English destination articles fetched, rank 3",2
+"English destination articles fetched, rank 4",1
+"English destination articles fetched, rank 5",0
+"English destination articles fetched, rank 6",0
+Hindi titles to fetch,5028
+Hindi titles fetched,0
+English articles whose own series looks like a moved page,137
+other titles listed for them,501
+other titles fetched,384
+English articles in the fixed set (views every month from 2017-07),1365
+"polygons with a fixed-set series, all articles",728
+"polygons with a fixed-set series, destinations",572
+first month,2015-07
+last month,2026-11
+months,137
+"English views in all, millions",1076.6
+share of English views under other titles,0.0271
+check: polygon totals in district_month equal the sum of their articles,True
+check: fetched English titles with a reply for every month,1351
+headquarters chosen by: Wikidata: capital (P36) of the district,755
+headquarters chosen by: headquarters in Wikipedia's list of districts,24
+headquarters chosen by: town with the district's name,1
+check: headquarters chosen that is also the one in Wikipedia's list of districts,758 of 776 districts with a listed headquarters
+check: articles whose title on Wikidata now differs from the title in the dump of 1 December,2
+"check: rank correlation of language editions (dump, used for the order) with Wikidata's count of site links, destinations",0.995
+destinations of kind: city or town,3495
+destinations of kind: natural feature,205
+destinations of kind: religious site,181
+destinations of kind: park or protected area,148
+"destinations of kind: fort, palace or monument",145
+destinations of kind: hill station or resort,22
+first destinations (rank 1) of kind: city or town,598
+"first destinations (rank 1) of kind: fort, palace or monument",37
+first destinations (rank 1) of kind: natural feature,35
+first destinations (rank 1) of kind: park or protected area,30
+first destinations (rank 1) of kind: religious site,23
+first destinations (rank 1) of kind: hill station or resort,7
+"check: asked on 20261222, the newest day with views published",20261221
+check: daily views of Agra in 2026-11 add up to the monthly figure,21118 against 21118
+check: daily views of Guwahati in 2026-11 add up to the monthly figure,12347 against 12347
+check: daily views of Madurai in 2026-11 add up to the monthly figure,13277 against 13277
+check: daily views of Shimla in 2026-11 add up to the monthly figure,13444 against 13444
+check: daily views of Varanasi in 2026-11 add up to the monthly figure,38370 against 38370

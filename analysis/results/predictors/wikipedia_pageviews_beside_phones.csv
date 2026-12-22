@@ -1,0 +1,55 @@
+polygons,change,page_views,areas,model,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+all polygons,quarter on quarter,all articles,716,page views alone,dy,views_all_1,0.0116785,0.00562149,0.00024154,0.0231155,0.0456146,0.00293788,13313,637,34,0.0262052
+all polygons,quarter on quarter,all articles,716,page views beside phones present,dy,views_all_1,0.0105194,0.00487838,0.000594231,0.0204445,0.0384427,0.00247359,13313,637,34,0.0308062
+all polygons,quarter on quarter,all articles,716,phones present beside page views,dy,dx,0.0585557,0.0246088,0.00848876,0.108623,0.0232746,0.0366861,13313,637,34,0
+all polygons,quarter on quarter,destination articles,561,page views alone,dy,views_dest_1,0.0137927,0.00549017,0.00262287,0.0249626,0.0170648,0.00468095,10450,637,34,0.0104021
+all polygons,quarter on quarter,destination articles,561,page views beside phones present,dy,views_dest_1,0.0132476,0.00501916,0.00303608,0.0234592,0.0125808,0.00453485,10450,637,34,0.0128026
+all polygons,quarter on quarter,destination articles,561,phones present beside page views,dy,dx,0.0680468,0.0298159,0.00738583,0.128708,0.029054,0.0477594,10450,637,34,0
+all polygons,"quarter on quarter, own seasonal pattern removed",all articles,716,page views alone,dy,views_all_1,0.00260544,0.00288607,-0.00326632,0.00847721,0.373194,0.000301294,13313,637,34,0.436487
+all polygons,"quarter on quarter, own seasonal pattern removed",all articles,716,page views beside phones present,dy,views_all_1,0.00259945,0.00287962,-0.00325917,0.00845808,0.373223,0.000300144,13313,637,34,0.434287
+all polygons,"quarter on quarter, own seasonal pattern removed",all articles,716,phones present beside page views,dy,dx,0.00617318,0.00415575,-0.00228176,0.0146281,0.146915,0.00078129,13313,637,34,0.14803
+all polygons,"quarter on quarter, own seasonal pattern removed",destination articles,561,page views alone,dy,views_dest_1,0.00241588,0.00289864,-0.00348144,0.0083132,0.41058,0.000286422,10450,637,34,0.527305
+all polygons,"quarter on quarter, own seasonal pattern removed",destination articles,561,page views beside phones present,dy,views_dest_1,0.00243921,0.00291616,-0.00349375,0.00837218,0.408919,0.000292179,10450,637,34,0.527906
+all polygons,"quarter on quarter, own seasonal pattern removed",destination articles,561,phones present beside page views,dy,dx,0.00585999,0.00410424,-0.00249015,0.0142101,0.162749,0.000718304,10450,637,34,0.158632
+all polygons,year on year,all articles,716,page views alone,dy4,views_all_4,0.00707882,0.00315875,0.000652307,0.0135053,0.0318713,0.000726224,13262,630,34,0.0382076
+all polygons,year on year,all articles,716,page views beside phones present,dy4,views_all_4,0.00663838,0.00312876,0.000272881,0.0130039,0.0414561,0.000641685,13262,630,34,0.0436087
+all polygons,year on year,all articles,716,phones present beside page views,dy4,dx4,0.0260092,0.00897388,0.0077517,0.0442667,0.00661973,0.00516497,13262,630,34,0.00560112
+all polygons,year on year,destination articles,562,page views alone,dy4,views_dest_4,0.00731937,0.00310381,0.00100462,0.0136341,0.0244419,0.0010652,10411,630,34,0.0358072
+all polygons,year on year,destination articles,562,page views beside phones present,dy4,views_dest_4,0.00733131,0.00310699,0.0010101,0.0136525,0.0243616,0.00107474,10411,630,34,0.0366073
+all polygons,year on year,destination articles,562,phones present beside page views,dy4,dx4,0.0268907,0.00868023,0.00923061,0.0445507,0.00396394,0.00564674,10411,630,34,0.00120024
+most visitor-dependent fifth,quarter on quarter,all articles,140,page views alone,dy,views_all_1,0.0615547,0.0233191,0.0137078,0.109402,0.0136175,0.0327632,2588,521,28,0.0010002
+most visitor-dependent fifth,quarter on quarter,all articles,140,page views beside phones present,dy,views_all_1,0.0546991,0.0156555,0.0225767,0.0868216,0.00165919,0.031815,2588,521,28,0.00180036
+most visitor-dependent fifth,quarter on quarter,all articles,140,phones present beside page views,dy,dx,0.16368,0.0563287,0.0481028,0.279257,0.00722883,0.187827,2588,521,28,0
+most visitor-dependent fifth,quarter on quarter,destination articles,138,page views alone,dy,views_dest_1,0.0293736,0.0125115,0.0036558,0.0550915,0.0267751,0.01395,2550,502,27,0.0280056
+most visitor-dependent fifth,quarter on quarter,destination articles,138,page views beside phones present,dy,views_dest_1,0.0301241,0.010176,0.0092071,0.0510411,0.00647924,0.0181536,2550,502,27,0.0490098
+most visitor-dependent fifth,quarter on quarter,destination articles,138,phones present beside page views,dy,dx,0.168547,0.0585011,0.0482962,0.288798,0.00783941,0.195272,2550,502,27,0
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",all articles,140,page views alone,dy,views_all_1,0.0131494,0.00541519,0.00203833,0.0242605,0.0221119,0.00465024,2588,521,28,0.0364073
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",all articles,140,page views beside phones present,dy,views_all_1,0.0140636,0.00520817,0.00337732,0.0247499,0.0118132,0.00534862,2588,521,28,0.0212042
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",all articles,140,phones present beside page views,dy,dx,0.0226805,0.0108957,0.000324449,0.0450366,0.0469877,0.00873557,2588,521,28,0.0440088
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",destination articles,138,page views alone,dy,views_dest_1,0.0106744,0.00486254,0.000679343,0.0206695,0.037271,0.00533576,2550,502,27,0.0796159
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",destination articles,138,page views beside phones present,dy,views_dest_1,0.0111953,0.0049929,0.000932238,0.0214583,0.033695,0.00590718,2550,502,27,0.075015
+most visitor-dependent fifth,"quarter on quarter, own seasonal pattern removed",destination articles,138,phones present beside page views,dy,dx,0.0223756,0.0110958,-0.000432139,0.0451833,0.0541777,0.00849601,2550,502,27,0.0488098
+most visitor-dependent fifth,year on year,all articles,140,page views alone,dy4,views_all_4,0.0168648,0.00783155,0.000795771,0.0329338,0.0403752,0.00388318,2556,514,28,0.0292058
+most visitor-dependent fifth,year on year,all articles,140,page views beside phones present,dy4,views_all_4,0.0170306,0.00795655,0.00070514,0.0333561,0.0415052,0.00403108,2556,514,28,0.0276055
+most visitor-dependent fifth,year on year,all articles,140,phones present beside page views,dy4,dx4,0.0442295,0.0120912,0.0194205,0.0690385,0.00108566,0.0178174,2556,514,28,0.00540108
+most visitor-dependent fifth,year on year,destination articles,138,page views alone,dy4,views_dest_4,0.00968224,0.00415192,0.00114785,0.0182166,0.0277174,0.0031974,2518,495,27,0.0972194
+most visitor-dependent fifth,year on year,destination articles,138,page views beside phones present,dy4,views_dest_4,0.0105385,0.00431246,0.00167411,0.0194029,0.0216321,0.00385049,2518,495,27,0.10242
+most visitor-dependent fifth,year on year,destination articles,138,phones present beside page views,dy4,dx4,0.044579,0.0122973,0.0193014,0.0698565,0.00123279,0.0182419,2518,495,27,0.00580116
+the other four fifths,quarter on quarter,all articles,572,page views alone,dy,views_all_1,0.00220455,0.00294948,-0.00384729,0.00825639,0.461261,0.000157778,10642,527,28,0.490898
+the other four fifths,quarter on quarter,all articles,572,page views beside phones present,dy,views_all_1,0.00193317,0.00285322,-0.00392115,0.00778749,0.503828,0.000122066,10642,527,28,0.525705
+the other four fifths,quarter on quarter,all articles,572,phones present beside page views,dy,dx,0.0213825,0.0079239,0.00512396,0.037641,0.0118639,0.00641365,10642,527,28,0.0108022
+the other four fifths,quarter on quarter,destination articles,418,page views alone,dy,views_dest_1,0.00642698,0.00352702,-0.000809878,0.0136638,0.0795182,0.00144684,7790,517,28,0.0924185
+the other four fifths,quarter on quarter,destination articles,418,page views beside phones present,dy,views_dest_1,0.0062208,0.00350698,-0.000974924,0.0134165,0.0873706,0.00136259,7790,517,28,0.10002
+the other four fifths,quarter on quarter,destination articles,418,phones present beside page views,dy,dx,0.0194678,0.00800586,0.00304113,0.0358945,0.0219406,0.00539047,7790,517,28,0.0238048
+the other four fifths,"quarter on quarter, own seasonal pattern removed",all articles,572,page views alone,dy,views_all_1,5.68699e-05,0.00311184,-0.00632809,0.00644183,0.985554,1.68989e-07,10642,527,28,0.990998
+the other four fifths,"quarter on quarter, own seasonal pattern removed",all articles,572,page views beside phones present,dy,views_all_1,2.3507e-05,0.00309031,-0.0063173,0.00636431,0.993987,2.88787e-08,10642,527,28,0.996199
+the other four fifths,"quarter on quarter, own seasonal pattern removed",all articles,572,phones present beside page views,dy,dx,0.00405048,0.00468469,-0.00556172,0.0136627,0.394864,0.000364572,10642,527,28,0.404681
+the other four fifths,"quarter on quarter, own seasonal pattern removed",destination articles,418,page views alone,dy,views_dest_1,-0.000989281,0.00223834,-0.00558198,0.00360342,0.662031,5.08819e-05,7790,517,28,0.682537
+the other four fifths,"quarter on quarter, own seasonal pattern removed",destination articles,418,page views beside phones present,dy,views_dest_1,-0.000994966,0.00224183,-0.00559483,0.0036049,0.660711,5.14678e-05,7790,517,28,0.680936
+the other four fifths,"quarter on quarter, own seasonal pattern removed",destination articles,418,phones present beside page views,dy,dx,0.00125011,0.00390219,-0.00675652,0.00925674,0.751161,3.57234e-05,7790,517,28,0.760952
+the other four fifths,year on year,all articles,572,page views alone,dy4,views_all_4,0.00338322,0.00332021,-0.0034293,0.0101957,0.317259,0.000179386,10620,524,28,0.344669
+the other four fifths,year on year,all articles,572,page views beside phones present,dy4,views_all_4,0.00309063,0.00330879,-0.00369845,0.0098797,0.358549,0.000150002,10620,524,28,0.378876
+the other four fifths,year on year,all articles,572,phones present beside page views,dy4,dx4,0.018127,0.0092233,-0.000797667,0.0370516,0.0597384,0.00251355,10620,524,28,0.0572114
+the other four fifths,year on year,destination articles,419,page views alone,dy4,views_dest_4,0.00446501,0.00390956,-0.00355674,0.0124868,0.26345,0.000346019,7780,514,28,0.266853
+the other four fifths,year on year,destination articles,419,page views beside phones present,dy4,views_dest_4,0.00436062,0.00387039,-0.00358076,0.012302,0.269799,0.000330604,7780,514,28,0.274855
+the other four fifths,year on year,destination articles,419,phones present beside page views,dy4,dx4,0.0153546,0.0085004,-0.00208677,0.032796,0.0820248,0.00182687,7780,514,28,0.0724145
