@@ -1,0 +1,12 @@
+share,crossings,model,districts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+100 km or more from home,lorry crossings,alone,326,far,log_goods,0.137196,0.0211127,0.0930065,0.181385,3.16814e-06,0.0921516,326,20,20
+100 km or more from home,car crossings,alone,326,far,log_cars,0.106309,0.0246862,0.0546407,0.157978,0.000380754,0.0388801,326,20,20
+100 km or more from home,lorry crossings,lorries and cars together,326,far,log_goods,0.192795,0.041024,0.106931,0.27866,0.000156074,0.0633429,326,20,20
+100 km or more from home,car crossings,lorries and cars together,326,far,log_cars,-0.0813075,0.0400257,-0.165082,0.00246712,0.0564426,0.00838097,326,20,20
+100 km or more from home,the district's UPI transactions,beside lorry crossings,326,far,log_upi,-0.238633,0.0220073,-0.284695,-0.192572,1.40637e-09,0.14923,326,20,20
+10 to 100 km from home,lorry crossings,alone,326,mid,log_goods,0.0710024,0.0565092,-0.0472728,0.189278,0.224174,0.00463546,326,20,20
+10 to 100 km from home,car crossings,alone,326,mid,log_cars,0.159499,0.0905398,-0.0300025,0.349001,0.0942118,0.0164372,326,20,20
+10 to 100 km from home,lorry crossings,lorries and cars together,326,mid,log_goods,-0.113782,0.214984,-0.563748,0.336185,0.602757,0.00404905,326,20,20
+10 to 100 km from home,car crossings,lorries and cars together,326,mid,log_cars,0.270225,0.271145,-0.297289,0.837739,0.33148,0.0158578,326,20,20
+10 to 100 km from home,the district's UPI transactions,beside lorry crossings,326,mid,log_upi,-0.318396,0.119488,-0.568487,-0.0683057,0.0153106,0.0507745,326,20,20
+100 km or more from home,has a located toll plaza,all districts,588,far,plaza,0.198832,0.0422982,0.112322,0.285341,5.82451e-05,0.028904,588,30,30

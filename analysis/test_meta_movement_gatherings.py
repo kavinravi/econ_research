@@ -25,7 +25,19 @@ Fixed before the first run:
   expected    positive during or just after, if the share marks people passing through
   alongside   the same for the share at home and the share 10 to 100 km from home
 
+A second check, added on the same night and fixed before its own first run. The districts where
+the share is highest in level are ones that trunk railways and highways cross (Hoshangabad with
+Itarsi junction, Chandauli with Mughalsarai, Katni, Sirohi), which suggests that travellers who
+spend a night passing through are counted as residents. The repository has no railway counts, but
+it has lorries at toll plazas:
+  outcome     the district's share of residents 100 km or more from home in September 2026, in
+              percentage points
+  term        log lorry crossings at the district's toll plazas that month, with the district's
+              log UPI transactions across all apps beside it as its size; state effects
+  expected    positive, and from lorries more than from cars
+
 Tables written:
+  through_traffic  the level of the share on lorry and car crossings, size held fixed
   estimates   the three terms for each of the three shares, with stand-in ranges
   hosts       each gathering: the host's share during it and in the week after, against its other
               days and the rest of its state
@@ -41,6 +53,7 @@ import numpy as np
 import pandas as pd
 
 from predictors import DATA, Within, log_idea, save_tests
+from test_traffic_all_upi import CLASSES, districts, monthly
 
 SHARES = {"100+": "far", "[10, 100)": "mid", "0": "home"}
 NAMES = {"far": "100 km or more from home", "mid": "10 to 100 km from home", "home": "at home"}
@@ -95,7 +108,38 @@ def fit(d, f, outcome, first):
     return Within(s, outcome, [first] + [k for k in TERMS if k != first], absorb=("gadm_id", "sd"), cluster="state")
 
 
+def through_traffic():
+    """The September 2026 level of the share on lorry and car crossings at the district's toll plazas, size held fixed."""
+    u, _ = districts()
+    cross = pd.read_csv(DATA / "meta_movement" / "district_crosswalk.csv")
+    cross = cross[cross.has_data][["state", "district", "gadm_id"]].rename(columns={"district": "pulse_district"})
+    u = u.merge(cross, on=["state", "pulse_district"], how="left")
+    size = monthly(u, "gadm_id").rename(columns={"unit": "gadm_id"}).query("m == 2026 * 12 + 8")[["gadm_id", "state", "upi"]]
+    level = pd.read_csv(DATA / "meta_movement" / "district_month.csv").query("year == 2026 and month == 9 and days == days_in_month")[["gadm_id", "share_100km_plus", "share_10_100km"]]
+    level["far"], level["mid"] = 100 * level.share_100km_plus, 100 * level.share_10_100km
+    m = pd.read_csv(DATA / "fastag_tolls" / "plaza_month.csv").drop(columns=["state", "district"]).query("year == 2026 and month == 9")
+    m = m.merge(pd.read_csv(DATA / "fastag_tolls" / "plazas.csv").dropna(subset=["polygon_name"])[["plaza_id", "state", "polygon_name"]], on="plaza_id")
+    for name, columns in CLASSES.items():
+        m[name] = m[columns].sum(axis=1, min_count=1)
+    link = u.dropna(subset=["gadm_id", "polygon_name"]).assign(polygon=lambda x: x.state + "|" + x.polygon_name)[["polygon", "gadm_id"]].drop_duplicates()
+    road = m.assign(polygon=m.state + "|" + m.polygon_name).merge(link, on="polygon").groupby("gadm_id")[["cars", "goods"]].sum().reset_index()
+    s = size.merge(level, on="gadm_id").merge(road, on="gadm_id", how="left")
+    s["plaza"], s["log_upi"] = s.goods.notna().astype(float), np.log(s.upi)
+    w = s[s.goods.gt(0) & s.cars.gt(0)].assign(log_goods=lambda x: np.log(x.goods), log_cars=lambda x: np.log(x.cars))
+    w = w[w.groupby("state").gadm_id.transform("size") > 1]
+    rows = []
+    for share, name in (("far", NAMES["far"]), ("mid", NAMES["mid"])):
+        for x, term, model in ((["log_goods", "log_upi"], "lorry crossings", "alone"), (["log_cars", "log_upi"], "car crossings", "alone"),
+                               (["log_goods", "log_cars", "log_upi"], "lorry crossings", "lorries and cars together"), (["log_cars", "log_goods", "log_upi"], "car crossings", "lorries and cars together"),
+                               (["log_upi", "log_goods"], "the district's UPI transactions", "beside lorry crossings")):
+            rows.append(Within(w, share, x, absorb=("state",), cluster="state").row(share=name, crossings=term, model=model, districts=len(w)))
+    everyone = s[s.groupby("state").gadm_id.transform("size") > 1]
+    rows.append(Within(everyone, "far", ["plaza", "log_upi"], absorb=("state",), cluster="state").row(share=NAMES["far"], crossings="has a located toll plaza", model="all districts", districts=len(everyone)))
+    return pd.DataFrame(rows)
+
+
 def main():
+    road = through_traffic()
     d, g = daily(), events()
     used = g.dropna(subset=["gadm_id"])
     hosts = sorted(used.gadm_id.unique())
@@ -136,11 +180,13 @@ def main():
     label = used.drop_duplicates("gadm_id").set_index("gadm_id").host_district
     paths = gap[gap.gadm_id.isin(hosts)].assign(host_district=lambda x: x.gadm_id.map(label), day=lambda x: x.day.dt.date)[["gadm_id", "host_district", "state", "day", "far", "far_gap"]]
     paths = paths.rename(columns={"far": "share_far", "far_gap": "share_far_against_state"}).sort_values(["gadm_id", "day"])
-    save_tests("meta_movement_gatherings", estimates=e, hosts=each, paths=paths)
+    save_tests("meta_movement_gatherings", estimates=e, hosts=each, paths=paths, through_traffic=road)
     pd.set_option("display.width", 250)
     print(g[["event", "host_district", "start_date", "end_date", "gadm_id"]].to_string(index=False))
     print(e[["share", "days", "estimate", "ci_low", "ci_high", "p", "stand_in_low", "stand_in_high", "p_stand_in", "n", "hosts", "clusters"]].round(4).to_string(index=False))
     print(each.round(3).to_string(index=False))
+    print(road[["share", "crossings", "model", "estimate", "ci_low", "ci_high", "p", "partial_r2", "n", "clusters"]].round(4).to_string(index=False))
+    lorries = road[road.share.eq(NAMES["far"]) & road.crossings.eq("lorry crossings")].set_index("model")
     far = e[e.share.eq(NAMES["far"])].set_index("days")
     during, after, before = far.loc[TERMS["during"]], far.loc[TERMS["after"]], far.loc[TERMS["before"]]
     best = min(during.p_stand_in, after.p_stand_in)
@@ -149,7 +195,10 @@ def main():
              {**during.to_dict(), "p": during.p_stand_in}, "promising" if best < 0.05 and max(during.estimate, after.estimate) > 0 else "weak" if best < 0.10 and max(during.estimate, after.estimate) > 0 else "no signal",
              f"stand-in range {during.stand_in_low:.3f} to {during.stand_in_high:.3f}; the seven days after {after.estimate:.3f} (stand-in p {after.p_stand_in:.3f}); the seven days before {before.estimate:.3f} (stand-in p {before.p_stand_in:.3f}); "
              f"higher during the gathering than on the host's other days in {int((each.during_less_other_days_against_state > 0).sum())} of {int(each.during_less_other_days_against_state.notna().sum())} gatherings; "
-             f"the share at home during a gathering {e[e.share.eq(NAMES['home']) & e.days.eq(TERMS['during'])].estimate.iloc[0]:.3f}; a district's share on an ordinary day is about {each.share_far_other_days.median():.2f} points")
+             f"the share at home during a gathering {e[e.share.eq(NAMES['home']) & e.days.eq(TERMS['during'])].estimate.iloc[0]:.3f}; a district's share on an ordinary day is about {each.share_far_other_days.median():.2f} points; "
+             f"second check: the September level of the share rises {lorries.loc['alone'].estimate:.3f} points per log point of lorry crossings at the district's toll plazas with its UPI transactions held fixed "
+             f"({lorries.loc['alone'].ci_low:.3f} to {lorries.loc['alone'].ci_high:.3f}; {int(lorries.loc['alone'].n)} districts), and {lorries.loc['lorries and cars together'].estimate:.3f} with car crossings beside it, "
+             "so the share counts long-distance travellers present in a district")
 
 
 if __name__ == "__main__":
