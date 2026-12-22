@@ -1,0 +1,610 @@
+state,districts,unit,year,quarter,rural_share_2011,car_traffic_growth_first_two_months,from_rural_season,from_car_traffic,predicted_gap_log_points,predicted_growth_against_state_pct,rank_in_state,areas_in_state,basis
+andaman and nicobar islands,Nicobar,638,2026,4,1,,0.0100173,0,0.0100173,1.00676,1,3,rural season only
+andaman and nicobar islands,North And Middle Andaman,639,2026,4,0.974043,,0.00875294,0,0.00875294,0.879135,2,3,rural season only
+andaman and nicobar islands,South Andaman,640,2026,4,0.408979,,-0.0187702,0,-0.0187702,-1.85951,3,3,rural season only
+andhra pradesh,Parvathipuram Manyam; Srikakulam; Vizianagaram,542,2026,4,0.816226,0.0258139,0.00498163,0.000904722,0.00588635,0.590371,1,7,rural season and two months of car traffic
+andhra pradesh,Bapatla; Guntur; Markapuram; Palnadu; Prakasam,548,2026,4,0.720308,,0.000309648,0,0.000309648,0.0309696,2,7,rural season only
+andhra pradesh,Ananthapuramu; Sri Sathyasai,553,2026,4,0.719267,,0.000258959,0,0.000258959,0.0258992,3,7,rural season only
+andhra pradesh,Kurnool; Nandyal,552,2026,4,0.716468,,0.000122608,0,0.000122608,0.0122615,4,7,rural season only
+andhra pradesh,Eluru; Krishna; Ntr; West Godavari,546,2026,4,0.686264,,-0.00134857,0,-0.00134857,-0.134766,5,7,rural season only
+andhra pradesh,Annamayya; Chittoor; Sri Potti Sriramulu Nellore; Tirupati; Ysr Kadapa,550,2026,4,0.6938,-0.00626294,-0.000981493,-0.000904722,-0.00188621,-0.188444,6,7,rural season and two months of car traffic
+andhra pradesh,Alluri Sitharama Raju; Anakapalli; Dr Br Ambedkar Konaseema; East Godavari; Kakinada; Polavaram; Visakhapatnam,544,2026,4,0.645322,,-0.00334278,0,-0.00334278,-0.33372,7,7,rural season only
+arunachal pradesh,Kra Daadi; Kurung Kumey,256,2026,4,0.974532,,0.008837,0,0.008837,0.887616,1,15,rural season only
+arunachal pradesh,Anjaw,260,2026,4,0.953607,,0.00781779,0,0.00781779,0.784843,2,15,rural season only
+arunachal pradesh,Changlang,253,2026,4,0.870279,,0.00375906,0,0.00375906,0.376613,3,15,rural season only
+arunachal pradesh,Kamle; Keyi Panyor; Lower Subansiri,255,2026,4,0.845767,,0.0025651,0,0.0025651,0.25684,4,15,rural season only
+arunachal pradesh,Upper Subansiri,249,2026,4,0.839361,,0.0022531,0,0.0022531,0.225564,5,15,rural season only
+arunachal pradesh,Upper Siang,252,2026,4,0.814836,,0.00105853,0,0.00105853,0.105909,6,15,rural season only
+arunachal pradesh,Longding; Tirap,254,2026,4,0.814155,,0.00102536,0,0.00102536,0.102589,7,15,rural season only
+arunachal pradesh,Lower Dibang Valley,258,2026,4,0.789405,,-0.000180176,0,-0.000180176,-0.018016,8,15,rural season only
+arunachal pradesh,Bichom; East Kameng; Pakke Kessang; West Kameng,246,2026,4,0.789212,,-0.000189578,0,-0.000189578,-0.018956,9,15,rural season only
+arunachal pradesh,Lepa Rada; Lower Siang; Shi Yomi; West Siang,250,2026,4,0.777615,,-0.000754399,0,-0.000754399,-0.0754115,10,15,rural season only
+arunachal pradesh,Lohit; Namsai,259,2026,4,0.777459,,-0.000762018,0,-0.000762018,-0.0761727,11,15,rural season only
+arunachal pradesh,Tawang,245,2026,4,0.775857,,-0.000840056,0,-0.000840056,-0.0839704,12,15,rural season only
+arunachal pradesh,East Siang; Siang,251,2026,4,0.721461,,-0.00348959,0,-0.00348959,-0.34835,13,15,rural season only
+arunachal pradesh,Dibang Valley,257,2026,4,0.702149,,-0.00443022,0,-0.00443022,-0.442042,14,15,rural season only
+arunachal pradesh,Itanagar Capital Complex; Papum Pare,248,2026,4,0.450862,,-0.0166699,0,-0.0166699,-1.65317,15,15,rural season only
+assam,Cachar,316,2026,4,0.818346,0.262766,-0.0021149,0.00836725,0.00625236,0.627194,1,26,rural season and two months of car traffic
+assam,Baksa; Tamulpur,324,2026,4,0.987115,,0.0061055,0,0.0061055,0.612418,2,26,rural season only
+assam,Udalguri,326,2026,4,0.954821,,0.00453253,0,0.00453253,0.454282,3,26,rural season only
+assam,Darrang,325,2026,4,0.940233,,0.00382197,0,0.00382197,0.382928,4,26,rural season only
+assam,Kokrajhar,300,2026,4,0.93807,0.108406,0.00371661,-0.000340133,0.00337648,0.338219,5,26,rural season and two months of car traffic
+assam,Dhemaji,308,2026,4,0.929627,,0.00330541,0,0.00330541,0.331088,6,26,rural season only
+assam,Hailakandi,318,2026,4,0.926983,,0.00317659,0,0.00317659,0.318164,7,26,rural season only
+assam,Chirang,320,2026,4,0.926711,,0.00316337,0,0.00316337,0.316838,8,26,rural season only
+assam,Morigaon,304,2026,4,0.923442,,0.00300415,0,0.00300415,0.300867,9,26,rural season only
+assam,Bajali; Barpeta,303,2026,4,0.912995,,0.0024953,0,0.0024953,0.249841,10,26,rural season only
+assam,Lakhimpur,307,2026,4,0.91236,,0.00246434,0,0.00246434,0.246738,11,26,rural season only
+assam,Sribhumi,317,2026,4,0.910718,,0.00238435,0,0.00238435,0.23872,12,26,rural season only
+assam,Biswanath; Sonitpur,306,2026,4,0.909649,,0.00233231,0,0.00233231,0.233503,13,26,rural season only
+assam,Charaideo; Sivasagar,311,2026,4,0.904352,,0.00207428,0,0.00207428,0.207643,14,26,rural season only
+assam,Dhubri; South Salmara Mankachar,301,2026,4,0.895498,,0.00164304,0,0.00164304,0.164439,15,26,rural season only
+assam,Nalbari,323,2026,4,0.892787,,0.00151097,0,0.00151097,0.151211,16,26,rural season only
+assam,Karbi Anglong; West Karbi Anglong,314,2026,4,0.881873,,0.000979409,0,0.000979409,0.0979889,17,26,rural season only
+assam,Dima Hasao,315,2026,4,0.708134,0.26079,-0.00748306,0.00825581,0.000772749,0.0773048,18,26,rural season and two months of car traffic
+assam,Goalpara,302,2026,4,0.863059,,6.29777e-05,0,6.29777e-05,0.00629797,19,26,rural season only
+assam,Golaghat; Jorhat; Majuli,312,2026,4,0.852594,,-0.000446714,0,-0.000446714,-0.0446614,20,26,rural season only
+assam,Hojai; Nagaon,305,2026,4,0.869134,0.0740415,0.00035892,-0.00227862,-0.0019197,-0.191786,21,26,rural season and two months of car traffic
+assam,Dibrugarh,310,2026,4,0.816238,,-0.00221756,0,-0.00221756,-0.22151,22,26,rural season only
+assam,Tinsukia,309,2026,4,0.800635,,-0.00297756,0,-0.00297756,-0.297314,23,26,rural season only
+assam,Kamrup,321,2026,4,0.906168,0.0184601,0.00216275,-0.00541396,-0.00325121,-0.324593,24,26,rural season and two months of car traffic
+assam,Bongaigaon,319,2026,4,0.851368,0.00495951,-0.000506453,-0.00617552,-0.00668197,-0.66597,25,26,rural season and two months of car traffic
+assam,Kamrup Metropolitan,322,2026,4,0.172997,0.0716268,-0.0335485,-0.00241484,-0.0359634,-3.53244,26,26,rural season and two months of car traffic
+bihar,Kaimur,233,2026,4,0.959683,0.34134,0.00319519,0.00774664,0.0109418,1.10019,1,38,rural season and two months of car traffic
+bihar,Gaya,236,2026,4,0.86756,0.38099,-0.00129195,0.00998326,0.00869131,0.872919,2,38,rural season and two months of car traffic
+bihar,Rohtas,234,2026,4,0.855481,0.334031,-0.00188028,0.00733431,0.00545403,0.546893,3,38,rural season and two months of car traffic
+bihar,Pashchim Champaran,203,2026,4,0.900086,0.283157,0.000292355,0.00446453,0.00475689,0.476822,4,38,rural season and two months of car traffic
+bihar,Saran,219,2026,4,0.910624,0.261376,0.000805626,0.00323585,0.00404147,0.404965,5,38,rural season and two months of car traffic
+bihar,Darbhanga,215,2026,4,0.902644,0.259873,0.000416941,0.00315107,0.00356801,0.357438,6,38,rural season and two months of car traffic
+bihar,Samastipur,221,2026,4,0.965319,,0.00346969,0,0.00346969,0.347572,7,38,rural season only
+bihar,Banka,225,2026,4,0.964953,,0.00345187,0,0.00345187,0.345783,8,38,rural season only
+bihar,Madhubani,207,2026,4,0.964011,,0.00340602,0,0.00340602,0.341182,9,38,rural season only
+bihar,Sheohar,205,2026,4,0.957156,,0.00307212,0,0.00307212,0.307685,10,38,rural season only
+bihar,Madhepura,213,2026,4,0.955808,,0.00300647,0,0.00300647,0.3011,11,38,rural season only
+bihar,Khagaria,223,2026,4,0.947711,,0.00261209,0,0.00261209,0.26155,12,38,rural season only
+bihar,Siwan,218,2026,4,0.945079,,0.00248385,0,0.00248385,0.248694,13,38,rural season only
+bihar,Sitamarhi,206,2026,4,0.944357,0.203889,0.0024487,-6.97336e-06,0.00244172,0.244471,14,38,rural season and two months of car traffic
+bihar,Gopalganj,217,2026,4,0.936454,,0.00206377,0,0.00206377,0.20659,15,38,rural season only
+bihar,Purbi Champaran,204,2026,4,0.921296,0.215963,0.00132542,0.000674158,0.00199958,0.200158,16,38,rural season and two months of car traffic
+bihar,Araria,209,2026,4,0.939971,0.199229,0.00223504,-0.000269796,0.00196524,0.196718,17,38,rural season and two months of car traffic
+bihar,Vaishali,220,2026,4,0.933311,0.204184,0.00191067,9.714e-06,0.00192039,0.192223,18,38,rural season and two months of car traffic
+bihar,Nalanda,229,2026,4,0.840879,0.280899,-0.00259149,0.00433719,0.0017457,0.174722,19,38,rural season and two months of car traffic
+bihar,Supaul,208,2026,4,0.952645,0.183664,0.00285239,-0.00114784,0.00170455,0.1706,20,38,rural season and two months of car traffic
+bihar,Arwal,240,2026,4,0.926019,,0.00155549,0,0.00155549,0.15567,21,38,rural season only
+bihar,Saharsa,214,2026,4,0.917639,,0.00114733,0,0.00114733,0.114798,22,38,rural season only
+bihar,Jamui,238,2026,4,0.917443,,0.00113779,0,0.00113779,0.113844,23,38,rural season only
+bihar,Katihar,212,2026,4,0.910837,,0.000816008,0,0.000816008,0.0816341,24,38,rural season only
+bihar,Aurangabad,235,2026,4,0.906753,,0.000617085,0,0.000617085,0.0617276,25,38,rural season only
+bihar,Kishanganj,210,2026,4,0.904684,,0.000516281,0,0.000516281,0.0516414,26,38,rural season only
+bihar,Buxar,232,2026,4,0.903596,,0.000463315,0,0.000463315,0.0463423,27,38,rural season only
+bihar,Nawada,237,2026,4,0.902855,,0.000427217,0,0.000427217,0.0427308,28,38,rural season only
+bihar,Muzaffarpur,216,2026,4,0.901389,0.189779,0.000355818,-0.000802902,-0.000447084,-0.0446984,29,38,rural season and two months of car traffic
+bihar,Jehanabad,239,2026,4,0.879859,,-0.00069286,0,-0.00069286,-0.069262,30,38,rural season only
+bihar,Bhojpur,231,2026,4,0.85711,,-0.00180091,0,-0.00180091,-0.179929,31,38,rural season only
+bihar,Sheikhpura,228,2026,4,0.828705,,-0.00318446,0,-0.00318446,-0.31794,32,38,rural season only
+bihar,Begusarai,222,2026,4,0.808175,0.131639,-0.00418444,-0.00408256,-0.008267,-0.823292,33,38,rural season and two months of car traffic
+bihar,Munger,226,2026,4,0.722087,,-0.00837764,0,-0.00837764,-0.834264,34,38,rural season only
+bihar,Bhagalpur,224,2026,4,0.801653,0.066777,-0.00450213,-0.00774139,-0.0122435,-1.21689,35,38,rural season and two months of car traffic
+bihar,Purnea,211,2026,4,0.894933,-0.0308123,4.13346e-05,-0.0132464,-0.013205,-1.31182,36,38,rural season and two months of car traffic
+bihar,Lakhisarai,227,2026,4,0.857119,-0.0377703,-0.00180047,-0.0136389,-0.0154393,-1.53208,37,38,rural season and two months of car traffic
+bihar,Patna,230,2026,4,0.569306,,-0.0158193,0,-0.0158193,-1.56948,38,38,rural season only
+chandigarh,Chandigarh,55,2026,4,0.0274679,,0,0,0,0,1,1,rural season only
+chhattisgarh,Mahasamund,411,2026,4,0.883659,0.131879,0.00325601,0.00302374,0.00627975,0.62995,1,16,rural season and two months of car traffic
+chhattisgarh,Jashpur,402,2026,4,0.910773,,0.00457669,0,0.00457669,0.458718,2,16,rural season only
+chhattisgarh,North Bastar Kanker,413,2026,4,0.897507,,0.00393055,0,0.00393055,0.393828,3,16,rural season only
+chhattisgarh,Kabirdham,407,2026,4,0.893748,,0.00374744,0,0.00374744,0.375448,4,16,rural season only
+chhattisgarh,Bijapur,417,2026,4,0.884026,,0.00327391,0,0.00327391,0.327928,5,16,rural season only
+chhattisgarh,Janjgir Champa; Sakti,405,2026,4,0.861048,,0.00215471,0,0.00215471,0.215703,6,16,rural season only
+chhattisgarh,Balrampur Ramanujganj; Surajpur; Surguja,401,2026,4,0.897062,0.0362449,0.00390888,-0.00237093,0.00153795,0.153913,7,16,rural season and two months of car traffic
+chhattisgarh,Narayanpur,415,2026,4,0.841897,,0.00122187,0,0.00122187,0.122262,8,16,rural season only
+chhattisgarh,Khairagarh Chhuikhadan Gandai; Mohla Manpur Ambagarh Chouki; Rajnandgaon,408,2026,4,0.822714,,0.000287526,0,0.000287526,0.0287567,9,16,rural season only
+chhattisgarh,Dantewada; Sukma,416,2026,4,0.819666,,0.000139066,0,0.000139066,0.0139075,10,16,rural season only
+chhattisgarh,Dhamtari,412,2026,4,0.813455,,-0.000163457,0,-0.000163457,-0.0163444,11,16,rural season only
+chhattisgarh,Bastar; Kondagaon,414,2026,4,0.863081,0.0152438,0.00225371,-0.0035556,-0.00130189,-0.130104,12,16,rural season and two months of car traffic
+chhattisgarh,Balod; Bemetara; Bilaspur; Durg; Gaurela Pendra Marwahi; Mungeli,406,2026,4,0.67297,0.108566,-0.00700622,0.00170867,-0.00529755,-0.528354,13,16,rural season and two months of car traffic
+chhattisgarh,Korea; Manendragarh Chirmiri Bharatpur,400,2026,4,0.68843,,-0.0062532,0,-0.0062532,-0.623369,14,16,rural season only
+chhattisgarh,Korba,404,2026,4,0.630138,0.121656,-0.00909245,0.00244708,-0.00664537,-0.662334,15,16,rural season and two months of car traffic
+chhattisgarh,Balodabazar Bhatapara; Gariaband; Raigarh; Raipur; Sarangarh Bilaigarh,403,2026,4,0.688802,0.0560637,-0.00623504,-0.00125296,-0.007488,-0.746003,16,16,rural season and two months of car traffic
+dadra and nagar haveli and daman and diu,Diu,494,2026,4,0.53929,,0.00611767,0,0.00611767,0.613642,1,3,rural season only
+dadra and nagar haveli and daman and diu,Dadra And Nagar Haveli,496,2026,4,0.532759,0.316179,0.00579954,0,0.00579954,0.581639,2,3,rural season and two months of car traffic
+dadra and nagar haveli and daman and diu,Daman,495,2026,4,0.169025,,-0.0119172,0,-0.0119172,-1.18465,3,3,rural season only
+delhi,Central; Central North; East; New Delhi; North; North East; North West; Old Delhi; Outer North; Shahdara; South; South East; South West; West,90,2026,4,0.0249609,-0.100636,0,0,0,0,1,1,rural season and two months of car traffic
+goa,North Goa,585,2026,4,0.397217,,0.00105047,0,0.00105047,0.105102,1,2,rural season only
+goa,Kushavati; South Goa,586,2026,4,0.354084,,-0.00105047,0,-0.00105047,-0.104991,2,2,rural season only
+gujarat,Narmada,487,2026,4,0.895185,,0.010771,0,0.010771,1.08292,1,22,rural season only
+gujarat,Dangs,489,2026,4,0.891862,,0.0106092,0,0.0106092,1.06656,2,22,rural season only
+gujarat,Aravalli; Sabarkantha,472,2026,4,0.850234,0.176974,0.00858155,0.00103783,0.00961938,0.96658,3,22,rural season and two months of car traffic
+gujarat,Banaskantha; Vav Tharad,469,2026,4,0.867036,,0.00939994,0,0.00939994,0.944426,4,22,rural season only
+gujarat,Patan,470,2026,4,0.790821,0.203628,0.00568766,0.00254133,0.00822899,0.826294,5,22,rural season and two months of car traffic
+gujarat,Kheda; Mahisagar; Panchmahals,483,2026,4,0.81699,0.162893,0.00696232,0.000243509,0.00720583,0.723186,6,22,rural season and two months of car traffic
+gujarat,Tapi,493,2026,4,0.901506,0.0857642,0.0110789,-0.00410731,0.00697159,0.699595,7,22,rural season and two months of car traffic
+gujarat,Kachchh,468,2026,4,0.651814,0.264024,-0.0010831,0.00594825,0.00486515,0.4877,8,22,rural season and two months of car traffic
+gujarat,Navsari,490,2026,4,0.692302,0.211186,0.000889019,0.00296772,0.00385674,0.386418,9,22,rural season and two months of car traffic
+gujarat,Mahesana,471,2026,4,0.747266,,0.00356619,0,0.00356619,0.357255,10,22,rural season only
+gujarat,Valsad,491,2026,4,0.62742,0.258735,-0.00227125,0.00564991,0.00337866,0.338437,11,22,rural season and two months of car traffic
+gujarat,Anand,482,2026,4,0.696577,0.197131,0.00109723,0.00217484,0.00327207,0.327743,12,22,rural season and two months of car traffic
+gujarat,Dahod,485,2026,4,0.909912,-0.0368313,0.0114883,-0.0110229,0.000465464,0.0465572,13,22,rural season and two months of car traffic
+gujarat,Amreli; Gir Somnath; Junagadh,479,2026,4,0.696273,0.143217,0.00108244,-0.000866385,0.000216055,0.0216079,14,22,rural season and two months of car traffic
+gujarat,Bharuch,488,2026,4,0.661539,0.147264,-0.000609385,-0.000638102,-0.00124749,-0.124671,15,22,rural season and two months of car traffic
+gujarat,Devbhumi Dwarka; Jamnagar,477,2026,4,0.550458,0.196537,-0.00601995,0.00214137,-0.00387857,-0.387106,16,22,rural season and two months of car traffic
+gujarat,Gandhinagar,473,2026,4,0.568439,,-0.00514413,0,-0.00514413,-0.513093,17,22,rural season only
+gujarat,Chhotaudepur; Vadodara,486,2026,4,0.504091,,-0.00827837,0,-0.00827837,-0.82442,18,22,rural season only
+gujarat,Morbi; Rajkot; Surendranagar,475,2026,4,0.512489,0.142999,-0.00786934,-0.000878734,-0.00874807,-0.870992,19,22,rural season and two months of car traffic
+gujarat,Porbandar,478,2026,4,0.512043,0.141703,-0.00789105,-0.000951843,-0.00884289,-0.880391,20,22,rural season and two months of car traffic
+gujarat,Ahmedabad; Bhavnagar; Botad,474,2026,4,0.282244,0.192629,-0.0190841,0.00192088,-0.0171632,-1.70167,21,22,rural season and two months of car traffic
+gujarat,Surat,492,2026,4,0.202605,0.0493685,-0.0229631,-0.00616038,-0.0291235,-2.87035,22,22,rural season and two months of car traffic
+haryana,Kaithal,73,2026,4,0.780313,0.167361,0.00566908,0.00518183,0.0108509,1.091,1,21,rural season and two months of car traffic
+haryana,Nuh,87,2026,4,0.886064,,0.01082,0,0.01082,1.08788,2,21,rural season only
+haryana,Mahendragarh,84,2026,4,0.855919,,0.00935173,0,0.00935173,0.939559,3,21,rural season only
+haryana,Sirsa,79,2026,4,0.753512,0.127217,0.0043637,0.0029173,0.00728099,0.730757,4,21,rural season and two months of car traffic
+haryana,Fatehabad,78,2026,4,0.809357,,0.00708376,0,0.00708376,0.710891,5,21,rural season only
+haryana,Bhiwani; Charkhi Dadri,81,2026,4,0.803406,,0.00679391,0,0.00679391,0.681704,6,21,rural season only
+haryana,Palwal,89,2026,4,0.773145,0.0870604,0.00531994,0.000652084,0.00597202,0.598989,7,21,rural season and two months of car traffic
+haryana,Jind,77,2026,4,0.770953,0.0856069,0.00521321,0.000570097,0.00578331,0.580006,8,21,rural season and two months of car traffic
+haryana,Jhajjar,83,2026,4,0.7461,0.106497,0.00400265,0.00174848,0.00575113,0.57677,9,21,rural season and two months of car traffic
+haryana,Rewari,85,2026,4,0.740729,0.0859717,0.00374104,0.000590672,0.00433171,0.434111,10,21,rural season and two months of car traffic
+haryana,Sonipat,76,2026,4,0.687335,0.121115,0.00114035,0.00257307,0.00371342,0.372032,11,21,rural season and two months of car traffic
+haryana,Kurukshetra,72,2026,4,0.710544,,0.0022708,0,0.0022708,0.227338,12,21,rural season only
+haryana,Hansi; Hisar,80,2026,4,0.68262,,0.000910692,0,0.000910692,0.0911107,13,21,rural season only
+haryana,Karnal,74,2026,4,0.697866,0.0223332,0.00165326,-0.00299915,-0.0013459,-0.134499,14,21,rural season and two months of car traffic
+haryana,Yamunanagar,71,2026,4,0.610586,0.0950611,-0.00259798,0.0011034,-0.00149458,-0.149346,15,21,rural season and two months of car traffic
+haryana,Rohtak,82,2026,4,0.579568,0.104224,-0.00410878,0.00162025,-0.00248852,-0.248543,16,21,rural season and two months of car traffic
+haryana,Panipat,75,2026,4,0.539516,0.0994908,-0.00605966,0.00135328,-0.00470637,-0.469532,17,21,rural season and two months of car traffic
+haryana,Ambala,70,2026,4,0.556189,,-0.00524752,0,-0.00524752,-0.523378,18,21,rural season only
+haryana,Panchkula,69,2026,4,0.441949,0.00255935,-0.0108119,-0.00411459,-0.0149265,-1.48157,19,21,rural season and two months of car traffic
+haryana,Gurugram,86,2026,4,0.311786,0.000522176,-0.0171519,-0.00422951,-0.0213814,-2.11544,20,21,rural season and two months of car traffic
+haryana,Faridabad,88,2026,4,0.204935,-0.0480104,-0.0223564,-0.00696722,-0.0293236,-2.88978,21,21,rural season and two months of car traffic
+himachal pradesh,Lahaul And Spiti,25,2026,4,1,,0.00420599,0,0.00420599,0.421484,1,12,rural season only
+himachal pradesh,Kinnaur,34,2026,4,1,,0.00420599,0,0.00420599,0.421484,2,12,rural season only
+himachal pradesh,Kangra,24,2026,4,0.942863,,0.00142296,0,0.00142296,0.142398,3,12,rural season only
+himachal pradesh,Mandi,27,2026,4,0.937349,,0.00115438,0,0.00115438,0.115505,4,12,rural season only
+himachal pradesh,Bilaspur,30,2026,4,0.93421,,0.00100147,0,0.00100147,0.100198,5,12,rural season only
+himachal pradesh,Hamirpur,28,2026,4,0.930888,,0.000839672,0,0.000839672,0.0840025,6,12,rural season only
+himachal pradesh,Chamba,23,2026,4,0.930438,,0.000817784,0,0.000817784,0.0818119,7,12,rural season only
+himachal pradesh,Una,29,2026,4,0.913823,,8.49049e-06,0,8.49049e-06,0.000849053,8,12,rural season only
+himachal pradesh,Kullu,26,2026,4,0.905479,,-0.000397937,0,-0.000397937,-0.0397858,9,12,rural season only
+himachal pradesh,Sirmaur,32,2026,4,0.892112,,-0.00104902,0,-0.00104902,-0.104847,10,12,rural season only
+himachal pradesh,Solan,31,2026,4,0.823982,-0.00106929,-0.00436751,0,-0.00436751,-0.435799,11,12,rural season and two months of car traffic
+himachal pradesh,Shimla,33,2026,4,0.752643,,-0.00784227,0,-0.00784227,-0.78116,12,12,rural season only
+jammu and kashmir,Ramban,17,2026,4,0.95837,0.234137,0.00732895,0.00182957,0.00915852,0.920059,1,20,rural season and two months of car traffic
+jammu and kashmir,Shopian,13,2026,4,0.938546,,0.00636336,0,0.00636336,0.638365,2,20,rural season only
+jammu and kashmir,Kishtwar,18,2026,4,0.935565,,0.00621815,0,0.00621815,0.623752,3,20,rural season only
+jammu and kashmir,Doda,16,2026,4,0.920258,,0.00547261,0,0.00547261,0.548761,4,20,rural season only
+jammu and kashmir,Poonch,5,2026,4,0.918987,,0.00541067,0,0.00541067,0.542533,5,20,rural season only
+jammu and kashmir,Rajouri,6,2026,4,0.918567,,0.00539021,0,0.00539021,0.540477,6,20,rural season only
+jammu and kashmir,Reasi,20,2026,4,0.914208,,0.0051779,0,0.0051779,0.519133,7,20,rural season only
+jammu and kashmir,Kupwara,1,2026,4,0.879671,,0.00349567,0,0.00349567,0.350179,8,20,rural season only
+jammu and kashmir,Budgam,2,2026,4,0.870099,,0.00302947,0,0.00302947,0.303406,9,20,rural season only
+jammu and kashmir,Pulwama,12,2026,4,0.856431,,0.00236369,0,0.00236369,0.236649,10,20,rural season only
+jammu and kashmir,Kulgam,15,2026,4,0.810091,0.236863,0.0001066,0.00198335,0.00208995,0.209213,11,20,rural season and two months of car traffic
+jammu and kashmir,Ganderbal,11,2026,4,0.841857,,0.00165384,0,0.00165384,0.165521,12,20,rural season only
+jammu and kashmir,Bandipore,9,2026,4,0.833361,,0.00124004,0,0.00124004,0.124081,13,20,rural season only
+jammu and kashmir,Samba,22,2026,4,0.831874,,0.0011676,0,0.0011676,0.116828,14,20,rural season only
+jammu and kashmir,Baramulla,8,2026,4,0.818955,,0.000538352,0,0.000538352,0.0538497,15,20,rural season only
+jammu and kashmir,Kathua,7,2026,4,0.854465,0.157869,0.00226794,-0.00247266,-0.000204722,-0.0204701,16,20,rural season and two months of car traffic
+jammu and kashmir,Udhampur,19,2026,4,0.805025,0.189783,-0.000140153,-0.000672437,-0.00081259,-0.081226,17,20,rural season and two months of car traffic
+jammu and kashmir,Anantnag,14,2026,4,0.73775,0.202472,-0.003417,4.33672e-05,-0.00337363,-0.336795,18,20,rural season and two months of car traffic
+jammu and kashmir,Jammu,21,2026,4,0.499978,0.189096,-0.0149984,-0.000711188,-0.0157096,-1.55868,19,20,rural season and two months of car traffic
+jammu and kashmir,Srinagar,10,2026,4,0.0139979,,-0.0386695,0,-0.0386695,-3.79314,20,20,rural season only
+jharkhand,Hazaribag,360,2026,4,0.841275,0.305105,0.00152426,0.0090857,0.01061,1.06664,1,24,rural season and two months of car traffic
+jharkhand,Giridih,349,2026,4,0.914935,0.190896,0.00511207,0.00264324,0.00775531,0.778547,2,24,rural season and two months of car traffic
+jharkhand,Godda,351,2026,4,0.950958,,0.00686668,0,0.00686668,0.689031,3,24,rural season only
+jharkhand,Garhwa,346,2026,4,0.947331,,0.00669,0,0.00669,0.671243,4,24,rural season only
+jharkhand,Chatra,347,2026,4,0.939635,,0.00631515,0,0.00631515,0.633513,5,24,rural season only
+jharkhand,Gumla,366,2026,4,0.93652,,0.00616341,0,0.00616341,0.618244,6,24,rural season only
+jharkhand,Latehar,359,2026,4,0.928666,,0.00578089,0,0.00578089,0.579763,7,24,rural season only
+jharkhand,Simdega,367,2026,4,0.928376,,0.00576677,0,0.00576677,0.578343,8,24,rural season only
+jharkhand,Pakur,353,2026,4,0.925022,,0.00560338,0,0.00560338,0.56191,9,24,rural season only
+jharkhand,Dumka,362,2026,4,0.931758,0.130922,0.00593148,-0.000739886,0.00519159,0.520509,10,24,rural season and two months of car traffic
+jharkhand,Khunti,365,2026,4,0.915429,,0.00513613,0,0.00513613,0.514935,11,24,rural season only
+jharkhand,Jamtara,363,2026,4,0.904245,,0.00459139,0,0.00459139,0.460195,12,24,rural season only
+jharkhand,Palamu,358,2026,4,0.883496,,0.00358072,0,0.00358072,0.358714,13,24,rural season only
+jharkhand,Lohardaga,356,2026,4,0.875677,,0.0031999,0,0.0031999,0.320503,14,24,rural season only
+jharkhand,Sahibganj,352,2026,4,0.861228,,0.00249613,0,0.00249613,0.249925,15,24,rural season only
+jharkhand,West Singhbhum,368,2026,4,0.85487,,0.00218643,0,0.00218643,0.218883,16,24,rural season only
+jharkhand,Deoghar,350,2026,4,0.826844,,0.000821346,0,0.000821346,0.0821684,17,24,rural season only
+jharkhand,Koderma,348,2026,4,0.8028,,-0.000349782,0,-0.000349782,-0.0349721,18,24,rural season only
+jharkhand,Seraikela Kharsawan,369,2026,4,0.757059,0.0995209,-0.00257776,-0.00251121,-0.00508897,-0.507605,19,24,rural season and two months of car traffic
+jharkhand,Ranchi,364,2026,4,0.568557,0.118367,-0.0117593,-0.00144813,-0.0132074,-1.31206,20,24,rural season and two months of car traffic
+jharkhand,Ramgarh,361,2026,4,0.558736,0.0742715,-0.0122377,-0.00393552,-0.0161732,-1.60431,21,24,rural season and two months of car traffic
+jharkhand,Dhanbad,354,2026,4,0.418737,0.165643,-0.0190567,0.00121869,-0.0178381,-1.76799,22,24,rural season and two months of car traffic
+jharkhand,East Singhbhum,357,2026,4,0.444361,0.143048,-0.0178086,-5.5843e-05,-0.0178645,-1.77059,23,24,rural season and two months of car traffic
+jharkhand,Bokaro,355,2026,4,0.523042,0.0685718,-0.0139762,-0.00425704,-0.0182333,-1.8068,24,24,rural season and two months of car traffic
+karnataka,Uttara Kannada,563,2026,4,0.708468,0.316367,0.000334509,0.010476,0.0108105,1.08691,1,30,rural season and two months of car traffic
+karnataka,Mandya,573,2026,4,0.829235,0.205276,0.00621684,0.00420935,0.0104262,1.04807,2,30,rural season and two months of car traffic
+karnataka,Hassan,574,2026,4,0.787909,0.23703,0.00420392,0.00600055,0.0102045,1.02567,3,30,rural season and two months of car traffic
+karnataka,Kodagu,576,2026,4,0.853949,,0.00742061,0,0.00742061,0.744821,4,30,rural season only
+karnataka,Vijayapura,557,2026,4,0.769453,0.185648,0.00330495,0.00310213,0.00640708,0.642765,5,30,rural season and two months of car traffic
+karnataka,Chitradurga,566,2026,4,0.801421,0.142156,0.00486207,0.000648788,0.00551086,0.552607,6,30,rural season and two months of car traffic
+karnataka,Yadgiri,580,2026,4,0.812073,,0.00538092,0,0.00538092,0.539542,7,30,rural season only
+karnataka,Koppal,560,2026,4,0.831858,0.107526,0.00634459,-0.0013047,0.0050399,0.505262,8,30,rural season and two months of car traffic
+karnataka,Udupi,569,2026,4,0.716263,0.202048,0.000714191,0.00402725,0.00474144,0.475269,9,30,rural season and two months of car traffic
+karnataka,Tumakuru,571,2026,4,0.776378,0.149375,0.00364229,0.001056,0.00469829,0.470935,10,30,rural season and two months of car traffic
+karnataka,Haveri,564,2026,4,0.777488,0.14309,0.00369632,0.000701468,0.00439779,0.440747,11,30,rural season and two months of car traffic
+karnataka,Chikkamagaluru,570,2026,4,0.789529,,0.00428283,0,0.00428283,0.429201,12,30,rural season only
+karnataka,Bidar,558,2026,4,0.749925,0.156471,0.00235383,0.00145627,0.0038101,0.381737,13,30,rural season and two months of car traffic
+karnataka,Raichur,559,2026,4,0.745777,,0.00215177,0,0.00215177,0.215409,14,30,rural season only
+karnataka,Bengaluru South,584,2026,4,0.752679,0.123418,0.00248793,-0.000408225,0.0020797,0.208187,15,30,rural season and two months of car traffic
+karnataka,Belagavi,555,2026,4,0.746594,0.111299,0.00219156,-0.00109187,0.00109969,0.110029,16,30,rural season and two months of car traffic
+karnataka,Chikkaballapur,582,2026,4,0.776019,0.0795082,0.00362481,-0.00288518,0.000739624,0.0739898,17,30,rural season and two months of car traffic
+karnataka,Chamarajanagar,578,2026,4,0.82859,0.0260269,0.00618541,-0.00590205,0.00028336,0.02834,18,30,rural season and two months of car traffic
+karnataka,Davanagere,567,2026,4,0.676684,0.155651,-0.00121361,0.00141004,0.000196427,0.0196446,19,30,rural season and two months of car traffic
+karnataka,Bagalkote,556,2026,4,0.683638,0.145506,-0.000874908,0.000837756,-3.71527e-05,-0.0037152,20,30,rural season and two months of car traffic
+karnataka,Bengaluru Rural,583,2026,4,0.728794,0.0965894,0.00132457,-0.00192164,-0.00059707,-0.0596892,21,30,rural season and two months of car traffic
+karnataka,Kalaburagi,579,2026,4,0.674417,,-0.00132402,0,-0.00132402,-0.132314,22,30,rural season only
+karnataka,Shivamogga,568,2026,4,0.644144,,-0.00279855,0,-0.00279855,-0.279464,23,30,rural season only
+karnataka,Gadag,561,2026,4,0.643697,,-0.00282032,0,-0.00282032,-0.281635,24,30,rural season only
+karnataka,Ballari; Vijayanagara,565,2026,4,0.62479,,-0.00374128,0,-0.00374128,-0.373429,25,30,rural season only
+karnataka,Dakshina Kannada,575,2026,4,0.523324,0.14082,-0.00868348,0.000573422,-0.00811006,-0.807726,26,30,rural season and two months of car traffic
+karnataka,Mysuru,577,2026,4,0.585018,0.0771464,-0.00567847,-0.00301841,-0.00869688,-0.865917,27,30,rural season and two months of car traffic
+karnataka,Kolar,581,2026,4,0.687534,-0.05982,-0.000685132,-0.0107446,-0.0114298,-1.13647,28,30,rural season and two months of car traffic
+karnataka,Dharwad,562,2026,4,0.431767,0.0915082,-0.013143,-0.00220827,-0.0153513,-1.5234,29,30,rural season and two months of car traffic
+karnataka,Bengaluru Urban,572,2026,4,0.090589,0.0417695,-0.0297611,-0.00501401,-0.0347751,-3.41774,30,30,rural season and two months of car traffic
+kerala,Idukki,596,2026,4,0.953069,0.114192,0.0177362,0.00438551,0.0221217,2.23682,1,14,rural season and two months of car traffic
+kerala,Wayanad,590,2026,4,0.961366,,0.0181403,0,0.0181403,1.83058,2,14,rural season only
+kerala,Pathanamthitta,599,2026,4,0.890085,,0.0146684,0,0.0146684,1.47765,3,14,rural season only
+kerala,Palakkad,593,2026,4,0.759137,0.0295334,0.00829011,-0.000390025,0.00790008,0.793137,4,14,rural season and two months of car traffic
+kerala,Kottayam,597,2026,4,0.71366,,0.00607503,0,0.00607503,0.609352,5,14,rural season only
+kerala,Kasargod,588,2026,4,0.610634,,0.00105686,0,0.00105686,0.105741,6,14,rural season only
+kerala,Kollam,600,2026,4,0.54953,,-0.00191942,0,-0.00191942,-0.191758,7,14,rural season only
+kerala,Malappuram,592,2026,4,0.55817,0.00965178,-0.00149857,-0.00151154,-0.00301011,-0.300558,8,14,rural season and two months of car traffic
+kerala,Thiruvananthapuram,601,2026,4,0.463385,,-0.00611537,0,-0.00611537,-0.609671,9,14,rural season only
+kerala,Alappuzha,598,2026,4,0.460404,,-0.00626055,0,-0.00626055,-0.624099,10,14,rural season only
+kerala,Kannur,589,2026,4,0.34959,,-0.0116581,0,-0.0116581,-1.15904,11,14,rural season only
+kerala,Kozhikode,591,2026,4,0.328459,,-0.0126873,0,-0.0126873,-1.26072,12,14,rural season only
+kerala,Thrissur,594,2026,4,0.328333,0.0115856,-0.0126934,-0.00140246,-0.0140959,-1.3997,13,14,rural season and two months of car traffic
+kerala,Ernakulam,595,2026,4,0.319287,0.0172755,-0.0131341,-0.00108149,-0.0142155,-1.4115,14,14,rural season and two months of car traffic
+ladakh,Kargil,4,2026,4,0.883965,,0.00550651,0,0.00550651,0.55217,1,2,rural season only
+ladakh,Leh Ladakh,3,2026,4,0.657862,,-0.00550651,0,-0.00550651,-0.549137,2,2,rural season only
+lakshadweep,Lakshadweep,587,2026,4,0.219332,,0,0,0,0,1,1,rural season only
+madhya pradesh,Seoni,456,2026,4,0.881164,0.254583,0.00596805,0.00880715,0.0147752,1.48849,1,50,rural season and two months of car traffic
+madhya pradesh,Balaghat,457,2026,4,0.856134,0.237616,0.00474889,0.00785005,0.0125989,1.26786,2,50,rural season and two months of car traffic
+madhya pradesh,Narsinghpur,452,2026,4,0.813583,0.261769,0.00267631,0.00921251,0.0118888,1.19598,3,50,rural season and two months of car traffic
+madhya pradesh,Dindori,453,2026,4,0.954128,,0.00952196,0,0.00952196,0.956744,4,50,rural season only
+madhya pradesh,Sidhi,462,2026,4,0.917375,0.129314,0.00773181,0.00174074,0.00947255,0.951756,5,50,rural season and two months of car traffic
+madhya pradesh,Alirajpur,465,2026,4,0.921709,,0.00794291,0,0.00794291,0.797454,6,50,rural season only
+madhya pradesh,Niwari; Tikamgarh,424,2026,4,0.827097,0.170281,0.00333456,0.00405169,0.00738625,0.74136,7,50,rural season and two months of car traffic
+madhya pradesh,Jhabua,464,2026,4,0.910265,,0.00738548,0,0.00738548,0.741282,8,50,rural season only
+madhya pradesh,Panna,426,2026,4,0.876702,,0.0057507,0,0.0057507,0.576727,9,50,rural season only
+madhya pradesh,Mandla,454,2026,4,0.876587,,0.0057451,0,0.0057451,0.576164,10,50,rural season only
+madhya pradesh,Barwani,441,2026,4,0.852751,0.112976,0.00458412,0.000819122,0.00540324,0.541787,11,50,rural season and two months of car traffic
+madhya pradesh,Sheopur,418,2026,4,0.843934,,0.00415462,0,0.00415462,0.416326,12,50,rural season only
+madhya pradesh,Shivpuri,423,2026,4,0.828844,0.109932,0.00341966,0.00064741,0.00406707,0.407535,13,50,rural season and two months of car traffic
+madhya pradesh,Khargone,440,2026,4,0.840444,,0.00398464,0,0.00398464,0.399259,14,50,rural season only
+madhya pradesh,Mauganj; Rewa,430,2026,4,0.832657,,0.00360534,0,0.00360534,0.361185,15,50,rural season only
+madhya pradesh,Umaria,431,2026,4,0.82855,,0.0034053,0,0.0034053,0.341111,16,50,rural season only
+madhya pradesh,Ashoknagar,459,2026,4,0.818141,,0.0028983,0,0.0028983,0.290251,17,50,rural season only
+madhya pradesh,Dhar,438,2026,4,0.810951,0.100872,0.00254813,0.000136356,0.00268449,0.268809,18,50,rural season and two months of car traffic
+madhya pradesh,Singrauli,463,2026,4,0.807527,,0.00238132,0,0.00238132,0.238416,19,50,rural season only
+madhya pradesh,Agar Malwa; Shajapur,436,2026,4,0.805942,,0.00230412,0,0.00230412,0.230678,20,50,rural season only
+madhya pradesh,Khandwa,466,2026,4,0.801966,,0.00211049,0,0.00211049,0.211272,21,50,rural season only
+madhya pradesh,Damoh,428,2026,4,0.801814,,0.00210304,0,0.00210304,0.210526,22,50,rural season only
+madhya pradesh,Katni,450,2026,4,0.796026,0.0973015,0.00182114,-6.5072e-05,0.00175607,0.175761,23,50,rural season and two months of car traffic
+madhya pradesh,Shahdol,460,2026,4,0.794008,,0.00172287,0,0.00172287,0.172435,24,50,rural season only
+madhya pradesh,Harda,448,2026,4,0.79076,,0.00156465,0,0.00156465,0.156588,25,50,rural season only
+madhya pradesh,Betul,447,2026,4,0.803759,0.0848171,0.00219779,-0.000769313,0.00142847,0.14295,26,50,rural season and two months of car traffic
+madhya pradesh,Maihar; Satna,429,2026,4,0.787155,,0.00138905,0,0.00138905,0.139001,27,50,rural season only
+madhya pradesh,Chhatarpur,425,2026,4,0.773592,0.108643,0.000728421,0.00057469,0.00130311,0.130396,28,50,rural season and two months of car traffic
+madhya pradesh,Anuppur,461,2026,4,0.726067,0.136977,-0.00158644,0.002173,0.000586567,0.0586739,29,50,rural season and two months of car traffic
+madhya pradesh,Datia,422,2026,4,0.768693,0.0937356,0.000489788,-0.000266226,0.000223561,0.0223586,30,50,rural season and two months of car traffic
+madhya pradesh,Chhindwara; Pandhurna,455,2026,4,0.758392,,-1.19238e-05,0,-1.19238e-05,-0.00119237,31,50,rural season only
+madhya pradesh,Vidisha,443,2026,4,0.767206,0.089396,0.000417355,-0.00051102,-9.36651e-05,-0.00936607,32,50,rural season and two months of car traffic
+madhya pradesh,Sehore,445,2026,4,0.810527,0.0475282,0.00252746,-0.00287277,-0.000345315,-0.0345255,33,50,rural season and two months of car traffic
+madhya pradesh,Rajgarh,442,2026,4,0.821158,0.0342369,0.00304525,-0.00362253,-0.000577276,-0.057711,34,50,rural season and two months of car traffic
+madhya pradesh,Bhind,420,2026,4,0.745789,,-0.000625784,0,-0.000625784,-0.0625588,35,50,rural season only
+madhya pradesh,Raisen,446,2026,4,0.772135,0.0641664,0.000657435,-0.00193421,-0.00127678,-0.127596,36,50,rural season and two months of car traffic
+madhya pradesh,Sagar,427,2026,4,0.701993,0.11144,-0.00275899,0.000732461,-0.00202653,-0.202448,37,50,rural season and two months of car traffic
+madhya pradesh,Neemuch,432,2026,4,0.703135,,-0.00270337,0,-0.00270337,-0.269972,38,50,rural season only
+madhya pradesh,Morena,419,2026,4,0.760697,0.0455675,0.00010035,-0.00298337,-0.00288302,-0.287887,39,50,rural season and two months of car traffic
+madhya pradesh,Ratlam,434,2026,4,0.701024,0.0893495,-0.00280622,-0.000513646,-0.00331987,-0.331436,40,50,rural season and two months of car traffic
+madhya pradesh,Narmadapuram,449,2026,4,0.685837,,-0.00354593,0,-0.00354593,-0.353965,41,50,rural season only
+madhya pradesh,Guna,458,2026,4,0.748151,0.0229247,-0.000510741,-0.00426065,-0.00477139,-0.476002,42,50,rural season and two months of car traffic
+madhya pradesh,Burhanpur,467,2026,4,0.656544,,-0.00497274,0,-0.00497274,-0.496039,43,50,rural season only
+madhya pradesh,Mandsaur,433,2026,4,0.792896,-0.0553707,0.0016687,-0.00867726,-0.00700856,-0.698406,44,50,rural season and two months of car traffic
+madhya pradesh,Dewas,437,2026,4,0.711099,-0.0473099,-0.00231549,-0.00822256,-0.010538,-1.04827,45,50,rural season and two months of car traffic
+madhya pradesh,Jabalpur,451,2026,4,0.415402,0.186269,-0.0167183,0.00495355,-0.0117647,-1.16958,46,50,rural season and two months of car traffic
+madhya pradesh,Ujjain,435,2026,4,0.607818,-0.0337088,-0.00734611,-0.00745533,-0.0148014,-1.46924,47,50,rural season and two months of car traffic
+madhya pradesh,Gwalior,421,2026,4,0.373145,0.105147,-0.0187765,0.000377461,-0.0183991,-1.82308,48,50,rural season and two months of car traffic
+madhya pradesh,Indore,439,2026,4,0.259099,0.0998337,-0.0243315,7.77649e-05,-0.0242537,-2.3962,49,50,rural season and two months of car traffic
+madhya pradesh,Bhopal,444,2026,4,0.19148,,-0.0276251,0,-0.0276251,-2.7247,50,50,rural season only
+maharashtra,Raigad,520,2026,4,0.631693,0.451129,-0.00166182,0.0170621,0.0154003,1.55195,1,35,rural season and two months of car traffic
+maharashtra,Bhandara,506,2026,4,0.805195,0.251752,0.00678912,0.00581531,0.0126044,1.26842,2,35,rural season and two months of car traffic
+maharashtra,Gadchiroli,508,2026,4,0.889991,,0.0109194,0,0.0109194,1.09792,3,35,rural season only
+maharashtra,Sindhudurg,529,2026,4,0.874059,,0.0101433,0,0.0101433,1.0195,4,35,rural season only
+maharashtra,Dharashiv,525,2026,4,0.830441,0.184466,0.0080188,0.00201973,0.0100385,1.00891,5,35,rural season and two months of car traffic
+maharashtra,Hingoli,512,2026,4,0.84819,,0.00888331,0,0.00888331,0.892288,6,35,rural season only
+maharashtra,Ratnagiri,528,2026,4,0.836711,,0.0083242,0,0.0083242,0.835894,7,35,rural season only
+maharashtra,Nandurbar,497,2026,4,0.832873,,0.00813728,0,0.00813728,0.817047,8,35,rural season only
+maharashtra,Gondia,507,2026,4,0.829165,,0.00795667,0,0.00795667,0.79884,9,35,rural season only
+maharashtra,Washim,502,2026,4,0.823405,,0.00767607,0,0.00767607,0.770561,10,35,rural season only
+maharashtra,Yavatmal,510,2026,4,0.784243,0.166287,0.0057686,0.000994249,0.00676285,0.678577,11,35,rural season and two months of car traffic
+maharashtra,Satara,527,2026,4,0.810111,0.13934,0.00702856,-0.000525831,0.00650273,0.652391,12,35,rural season and two months of car traffic
+maharashtra,Buldhana,500,2026,4,0.787778,,0.00594079,0,0.00594079,0.595847,13,35,rural season only
+maharashtra,Latur,524,2026,4,0.745342,0.170859,0.00387381,0.00125214,0.00512595,0.513911,14,35,rural season and two months of car traffic
+maharashtra,Ahilyanagar,522,2026,4,0.799123,0.111091,0.00649335,-0.00211933,0.00437402,0.43836,15,35,rural season and two months of car traffic
+maharashtra,Sangli,531,2026,4,0.745103,,0.00386214,0,0.00386214,0.386961,16,35,rural season only
+maharashtra,Jalna,514,2026,4,0.80734,0.0940998,0.00689362,-0.00307782,0.00381579,0.382308,17,35,rural season and two months of car traffic
+maharashtra,Nanded,511,2026,4,0.728111,,0.00303452,0,0.00303452,0.303913,18,35,rural season only
+maharashtra,Beed,523,2026,4,0.801049,0.0708304,0.00658718,-0.00439044,0.00219673,0.219915,19,35,rural season and two months of car traffic
+maharashtra,Parbhani,513,2026,4,0.689663,,0.00116177,0,0.00116177,0.116245,20,35,rural season only
+maharashtra,Dhule,498,2026,4,0.721563,0.105433,0.00271557,-0.00243851,0.000277058,0.0277096,21,35,rural season and two months of car traffic
+maharashtra,Jalgaon,499,2026,4,0.682568,0.138489,0.000816207,-0.00057384,0.000242367,0.0242396,22,35,rural season and two months of car traffic
+maharashtra,Kolhapur,530,2026,4,0.68266,0.125307,0.000820702,-0.00131745,-0.000496752,-0.0496628,23,35,rural season and two months of car traffic
+maharashtra,Amravati,503,2026,4,0.640884,,-0.00121414,0,-0.00121414,-0.12134,24,35,rural season only
+maharashtra,Solapur,526,2026,4,0.675968,0.11766,0.000494735,-0.00174882,-0.00125408,-0.12533,25,35,rural season and two months of car traffic
+maharashtra,Wardha,504,2026,4,0.674578,0.11769,0.000427048,-0.00174711,-0.00132006,-0.131919,26,35,rural season and two months of car traffic
+maharashtra,Akola,501,2026,4,0.603209,,-0.00304919,0,-0.00304919,-0.304455,27,35,rural season only
+maharashtra,Chandrapur,509,2026,4,0.648244,0.0592978,-0.000855641,-0.00504099,-0.00589663,-0.587928,28,35,rural season and two months of car traffic
+maharashtra,Nashik,516,2026,4,0.574702,0.105903,-0.00443772,-0.00241199,-0.0068497,-0.68263,29,35,rural season and two months of car traffic
+maharashtra,Chhatrapati Sambhaji Nagar,515,2026,4,0.562268,0.0851471,-0.00504337,-0.00358284,-0.00862621,-0.858911,30,35,rural season and two months of car traffic
+maharashtra,Palghar; Thane,517,2026,4,0.230148,0.262432,-0.0212203,0.00641772,-0.0148025,-1.46935,31,35,rural season and two months of car traffic
+maharashtra,Pune,521,2026,4,0.39008,0.121228,-0.0134303,-0.00154751,-0.0149778,-1.48662,32,35,rural season and two months of car traffic
+maharashtra,Nagpur,505,2026,4,0.31692,0.109569,-0.0169937,-0.00220521,-0.019199,-1.90158,33,35,rural season and two months of car traffic
+maharashtra,Mumbai,519,2026,4,0,,-0.0324303,0,-0.0324303,-3.19101,34,35,rural season only
+maharashtra,Mumbai Suburban,518,2026,4,0,0.133885,-0.0324303,-0.000833567,-0.0332639,-3.27167,35,35,rural season and two months of car traffic
+manipur,Churachandpur; Pherzawl,274,2026,4,0.933039,,0.00905856,0,0.00905856,0.909971,1,8,rural season only
+manipur,Chandel; Tengnoupal,280,2026,4,0.883155,,0.00662881,0,0.00662881,0.665083,2,8,rural season only
+manipur,Noney; Tamenglong,273,2026,4,0.862333,,0.00561463,0,0.00561463,0.563042,3,8,rural season only
+manipur,Kamjong; Ukhrul,279,2026,4,0.852243,,0.00512316,0,0.00512316,0.513631,4,8,rural season only
+manipur,Imphal East; Jiribam; Kangpokpi; Senapati,272,2026,4,0.796118,,0.00238943,0,0.00238943,0.239228,5,8,rural season only
+manipur,Kakching; Thoubal,276,2026,4,0.641534,,-0.00514006,0,-0.00514006,-0.512687,6,8,rural season only
+manipur,Bishnupur,275,2026,4,0.631401,,-0.00563359,0,-0.00563359,-0.561775,7,8,rural season only
+manipur,Imphal West,277,2026,4,0.376672,,-0.0180409,0,-0.0180409,-1.78792,8,8,rural season only
+meghalaya,East Jaintia Hills; West Jaintia Hills,299,2026,4,0.928048,0.135448,0.00396351,0.00158208,0.00554559,0.556099,1,7,rural season and two months of car traffic
+meghalaya,South Garo Hills,295,2026,4,0.907745,,0.0029746,0,0.0029746,0.297903,2,7,rural season only
+meghalaya,Eastern West Khasi Hills; South West Khasi Hills; West Khasi Hills,296,2026,4,0.88759,,0.00199287,0,0.00199287,0.199486,3,7,rural season only
+meghalaya,South West Garo Hills; West Garo Hills,293,2026,4,0.883633,,0.00180014,0,0.00180014,0.180176,4,7,rural season only
+meghalaya,East Garo Hills; North Garo Hills,294,2026,4,0.860995,,0.000697507,0,0.000697507,0.069775,5,7,rural season only
+meghalaya,Ri Bhoi,297,2026,4,0.902438,0.0561072,0.00271609,-0.00289349,-0.000177393,-0.0177377,6,7,rural season and two months of car traffic
+meghalaya,East Khasi Hills,298,2026,4,0.556277,0.130649,-0.0141447,0.00131141,-0.0128333,-1.27513,7,7,rural season and two months of car traffic
+mizoram,Mamit,281,2026,4,0.827486,,0.0122005,0,0.0122005,1.22752,1,7,rural season only
+mizoram,Lawngtlai,287,2026,4,0.823316,,0.0119973,0,0.0119973,1.20696,2,7,rural season only
+mizoram,Hnahthial; Lunglei,286,2026,4,0.574101,,-0.000141405,0,-0.000141405,-0.0141395,3,7,rural season only
+mizoram,Siaha,288,2026,4,0.556157,,-0.00101545,0,-0.00101545,-0.101494,4,7,rural season only
+mizoram,Serchhip,285,2026,4,0.506922,,-0.00341356,0,-0.00341356,-0.340774,5,7,rural season only
+mizoram,Kolasib,282,2026,4,0.441629,,-0.00659383,0,-0.00659383,-0.657214,6,7,rural season only
+mizoram,Aizawl; Champhai; Khawzawl; Saitual,283,2026,4,0.309419,,-0.0130335,0,-0.0130335,-1.2949,7,7,rural season only
+nagaland,Mon,261,2026,4,0.862367,,0.00507678,0,0.00507678,0.508968,1,11,rural season only
+nagaland,Peren,271,2026,4,0.855176,,0.00472651,0,0.00472651,0.47377,2,11,rural season only
+nagaland,Meluri; Phek,266,2026,4,0.849619,,0.00445583,0,0.00445583,0.446577,3,11,rural season only
+nagaland,Longleng,268,2026,4,0.8492,,0.00443542,0,0.00443542,0.444527,4,11,rural season only
+nagaland,Noklak; Shamator; Tuensang,267,2026,4,0.812946,,0.00266959,0,0.00266959,0.267316,5,11,rural season only
+nagaland,Zunheboto,263,2026,4,0.803939,,0.00223085,0,0.00223085,0.223334,6,11,rural season only
+nagaland,Wokha,264,2026,4,0.789567,,0.00153085,0,0.00153085,0.153202,7,11,rural season only
+nagaland,Kiphire,269,2026,4,0.777215,,0.000929176,0,0.000929176,0.0929608,8,11,rural season only
+nagaland,Mokokchung,262,2026,4,0.713676,,-0.00216568,0,-0.00216568,-0.216334,9,11,rural season only
+nagaland,Kohima; Tseminyu,270,2026,4,0.548159,,-0.0102277,0,-0.0102277,-1.01755,10,11,rural season only
+nagaland,Chumoukedima; Dimapur; Niuland,265,2026,4,0.477658,,-0.0136616,0,-0.0136616,-1.35687,11,11,rural season only
+odisha,Jajpur,382,2026,4,0.926063,0.162906,0.00362878,0.0050536,0.00868238,0.872018,1,30,rural season and two months of car traffic
+odisha,Deogarh,373,2026,4,0.928357,0.102063,0.00374049,0.00162146,0.00536195,0.537635,2,30,rural season and two months of car traffic
+odisha,Boudh,391,2026,4,0.953704,,0.00497512,0,0.00497512,0.498751,3,30,rural season only
+odisha,Nuapada,394,2026,4,0.944209,,0.00451262,0,0.00451262,0.452281,4,30,rural season only
+odisha,Kendrapara,379,2026,4,0.942005,,0.00440527,0,0.00440527,0.441499,5,30,rural season only
+odisha,Nabarangpur,397,2026,4,0.928232,,0.00373442,0,0.00373442,0.37414,6,30,rural season only
+odisha,Balasore,377,2026,4,0.890847,0.105244,0.00191347,0.00180088,0.00371435,0.372126,7,30,rural season and two months of car traffic
+odisha,Mayurbhanj,376,2026,4,0.923446,0.0768438,0.00350131,0.000198843,0.00370015,0.3707,8,30,rural season and two months of car traffic
+odisha,Kalahandi,395,2026,4,0.92264,,0.00346203,0,0.00346203,0.346803,9,30,rural season only
+odisha,Malkangiri,399,2026,4,0.919229,,0.00329591,0,0.00329591,0.330135,10,30,rural season only
+odisha,Subarnapur,392,2026,4,0.918154,,0.00324355,0,0.00324355,0.324881,11,30,rural season only
+odisha,Nayagarh,385,2026,4,0.91718,,0.00319611,0,0.00319611,0.320122,12,30,rural season only
+odisha,Dhenkanal,383,2026,4,0.901488,,0.00243178,0,0.00243178,0.243474,13,30,rural season only
+odisha,Kandhamal,390,2026,4,0.901408,,0.00242787,0,0.00242787,0.243081,14,30,rural season only
+odisha,Bargarh,370,2026,4,0.89866,,0.00229404,0,0.00229404,0.229668,15,30,rural season only
+odisha,Jagatsinghpur,380,2026,4,0.897992,,0.0022615,0,0.0022615,0.226406,16,30,rural season only
+odisha,Balangir,393,2026,4,0.880302,,0.00139987,0,0.00139987,0.140085,17,30,rural season only
+odisha,Gajapati,389,2026,4,0.877702,,0.0012732,0,0.0012732,0.127401,18,30,rural season only
+odisha,Bhadrak,378,2026,4,0.876629,,0.00122095,0,0.00122095,0.12217,19,30,rural season only
+odisha,Kendujhar,375,2026,4,0.859547,0.0843319,0.00038891,0.000621242,0.00101015,0.101066,20,30,rural season and two months of car traffic
+odisha,Rayagada,396,2026,4,0.848162,,-0.000165641,0,-0.000165641,-0.0165628,21,30,rural season only
+odisha,Angul,384,2026,4,0.837853,,-0.000667746,0,-0.000667746,-0.0667523,22,30,rural season only
+odisha,Koraput,398,2026,4,0.836067,,-0.000754724,0,-0.000754724,-0.0754439,23,30,rural season only
+odisha,Ganjam,388,2026,4,0.782376,0.109701,-0.00336992,0.00205233,-0.00131759,-0.131672,24,30,rural season and two months of car traffic
+odisha,Puri,387,2026,4,0.844042,-0.017609,-0.000366286,-0.00512921,-0.0054955,-0.548043,25,30,rural season and two months of car traffic
+odisha,Cuttack,381,2026,4,0.719545,0.0677689,-0.00643032,-0.000313073,-0.00674339,-0.672071,26,30,rural season and two months of car traffic
+odisha,Sambalpur,372,2026,4,0.704069,,-0.00718408,0,-0.00718408,-0.715834,27,30,rural season only
+odisha,Sundargarh,374,2026,4,0.647423,,-0.0099432,0,-0.0099432,-0.989393,28,30,rural season only
+odisha,Jharsuguda,371,2026,4,0.601099,,-0.0121996,0,-0.0121996,-1.21254,29,30,rural season only
+odisha,Khordha,386,2026,4,0.51844,-0.0313807,-0.0162257,-0.00590607,-0.0221318,-2.18887,30,30,rural season and two months of car traffic
+puducherry,Karaikal,637,2026,4,0.510034,,0.0148765,0,0.0148765,1.49877,1,4,rural season only
+puducherry,Puducherry,635,2026,4,0.308411,,0.00505589,0,0.00505589,0.50687,2,4,rural season only
+puducherry,Yanam,634,2026,4,0,,-0.0099662,0,-0.0099662,-0.99167,3,4,rural season only
+puducherry,Mahe,636,2026,4,0,,-0.0099662,0,-0.0099662,-0.99167,4,4,rural season only
+punjab,Tarn Taran,50,2026,4,0.873355,0.158846,0.0101177,0.00153786,0.0116556,1.17238,1,20,rural season and two months of car traffic
+punjab,Fazilka; Ferozepur,43,2026,4,0.727681,0.222294,0.00302219,0.00511696,0.00813916,0.817237,2,20,rural season and two months of car traffic
+punjab,Mansa,47,2026,4,0.787459,,0.00593385,0,0.00593385,0.595149,3,20,rural season only
+punjab,Hoshiarpur,38,2026,4,0.78888,0.125755,0.00600306,-0.000328794,0.00567427,0.56904,4,20,rural season and two months of car traffic
+punjab,Shaheed Bhagat Singh Nagar,39,2026,4,0.795176,0.110712,0.00630974,-0.00117736,0.00513238,0.514557,5,20,rural season and two months of car traffic
+punjab,Moga,42,2026,4,0.771783,0.130512,0.00517034,-6.04296e-05,0.00510991,0.512298,6,20,rural season and two months of car traffic
+punjab,Rupnagar,51,2026,4,0.740286,,0.00363619,0,0.00363619,0.364281,7,20,rural season only
+punjab,Gurdaspur; Pathankot,35,2026,4,0.71313,0.139892,0.00231348,0.000468676,0.00278215,0.278603,8,20,rural season and two months of car traffic
+punjab,Sri Muktsar Sahib,44,2026,4,0.720377,,0.00266644,0,0.00266644,0.267,9,20,rural season only
+punjab,Fatehgarh Sahib,40,2026,4,0.690947,,0.00123298,0,0.00123298,0.123374,10,20,rural season only
+punjab,Malerkotla; Sangrur,53,2026,4,0.688271,,0.0011026,0,0.0011026,0.110321,11,20,rural season only
+punjab,Kapurthala,36,2026,4,0.653492,0.157621,-0.000591373,0.00146877,0.000877394,0.0877779,12,20,rural season and two months of car traffic
+punjab,Faridkot,45,2026,4,0.648505,,-0.000834296,0,-0.000834296,-0.0833948,13,20,rural season only
+punjab,Barnala,54,2026,4,0.679805,0.0932344,0.000690247,-0.00216327,-0.00147302,-0.147194,14,20,rural season and two months of car traffic
+punjab,Jalandhar,37,2026,4,0.470653,0.203967,-0.00949712,0.00408311,-0.00541401,-0.539938,15,20,rural season and two months of car traffic
+punjab,Patiala,48,2026,4,0.597359,0.0929114,-0.00332549,-0.00218149,-0.00550698,-0.549185,16,20,rural season and two months of car traffic
+punjab,Bathinda,46,2026,4,0.64047,0.046511,-0.00122568,-0.00479892,-0.00602461,-0.60065,17,20,rural season and two months of car traffic
+punjab,Amritsar,49,2026,4,0.464153,0.175466,-0.00981371,0.00247536,-0.00733835,-0.731149,18,20,rural season and two months of car traffic
+punjab,Ludhiana,41,2026,4,0.408442,0.113909,-0.0125273,-0.000997006,-0.0135243,-1.34333,19,20,rural season and two months of car traffic
+punjab,Sas Nagar,52,2026,4,0.452448,0.0705397,-0.0103839,-0.00344347,-0.0138273,-1.37322,20,20,rural season and two months of car traffic
+rajasthan,Karauli,107,2026,4,0.850434,0.261939,0.00313815,0.00845456,0.0115927,1.16602,1,32,rural season and two months of car traffic
+rajasthan,Jaisalmer,114,2026,4,0.867111,0.239118,0.00395047,0.00716724,0.0111177,1.11797,2,32,rural season and two months of car traffic
+rajasthan,Baran,128,2026,4,0.792097,0.283768,0.000296715,0.00968592,0.00998264,1.00326,3,32,rural season and two months of car traffic
+rajasthan,Jalore,116,2026,4,0.917016,0.148685,0.00638126,0.00206596,0.00844722,0.8483,4,32,rural season and two months of car traffic
+rajasthan,Dungarpur,124,2026,4,0.93609,,0.00731028,0,0.00731028,0.733707,5,32,rural season only
+rajasthan,Balotra; Barmer,115,2026,4,0.930163,,0.00702163,0,0.00702163,0.704634,6,32,rural season only
+rajasthan,Banswara,125,2026,4,0.929,,0.00696498,0,0.00696498,0.698929,7,32,rural season only
+rajasthan,Pratapgarh,131,2026,4,0.917259,,0.00639306,0,0.00639306,0.641354,8,32,rural season only
+rajasthan,Rajsamand,123,2026,4,0.841068,0.15147,0.00268199,0.00222305,0.00490504,0.491709,9,32,rural season and two months of car traffic
+rajasthan,Dausa,109,2026,4,0.876535,0.0925105,0.00440948,-0.00110283,0.00330665,0.331212,10,32,rural season and two months of car traffic
+rajasthan,Hanumangarh,100,2026,4,0.802521,0.150753,0.00080444,0.00218263,0.00298707,0.299154,11,32,rural season and two months of car traffic
+rajasthan,Sirohi,117,2026,4,0.798664,0.142451,0.000616551,0.00171431,0.00233086,0.233358,12,32,rural season and two months of car traffic
+rajasthan,Deedwana Kuchaman; Nagaur,112,2026,4,0.80736,,0.00104012,0,0.00104012,0.104066,13,32,rural season only
+rajasthan,Bharatpur; Deeg,105,2026,4,0.805726,,0.000960556,0,0.000960556,0.0961017,14,32,rural season only
+rajasthan,Salumber; Udaipur,130,2026,4,0.801714,,0.000765102,0,0.000765102,0.0765394,15,32,rural season only
+rajasthan,Pali,118,2026,4,0.774238,0.134943,-0.000573165,0.00129077,0.000717602,0.0717859,16,32,rural season and two months of car traffic
+rajasthan,Sawai Madhopur,108,2026,4,0.800482,,0.000705094,0,0.000705094,0.0705343,17,32,rural season only
+rajasthan,Dholpur,106,2026,4,0.794905,0.115368,0.000433485,0.000186568,0.000620053,0.0620245,18,32,rural season and two months of car traffic
+rajasthan,Jhalawar,129,2026,4,0.837512,0.0597323,0.00250879,-0.00295184,-0.000443051,-0.0442952,19,32,rural season and two months of car traffic
+rajasthan,Jhunjhunu,103,2026,4,0.771142,,-0.000723959,0,-0.000723959,-0.0723697,20,32,rural season only
+rajasthan,Churu,102,2026,4,0.717469,0.135774,-0.00333827,0.00133767,-0.0020006,-0.19986,21,32,rural season and two months of car traffic
+rajasthan,Tonk,120,2026,4,0.77646,0.0749144,-0.000464942,-0.00209542,-0.00256036,-0.255709,22,32,rural season and two months of car traffic
+rajasthan,Chittorgarh,126,2026,4,0.815284,0.0400723,0.00142609,-0.00406085,-0.00263476,-0.26313,23,32,rural season and two months of car traffic
+rajasthan,Sri Ganganagar,99,2026,4,0.728092,,-0.00282084,0,-0.00282084,-0.281687,24,32,rural season only
+rajasthan,Bikaner,101,2026,4,0.661419,0.119552,-0.00606836,0.000422582,-0.00564578,-0.562987,25,32,rural season and two months of car traffic
+rajasthan,Sikar,111,2026,4,0.763232,0.0293566,-0.00110924,-0.00466532,-0.00577456,-0.575792,26,32,rural season and two months of car traffic
+rajasthan,Bhilwara,122,2026,4,0.78715,0.00512619,5.57415e-05,-0.00603215,-0.00597641,-0.595859,27,32,rural season and two months of car traffic
+rajasthan,Jodhpur; Phalodi,113,2026,4,0.657023,,-0.0062825,0,-0.0062825,-0.626281,28,32,rural season only
+rajasthan,Bundi,121,2026,4,0.799532,-0.015032,0.000658846,-0.00716927,-0.00651042,-0.648927,29,32,rural season and two months of car traffic
+rajasthan,Ajmer; Beawar,119,2026,4,0.599152,,-0.00910124,0,-0.00910124,-0.905995,30,32,rural season only
+rajasthan,Alwar; Jaipur; Khairthal Tijara; Kotputli Behror,104,2026,4,0.599402,0.0665282,-0.00908906,-0.00256848,-0.0116575,-1.15899,31,32,rural season and two months of car traffic
+rajasthan,Kota,127,2026,4,0.396927,0.00418757,-0.0189512,-0.0060851,-0.0250363,-2.47255,32,32,rural season and two months of car traffic
+sikkim,Gyalshing; Soreng,242,2026,4,0.961535,,0.00690602,0,0.00690602,0.692993,1,4,rural season only
+sikkim,Mangan,241,2026,4,0.893752,,0.00360446,0,0.00360446,0.361096,2,4,rural season only
+sikkim,Namchi,243,2026,4,0.855642,,0.00174819,0,0.00174819,0.174972,3,4,rural season only
+sikkim,Gangtok; Pakyong,244,2026,4,0.568074,,-0.0122587,0,-0.0122587,-1.21838,4,4,rural season only
+tamil nadu,Dharmapuri,630,2026,4,0.826849,0.0852992,0.0125969,0.00342324,0.0160202,1.61492,1,32,rural season and two months of car traffic
+tamil nadu,Ariyalur,616,2026,4,0.888999,,0.0156241,0,0.0156241,1.57468,2,32,rural season only
+tamil nadu,Tiruvannamalai,606,2026,4,0.799201,0.0710417,0.0112502,0.00261898,0.0138692,1.39659,3,32,rural season and two months of car traffic
+tamil nadu,Kallakurichi; Viluppuram,607,2026,4,0.849926,0.00194892,0.013721,-0.00127852,0.0124424,1.25202,4,32,rural season and two months of car traffic
+tamil nadu,Perambalur,615,2026,4,0.828098,0.0151505,0.0126578,-0.000533824,0.0121239,1.21977,5,32,rural season and two months of car traffic
+tamil nadu,Krishnagiri,631,2026,4,0.772124,0.0525223,0.0099314,0.00157431,0.0115057,1.15722,6,32,rural season and two months of car traffic
+tamil nadu,Tiruvarur,619,2026,4,0.796093,,0.0110989,0,0.0110989,1.11607,7,32,rural season only
+tamil nadu,Pudukkottai,621,2026,4,0.80452,0.00048933,0.0115093,-0.00136086,0.0101485,1.02002,8,32,rural season and two months of car traffic
+tamil nadu,Mayiladuthurai; Nagapattinam,618,2026,4,0.774429,,0.0100437,0,0.0100437,1.00943,9,32,rural season only
+tamil nadu,Ramanathapuram,626,2026,4,0.696553,0.0395896,0.00625048,0.000844776,0.00709526,0.712049,10,32,rural season and two months of car traffic
+tamil nadu,Namakkal,609,2026,4,0.596823,0.113135,0.00139286,0.00499346,0.00638632,0.640676,11,32,rural season and two months of car traffic
+tamil nadu,Sivaganga,622,2026,4,0.6917,0.0241992,0.0060141,-2.33905e-05,0.00599071,0.600869,12,32,rural season and two months of car traffic
+tamil nadu,Thanjavur,620,2026,4,0.646136,,0.00379475,0,0.00379475,0.380196,13,32,rural season only
+tamil nadu,Cuddalore,617,2026,4,0.660315,0.00784816,0.00448542,-0.000945747,0.00353968,0.354595,14,32,rural season and two months of car traffic
+tamil nadu,Dindigul,612,2026,4,0.625868,,0.00280758,0,0.00280758,0.281153,15,32,rural season only
+tamil nadu,Karur,613,2026,4,0.591808,0.0423278,0.00114859,0.000999237,0.00214783,0.215014,16,32,rural season and two months of car traffic
+tamil nadu,Virudhunagar,625,2026,4,0.495324,0.081413,-0.00355097,0.00320402,-0.000346947,-0.0346887,17,32,rural season and two months of car traffic
+tamil nadu,Theni,624,2026,4,0.46185,0.101088,-0.00518144,0.00431386,-0.000867577,-0.0867201,18,32,rural season and two months of car traffic
+tamil nadu,Tenkasi; Tirunelveli,628,2026,4,0.505975,0.0233111,-0.00303217,-7.34893e-05,-0.00310565,-0.310084,19,32,rural season and two months of car traffic
+tamil nadu,Thoothukudi,627,2026,4,0.499021,0.0199687,-0.00337091,-0.000262032,-0.00363295,-0.362635,20,32,rural season and two months of car traffic
+tamil nadu,Ranipet; Tirupathur; Vellore,605,2026,4,0.567621,-0.0440379,-2.95321e-05,-0.00387262,-0.00390216,-0.389455,21,32,rural season and two months of car traffic
+tamil nadu,Erode,610,2026,4,0.485743,0.0247133,-0.00401766,5.61072e-06,-0.00401205,-0.400401,22,32,rural season and two months of car traffic
+tamil nadu,Tiruchirappalli,614,2026,4,0.50849,-0.00695912,-0.00290969,-0.00178102,-0.00469071,-0.467972,23,32,rural season and two months of car traffic
+tamil nadu,Salem,608,2026,4,0.490496,0.00285448,-0.00378614,-0.00122744,-0.00501358,-0.500103,24,32,rural season and two months of car traffic
+tamil nadu,Madurai,623,2026,4,0.39215,0.0540273,-0.00857636,0.0016592,-0.00691716,-0.689329,25,32,rural season and two months of car traffic
+tamil nadu,The Nilgiris,611,2026,4,0.40759,,-0.00782433,0,-0.00782433,-0.77938,26,32,rural season only
+tamil nadu,Tiruppur,633,2026,4,0.386414,0.0069565,-0.00885574,-0.000996045,-0.00985179,-0.980342,27,32,rural season and two months of car traffic
+tamil nadu,Tiruvallur,602,2026,4,0.348625,-0.0370288,-0.0106964,-0.00347724,-0.0141736,-1.40737,28,32,rural season and two months of car traffic
+tamil nadu,Coimbatore,632,2026,4,0.242653,0.0254742,-0.0158581,4.85347e-05,-0.0158095,-1.56852,29,32,rural season and two months of car traffic
+tamil nadu,Kanniyakumari,629,2026,4,0.176741,0.0776221,-0.0190685,0.00299018,-0.0160783,-1.59498,30,32,rural season and two months of car traffic
+tamil nadu,Chengalpattu; Kancheepuram,604,2026,4,0.365139,-0.167608,-0.00989204,-0.0108432,-0.0207352,-2.05217,31,32,rural season and two months of car traffic
+tamil nadu,Chennai,603,2026,4,0,,-0.0276772,0,-0.0276772,-2.72977,32,32,rural season only
+telangana,Adilabad; Kumuram Bheem Asifabad; Mancherial; Nirmal,532,2026,4,0.722659,0.14632,0.00609009,0.00304359,0.00913369,0.917553,1,6,rural season and two months of car traffic
+telangana,Nalgonda; Suryapet; Yadadri Bhuvanagiri,539,2026,4,0.810105,0.0684844,0.0103494,-0.00134708,0.00900236,0.9043,2,6,rural season and two months of car traffic
+telangana,Kamareddy; Nizamabad,533,2026,4,0.769387,0.102281,0.00836612,0.000559402,0.00892552,0.896547,3,6,rural season and two months of car traffic
+telangana,Bhadradri Kothagudem; Hanumakonda; Jagtial; Jangaon; Jayashankar Bhupalpally; Karimnagar; Khammam; Mahabubabad; Medak; Mulugu; Peddapalli; Rajanna Sircilla; Sangareddy; Siddipet; Warangal,534,2026,4,0.746382,0.097429,0.00724562,0.000285676,0.0075313,0.755973,4,6,rural season and two months of car traffic
+telangana,Jogulamba Gadwal; Mahabubnagar; Medchal Malkajgiri; Nagarkurnool; Narayanpet; Rangareddy; Vikarabad; Wanaparthy,537,2026,4,0.537222,0.0473086,-0.00294213,-0.0025416,-0.00548373,-0.546872,5,6,rural season and two months of car traffic
+telangana,Hyderabad,536,2026,4,0,,-0.0291091,0,-0.0291091,-2.86895,6,6,rural season only
+tripura,Dhalai,291,2026,4,0.892925,,0.00469083,0,0.00469083,0.470185,1,4,rural season only
+tripura,Gomati; South Tripura,290,2026,4,0.859554,,0.00306539,0,0.00306539,0.30701,2,4,rural season only
+tripura,North Tripura; Unakoti,292,2026,4,0.826665,,0.00146347,0,0.00146347,0.146454,3,4,rural season only
+tripura,Khowai; Sepahijala; West Tripura,289,2026,4,0.607335,,-0.00921969,0,-0.00921969,-0.917732,4,4,rural season only
+uttar pradesh,Mirzapur,199,2026,4,0.860804,0.505454,0.00328162,0.0183948,0.0216764,2.19131,1,69,rural season and two months of car traffic
+uttar pradesh,Basti,185,2026,4,0.943965,0.267344,0.00733219,0.00496311,0.0122953,1.23712,2,69,rural season and two months of car traffic
+uttar pradesh,Kushinagar,189,2026,4,0.952839,0.215208,0.00776444,0.00202216,0.0097866,0.983465,3,69,rural season and two months of car traffic
+uttar pradesh,Bhadohi,198,2026,4,0.854708,0.294932,0.00298467,0.00651936,0.00950402,0.954933,4,69,rural season and two months of car traffic
+uttar pradesh,Kaushambi,174,2026,4,0.922195,0.216867,0.00627185,0.00211572,0.00838756,0.842284,5,69,rural season and two months of car traffic
+uttar pradesh,Shravasti,181,2026,4,0.96541,,0.00837677,0,0.00837677,0.841195,6,69,rural season only
+uttar pradesh,Pratapgarh,173,2026,4,0.945393,,0.00740175,0,0.00740175,0.742921,7,69,rural season only
+uttar pradesh,Etah,201,2026,4,0.84889,0.259985,0.00270128,0.00454799,0.00724927,0.727561,8,69,rural season and two months of car traffic
+uttar pradesh,Jaunpur,194,2026,4,0.922883,0.194433,0.00630533,0.000850237,0.00715557,0.718123,9,69,rural season and two months of car traffic
+uttar pradesh,Maharajganj,187,2026,4,0.949816,0.168509,0.00761718,-0.000612122,0.00700505,0.702965,10,69,rural season and two months of car traffic
+uttar pradesh,Siddharthnagar,184,2026,4,0.937213,,0.00700332,0,0.00700332,0.70279,11,69,rural season only
+uttar pradesh,Gonda,183,2026,4,0.934469,,0.00686966,0,0.00686966,0.689331,12,69,rural season only
+uttar pradesh,Fatehpur,172,2026,4,0.877696,0.226283,0.00410439,0.00264688,0.00675126,0.677411,13,69,rural season and two months of car traffic
+uttar pradesh,Sant Kabir Nagar,186,2026,4,0.925063,,0.00641151,0,0.00641151,0.643211,14,69,rural season only
+uttar pradesh,Ghazipur,195,2026,4,0.924216,,0.00637025,0,0.00637025,0.639058,15,69,rural season only
+uttar pradesh,Balrampur,182,2026,4,0.922561,,0.00628964,0,0.00628964,0.630946,16,69,rural season only
+uttar pradesh,Azamgarh,191,2026,4,0.914736,,0.00590851,0,0.00590851,0.5926,17,69,rural season only
+uttar pradesh,Amethi; Raebareli; Sultanpur,158,2026,4,0.929483,0.162548,0.00662681,-0.000948399,0.00567841,0.569457,18,69,rural season and two months of car traffic
+uttar pradesh,Mainpuri,148,2026,4,0.845632,0.232966,0.00254258,0.00302389,0.00556646,0.558198,19,69,rural season and two months of car traffic
+uttar pradesh,Ballia,193,2026,4,0.906133,,0.00548946,0,0.00548946,0.550456,20,69,rural season only
+uttar pradesh,Chitrakoot,171,2026,4,0.902865,,0.00533029,0,0.00533029,0.534452,21,69,rural season only
+uttar pradesh,Deoria,190,2026,4,0.897837,,0.00508538,0,0.00508538,0.509834,22,69,rural season only
+uttar pradesh,Auraiya,162,2026,4,0.830218,0.237175,0.00179181,0.00326127,0.00505308,0.506587,23,69,rural season and two months of car traffic
+uttar pradesh,Lakhimpur Kheri,153,2026,4,0.88535,,0.00447719,0,0.00447719,0.448723,24,69,rural season only
+uttar pradesh,Ambedkar Nagar,178,2026,4,0.882926,,0.00435912,0,0.00435912,0.436864,25,69,rural season only
+uttar pradesh,Chandauli,196,2026,4,0.875789,,0.00401151,0,0.00401151,0.401956,26,69,rural season only
+uttar pradesh,Ayodhya,177,2026,4,0.862301,0.187397,0.00335453,0.00045332,0.00380785,0.381511,27,69,rural season and two months of car traffic
+uttar pradesh,Hardoi,155,2026,4,0.867621,,0.00361365,0,0.00361365,0.362019,28,69,rural season only
+uttar pradesh,Bahraich,180,2026,4,0.918559,0.130779,0.00609473,-0.00274048,0.00335425,0.335989,29,69,rural season and two months of car traffic
+uttar pradesh,Kanpur Dehat,163,2026,4,0.903449,0.141939,0.00535876,-0.00211097,0.00324779,0.325307,30,69,rural season and two months of car traffic
+uttar pradesh,Banda,170,2026,4,0.846753,,0.00259718,0,0.00259718,0.260056,31,69,rural season only
+uttar pradesh,Sonbhadra,200,2026,4,0.831231,,0.00184116,0,0.00184116,0.184286,32,69,rural season only
+uttar pradesh,Kannauj,160,2026,4,0.830473,,0.00180424,0,0.00180424,0.180587,33,69,rural season only
+uttar pradesh,Pilibhit,151,2026,4,0.826975,,0.00163386,0,0.00163386,0.163519,34,69,rural season only
+uttar pradesh,Bijnor,134,2026,4,0.748742,0.24551,-0.00217673,0.00373147,0.00155474,0.155595,35,69,rural season and two months of car traffic
+uttar pradesh,Gorakhpur,188,2026,4,0.811721,0.187823,0.000890845,0.000477348,0.00136819,0.136913,36,69,rural season and two months of car traffic
+uttar pradesh,Muzaffarnagar; Shamli,133,2026,4,0.712487,0.271656,-0.0039426,0.00520634,0.00126374,0.126454,37,69,rural season and two months of car traffic
+uttar pradesh,Barabanki,176,2026,4,0.898548,0.110164,0.00512005,-0.00390337,0.00121668,0.121742,38,69,rural season and two months of car traffic
+uttar pradesh,Jalaun,165,2026,4,0.752126,0.231039,-0.00201187,0.00291519,0.000903318,0.0903727,39,69,rural season and two months of car traffic
+uttar pradesh,Hamirpur,168,2026,4,0.809969,,0.000805545,0,0.000805545,0.0805869,40,69,rural season only
+uttar pradesh,Bulandshahr,142,2026,4,0.752104,0.228835,-0.00201294,0.00279085,0.000777909,0.0778212,41,69,rural season and two months of car traffic
+uttar pradesh,Sitapur,154,2026,4,0.881627,0.110947,0.00429584,-0.00385921,0.000436628,0.0436723,42,69,rural season and two months of car traffic
+uttar pradesh,Amroha,137,2026,4,0.750729,0.222541,-0.00207991,0.00243582,0.000355904,0.0355968,43,69,rural season and two months of car traffic
+uttar pradesh,Kasganj,202,2026,4,0.799399,,0.000290694,0,0.000290694,0.0290736,44,69,rural season only
+uttar pradesh,Prayagraj,175,2026,4,0.752641,0.214844,-0.00198681,0.0020016,1.4792e-05,0.00147921,45,69,rural season and two months of car traffic
+uttar pradesh,Lalitpur,167,2026,4,0.856435,0.114093,0.00306879,-0.00368171,-0.000612919,-0.0612731,46,69,rural season and two months of car traffic
+uttar pradesh,Farrukhabad,159,2026,4,0.779236,,-0.000691409,0,-0.000691409,-0.069117,47,69,rural season only
+uttar pradesh,Mau,192,2026,4,0.773701,,-0.000961005,0,-0.000961005,-0.0960543,48,69,rural season only
+uttar pradesh,Budaun; Moradabad; Sambhal,135,2026,4,0.73761,0.209517,-0.00271892,0.00170112,-0.0010178,-0.101728,49,69,rural season and two months of car traffic
+uttar pradesh,Rampur,136,2026,4,0.747991,0.197597,-0.00221329,0.00102871,-0.00118458,-0.118388,50,69,rural season and two months of car traffic
+uttar pradesh,Etawah,161,2026,4,0.76843,,-0.00121773,0,-0.00121773,-0.121699,51,69,rural season only
+uttar pradesh,Bagpat,139,2026,4,0.788937,0.145399,-0.00021889,-0.00191576,-0.00213465,-0.213237,52,69,rural season and two months of car traffic
+uttar pradesh,Mahoba,169,2026,4,0.788368,0.133051,-0.000246627,-0.00261233,-0.00285895,-0.285487,53,69,rural season and two months of car traffic
+uttar pradesh,Hathras,144,2026,4,0.787377,0.127003,-0.000294885,-0.00295345,-0.00324833,-0.324306,54,69,rural season and two months of car traffic
+uttar pradesh,Shahjahanpur,152,2026,4,0.8024,0.067095,0.000436856,-0.00633286,-0.00589601,-0.587866,55,69,rural season and two months of car traffic
+uttar pradesh,Aligarh,143,2026,4,0.668691,0.167101,-0.00607582,-0.000691579,-0.0067674,-0.674455,56,69,rural season and two months of car traffic
+uttar pradesh,Bareilly,150,2026,4,0.647419,0.178683,-0.00711198,-3.82327e-05,-0.00715021,-0.712471,57,69,rural season and two months of car traffic
+uttar pradesh,Saharanpur,132,2026,4,0.692323,0.136034,-0.00492477,-0.00244405,-0.00736882,-0.734174,58,69,rural season and two months of car traffic
+uttar pradesh,Firozabad,147,2026,4,0.666486,0.138656,-0.00618322,-0.00229615,-0.00847937,-0.844352,59,69,rural season and two months of car traffic
+uttar pradesh,Mathura,145,2026,4,0.703204,0.0981367,-0.00439476,-0.00458182,-0.00897657,-0.893641,60,69,rural season and two months of car traffic
+uttar pradesh,Jhansi,166,2026,4,0.582967,0.195696,-0.0102513,0.000921466,-0.00932983,-0.928644,61,69,rural season and two months of car traffic
+uttar pradesh,Varanasi,197,2026,4,0.565646,0.181402,-0.011095,0.000115129,-0.0109798,-1.09198,62,69,rural season and two months of car traffic
+uttar pradesh,Agra,146,2026,4,0.541913,0.144806,-0.012251,-0.00194921,-0.0142002,-1.40998,63,69,rural season and two months of car traffic
+uttar pradesh,Meerut,138,2026,4,0.489158,,-0.0148205,0,-0.0148205,-1.47113,64,69,rural season only
+uttar pradesh,Unnao,156,2026,4,0.828963,-0.201877,0.00173068,-0.0215055,-0.0197748,-1.95806,65,69,rural season and two months of car traffic
+uttar pradesh,Gautambuddha Nagar,141,2026,4,0.408834,0.133606,-0.0187329,-0.00258102,-0.0213139,-2.10884,66,69,rural season and two months of car traffic
+uttar pradesh,Ghaziabad; Hapur,140,2026,4,0.32448,0.189823,-0.0228417,0.000590181,-0.0222515,-2.20058,67,69,rural season and two months of car traffic
+uttar pradesh,Kanpur Nagar,164,2026,4,0.341744,0.160914,-0.0220007,-0.00104057,-0.0230413,-2.27779,68,69,rural season and two months of car traffic
+uttar pradesh,Lucknow,157,2026,4,0.337886,0.109955,-0.0221887,-0.00391517,-0.0261038,-2.57661,69,69,rural season and two months of car traffic
+uttarakhand,Bageshwar,63,2026,4,0.965067,,0.00817992,0,0.00817992,0.821347,1,13,rural season only
+uttarakhand,Rudraprayag,58,2026,4,0.959036,,0.00788615,0,0.00788615,0.791733,2,13,rural season only
+uttarakhand,Uttarkashi,56,2026,4,0.926368,,0.00629495,0,0.00629495,0.631481,3,13,rural season only
+uttarakhand,Almora,64,2026,4,0.899898,,0.00500568,0,0.00500568,0.501823,4,13,rural season only
+uttarakhand,Tehri Garhwal,59,2026,4,0.886677,,0.00436171,0,0.00436171,0.437124,5,13,rural season only
+uttarakhand,Pithoragarh,62,2026,4,0.856021,,0.00286852,0,0.00286852,0.287263,6,13,rural season only
+uttarakhand,Champawat,65,2026,4,0.852327,,0.00268858,0,0.00268858,0.26922,7,13,rural season only
+uttarakhand,Chamoli,57,2026,4,0.848327,,0.00249374,0,0.00249374,0.249685,8,13,rural season only
+uttarakhand,Pauri Garhwal,61,2026,4,0.836014,,0.001894,0,0.001894,0.189579,9,13,rural season only
+uttarakhand,Haridwar,68,2026,4,0.633365,0.182783,-0.00797659,0.00258419,-0.0053924,-0.537789,10,13,rural season and two months of car traffic
+uttarakhand,Udham Singh Nagar,67,2026,4,0.644151,0.167824,-0.00745124,0.00174033,-0.00571092,-0.569464,11,13,rural season and two months of car traffic
+uttarakhand,Nainital,66,2026,4,0.610589,,-0.009086,0,-0.009086,-0.904485,12,13,rural season only
+uttarakhand,Dehradun,60,2026,4,0.444837,0.0603095,-0.0171594,-0.00432452,-0.0214839,-2.12548,13,13,rural season and two months of car traffic
+west bengal,Bankura,339,2026,4,0.916653,0.113777,0.00995765,0.00207351,0.0120312,1.21038,1,19,rural season and two months of car traffic
+west bengal,Jhargram; Paschim Medinipur,344,2026,4,0.87779,0.117052,0.00806471,0.00225825,0.010323,1.03764,2,19,rural season and two months of car traffic
+west bengal,Uttar Dinajpur,330,2026,4,0.879544,0.0870357,0.00815015,0.000565027,0.00871518,0.875327,3,19,rural season and two months of car traffic
+west bengal,Malda,332,2026,4,0.864206,0.0950051,0.0074031,0.00101458,0.00841767,0.84532,4,19,rural season and two months of car traffic
+west bengal,Cooch Behar,329,2026,4,0.897331,0.0585191,0.00901651,-0.00104358,0.00797293,0.80048,5,19,rural season and two months of car traffic
+west bengal,Purulia,340,2026,4,0.872594,,0.00781165,0,0.00781165,0.784224,6,19,rural season only
+west bengal,Birbhum,334,2026,4,0.871674,,0.00776685,0,0.00776685,0.779709,7,19,rural season only
+west bengal,Dakshin Dinajpur,331,2026,4,0.859036,,0.00715125,0,0.00715125,0.717688,8,19,rural season only
+west bengal,Purba Medinipur,345,2026,4,0.883687,0.018765,0.00835198,-0.0032861,0.00506589,0.507874,9,19,rural season and two months of car traffic
+west bengal,Alipurduar; Jalpaiguri,328,2026,4,0.726209,0.146492,0.00068152,0.00391897,0.00460049,0.461108,10,19,rural season and two months of car traffic
+west bengal,Murshidabad,333,2026,4,0.802825,0.0766601,0.00441334,-2.02568e-05,0.00439309,0.440275,11,19,rural season and two months of car traffic
+west bengal,Nadia,336,2026,4,0.721559,0.0367918,0.000455023,-0.00226921,-0.00181419,-0.181255,12,19,rural season and two months of car traffic
+west bengal,Paschim Bardhaman; Purba Bardhaman,335,2026,4,0.601131,0.134098,-0.00541078,0.00321981,-0.00219098,-0.218858,13,19,rural season and two months of car traffic
+west bengal,Hooghly,338,2026,4,0.614343,0.106509,-0.00476726,0.00166351,-0.00310374,-0.309893,14,19,rural season and two months of car traffic
+west bengal,Darjeeling; Kalimpong,327,2026,4,0.60583,0.104421,-0.00518191,0.00154574,-0.00363617,-0.362956,15,19,rural season and two months of car traffic
+west bengal,South Twenty Four Parganas,343,2026,4,0.744207,-0.0539252,0.00155817,-0.00738653,-0.00582836,-0.581141,16,19,rural season and two months of car traffic
+west bengal,North Twenty Four Parganas,337,2026,4,0.427344,,-0.0138756,0,-0.0138756,-1.37798,17,19,rural season only
+west bengal,Howrah,341,2026,4,0.36616,0.0370666,-0.0168557,-0.00225371,-0.0191095,-1.8928,18,19,rural season and two months of car traffic
+west bengal,Kolkata,342,2026,4,0,,-0.0346906,0,-0.0346906,-3.40958,19,19,rural season only

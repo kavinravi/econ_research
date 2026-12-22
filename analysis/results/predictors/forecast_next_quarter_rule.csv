@@ -1,0 +1,6 @@
+term,slope,fitted_on,forecast_quarter
+rural_q1,0.0221071,2024 Q4 to 2026 Q3,2026 Q4
+rural_q2,0.0675664,2024 Q4 to 2026 Q3,2026 Q4
+rural_q3,-0.0994429,2024 Q4 to 2026 Q3,2026 Q4
+rural_q4,0.048708,2024 Q4 to 2026 Q3,2026 Q4
+cars_gap,0.0564097,2024 Q4 to 2026 Q3,2026 Q4

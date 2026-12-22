@@ -1,0 +1,27 @@
+rule,quarters,areas,areas_x_quarters,share_explained,share_low,share_high,correlation,correlation_low,correlation_high,states_better_than_no_rule,states
+rural season and two months of car traffic,2024 Q1 to 2026 Q3,all,6699,0.0504635,0.0255658,0.0849711,0.224678,0.164211,0.293077,26,36
+rural season and two months of car traffic,2024 Q1 to 2026 Q3,with a located toll plaza that quarter,3166,0.117908,0.0688856,0.165049,0.343437,0.26563,0.40756,21,24
+rural season and two months of car traffic,2024 Q1,all,609,0.0267977,,,0.171891,,,19,36
+rural season and two months of car traffic,2024 Q2,all,609,0.0207743,,,0.157556,,,23,36
+rural season and two months of car traffic,2024 Q3,all,609,0.0955001,,,0.311201,,,26,36
+rural season and two months of car traffic,2024 Q4,all,609,0.0489391,,,0.236411,,,22,36
+rural season and two months of car traffic,2025 Q1,all,609,1.70043e-05,,,0.133059,,,18,36
+rural season and two months of car traffic,2025 Q2,all,609,0.045486,,,0.221889,,,18,36
+rural season and two months of car traffic,2025 Q3,all,609,0.128831,,,0.365154,,,26,36
+rural season and two months of car traffic,2025 Q4,all,609,0.0192522,,,0.185962,,,17,36
+rural season and two months of car traffic,2026 Q1,all,609,0.0295351,,,0.177961,,,24,36
+rural season and two months of car traffic,2026 Q2,all,609,0.019332,,,0.149378,,,14,36
+rural season and two months of car traffic,2026 Q3,all,609,0.140726,,,0.377979,,,26,36
+rural season only,2024 Q1 to 2026 Q3,all,6699,0.0422743,0.020398,0.0709204,0.205745,0.149811,0.268556,25,36
+rural season only,2024 Q1 to 2026 Q3,with a located toll plaza that quarter,3166,0.0879403,0.0496109,0.125053,0.29655,0.229346,0.357065,21,24
+rural season only,2024 Q1,all,609,0.0247647,,,0.16917,,,19,36
+rural season only,2024 Q2,all,609,0.0160592,,,0.150998,,,24,36
+rural season only,2024 Q3,all,609,0.088876,,,0.299656,,,26,36
+rural season only,2024 Q4,all,609,0.0402313,,,0.220081,,,23,36
+rural season only,2025 Q1,all,609,-0.0169179,,,0.0430074,,,17,36
+rural season only,2025 Q2,all,609,0.0411275,,,0.220938,,,18,36
+rural season only,2025 Q3,all,609,0.103156,,,0.322903,,,25,36
+rural season only,2025 Q4,all,609,0.00597772,,,0.162303,,,15,36
+rural season only,2026 Q1,all,609,0.0195062,,,0.140296,,,22,36
+rural season only,2026 Q2,all,609,0.0190717,,,0.146197,,,15,36
+rural season only,2026 Q3,all,609,0.131753,,,0.365901,,,24,36
