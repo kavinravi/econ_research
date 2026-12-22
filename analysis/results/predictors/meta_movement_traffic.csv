@@ -1,0 +1,7 @@
+traffic,share_of_residents,districts,months,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+car traffic,100 km or more from home,327,2,d_cars,d_far,0.131314,0.0894908,-0.055992,0.318621,0.158639,0.0146775,654,40,20,0.206041
+car traffic,10 to 100 km from home,327,2,d_cars,d_mid,0.14847,0.0243185,0.0975705,0.199369,7.18703e-06,0.0482208,654,40,20,0.00420084
+car traffic,"within 10 km, not at home",327,2,d_cars,d_near,-0.0250793,0.0247002,-0.0767773,0.0266187,0.322695,0.00186066,654,40,20,0.408882
+goods traffic,100 km or more from home,327,2,d_goods,d_far,0.0622472,0.0275624,0.00455842,0.119936,0.0358743,0.00412618,654,40,20,
+goods traffic,10 to 100 km from home,327,2,d_goods,d_mid,0.075766,0.0253404,0.022728,0.128804,0.0075276,0.0160691,654,40,20,
+goods traffic,"within 10 km, not at home",327,2,d_goods,d_near,0.0433878,0.0189135,0.00380129,0.0829743,0.0333596,0.00685877,654,40,20,

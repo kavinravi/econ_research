@@ -1,0 +1,7 @@
+share_of_residents,model,districts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+100 km or more from home,the three together,588,dy,d_far,0.129155,0.0317674,0.0641836,0.194127,0.000334647,0.0534581,588,30,30,0.00120024
+100 km or more from home,alone,588,dy,d_far,0.151796,0.0313747,0.0876277,0.215965,3.97707e-05,0.0971945,588,30,30,
+10 to 100 km from home,the three together,588,dy,d_mid,0.0444206,0.0228034,-0.00221767,0.0910589,0.0611553,0.0347498,588,30,30,0.116423
+10 to 100 km from home,alone,588,dy,d_mid,0.0607267,0.0171956,0.0255578,0.0958956,0.00140304,0.0792647,588,30,30,
+"within 10 km, not at home",the three together,588,dy,d_near,0.0143218,0.0222334,-0.0311505,0.0597942,0.524534,0.00533076,588,30,30,0.554311
+"within 10 km, not at home",alone,588,dy,d_near,-0.0247789,0.0188661,-0.0633643,0.0138066,0.199342,0.0206084,588,30,30,

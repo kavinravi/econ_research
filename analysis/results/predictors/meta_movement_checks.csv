@@ -1,0 +1,11 @@
+check,term_shown,districts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+beside rural share and the September level of each share,100 km or more from home,588,dy,d_far,0.123625,0.0332576,0.0556058,0.191645,0.000857185,0.0511435,588,30,30
+growth and changes capped at the 1st and 99th percentiles,100 km or more from home,588,dy,d_far,0.123773,0.0404513,0.0410405,0.206505,0.00473431,0.0465462,588,30,30
+the two farther distances as one term,10 km or more from home,588,dy,d_away,0.0622919,0.0190512,0.0233279,0.101256,0.0027753,0.0950828,588,30,30
+districts with a located toll plaza,100 km or more from home,326,dy,d_far,0.111657,0.0316668,0.0453774,0.177936,0.00225812,0.0640217,326,20,20
+districts with no located toll plaza,100 km or more from home,258,dy,d_far,0.160355,0.0520264,0.0534129,0.267296,0.00481657,0.0473896,258,27,27
+districts with no located toll plaza,10 km or more from home,258,dy,d_away,0.0464598,0.0302937,-0.0158099,0.108729,0.137197,0.0404709,258,27,27
+beside car and goods traffic at the district's plazas,100 km or more from home,326,dy,d_far,0.101248,0.0304296,0.0375576,0.164937,0.00354087,0.0525669,326,20,20
+beside car and goods traffic at the district's plazas,car traffic,326,dy,d_cars,0.0529477,0.0252627,7.22245e-05,0.105823,0.049718,0.0173429,326,20,20
+beside next month's changes,100 km or more from home,588,dy,d_far,0.120192,0.0369066,0.0447094,0.195674,0.0028701,0.045556,588,30,30
+beside next month's changes,next month's change in the share 100 km or more from home,588,dy,d_far_next,-0.033161,0.0206364,-0.0753673,0.0090452,0.118908,0.00876688,588,30,30

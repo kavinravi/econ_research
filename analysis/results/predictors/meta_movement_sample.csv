@@ -1,0 +1,4 @@
+change,districts,mean,sd,sd_within_state,p10,p90
+100 km or more from home,588,0.0124944,0.0813247,0.0662285,-0.07314,0.08896
+10 to 100 km from home,588,0.048256,0.206243,0.149501,-0.2051,0.27607
+"within 10 km, not at home",588,0.188948,0.235383,0.186821,-0.06628,0.493
