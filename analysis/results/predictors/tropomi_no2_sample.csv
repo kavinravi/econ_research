@@ -1,0 +1,12 @@
+measure,value
+district polygons in the panel,734
+polygons with nitrogen dioxide in at least one quarter,734
+polygons given the nearest grid cell,11
+polygons with a toll-traffic growth rate,359
+first quarter with nitrogen dioxide (year x 4 + quarter - 1),8074
+last quarter with nitrogen dioxide (year x 4 + quarter - 1),8106
+polygon-quarters in that span,24221
+share of them with nitrogen dioxide,0.998596
+"share with nitrogen dioxide, July-September",0.996821
+polygon-quarters with a quarter-on-quarter change in both nitrogen dioxide and transactions,23423
+polygon-quarters with a quarter-on-quarter change in both nitrogen dioxide and car traffic,6239

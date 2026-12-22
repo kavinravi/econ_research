@@ -1,0 +1,13 @@
+polygons,change,quarters,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+all district polygons,quarter on quarter,all,732,dy,dn,0.0438388,0.0101137,0.0232624,0.0644153,0.000128967,0.00417495,23359,1088,34,0
+all district polygons,"quarter on quarter, own seasonal pattern removed",all,732,dy,dn,0.0456843,0.0127718,0.0196999,0.0716687,0.00109791,0.00124622,23359,1088,34,0.00060012
+all district polygons,year on year,all,732,dy4,dn4,0.0399898,0.0289116,-0.0188312,0.0988108,0.175898,0.000417002,21167,986,34,0.183637
+polygons with a toll plaza,quarter on quarter,all,358,dy,dn,0.047002,0.0148456,0.0162141,0.0777898,0.00447567,0.00524399,11454,736,23,0
+polygons with a toll plaza,"quarter on quarter, own seasonal pattern removed",all,358,dy,dn,0.0408094,0.0143113,0.0111295,0.0704892,0.00927978,0.000970706,11454,736,23,0.010202
+polygons with a toll plaza,year on year,all,358,dy4,dn4,0.0275065,0.0398419,-0.0551207,0.110134,0.497169,0.000201733,10380,667,23,0.511902
+polygons without a toll plaza,quarter on quarter,all,373,dy,dn,0.0372356,0.0175737,0.00143923,0.073032,0.0419609,0.0027733,11873,1056,33,0.0544109
+polygons without a toll plaza,"quarter on quarter, own seasonal pattern removed",all,373,dy,dn,0.040851,0.0167564,0.0067194,0.0749826,0.0205055,0.00103168,11873,1056,33,0.0214043
+polygons without a toll plaza,year on year,all,373,dy4,dn4,0.0408048,0.0341034,-0.0286615,0.110271,0.24029,0.000432935,10758,957,33,0.246449
+all district polygons,quarter on quarter,no change with July-September at either end,732,dy,dn,0.0923574,0.0188745,0.053957,0.130758,2.52572e-05,0.0183377,11698,544,34,0
+all district polygons,"quarter on quarter, own seasonal pattern removed",no change with July-September at either end,732,dy,dn,0.0880753,0.0243593,0.038516,0.137635,0.000986951,0.00482645,11698,544,34,0.00020004
+all district polygons,year on year,no change with July-September at either end,732,dy4,dn4,0.0493771,0.0317591,-0.0152373,0.113991,0.129548,0.000722576,15351,714,34,0.132226
