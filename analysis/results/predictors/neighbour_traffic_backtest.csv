@@ -1,0 +1,17 @@
+rule,areas,areas_x_quarters,share_explained,share_low,share_high,correlation,correlation_low,correlation_high,states_better_than_no_rule,states
+rural season only,all,6699,0.0422743,0.020398,0.0709204,0.205745,0.149811,0.268556,25,36
+rural season only,with a located toll plaza that quarter,3166,0.0879403,0.0496109,0.125053,0.29655,0.229346,0.357065,21,24
+rural season only,without a toll plaza that quarter,3533,0.0250271,0.00954132,0.0505544,0.158832,0.109149,0.225489,25,35
+rural season only,"without a toll plaza, with plazas nearby",2574,0.0455482,0.015203,0.081135,0.21481,0.146313,0.286616,21,30
+rural season and two months of car traffic,all,6699,0.0504635,0.0255658,0.0849711,0.224678,0.164211,0.293077,26,36
+rural season and two months of car traffic,with a located toll plaza that quarter,3166,0.117908,0.0688856,0.165049,0.343437,0.26563,0.40756,21,24
+rural season and two months of car traffic,without a toll plaza that quarter,3533,0.0249908,0.00960199,0.0503426,0.158562,0.108903,0.225235,25,35
+rural season and two months of car traffic,"without a toll plaza, with plazas nearby",2574,0.045461,0.0154821,0.0807675,0.214368,0.145968,0.285802,21,30
+"rural season, two months of car traffic, and car traffic nearby where a district has none",all,6699,0.0503479,0.0250321,0.0857484,0.224633,0.163129,0.293604,26,36
+"rural season, two months of car traffic, and car traffic nearby where a district has none",with a located toll plaza that quarter,3166,0.117467,0.0683551,0.164689,0.342781,0.264953,0.407063,21,24
+"rural season, two months of car traffic, and car traffic nearby where a district has none",without a toll plaza that quarter,3533,0.0249982,0.00726214,0.0494563,0.159751,0.109245,0.224001,24,35
+"rural season, two months of car traffic, and car traffic nearby where a district has none","without a toll plaza, with plazas nearby",2574,0.0455887,0.00937723,0.0861237,0.216832,0.143142,0.295591,19,30
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",all,6699,0.0509444,0.0254438,0.0865258,0.226388,0.166291,0.295495,26,36
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",with a located toll plaza that quarter,3166,0.118252,0.0656299,0.166621,0.344103,0.261039,0.408895,21,24
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",without a toll plaza that quarter,3533,0.0255236,0.00810966,0.0494447,0.161363,0.112089,0.224887,24,35
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)","without a toll plaza, with plazas nearby",2574,0.0467471,0.0108627,0.0867118,0.21943,0.1449,0.295816,19,30

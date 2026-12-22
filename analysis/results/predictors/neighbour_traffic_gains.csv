@@ -1,0 +1,9 @@
+rule,against,areas,gain_in_share_explained,gain_low,gain_high,p_no_gain,states_gaining,states,areas_x_quarters
+"rural season, two months of car traffic, and car traffic nearby where a district has none",rural season and two months of car traffic,all,-0.000115621,-0.00700384,0.00456066,0.478739,21,36,6699
+"rural season, two months of car traffic, and car traffic nearby where a district has none",rural season and two months of car traffic,with a located toll plaza that quarter,-0.000441425,-0.000773907,-0.000123972,0.997999,8,24,3166
+"rural season, two months of car traffic, and car traffic nearby where a district has none",rural season and two months of car traffic,without a toll plaza that quarter,7.4289e-06,-0.0104136,0.00655246,0.471236,21,35,3533
+"rural season, two months of car traffic, and car traffic nearby where a district has none",rural season and two months of car traffic,"without a toll plaza, with plazas nearby",0.000127654,-0.0189867,0.0153347,0.467734,17,30,2574
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",rural season and two months of car traffic,all,0.000480845,-0.00713425,0.00570443,0.422211,18,36,6699
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",rural season and two months of car traffic,with a located toll plaza that quarter,0.000343191,-0.00517193,0.00508681,0.445723,12,24,3166
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",rural season and two months of car traffic,without a toll plaza that quarter,0.000532834,-0.0102419,0.006905,0.418709,19,35,3533
+"rural season, two months of car traffic, and car traffic nearby for every district (added after the first run)",rural season and two months of car traffic,"without a toll plaza, with plazas nearby",0.00128607,-0.0177923,0.0173416,0.416708,17,30,2574
