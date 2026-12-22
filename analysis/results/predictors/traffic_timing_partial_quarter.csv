@@ -1,0 +1,9 @@
+traffic,change,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild,share_of_full_quarter_fit
+first month of the quarter,quarter on quarter,359,dy,part,0.0325909,0.0112662,0.00922624,0.0559556,0.00844367,0.0178016,6231,397,23,0,0.403428
+first month of the quarter,"quarter on quarter, own seasonal pattern removed",359,dy,part,0.0161817,0.00722094,0.0012064,0.031157,0.0354493,0.00746974,6231,397,23,0,0.405486
+first two months of the quarter,quarter on quarter,359,dy,part,0.0606516,0.00899859,0.0419897,0.0793136,8.96333e-07,0.0398921,6231,397,23,0,0.904055
+first two months of the quarter,"quarter on quarter, own seasonal pattern removed",359,dy,part,0.0339445,0.00820016,0.0169384,0.0509506,0.000429153,0.0177792,6231,397,23,0,0.965121
+all three months,quarter on quarter,359,dy,part,0.0685181,0.0104539,0.046838,0.0901982,1.3626e-06,0.0441258,6226,396,23,0,1
+all three months,"quarter on quarter, own seasonal pattern removed",359,dy,part,0.0384212,0.00991102,0.0178671,0.0589754,0.000814471,0.0184217,6226,396,23,0,1
+last month alone,quarter on quarter,359,dy,part,0.0421103,0.0120347,0.0171518,0.0670688,0.00202867,0.0249349,6227,396,23,0.00020004,0.565088
+last month alone,"quarter on quarter, own seasonal pattern removed",359,dy,part,0.0161547,0.00870223,-0.00189261,0.034202,0.0768416,0.00481464,6227,396,23,0.0764153,0.261357

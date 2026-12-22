@@ -1,0 +1,3 @@
+traffic,change,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+last month of the previous quarter against its first two months,quarter on quarter,359,dy,exit_pace,0.0218455,0.0096254,0.00188368,0.0418074,0.0333833,0.0050983,6233,397,23,0.0312062
+last month of the previous quarter against its first two months,"quarter on quarter, own seasonal pattern removed",359,dy,exit_pace,0.0154406,0.00789415,-0.000930835,0.0318121,0.063286,0.00389947,6233,397,23,0.045009

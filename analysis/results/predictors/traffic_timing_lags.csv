@@ -1,0 +1,11 @@
+traffic,change,model,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+two quarters earlier,quarter on quarter,all five together,352,dy,cars_shift_2,-0.0118899,0.00717594,-0.026813,0.00303333,0.112405,0.00113626,4799,307,22,0.194439
+one quarter earlier,quarter on quarter,all five together,352,dy,cars_shift_1,-0.00431928,0.00991234,-0.0249331,0.0162946,0.667466,0.000129183,4799,307,22,0.688938
+same quarter,quarter on quarter,all five together,352,dy,cars_shift_0,0.0678085,0.0132071,0.0403429,0.0952742,4.36831e-05,0.0285437,4799,307,22,0
+one quarter later,quarter on quarter,all five together,352,dy,cars_shift_-1,-0.00235244,0.00797214,-0.0189314,0.0142265,0.770828,3.59925e-05,4799,307,22,0.834567
+two quarters later,quarter on quarter,all five together,352,dy,cars_shift_-2,-0.00113022,0.0048506,-0.0112176,0.00895715,0.818013,9.71358e-06,4799,307,22,0.833767
+two quarters earlier,"quarter on quarter, own seasonal pattern removed",all five together,352,dy,cars_shift_2,-0.00582616,0.0118602,-0.0304907,0.0188384,0.628353,0.000383579,4799,307,22,0.590718
+one quarter earlier,"quarter on quarter, own seasonal pattern removed",all five together,352,dy,cars_shift_1,0.0132789,0.0119097,-0.0114886,0.0380464,0.277462,0.00193443,4799,307,22,0.293259
+same quarter,"quarter on quarter, own seasonal pattern removed",all five together,352,dy,cars_shift_0,0.0511994,0.0174759,0.0148563,0.0875425,0.00800656,0.0266568,4799,307,22,0
+one quarter later,"quarter on quarter, own seasonal pattern removed",all five together,352,dy,cars_shift_-1,0.00912899,0.0133979,-0.0187334,0.0369914,0.503079,0.000892145,4799,307,22,0.913183
+two quarters later,"quarter on quarter, own seasonal pattern removed",all five together,352,dy,cars_shift_-2,0.00519377,0.0104877,-0.0166165,0.0270041,0.625582,0.000286253,4799,307,22,0.90118
