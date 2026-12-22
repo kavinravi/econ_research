@@ -1,0 +1,36 @@
+rule,against,areas,gain_in_share_explained,gain_low,gain_high,p_no_gain,states_gaining,states,areas_x_quarters
+"rural season, car traffic, two-wheelers and phones",rural season and two months of car traffic,all,0.0565377,-0.0100542,0.0995262,0.050025,15,36,6699
+"rural season, car traffic, two-wheelers and phones",rural season and two months of car traffic,with a located toll plaza that quarter,0.0409047,-0.0258452,0.0906354,0.109555,9,24,3166
+"rural season, car traffic, two-wheelers and phones",rural season and two months of car traffic,without a toll plaza that quarter,0.0624421,-0.0126597,0.104868,0.0490245,15,35,3533
+"rural season, car traffic, two-wheelers and phones",rural season and two months of car traffic,most visited fifth,0.0987656,0.00780149,0.130862,0.0165083,20,32,1342
+"rural season, car traffic, two-wheelers and phones",rural season and two months of car traffic,the other four fifths,0.0194447,-0.0397322,0.0682224,0.268634,12,30,5357
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",rural season and two months of car traffic,all,0.0974117,-0.00518018,0.172,0.0385193,14,36,6699
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",rural season and two months of car traffic,with a located toll plaza that quarter,0.0335805,-0.00359931,0.0764004,0.04002,11,24,3166
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",rural season and two months of car traffic,without a toll plaza that quarter,0.12152,-0.0141236,0.199653,0.054027,17,35,3533
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",rural season and two months of car traffic,most visited fifth,0.177073,-0.0984541,0.25897,0.106053,13,32,1342
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",rural season and two months of car traffic,the other four fifths,0.0274372,0.00258998,0.0474523,0.014007,17,30,5357
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)","rural season, car traffic and two-wheelers",all,0.0804697,-0.023691,0.157822,0.110555,12,36,6699
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)","rural season, car traffic and two-wheelers",with a located toll plaza that quarter,0.008012,-0.0197246,0.0455097,0.346173,10,24,3166
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)","rural season, car traffic and two-wheelers",without a toll plaza that quarter,0.107836,-0.0289733,0.187676,0.103052,11,35,3533
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)","rural season, car traffic and two-wheelers",most visited fifth,0.175822,-0.0869285,0.2508,0.107054,13,32,1342
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)","rural season, car traffic and two-wheelers",the other four fifths,-0.00328743,-0.00741203,0.00120252,0.921461,16,30,5357
+"rural season, car traffic and two-wheelers",rural season and two months of car traffic,all,0.016942,0.000561416,0.0357269,0.0205103,17,36,6699
+"rural season, car traffic and two-wheelers",rural season and two months of car traffic,with a located toll plaza that quarter,0.0255685,-0.000451411,0.0507256,0.0270135,12,24,3166
+"rural season, car traffic and two-wheelers",rural season and two months of car traffic,without a toll plaza that quarter,0.013684,-0.000636899,0.0339275,0.0325163,19,35,3533
+"rural season, car traffic and two-wheelers",rural season and two months of car traffic,most visited fifth,0.00125141,-0.020672,0.0155102,0.433217,15,32,1342
+"rural season, car traffic and two-wheelers",rural season and two months of car traffic,the other four fifths,0.0307247,0.00423121,0.0527248,0.0125063,17,30,5357
+rural season and two months of two-wheeler registrations,rural season only,all,0.0175299,0.00102942,0.0363631,0.0170085,17,36,6699
+rural season and two months of two-wheeler registrations,rural season only,with a located toll plaza that quarter,0.0274733,0.00138868,0.0521878,0.018009,15,24,3166
+rural season and two months of two-wheeler registrations,rural season only,without a toll plaza that quarter,0.0137744,-0.000819869,0.034284,0.0345173,19,35,3533
+rural season and two months of two-wheeler registrations,rural season only,most visited fifth,0.00149469,-0.0205053,0.0161648,0.415708,16,32,1342
+rural season and two months of two-wheeler registrations,rural season only,the other four fifths,0.0316152,0.00481506,0.0535096,0.0105053,18,30,5357
+rural season and phones present,rural season only,all,0.0437301,-0.0214959,0.0895318,0.109555,17,36,6699
+rural season and phones present,rural season only,with a located toll plaza that quarter,0.0258379,-0.0298721,0.0680389,0.164582,11,24,3166
+rural season and phones present,rural season only,without a toll plaza that quarter,0.0504877,-0.0308235,0.0965516,0.11906,16,35,3533
+rural season and phones present,rural season only,most visited fifth,0.102679,0.0235826,0.129874,0.00150075,20,32,1342
+rural season and phones present,rural season only,the other four fifths,-0.00805065,-0.053273,0.0322019,0.638319,11,30,5357
+"rural season, car traffic, two-wheelers and phones",rural season only,all,0.064727,0.00201805,0.105176,0.0215108,17,36,6699
+"rural season, car traffic, two-wheelers and phones",rural season only,with a located toll plaza that quarter,0.0708729,0.01345,0.115502,0.0090045,12,24,3166
+"rural season, car traffic, two-wheelers and phones",rural season only,without a toll plaza that quarter,0.0624058,-0.0127387,0.104913,0.0485243,15,35,3533
+"rural season, car traffic, two-wheelers and phones",rural season only,most visited fifth,0.103753,0.0178896,0.135555,0.00950475,19,32,1342
+"rural season, car traffic, two-wheelers and phones",rural season only,the other four fifths,0.0304463,-0.0261417,0.0780888,0.152576,13,30,5357

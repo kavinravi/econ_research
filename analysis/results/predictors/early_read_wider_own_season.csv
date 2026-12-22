@@ -1,0 +1,36 @@
+rule,areas,areas_x_quarters,share_explained,share_low,share_high,correlation,correlation_low,correlation_high,states_better_than_no_rule,states
+"the district's own gap a year before, alone",all,6699,0.375986,0.145475,0.518898,0.615622,0.42241,0.752992,26,36
+"the district's own gap a year before, alone",with a located toll plaza that quarter,3166,0.363672,0.229646,0.482584,0.607626,0.482086,0.719416,22,24
+"the district's own gap a year before, alone",without a toll plaza that quarter,3533,0.380637,0.0908758,0.53936,0.618817,0.387941,0.769316,24,35
+"the district's own gap a year before, alone",most visited fifth,1342,0.556219,0.267568,0.641411,0.779622,0.525033,0.870714,25,32
+"the district's own gap a year before, alone",the other four fifths,5357,0.21767,0.0411103,0.3464,0.475503,0.341839,0.590513,22,30
+rural season and own gap a year before,all,6699,0.373277,0.146327,0.513878,0.611623,0.432355,0.741414,25,36
+rural season and own gap a year before,with a located toll plaza that quarter,3166,0.359804,0.226268,0.475467,0.599968,0.485717,0.699286,22,24
+rural season and own gap a year before,without a toll plaza that quarter,3533,0.378366,0.0975039,0.532478,0.616214,0.399003,0.761416,24,35
+rural season and own gap a year before,most visited fifth,1342,0.548892,0.266621,0.632661,0.765568,0.530928,0.856402,24,32
+rural season and own gap a year before,the other four fifths,5357,0.219017,0.0462064,0.345011,0.480817,0.351028,0.587674,22,30
+with two months of car traffic,all,6699,0.377543,0.152782,0.516651,0.615109,0.440146,0.742427,25,36
+with two months of car traffic,with a located toll plaza that quarter,3166,0.376563,0.242964,0.486395,0.613737,0.504679,0.705298,22,24
+with two months of car traffic,without a toll plaza that quarter,3533,0.377912,0.098313,0.531408,0.615969,0.398643,0.761259,24,35
+with two months of car traffic,most visited fifth,1342,0.548739,0.269738,0.632548,0.764799,0.5355,0.855186,24,32
+with two months of car traffic,the other four fifths,5357,0.227163,0.0524098,0.354899,0.4885,0.357154,0.596278,22,30
+with two months of two-wheeler registrations,all,6699,0.376812,0.151867,0.516181,0.614451,0.440171,0.743416,26,36
+with two months of two-wheeler registrations,with a located toll plaza that quarter,3166,0.36719,0.233551,0.481367,0.606052,0.493534,0.702064,22,24
+with two months of two-wheeler registrations,without a toll plaza that quarter,3533,0.380446,0.0998726,0.533369,0.617878,0.403544,0.762348,25,35
+with two months of two-wheeler registrations,most visited fifth,1342,0.546115,0.262867,0.630882,0.764239,0.527766,0.857307,24,32
+with two months of two-wheeler registrations,the other four fifths,5357,0.228095,0.0517419,0.355599,0.490327,0.358995,0.596158,22,30
+with phones in the most visited fifth,all,6699,0.394003,0.149644,0.549988,0.627839,0.435922,0.756276,25,36
+with phones in the most visited fifth,with a located toll plaza that quarter,3166,0.350428,0.213428,0.467829,0.592137,0.478621,0.690168,22,24
+with phones in the most visited fifth,without a toll plaza that quarter,3533,0.41046,0.103706,0.578921,0.641084,0.40459,0.779444,24,35
+with phones in the most visited fifth,most visited fifth,1342,0.593578,0.25613,0.692704,0.778382,0.54736,0.861882,25,32
+with phones in the most visited fifth,the other four fifths,5357,0.218695,0.0557275,0.337296,0.475781,0.346943,0.582207,22,30
+with car traffic and two-wheelers,all,6699,0.38079,0.159884,0.518261,0.617684,0.446994,0.743355,26,36
+with car traffic and two-wheelers,with a located toll plaza that quarter,3166,0.383029,0.249476,0.49127,0.61896,0.510134,0.706877,22,24
+with car traffic and two-wheelers,without a toll plaza that quarter,3533,0.379944,0.100396,0.53234,0.617591,0.403008,0.762203,25,35
+with car traffic and two-wheelers,most visited fifth,1342,0.546037,0.264667,0.630389,0.763513,0.53263,0.856209,24,32
+with car traffic and two-wheelers,the other four fifths,5357,0.235636,0.0578447,0.365153,0.497329,0.36485,0.604083,22,30
+"with car traffic, two-wheelers, and phones in the most visited fifth",all,6699,0.401671,0.162836,0.55324,0.6339,0.45111,0.758317,25,36
+"with car traffic, two-wheelers, and phones in the most visited fifth",with a located toll plaza that quarter,3166,0.37153,0.236355,0.479514,0.609937,0.501435,0.696666,22,24
+"with car traffic, two-wheelers, and phones in the most visited fifth",without a toll plaza that quarter,3533,0.413055,0.114513,0.579432,0.643212,0.410558,0.781495,23,35
+"with car traffic, two-wheelers, and phones in the most visited fifth",most visited fifth,1342,0.589866,0.24893,0.689946,0.775701,0.545153,0.860607,25,32
+"with car traffic, two-wheelers, and phones in the most visited fifth",the other four fifths,5357,0.236361,0.0697092,0.35823,0.493484,0.362743,0.599302,22,30

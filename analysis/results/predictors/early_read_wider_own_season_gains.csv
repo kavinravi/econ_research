@@ -1,0 +1,26 @@
+rule,against,areas,gain_in_share_explained,gain_low,gain_high,p_no_gain,states_gaining,states,areas_x_quarters
+with two months of car traffic,rural season and own gap a year before,all,0.00426546,0.000138428,0.0104235,0.0190095,18,36,6699
+with two months of car traffic,rural season and own gap a year before,with a located toll plaza that quarter,0.0167598,0.0033187,0.0308143,0.00450225,12,24,3166
+with two months of car traffic,rural season and own gap a year before,without a toll plaza that quarter,-0.000453429,-0.00111784,0.000759877,0.777889,15,35,3533
+with two months of car traffic,rural season and own gap a year before,most visited fifth,-0.000152366,-0.0025324,0.00450888,0.573287,15,32,1342
+with two months of car traffic,rural season and own gap a year before,the other four fifths,0.00814609,0.0016703,0.0147743,0.00450225,20,30,5357
+with two months of two-wheeler registrations,rural season and own gap a year before,all,0.00353475,-0.00197952,0.0107183,0.113557,20,36,6699
+with two months of two-wheeler registrations,rural season and own gap a year before,with a located toll plaza that quarter,0.00738643,0.000130771,0.0150305,0.0235118,16,24,3166
+with two months of two-wheeler registrations,rural season and own gap a year before,without a toll plaza that quarter,0.00208004,-0.00339418,0.0108286,0.226113,21,35,3533
+with two months of two-wheeler registrations,rural season and own gap a year before,most visited fifth,-0.00277609,-0.00966241,0.00315319,0.838419,17,32,1342
+with two months of two-wheeler registrations,rural season and own gap a year before,the other four fifths,0.0090782,0.00154099,0.0158146,0.006003,18,30,5357
+with phones in the most visited fifth,rural season and own gap a year before,all,0.0207256,-0.00686556,0.0406701,0.086043,13,36,6699
+with phones in the most visited fifth,rural season and own gap a year before,with a located toll plaza that quarter,-0.00937539,-0.0199956,0.00344973,0.938469,4,24,3166
+with phones in the most visited fifth,rural season and own gap a year before,without a toll plaza that quarter,0.0320941,-0.00148159,0.050376,0.0355178,15,35,3533
+with phones in the most visited fifth,rural season and own gap a year before,most visited fifth,0.044687,-0.0296047,0.0642278,0.094047,11,32,1342
+with phones in the most visited fifth,rural season and own gap a year before,the other four fifths,-0.000322158,-0.00852041,0.0111016,0.532766,12,30,5357
+with car traffic and two-wheelers,rural season and own gap a year before,all,0.00751265,-0.000271517,0.0187173,0.030015,18,36,6699
+with car traffic and two-wheelers,rural season and own gap a year before,with a located toll plaza that quarter,0.023225,0.0075242,0.0400704,0,15,24,3166
+with car traffic and two-wheelers,rural season and own gap a year before,without a toll plaza that quarter,0.0015784,-0.00375814,0.0109028,0.301151,20,35,3533
+with car traffic and two-wheelers,rural season and own gap a year before,most visited fifth,-0.00285414,-0.00931136,0.00463667,0.818909,13,32,1342
+with car traffic and two-wheelers,rural season and own gap a year before,the other four fifths,0.0166189,0.00629819,0.0265851,0.00050025,20,30,5357
+"with car traffic, two-wheelers, and phones in the most visited fifth",rural season and own gap a year before,all,0.0283941,0.00484125,0.0444631,0.0070035,16,36,6699
+"with car traffic, two-wheelers, and phones in the most visited fifth",rural season and own gap a year before,with a located toll plaza that quarter,0.0117267,-0.00874133,0.0323821,0.148574,13,24,3166
+"with car traffic, two-wheelers, and phones in the most visited fifth",rural season and own gap a year before,without a toll plaza that quarter,0.034689,0.00437087,0.0514341,0.0125063,17,35,3533
+"with car traffic, two-wheelers, and phones in the most visited fifth",rural season and own gap a year before,most visited fifth,0.0409741,-0.0371813,0.0628063,0.107054,11,32,1342
+"with car traffic, two-wheelers, and phones in the most visited fifth",rural season and own gap a year before,the other four fifths,0.0173437,0.00331712,0.0314019,0.0050025,19,30,5357

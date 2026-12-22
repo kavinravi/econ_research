@@ -1,0 +1,41 @@
+rule,areas,with_two_wheelers,with_phones,areas_x_quarters,share_explained,share_low,share_high,correlation,correlation_low,correlation_high,states_better_than_no_rule,states
+rural season only,all,6184,6539,6699,0.0422743,0.020398,0.0709204,0.205745,0.149811,0.268556,25,36
+rural season only,with a located toll plaza that quarter,3010,3166,3166,0.0879403,0.0496109,0.125053,0.29655,0.229346,0.357065,21,24
+rural season only,without a toll plaza that quarter,3174,3373,3533,0.0250271,0.00954132,0.0505544,0.158832,0.109149,0.225489,25,35
+rural season only,most visited fifth,1269,1312,1342,0.0385517,0.0124482,0.102445,0.194985,0.12753,0.318131,20,32
+rural season only,the other four fifths,4915,5227,5357,0.0455441,0.0210962,0.0721738,0.213026,0.151621,0.27099,22,30
+rural season and two months of car traffic,all,6184,6539,6699,0.0504635,0.0255658,0.0849711,0.224678,0.164211,0.293077,26,36
+rural season and two months of car traffic,with a located toll plaza that quarter,3010,3166,3166,0.117908,0.0688856,0.165049,0.343437,0.26563,0.40756,21,24
+rural season and two months of car traffic,without a toll plaza that quarter,3174,3373,3533,0.0249908,0.00960199,0.0503426,0.158562,0.108903,0.225235,25,35
+rural season and two months of car traffic,most visited fifth,1269,1312,1342,0.0435393,0.0172559,0.110274,0.206927,0.14201,0.332516,21,32
+rural season and two months of car traffic,the other four fifths,4915,5227,5357,0.0565457,0.0265574,0.0887552,0.237456,0.167657,0.299588,22,30
+rural season and two months of two-wheeler registrations,all,6184,6539,6699,0.0598041,0.029776,0.0992555,0.244554,0.178348,0.317955,23,36
+rural season and two months of two-wheeler registrations,with a located toll plaza that quarter,3010,3166,3166,0.115414,0.0717156,0.157119,0.339834,0.273774,0.399948,21,24
+rural season and two months of two-wheeler registrations,without a toll plaza that quarter,3174,3373,3533,0.0388015,0.0157904,0.0784877,0.197135,0.138138,0.282621,20,35
+rural season and two months of two-wheeler registrations,most visited fifth,1269,1312,1342,0.0400464,0.0110611,0.101319,0.199739,0.135666,0.321446,18,32
+rural season and two months of two-wheeler registrations,the other four fifths,4915,5227,5357,0.0771593,0.0337108,0.117537,0.277865,0.193474,0.35206,22,30
+rural season and phones present,all,6184,6539,6699,0.0860044,0.0220846,0.12743,0.293272,0.198819,0.376225,20,36
+rural season and phones present,with a located toll plaza that quarter,3010,3166,3166,0.113778,0.0391801,0.177928,0.33881,0.245255,0.429079,17,24
+rural season and phones present,without a toll plaza that quarter,3174,3373,3533,0.0755147,0.00108717,0.115238,0.275163,0.16067,0.370939,17,35
+rural season and phones present,most visited fifth,1269,1312,1342,0.141231,0.0797759,0.165926,0.396592,0.295222,0.474562,21,32
+rural season and phones present,the other four fifths,4915,5227,5357,0.0374935,-0.0192423,0.091677,0.217512,0.128007,0.303715,16,30
+"rural season, car traffic and two-wheelers",all,6184,6539,6699,0.0674055,0.0355986,0.111548,0.259629,0.192188,0.336156,24,36
+"rural season, car traffic and two-wheelers",with a located toll plaza that quarter,3010,3166,3166,0.143477,0.0978247,0.193993,0.378968,0.314199,0.441562,22,24
+"rural season, car traffic and two-wheelers",without a toll plaza that quarter,3174,3373,3533,0.0386747,0.0161159,0.0780133,0.196734,0.137822,0.282225,20,35
+"rural season, car traffic and two-wheelers",most visited fifth,1269,1312,1342,0.0447907,0.0159874,0.11003,0.210548,0.149181,0.332593,20,32
+"rural season, car traffic and two-wheelers",the other four fifths,4915,5227,5357,0.0872704,0.0419036,0.13333,0.295457,0.211452,0.369339,23,30
+"rural season, car traffic, two-wheelers and phones",all,6184,6539,6699,0.107001,0.0442683,0.149331,0.327132,0.240961,0.39832,20,36
+"rural season, car traffic, two-wheelers and phones",with a located toll plaza that quarter,3010,3166,3166,0.158813,0.0802703,0.222964,0.399557,0.310097,0.476306,17,24
+"rural season, car traffic, two-wheelers and phones",without a toll plaza that quarter,3174,3373,3533,0.0874328,0.0183678,0.126027,0.296604,0.191676,0.382295,16,35
+"rural season, car traffic, two-wheelers and phones",most visited fifth,1269,1312,1342,0.142305,0.0786226,0.170525,0.393923,0.292258,0.469516,19,32
+"rural season, car traffic, two-wheelers and phones",the other four fifths,4915,5227,5357,0.0759905,0.00594416,0.142619,0.285022,0.186305,0.378316,17,30
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",all,6184,6539,6699,0.147875,0.0463015,0.214318,0.384871,0.259217,0.478589,23,36
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",with a located toll plaza that quarter,3010,3166,3166,0.151489,0.0930104,0.207443,0.391021,0.319386,0.456937,21,24
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",without a toll plaza that quarter,3174,3373,3533,0.14651,0.0141775,0.219499,0.384957,0.211034,0.50201,23,35
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",most visited fifth,1269,1312,1342,0.220612,-0.0254544,0.290431,0.469261,0.297794,0.568124,18,32
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",the other four fifths,4915,5227,5357,0.083983,0.0422483,0.127492,0.290141,0.209726,0.362519,23,30
+"rural season, and phones in the most visited fifth (added after the first run)",all,6184,6539,6699,0.124666,0.0195805,0.196291,0.35332,0.206121,0.460189,23,36
+"rural season, and phones in the most visited fifth (added after the first run)",with a located toll plaza that quarter,3010,3166,3166,0.104252,0.0495817,0.155148,0.325132,0.247576,0.396491,20,24
+"rural season, and phones in the most visited fifth (added after the first run)",without a toll plaza that quarter,3174,3373,3533,0.132377,-0.00288838,0.208385,0.36543,0.181095,0.490686,23,35
+"rural season, and phones in the most visited fifth (added after the first run)",most visited fifth,1269,1312,1342,0.218833,-0.0132171,0.284509,0.467628,0.295885,0.562911,18,32
+"rural season, and phones in the most visited fifth (added after the first run)",the other four fifths,4915,5227,5357,0.0419505,0.019208,0.0661293,0.204463,0.145589,0.258955,24,30

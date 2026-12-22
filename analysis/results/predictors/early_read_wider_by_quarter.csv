@@ -1,0 +1,45 @@
+rule,quarter,share_explained,correlation
+rural season and two months of car traffic,2024 Q1,0.0267977,0.171891
+rural season and two months of car traffic,2024 Q2,0.0207743,0.157556
+rural season and two months of car traffic,2024 Q3,0.0955001,0.311201
+rural season and two months of car traffic,2024 Q4,0.0489391,0.236411
+rural season and two months of car traffic,2025 Q1,1.70043e-05,0.133059
+rural season and two months of car traffic,2025 Q2,0.045486,0.221889
+rural season and two months of car traffic,2025 Q3,0.128831,0.365154
+rural season and two months of car traffic,2025 Q4,0.0192522,0.185962
+rural season and two months of car traffic,2026 Q1,0.0295351,0.177961
+rural season and two months of car traffic,2026 Q2,0.019332,0.149378
+rural season and two months of car traffic,2026 Q3,0.140726,0.377979
+"rural season, car traffic and two-wheelers",2024 Q1,0.0233599,0.153911
+"rural season, car traffic and two-wheelers",2024 Q2,0.0419166,0.237829
+"rural season, car traffic and two-wheelers",2024 Q3,0.113526,0.339582
+"rural season, car traffic and two-wheelers",2024 Q4,0.0750355,0.281735
+"rural season, car traffic and two-wheelers",2025 Q1,0.00788983,0.156079
+"rural season, car traffic and two-wheelers",2025 Q2,0.0842283,0.326348
+"rural season, car traffic and two-wheelers",2025 Q3,0.157143,0.401991
+"rural season, car traffic and two-wheelers",2025 Q4,0.0277197,0.220816
+"rural season, car traffic and two-wheelers",2026 Q1,-0.00813852,0.0849695
+"rural season, car traffic and two-wheelers",2026 Q2,0.0510265,0.225911
+"rural season, car traffic and two-wheelers",2026 Q3,0.155002,0.394581
+"rural season, car traffic, two-wheelers and phones",2024 Q1,0.0290348,0.174285
+"rural season, car traffic, two-wheelers and phones",2024 Q2,0.0955306,0.38014
+"rural season, car traffic, two-wheelers and phones",2024 Q3,0.158354,0.401442
+"rural season, car traffic, two-wheelers and phones",2024 Q4,0.0871729,0.316196
+"rural season, car traffic, two-wheelers and phones",2025 Q1,0.0185768,0.215554
+"rural season, car traffic, two-wheelers and phones",2025 Q2,0.153696,0.444208
+"rural season, car traffic, two-wheelers and phones",2025 Q3,0.17685,0.420548
+"rural season, car traffic, two-wheelers and phones",2025 Q4,0.0321764,0.257394
+"rural season, car traffic, two-wheelers and phones",2026 Q1,-0.00348191,0.145569
+"rural season, car traffic, two-wheelers and phones",2026 Q2,0.135946,0.382454
+"rural season, car traffic, two-wheelers and phones",2026 Q3,0.215214,0.466553
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2024 Q1,0.0523071,0.228848
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2024 Q2,0.155281,0.47197
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2024 Q3,0.179419,0.428599
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2024 Q4,0.0764376,0.315651
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2025 Q1,0.0607428,0.277346
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2025 Q2,0.226935,0.53171
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2025 Q3,0.200381,0.451696
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2025 Q4,0.0158485,0.271791
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2026 Q1,0.0256046,0.21441
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2026 Q2,0.235142,0.524099
+"rural season, car traffic, two-wheelers, and phones in the most visited fifth (added after the first run)",2026 Q3,0.237094,0.488413
