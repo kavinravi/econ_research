@@ -1,0 +1,16 @@
+moves,change,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+transactions,quarter on quarter,358,dy,cars_1,0.0750263,0.00887439,0.0566219,0.0934306,2.3318e-08,0.0489866,6221,396,23,0
+transactions,"quarter on quarter, own seasonal pattern removed",358,dy,cars_1,0.0419692,0.00887166,0.0235705,0.0603679,0.000101328,0.0207734,6221,396,23,0
+transactions,year on year,353,dy4,cars_4,0.0409747,0.0165179,0.00662383,0.0753255,0.0216653,0.00860763,5155,329,22,0.00760152
+registered users,quarter on quarter,358,d_users,cars_1,0.0011927,0.000770256,-0.000404714,0.00279011,0.135781,0.000361245,6221,396,23,0.107622
+registered users,"quarter on quarter, own seasonal pattern removed",358,d_users,cars_1,0.000946481,0.00119269,-0.00152701,0.00341997,0.435923,0.00024371,6221,396,23,0.429686
+registered users,year on year,353,d4_users,cars_4,0.00660695,0.00434247,-0.00242371,0.0156376,0.143057,0.00166815,5155,329,22,0.164033
+registered merchants,quarter on quarter,358,d_merchants,cars_1,0.00623548,0.00310131,-0.000196244,0.0126672,0.0567831,0.000887431,6221,396,23,0.0456091
+registered merchants,"quarter on quarter, own seasonal pattern removed",358,d_merchants,cars_1,0.00358192,0.00449773,-0.0057458,0.0129096,0.434319,0.000221771,6221,396,23,0.428486
+registered merchants,year on year,353,d4_merchants,cars_4,0.00511378,0.0199775,-0.0364318,0.0466593,0.80046,0.000106887,5155,329,22,0.79916
+transactions per registered user,quarter on quarter,358,d_per_user,cars_1,0.0738336,0.00894814,0.0552763,0.0923909,3.51939e-08,0.0503982,6221,396,23,0
+transactions per registered user,"quarter on quarter, own seasonal pattern removed",358,d_per_user,cars_1,0.0410227,0.00857453,0.0232403,0.0588052,8.89452e-05,0.0208308,6221,396,23,0
+transactions per registered user,year on year,353,d4_per_user,cars_4,0.0343677,0.0160179,0.00105659,0.0676788,0.0437528,0.00819867,5155,329,22,0.0536107
+average payment size,quarter on quarter,358,d_ticket,cars_1,0.00586665,0.00480283,-0.0040938,0.0158271,0.234826,0.000489662,6221,396,23,0.224845
+average payment size,"quarter on quarter, own seasonal pattern removed",358,d_ticket,cars_1,-0.0041799,0.00391848,-0.0123063,0.00394654,0.297668,0.000501199,6221,396,23,0.302861
+average payment size,year on year,353,d4_ticket,cars_4,-0.00269453,0.01106,-0.025695,0.020306,0.809883,0.000120066,5155,329,22,0.89898

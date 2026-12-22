@@ -1,0 +1,8 @@
+part,change,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+traffic above the state's average change that quarter,quarter on quarter,dy,rise,0.084724,0.0149841,0.0536488,0.115799,1.09825e-05,0.0197542,6221,396,23
+traffic below the state's average change that quarter,quarter on quarter,dy,fall,0.0656156,0.0115799,0.0416004,0.0896308,1.06726e-05,0.01244,6221,396,23
+traffic above the state's average change that quarter,"quarter on quarter, own seasonal pattern removed",dy,rise,0.054415,0.0164182,0.0203656,0.0884643,0.00315324,0.0113363,6221,396,23
+traffic below the state's average change that quarter,"quarter on quarter, own seasonal pattern removed",dy,fall,0.0298955,0.00814412,0.0130057,0.0467854,0.00134148,0.00359216,6221,396,23
+smaller half of traffic changes,quarter on quarter,dy,cars_1,0.125866,0.0231829,0.0776542,0.174077,2.19128e-05,0.00947036,3083,335,22
+50th to 90th percentile,quarter on quarter,dy,cars_1,0.111048,0.0243305,0.0604503,0.161646,0.000168709,0.0570036,2461,343,22
+largest tenth,quarter on quarter,dy,cars_1,0.0613301,0.0095783,0.0413501,0.0813101,3.02119e-06,0.176703,539,128,21

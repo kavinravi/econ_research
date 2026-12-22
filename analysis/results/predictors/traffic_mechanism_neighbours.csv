@@ -1,0 +1,9 @@
+districts,traffic,change,areas,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters,p_wild
+with a located plaza,"adjoining districts' plazas, alone",quarter on quarter,354,dy,near_1,0.0659666,0.0118981,0.0412915,0.0906418,1.42567e-05,0.0175808,6372,414,23,0.00220044
+with a located plaza,"adjoining districts' plazas, beside the district's own",quarter on quarter,354,dy,near_1,0.0270141,0.00700463,0.0124874,0.0415409,0.000855065,0.00257896,6149,396,23,0.00560112
+with a located plaza,"the district's own plazas, beside adjoining districts'",quarter on quarter,354,dy,cars_1,0.0667951,0.00843355,0.049305,0.0842852,6.96988e-08,0.0335297,6149,396,23,0
+with no located plaza,adjoining districts' plazas,quarter on quarter,261,dy,near_1,0.0229341,0.0191716,-0.0164028,0.062271,0.241998,0.00187528,4612,504,28,0.282657
+with a located plaza,"adjoining districts' plazas, alone","quarter on quarter, own seasonal pattern removed",354,dy,near_1,0.031036,0.018996,-0.00835922,0.0704313,0.116527,0.00561569,6372,414,23,0.223645
+with a located plaza,"adjoining districts' plazas, beside the district's own","quarter on quarter, own seasonal pattern removed",354,dy,near_1,0.0154718,0.0150377,-0.0157146,0.0466581,0.314724,0.00126082,6149,396,23,0.525505
+with a located plaza,"the district's own plazas, beside adjoining districts'","quarter on quarter, own seasonal pattern removed",354,dy,cars_1,0.0385857,0.00748739,0.0230578,0.0541136,3.63637e-05,0.0158398,6149,396,23,0
+with no located plaza,adjoining districts' plazas,"quarter on quarter, own seasonal pattern removed",261,dy,near_1,-0.00171042,0.0132511,-0.0288995,0.0254786,0.898253,1.35808e-05,4612,504,28,0.891778

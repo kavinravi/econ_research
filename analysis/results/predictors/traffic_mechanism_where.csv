@@ -1,0 +1,22 @@
+split,group,change,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
+year,2022,quarter on quarter,dy,cars_1,0.0726972,0.0170726,0.0371926,0.108202,0.000350508,0.0417664,1006,65,22
+year,2023,quarter on quarter,dy,cars_1,0.0776579,0.0160047,0.0443743,0.110942,8.50349e-05,0.0340117,1371,88,22
+year,2024,quarter on quarter,dy,cars_1,0.0943448,0.0172166,0.0585409,0.130149,1.94819e-05,0.0719392,1385,88,22
+year,2025,quarter on quarter,dy,cars_1,0.0552078,0.00775837,0.039118,0.0712977,3.89541e-07,0.0513722,1401,89,23
+year,2026,quarter on quarter,dy,cars_1,0.117144,0.0219603,0.0714752,0.162813,2.73338e-05,0.0598306,1058,66,22
+calendar quarter,Q1,quarter on quarter,dy,cars_1,0.0680227,0.0125584,0.0419061,0.0941393,2.25718e-05,0.0399025,1388,88,22
+calendar quarter,Q2,quarter on quarter,dy,cars_1,0.0677308,0.0118178,0.0432222,0.0922395,9.15474e-06,0.0525362,1724,110,23
+calendar quarter,Q3,quarter on quarter,dy,cars_1,0.0884849,0.0204595,0.045937,0.131033,0.000298784,0.0590348,1728,110,22
+calendar quarter,Q4,quarter on quarter,dy,cars_1,0.0839993,0.0292384,0.0231948,0.144804,0.00910582,0.0455241,1381,88,22
+visitor dependence (places to stay per resident),less visited half,quarter on quarter,dy,cars_1,0.0616048,0.0103633,0.039516,0.0836936,2.68961e-05,0.0506193,2866,277,16
+visitor dependence (places to stay per resident),less visited half,"quarter on quarter, own seasonal pattern removed",dy,cars_1,0.0384911,0.00815297,0.0211135,0.0558687,0.000273113,0.0325258,2866,277,16
+visitor dependence (places to stay per resident),50th to 80th percentile,quarter on quarter,dy,cars_1,0.0609028,0.0208331,0.0169488,0.104857,0.00948085,0.0334389,2334,307,18
+visitor dependence (places to stay per resident),50th to 80th percentile,"quarter on quarter, own seasonal pattern removed",dy,cars_1,0.0319993,0.0121382,0.00638999,0.0576086,0.0173284,0.0152209,2334,307,18
+visitor dependence (places to stay per resident),most visited fifth,quarter on quarter,dy,cars_1,0.156032,0.0325679,0.0856729,0.22639,0.000352509,0.167711,833,235,14
+visitor dependence (places to stay per resident),most visited fifth,"quarter on quarter, own seasonal pattern removed",dy,cars_1,0.110291,0.0370002,0.030357,0.190225,0.0106234,0.054756,833,235,14
+rural share in 2011 (census areas),least rural third,quarter on quarter,dy,cars_1,0.047642,0.012771,0.020052,0.075232,0.00251933,0.0250402,1603,250,14
+rural share in 2011 (census areas),least rural third,"quarter on quarter, own seasonal pattern removed",dy,cars_1,0.0208685,0.00916932,0.00105934,0.0406776,0.0404247,0.00552159,1603,250,14
+rural share in 2011 (census areas),middle third,quarter on quarter,dy,cars_1,0.0763785,0.0164606,0.0408175,0.11194,0.000462773,0.0616517,1620,252,14
+rural share in 2011 (census areas),middle third,"quarter on quarter, own seasonal pattern removed",dy,cars_1,0.0583909,0.0134126,0.0294147,0.087367,0.000782022,0.0462953,1620,252,14
+rural share in 2011 (census areas),most rural third,quarter on quarter,dy,cars_1,0.0638187,0.0134832,0.0349002,0.0927372,0.000320435,0.0602956,1615,253,15
+rural share in 2011 (census areas),most rural third,"quarter on quarter, own seasonal pattern removed",dy,cars_1,0.0254263,0.00694363,0.0105337,0.0403189,0.00256408,0.0185754,1615,253,15
