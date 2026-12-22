@@ -52,7 +52,7 @@ Run from the analysis directory:
 import numpy as np
 import pandas as pd
 
-from predictors import DATA, Within, census_clusters, log_idea, save_tests
+from predictors import DATA, Within, census_clusters, log_idea, pulse_panel, save_tests
 from test_seasonal_leads import district_panel
 from test_traffic_all_upi import districts, monthly, monthly_traffic
 
@@ -102,6 +102,20 @@ def checks(s, u, move, road):
     n = s.merge(later, on="gadm_id").dropna(subset=[k + "_next" for k in terms])
     add(n, terms + [k + "_next" for k in terms], "beside next month's changes", TERMS["d_far"])
     add(n, ["d_far_next"] + terms + ["d_mid_next", "d_near_next"], "beside next month's changes", "next month's change in the share 100 km or more from home")
+
+    # the district's usual lift of October-December over July-September in PhonePe's own counts, 2023 to 2025
+    cross = pd.read_csv(DATA / "meta_movement" / "district_crosswalk.csv")
+    cross = cross[cross.has_data][["state", "district", "gadm_id"]]
+    pulse = pulse_panel("district").merge(cross, on=["state", "district"])
+    q = pulse[pulse.year.between(2023, 2025) & pulse.quarter.isin([3, 4])].groupby(["gadm_id", "year", "quarter"]).transaction_count.sum().unstack("quarter")
+    usual = np.log(q[4] / q[3]).groupby("gadm_id").agg(["mean", "size"])
+    y = s.merge(usual[usual["size"].eq(3)]["mean"].rename("usual_lift").reset_index(), on="gadm_id")
+    add(y, terms + ["usual_lift"], "beside the district's usual October-December lift in PhonePe counts, 2023 to 2025", TERMS["d_far"])
+    add(y, ["usual_lift"] + terms, "beside the district's usual October-December lift in PhonePe counts, 2023 to 2025", "the usual lift")
+    r = s.dropna(subset=["rural"])
+    more = r.rural >= r.groupby("state").rural.transform("median")
+    add(r[more], terms, "the more rural half of each state's districts", TERMS["d_far"])
+    add(r[~more], terms, "the less rural half of each state's districts", TERMS["d_far"])
     return pd.DataFrame(rows)
 
 

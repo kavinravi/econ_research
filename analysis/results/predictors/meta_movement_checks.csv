@@ -9,3 +9,7 @@ beside car and goods traffic at the district's plazas,100 km or more from home,3
 beside car and goods traffic at the district's plazas,car traffic,326,dy,d_cars,0.0529477,0.0252627,7.22245e-05,0.105823,0.049718,0.0173429,326,20,20
 beside next month's changes,100 km or more from home,588,dy,d_far,0.120192,0.0369066,0.0447094,0.195674,0.0028701,0.045556,588,30,30
 beside next month's changes,next month's change in the share 100 km or more from home,588,dy,d_far_next,-0.033161,0.0206364,-0.0753673,0.0090452,0.118908,0.00876688,588,30,30
+"beside the district's usual October-December lift in PhonePe counts, 2023 to 2025",100 km or more from home,588,dy,d_far,0.102319,0.0274857,0.0461042,0.158533,0.000844875,0.0368262,588,30,30
+"beside the district's usual October-December lift in PhonePe counts, 2023 to 2025",the usual lift,588,dy,usual_lift,0.320944,0.0719444,0.173801,0.468087,0.000113083,0.0959223,588,30,30
+the more rural half of each state's districts,100 km or more from home,300,dy,d_far,0.122943,0.044924,0.03042,0.215466,0.0112579,0.0458454,300,26,26
+the less rural half of each state's districts,100 km or more from home,279,dy,d_far,0.0910791,0.0336512,0.0214663,0.160692,0.0125899,0.0401068,279,24,24
