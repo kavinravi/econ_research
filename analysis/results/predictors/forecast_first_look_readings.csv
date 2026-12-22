@@ -1,0 +1,15 @@
+forecast,outcome,areas_used,areas,share_explained,share_low,share_high,correlation,correlation_low,correlation_high,states_better_than_no_rule,states
+2026 Q4 forecast,"all-app UPI, October over July-September",all,561,-0.0784647,-0.16895,-0.0176742,0.0103453,-0.0927687,0.111394,15,31
+2026 Q3 forecast,"all-app UPI, July over April-June",all,561,0.167691,0.0851281,0.238048,0.409677,0.307284,0.494135,21,31
+2026 Q3 forecast,"all-app UPI, July-September over April-June",all,561,0.199824,0.115763,0.27417,0.458413,0.343494,0.553671,22,31
+2026 Q3 forecast,"PhonePe, July-September over April-June",all,606,0.140726,0.0782073,0.225809,0.377979,0.28263,0.483742,26,33
+2026 Q3 forecast,"PhonePe, July-September over April-June",with all-app counts,561,0.16238,0.0873664,0.252652,0.406494,0.29594,0.516408,26,31
+"all-app UPI, July over April-June","PhonePe, July-September over April-June",with all-app counts,561,0.664565,0.523797,0.749082,0.817395,0.742845,0.867562,28,31
+2026 Q4 forecast,"all-app UPI, October over July-September",with a traffic reading,288,-0.149092,-0.29356,-0.0475241,-0.030801,-0.179143,0.101218,8,21
+2026 Q4 forecast,"all-app UPI, October over July-September",rural season only,269,-0.0254073,-0.0864501,0.017632,0.0471807,-0.0538135,0.148388,18,29
+"2026 Q4 forecast, rural-season part","all-app UPI, October over July-September",all,561,-0.0851543,-0.171986,-0.0234656,-0.031943,-0.142375,0.0829215,17,31
+"2026 Q3 forecast, rural-season part","all-app UPI, July over April-June",all,561,0.144578,0.0655291,0.212543,0.380336,0.278999,0.466682,20,31
+"2026 Q3 forecast, rural-season part","PhonePe, July-September over April-June",all,606,0.131316,0.0699742,0.212695,0.365901,0.26744,0.47472,24,33
+"2026 Q4 forecast, car-traffic part","all-app UPI, October over July-September",with a traffic reading,288,0.0295553,-0.023293,0.0739764,0.172936,0.0130463,0.329948,10,21
+"2026 Q3 forecast, car-traffic part","all-app UPI, July over April-June",with a traffic reading,288,0.0808987,0.0457611,0.109414,0.360905,0.246797,0.465385,17,21
+"2026 Q3 forecast, car-traffic part","PhonePe, July-September over April-June",with a traffic reading,289,0.0454381,0.0129288,0.0877643,0.248997,0.116934,0.39831,14,21

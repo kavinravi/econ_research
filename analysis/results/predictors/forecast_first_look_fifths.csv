@@ -1,0 +1,31 @@
+fifth,areas,mean_forecast,mean_outcome,share_above_state_average,forecast,outcome,areas_used
+1,113,-0.0140461,0.00183754,0.513274,2026 Q4 forecast,"all-app UPI, October over July-September",all
+2,112,-0.00186891,-0.00440316,0.446429,2026 Q4 forecast,"all-app UPI, October over July-September",all
+3,112,0.00154325,-0.00258259,0.5,2026 Q4 forecast,"all-app UPI, October over July-September",all
+4,112,0.00434806,0.00088975,0.508929,2026 Q4 forecast,"all-app UPI, October over July-September",all
+5,112,0.00922648,0.00424205,0.517857,2026 Q4 forecast,"all-app UPI, October over July-September",all
+1,113,-0.0157703,-0.0210185,0.300885,2026 Q3 forecast,"all-app UPI, July over April-June",all
+2,112,-0.00723184,-0.00954371,0.428571,2026 Q3 forecast,"all-app UPI, July over April-June",all
+3,112,-0.00281685,-0.00116556,0.508929,2026 Q3 forecast,"all-app UPI, July over April-June",all
+4,112,0.00268858,0.0083384,0.651786,2026 Q3 forecast,"all-app UPI, July over April-June",all
+5,112,0.0249754,0.023577,0.839286,2026 Q3 forecast,"all-app UPI, July over April-June",all
+1,113,-0.0157703,-0.0267734,0.19469,2026 Q3 forecast,"all-app UPI, July-September over April-June",all
+2,112,-0.00723184,-0.0149267,0.357143,2026 Q3 forecast,"all-app UPI, July-September over April-June",all
+3,112,-0.00281685,0.000908432,0.517857,2026 Q3 forecast,"all-app UPI, July-September over April-June",all
+4,112,0.00268858,0.0104446,0.633929,2026 Q3 forecast,"all-app UPI, July-September over April-June",all
+5,112,0.0249754,0.0305862,0.866071,2026 Q3 forecast,"all-app UPI, July-September over April-June",all
+1,122,-0.0159374,-0.0200421,0.286885,2026 Q3 forecast,"PhonePe, July-September over April-June",all
+2,121,-0.00751495,-0.0124005,0.396694,2026 Q3 forecast,"PhonePe, July-September over April-June",all
+3,121,-0.00303118,-0.00109157,0.438017,2026 Q3 forecast,"PhonePe, July-September over April-June",all
+4,121,0.00243386,0.00415252,0.578512,2026 Q3 forecast,"PhonePe, July-September over April-June",all
+5,121,0.0241814,0.0295473,0.818182,2026 Q3 forecast,"PhonePe, July-September over April-June",all
+1,113,-0.0157703,-0.0184799,0.274336,2026 Q3 forecast,"PhonePe, July-September over April-June",with all-app counts
+2,112,-0.00723184,-0.0136199,0.366071,2026 Q3 forecast,"PhonePe, July-September over April-June",with all-app counts
+3,112,-0.00281685,0.000409497,0.446429,2026 Q3 forecast,"PhonePe, July-September over April-June",with all-app counts
+4,112,0.00268858,0.00633104,0.598214,2026 Q3 forecast,"PhonePe, July-September over April-June",with all-app counts
+5,112,0.0249754,0.0303443,0.848214,2026 Q3 forecast,"PhonePe, July-September over April-June",with all-app counts
+1,113,-0.0555296,-0.0456773,0.0353982,"all-app UPI, July over April-June","PhonePe, July-September over April-June",with all-app counts
+2,112,-0.0114508,-0.0139335,0.232143,"all-app UPI, July over April-June","PhonePe, July-September over April-June",with all-app counts
+3,112,0.0034859,0.000839512,0.517857,"all-app UPI, July over April-June","PhonePe, July-September over April-June",with all-app counts
+4,112,0.0194595,0.020082,0.8125,"all-app UPI, July over April-June","PhonePe, July-September over April-June",with all-app counts
+5,112,0.0445308,0.0439172,0.9375,"all-app UPI, July over April-June","PhonePe, July-September over April-June",with all-app counts
