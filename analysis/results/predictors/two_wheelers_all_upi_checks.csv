@@ -1,5 +1,6 @@
 check,term_shown,districts,outcome,term,estimate,se,ci_low,ci_high,p,partial_r2,n,units,clusters
 beside the rural share in every month,two-wheelers registered,607,dy,d_bikes,0.0555551,0.0128177,0.0292992,0.0818111,0.000170511,0.0778488,3013,144,29
+each district's own average growth removed,two-wheelers registered,607,dy,d_bikes,0.0583493,0.0145638,0.0285167,0.0881819,0.000412986,0.0872499,3013,144,29
 more rural half of each state,two-wheelers registered,314,dy,d_bikes,0.0588151,0.0184615,0.0206246,0.0970056,0.00411566,0.0878264,1548,115,24
 less rural half of each state,two-wheelers registered,282,dy,d_bikes,0.048711,0.00901027,0.0299159,0.0675061,2.72172e-05,0.0600416,1405,103,21
 "months either side, all three together",this month's registrations,603,dy,d_bikes,0.0869646,0.0138618,0.0585699,0.115359,8.79112e-07,0.147623,1800,86,29

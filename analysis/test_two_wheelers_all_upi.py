@@ -22,6 +22,7 @@ Added after the first run, as checks on a positive result:
   timing         registrations in the month before and the month after beside this month's
   toll traffic   car traffic at the district's toll plazas beside registrations, where it has one
   halves         the more and the less rural half of each state
+  own average    each district's own average growth over the five months removed
 
 Tables written:
   estimates   elasticities, two-wheelers alone and beside cars registered
@@ -65,6 +66,7 @@ def checks(s, polygon_of):
         r[f"rural_{m}"] = r.rural * r.m.eq(m)
     seasons = [f"rural_{m}" for m in months]
     rows.append(Within(r, "dy", ["d_bikes"] + seasons, absorb=("st",), cluster="state").row(check="beside the rural share in every month", term_shown="two-wheelers registered", districts=r.unit.nunique()))
+    rows.append(Within(s, "dy", "d_bikes", absorb=("st", "unit"), cluster="state").row(check="each district's own average growth removed", term_shown="two-wheelers registered", districts=s.unit.nunique()))
     half = r.rural >= r.groupby("state").rural.transform("median")
     for label, part in (("more rural half of each state", r[half]), ("less rural half of each state", r[~half])):
         part = part[part.groupby("st").unit.transform("size") > 1]
@@ -108,6 +110,7 @@ def main():
     main_row, cars = e.iloc[0], e.iloc[2]
     season, road = c[c.check.eq("beside the rural share in every month")].iloc[0], c[c.check.eq("beside car traffic at the district's toll plazas") & c.term_shown.eq("two-wheelers registered")].iloc[0]
     before, after = c[c.term_shown.eq("the month before's")].iloc[0], c[c.term_shown.eq("the month after's")].iloc[0]
+    own = c[c.check.eq("each district's own average growth removed")].iloc[0]
     p = main_row.p_wild if pd.notna(main_row.p_wild) else main_row.p
     log_idea("two_wheelers_all_upi", "Month to month, a district's two-wheeler registrations move with its UPI transactions across all apps",
              f"{int(main_row.districts)} districts with a million UPI transactions and 100 two-wheelers registered a month", "April to August 2026, by month",
@@ -115,7 +118,8 @@ def main():
              "promising" if p < 0.05 and main_row.estimate > 0 else "weak" if p < 0.10 and main_row.estimate > 0 else "no signal",
              f"positive in {int((by_month.estimate > 0).sum())} of {len(by_month)} months; cars registered beside two-wheelers {cars.estimate:.4f} ({cars.ci_low:.4f} to {cars.ci_high:.4f}); checks added "
              f"after the first run: with the rural share allowed its own effect in every month {season.estimate:.4f} ({season.ci_low:.4f} to {season.ci_high:.4f}); beside car traffic at the district's toll "
-             f"plazas {road.estimate:.4f} ({road.ci_low:.4f} to {road.ci_high:.4f}); registrations a month before {before.estimate:.4f} and a month after {after.estimate:.4f} beside this month's")
+             f"plazas {road.estimate:.4f} ({road.ci_low:.4f} to {road.ci_high:.4f}); registrations a month before {before.estimate:.4f} and a month after {after.estimate:.4f} beside this month's; with each district's own average growth removed "
+             f"{own.estimate:.4f} ({own.ci_low:.4f} to {own.ci_high:.4f})")
 
 
 if __name__ == "__main__":
