@@ -159,9 +159,31 @@ def phones(first=2022):
     return pd.DataFrame(rows)
 
 
+def per_crossing(g, table, first=2025):
+    """How large is the link in plain units: extra PhonePe transactions per extra car through a district's plazas.
+
+    An elasticity times the district's transactions per car crossing (2025-2026). A crossing
+    stands for far more movement than itself, since most trips pass no toll plaza, so this is
+    a size, not what one car's passengers pay.
+    """
+    crossings = tolls.plaza_quarters().groupby(["unit", "t"]).cars.sum().rename("crossings").reset_index()
+    s = g.merge(crossings, on=["unit", "t"])
+    s = s[s.year >= first]
+    d = s.groupby("unit").agg(transactions=("count", "mean"), crossings=("crossings", "mean"), rank=("rank", "first"))
+    ratio = d.transactions / d.crossings
+    pick = table.set_index(["moves", "change"]).estimate
+    rows = []
+    for name, beta, part in (("quarter on quarter", pick["transactions", "quarter on quarter"], ratio), ("own seasonal pattern removed", pick["transactions", "quarter on quarter, own seasonal pattern removed"], ratio)):
+        extra = beta * part
+        rows.append({"elasticity_from": name, "elasticity": beta, "districts": len(part), "transactions_per_car_crossing_median": part.median(), "extra_transactions_per_extra_crossing_median": extra.median(),
+                     "lower_quartile": extra.quantile(0.25), "upper_quartile": extra.quantile(0.75), "all_districts_together": beta * d.transactions.sum() / d.crossings.sum()})
+    return pd.DataFrame(rows)
+
+
 def main():
     g = panel()
     tables = {"outcomes": outcomes(g), "shape": shape(g), "where": where(g), "states": states(g), "neighbours": neighbours(g), "phones": phones()}
+    tables["per_crossing"] = per_crossing(g, tables["outcomes"])
     save_tests("traffic_mechanism", **tables)
     show = ["estimate", "ci_low", "ci_high", "p", "p_wild", "n", "clusters"]
     print(tables["outcomes"][["moves", "change"] + show].round(4).to_string(index=False))

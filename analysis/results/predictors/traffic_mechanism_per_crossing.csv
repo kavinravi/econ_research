@@ -1,0 +1,3 @@
+elasticity_from,elasticity,districts,transactions_per_car_crossing_median,extra_transactions_per_extra_crossing_median,lower_quartile,upper_quartile,all_districts_together
+quarter on quarter,0.0750263,357,52.7404,3.95691,1.77545,8.54635,4.20608
+own seasonal pattern removed,0.0419692,357,52.7404,2.21347,0.993178,4.78078,2.35285
