@@ -1,0 +1,107 @@
+outcome,events,measure,estimate,ci_low,ci_high,stand_in_low,stand_in_high,p_stand_in,n_events,states,share_positive,median
+transactions,tier 1 openings (graded large before payments were seen),year after the opening,0.0252532,-0.0179565,0.0878832,-0.0425016,0.0517847,0.2755,23,15,0.608696,0.0104599
+transactions,tier 1 openings (graded large before payments were seen),year before the opening,0.035575,-0.0342858,0.165873,-0.048078,0.0681323,0.1925,21,14,0.52381,0.00123784
+transactions,tier 1 openings (graded large before payments were seen),year after less year before,-0.0129715,-0.0817308,0.0442808,-0.0486962,0.0478821,0.58,21,14,0.571429,0.00979809
+transactions,all openings,year after the opening,0.00713633,-0.00861411,0.0262009,-0.0220526,0.0217016,0.5255,112,24,0.526786,0.00203217
+transactions,all openings,year before the opening,0.00534135,-0.022226,0.0405433,-0.0232675,0.0240913,0.6875,104,24,0.451923,-0.00370966
+transactions,all openings,year after less year before,-0.0073393,-0.0504053,0.028085,-0.0303798,0.0314683,0.6605,104,24,0.548077,0.00483892
+transactions,tier 2 openings,year after the opening,0.00245443,-0.0181474,0.0245677,-0.0243774,0.0237893,0.86,89,23,0.505618,0.000408239
+transactions,tier 2 openings,year before the opening,-0.00230814,-0.0312828,0.033537,-0.0265645,0.0264931,0.866,83,23,0.433735,-0.0049446
+transactions,tier 2 openings,year after less year before,-0.0059143,-0.0566678,0.0385176,-0.0350639,0.0375345,0.7735,83,23,0.542169,0.00352266
+transactions,all openings: pilgrim site or monument,year after the opening,0.00743399,-0.024279,0.0332559,-0.022659,0.0241749,0.5245,35,17,0.485714,-7.39045e-05
+transactions,all openings: pilgrim site or monument,year before the opening,-0.0110273,-0.0531436,0.0220809,-0.0250569,0.025543,0.409,33,17,0.515152,0.00127821
+transactions,all openings: pilgrim site or monument,year after less year before,0.0136486,-0.00495553,0.0344133,-0.0234472,0.0255965,0.267,33,17,0.575758,0.00352266
+transactions,all openings: airport,year after the opening,0.0201807,-0.00410162,0.0548626,-0.0283243,0.0275737,0.1625,41,15,0.634146,0.0110359
+transactions,all openings: airport,year before the opening,-0.0173795,-0.052441,0.0200371,-0.0293581,0.0350976,0.2885,38,15,0.473684,-0.000571321
+transactions,all openings: airport,year after less year before,0.0378717,0.00548075,0.0843493,-0.042278,0.0348977,0.052,38,15,0.552632,0.00754419
+transactions,"all openings: tunnel, bridge or road",year after the opening,0.00464403,-0.0672654,0.0790591,-0.0535442,0.0828727,0.865,16,10,0.5,-0.00646989
+transactions,"all openings: tunnel, bridge or road",year before the opening,0.0800375,-0.0551967,0.23066,-0.0842836,0.104987,0.0975,14,9,0.285714,-0.00951461
+transactions,"all openings: tunnel, bridge or road",year after less year before,-0.083016,-0.15871,-0.00661502,-0.0786565,0.0946351,0.0585,14,9,0.5,-0.00213714
+transactions,all openings: ropeway,year after the opening,0.00087681,-0.0438919,0.0405103,-0.132718,0.123397,0.987,12,9,0.416667,-0.00670478
+transactions,all openings: ropeway,year before the opening,0.0277733,-0.0484172,0.159701,-0.111786,0.0816244,0.72,11,9,0.363636,-0.0192437
+transactions,all openings: ropeway,year after less year before,-0.0876041,-0.328527,0.0528498,-0.134756,0.197177,0.426,11,9,0.545455,0.0153283
+transactions,all openings: rail or ferry,year after the opening,-0.0466444,-0.109839,0.0433772,-0.0905917,0.0739335,0.2465,8,6,0.375,-0.0402688
+transactions,all openings: rail or ferry,year before the opening,0.0192238,-0.0470687,0.0932012,-0.106609,0.11038,0.7115,8,6,0.5,-0.0112546
+transactions,all openings: rail or ferry,year after less year before,-0.0658683,-0.178438,0.0724859,-0.145698,0.138804,0.355,8,6,0.5,-0.058083
+transactions,tier 1: pilgrim site or monument,year after the opening,-0.0105761,-0.0281284,0.00591599,-0.0406037,0.0430254,0.6235,8,8,0.375,-0.0136112
+transactions,tier 1: pilgrim site or monument,year before the opening,-0.0148101,-0.0384528,0.00741072,-0.0456865,0.0467873,0.5295,8,8,0.5,-0.00934386
+transactions,tier 1: pilgrim site or monument,year after less year before,0.00423394,-0.00727466,0.0173578,-0.0409247,0.0415423,0.8285,8,8,0.375,-0.000999651
+transactions,tier 1: airport,year after the opening,0.0435239,0.0193681,0.0675627,-0.0752973,0.0850402,0.302,8,6,0.875,0.0431798
+transactions,tier 1: airport,year before the opening,0.0154261,-0.080423,0.155384,-0.0769019,0.0791603,0.6885,7,5,0.571429,0.00123784
+transactions,tier 1: airport,year after less year before,0.02356,-0.146457,0.120951,-0.0785345,0.0910064,0.5935,7,5,0.714286,0.0849194
+transactions,tier 1 openings from mid-2022 (both years after the pandemic waves),year after the opening,0.00284628,-0.0231769,0.0332553,-0.0400643,0.0596905,0.9025,15,12,0.6,0.00902163
+transactions,tier 1 openings from mid-2022 (both years after the pandemic waves),year before the opening,0.00057594,-0.0211503,0.0279576,-0.0490199,0.0566236,0.981,15,12,0.533333,0.00123784
+transactions,tier 1 openings from mid-2022 (both years after the pandemic waves),year after less year before,0.00227034,-0.0455036,0.0421905,-0.0531203,0.0579317,0.949,15,12,0.666667,0.0122749
+transactions,all openings from mid-2022,year after the opening,-0.0148835,-0.0290638,-0.00320954,-0.0162515,0.0202497,0.093,65,22,0.461538,-0.00235298
+transactions,all openings from mid-2022,year before the opening,-0.00528419,-0.0220712,0.00877304,-0.0179223,0.018474,0.562,65,22,0.492308,-7.92579e-06
+transactions,all openings from mid-2022,year after less year before,-0.00959932,-0.0220233,0.00102533,-0.0180018,0.0223118,0.3115,65,22,0.476923,-0.00308354
+transactions,"tier 1, the public's first day confirmed",year after the opening,0.0567095,0.00696999,0.141664,-0.0531826,0.062565,0.0535,15,12,0.733333,0.0110359
+transactions,"tier 1, the public's first day confirmed",year before the opening,0.0748648,-0.0430609,0.293928,-0.0594404,0.0972443,0.0755,13,10,0.538462,0.00123784
+transactions,"tier 1, the public's first day confirmed",year after less year before,-0.0175961,-0.140465,0.0622519,-0.0604697,0.0607224,0.557,13,10,0.615385,0.0122749
+phones present,tier 1 openings (graded large before payments were seen),year after the opening,0.0278615,-0.018768,0.0827183,-0.0613826,0.061537,0.3815,20,13,0.5,-7.84636e-05
+phones present,tier 1 openings (graded large before payments were seen),year before the opening,-0.0164535,-0.12273,0.0489385,-0.0630657,0.0626929,0.607,17,13,0.588235,0.0394546
+phones present,tier 1 openings (graded large before payments were seen),year after less year before,0.0518285,-0.0302133,0.168306,-0.0973516,0.0963214,0.295,17,13,0.588235,0.0109956
+phones present,all openings,year after the opening,0.00895155,-0.0175146,0.0344118,-0.0261554,0.0267522,0.5,101,24,0.524752,0.006185
+phones present,all openings,year before the opening,0.00695025,-0.0321156,0.0381647,-0.0292033,0.0287349,0.632,89,24,0.494382,-0.00053006
+phones present,all openings,year after less year before,0.00974929,-0.0378539,0.0578814,-0.0422072,0.0408836,0.6405,89,24,0.505618,0.0105697
+phones present,tier 2 openings,year after the opening,0.00428244,-0.0222587,0.0318513,-0.0289705,0.0289572,0.785,81,23,0.530864,0.00677014
+phones present,tier 2 openings,year before the opening,0.0124761,-0.0206623,0.0440156,-0.0321652,0.0345908,0.484,72,23,0.472222,-0.00497684
+phones present,tier 2 openings,year after less year before,-0.000186079,-0.0508485,0.0479722,-0.0485768,0.0445522,0.9935,72,23,0.486111,-0.00103691
+phones present,all openings: pilgrim site or monument,year after the opening,0.0242188,-0.00753955,0.0707376,-0.0424615,0.042935,0.284,33,17,0.575758,0.0271117
+phones present,all openings: pilgrim site or monument,year before the opening,0.00801914,-0.0645653,0.0927206,-0.0532618,0.0580358,0.781,33,17,0.545455,0.0082444
+phones present,all openings: pilgrim site or monument,year after less year before,0.0162539,-0.0744421,0.0984483,-0.0774846,0.0759099,0.668,33,17,0.515152,0.0109956
+phones present,all openings: airport,year after the opening,0.00385066,-0.04932,0.0417488,-0.0395635,0.0399799,0.85,37,15,0.513514,0.00168161
+phones present,all openings: airport,year before the opening,0.000713521,-0.0483188,0.0564263,-0.0418495,0.0449112,0.9755,32,15,0.46875,-0.0104439
+phones present,all openings: airport,year after less year before,0.00889583,-0.0845772,0.0786339,-0.0669035,0.0624243,0.7925,32,15,0.5625,0.0179705
+phones present,"all openings: tunnel, bridge or road",year after the opening,0.0161999,-0.0508982,0.0806257,-0.0857375,0.0983529,0.7275,13,9,0.538462,0.0212296
+phones present,"all openings: tunnel, bridge or road",year before the opening,0.0213221,-0.0628065,0.104431,-0.0792997,0.0772579,0.5995,10,8,0.6,0.0531187
+phones present,"all openings: tunnel, bridge or road",year after less year before,0.000864898,-0.111915,0.15322,-0.121988,0.122429,0.988,10,8,0.3,-0.0259799
+phones present,all openings: ropeway,year after the opening,-0.0305248,-0.0808031,0.0127018,-0.0702956,0.0799424,0.409,10,8,0.4,-0.0513544
+phones present,all openings: ropeway,year before the opening,0.0900868,0.0242584,0.184936,-0.0865889,0.102555,0.058,8,6,0.625,0.13899
+phones present,all openings: ropeway,year after less year before,-0.101655,-0.212745,-0.0257033,-0.138494,0.117336,0.1145,8,6,0.125,-0.123853
+phones present,all openings: rail or ferry,year after the opening,0.00713265,-0.0791633,0.0863277,-0.118606,0.119099,0.907,8,6,0.5,-0.0171038
+phones present,all openings: rail or ferry,year before the opening,-0.100468,-0.165369,-0.0570317,-0.125096,0.132588,0.1305,6,5,0,-0.10596
+phones present,all openings: rail or ferry,year after less year before,0.141873,0.0770051,0.242626,-0.19064,0.189197,0.1565,6,5,1,0.10053
+phones present,tier 1: pilgrim site or monument,year after the opening,0.0342978,-0.0636965,0.114149,-0.0916415,0.088646,0.466,8,8,0.625,0.0615048
+phones present,tier 1: pilgrim site or monument,year before the opening,-0.0469081,-0.203865,0.0694533,-0.0887195,0.0833365,0.2795,8,8,0.625,0.0289433
+phones present,tier 1: pilgrim site or monument,year after less year before,0.0812058,-0.0233391,0.186391,-0.135934,0.129798,0.224,8,8,0.75,0.0487937
+phones present,tier 1: airport,year after the opening,0.0121305,-0.0242529,0.0690464,-0.094789,0.0878211,0.7905,7,5,0.571429,0.006185
+phones present,tier 1: airport,year before the opening,0.0478708,-0.0115587,0.109282,-0.104971,0.114847,0.395,5,4,0.6,0.0394546
+phones present,tier 1: airport,year after less year before,-0.0417023,-0.154922,0.0868838,-0.159834,0.147649,0.6095,5,4,0.4,-0.0520198
+phones present,tier 1 openings from mid-2022 (both years after the pandemic waves),year after the opening,0.0599382,0.0100582,0.109607,-0.0779209,0.0750641,0.13,15,12,0.533333,0.043873
+phones present,tier 1 openings from mid-2022 (both years after the pandemic waves),year before the opening,0.0187663,-0.0423086,0.0681776,-0.0662411,0.0708074,0.5805,14,12,0.642857,0.0457673
+phones present,tier 1 openings from mid-2022 (both years after the pandemic waves),year after less year before,0.044771,-0.0464426,0.157047,-0.108005,0.106575,0.412,14,12,0.571429,0.0107826
+phones present,all openings from mid-2022,year after the opening,0.017209,-0.00869157,0.0470105,-0.034877,0.030638,0.2885,64,22,0.546875,0.017417
+phones present,all openings from mid-2022,year before the opening,0.0123071,-0.0288822,0.0452346,-0.037429,0.0380614,0.531,62,22,0.483871,-0.00497684
+phones present,all openings from mid-2022,year after less year before,0.00452344,-0.0481972,0.0726523,-0.0533224,0.0503375,0.866,62,22,0.516129,0.0107826
+phones present,"tier 1, the public's first day confirmed",year after the opening,-0.000334176,-0.0768791,0.0614377,-0.0792664,0.0762837,0.994,12,9,0.5,-0.00319011
+phones present,"tier 1, the public's first day confirmed",year before the opening,-0.0395267,-0.200691,0.0531304,-0.0862446,0.0864607,0.34,10,8,0.6,0.0226306
+phones present,"tier 1, the public's first day confirmed",year after less year before,0.0337186,-0.0693027,0.164489,-0.118551,0.120299,0.5475,10,8,0.5,-0.00687247
+car traffic at toll plazas,tier 1 openings (graded large before payments were seen),year after the opening,0.0685349,0.0246958,0.123208,-0.0679949,0.0641167,0.0445,6,6,0.833333,0.0418882
+car traffic at toll plazas,tier 1 openings (graded large before payments were seen),year before the opening,0.0329166,-0.0398303,0.126228,-0.0785858,0.0857655,0.4655,5,5,0.6,0.0192336
+car traffic at toll plazas,tier 1 openings (graded large before payments were seen),year after less year before,0.0410426,-0.0157936,0.121208,-0.086778,0.0734786,0.327,5,5,0.6,0.0246419
+car traffic at toll plazas,all openings,year after the opening,0.0401279,0.0192569,0.0639528,-0.0286939,0.0295017,0.008,29,13,0.689655,0.036729
+car traffic at toll plazas,all openings,year before the opening,0.00845405,-0.0124317,0.0477564,-0.0378609,0.0406706,0.666,19,11,0.473684,-0.00132408
+car traffic at toll plazas,all openings,year after less year before,0.0208698,-0.0122822,0.042077,-0.0479205,0.0478467,0.388,19,11,0.526316,0.0108658
+car traffic at toll plazas,tier 2 openings,year after the opening,0.0327174,0.0112736,0.06481,-0.0317824,0.0355267,0.0565,23,12,0.652174,0.0242413
+car traffic at toll plazas,tier 2 openings,year before the opening,-0.000282554,-0.0174919,0.018594,-0.0391575,0.0449864,0.988,14,8,0.428571,-0.015574
+car traffic at toll plazas,tier 2 openings,year after less year before,0.0136653,-0.0129471,0.0412567,-0.0580194,0.0569134,0.6355,14,8,0.5,0.00456242
+car traffic at toll plazas,all openings: pilgrim site or monument,year after the opening,0.0534671,0.0253253,0.080394,-0.0361987,0.0350763,0.0045,10,8,0.9,0.0418882
+car traffic at toll plazas,all openings: pilgrim site or monument,year before the opening,0.022837,-0.0152883,0.0626136,-0.0505466,0.0619294,0.4225,6,6,0.666667,0.020025
+car traffic at toll plazas,all openings: pilgrim site or monument,year after less year before,0.0138715,-0.0289269,0.0616077,-0.0674477,0.0545937,0.684,6,6,0.5,0.000221228
+car traffic at toll plazas,all openings: airport,year after the opening,0.0150526,-0.009224,0.0370204,-0.0539982,0.0554486,0.5865,12,8,0.5,0.000611702
+car traffic at toll plazas,all openings: airport,year before the opening,-0.0158323,-0.0318528,0.0140172,-0.0552992,0.0627857,0.6125,9,5,0.333333,-0.0189406
+car traffic at toll plazas,all openings: airport,year after less year before,0.0253071,-0.0271855,0.0579019,-0.0847306,0.0792344,0.545,9,5,0.555556,0.0108658
+car traffic at toll plazas,"all openings: tunnel, bridge or road",year after the opening,0.0947933,0.0274176,0.162169,-0.0885803,0.0757156,0.0225,4,4,0.75,0.105002
+car traffic at toll plazas,tier 1 openings from mid-2022 (both years after the pandemic waves),year after the opening,0.0685349,0.0246958,0.123208,-0.0679949,0.0641167,0.0445,6,6,0.833333,0.0418882
+car traffic at toll plazas,tier 1 openings from mid-2022 (both years after the pandemic waves),year before the opening,0.0329166,-0.0398303,0.126228,-0.0785858,0.0857655,0.4655,5,5,0.6,0.0192336
+car traffic at toll plazas,tier 1 openings from mid-2022 (both years after the pandemic waves),year after less year before,0.0410426,-0.0157936,0.121208,-0.086778,0.0734786,0.327,5,5,0.6,0.0246419
+car traffic at toll plazas,all openings from mid-2022,year after the opening,0.0401279,0.0192569,0.0639528,-0.0286939,0.0295017,0.008,29,13,0.689655,0.036729
+car traffic at toll plazas,all openings from mid-2022,year before the opening,0.00845405,-0.0124317,0.0477564,-0.0378609,0.0406706,0.666,19,11,0.473684,-0.00132408
+car traffic at toll plazas,all openings from mid-2022,year after less year before,0.0208698,-0.0122822,0.042077,-0.0479205,0.0478467,0.388,19,11,0.526316,0.0108658
+transactions,tier 1 closures,"while closed, against a year before",-0.10587,-0.15636,-0.0758771,-0.112312,0.126344,0.109,4,4,0,-0.0796528
+transactions,all temporary closures of at least a month,"while closed, against a year before",-0.0825859,-0.186186,-0.0174155,-0.106327,0.0887551,0.109,34,14,0.411765,-0.0383572
+transactions,all temporary closures,"while closed, against a year before",-0.0830904,-0.149955,-0.0229149,-0.0861239,0.0764747,0.049,42,16,0.380952,-0.0476876
+transactions,disasters,"while closed, against a year before",-0.148676,-0.237832,-0.0813577,-0.0888183,0.06955,0,9,6,0.111111,-0.13326
+transactions,site shut or pilgrimage cancelled,"while closed, against a year before",-0.0133747,-0.0413965,0.00920449,-0.0210801,0.0201688,0.2145,16,9,0.5,-0.000545387
+transactions,unrest or security,"while closed, against a year before",-0.134077,-0.303228,0.127665,-0.277067,0.242072,0.3275,13,4,0.461538,-0.0838705

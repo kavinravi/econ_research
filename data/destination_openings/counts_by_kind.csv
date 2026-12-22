@@ -1,0 +1,14 @@
+group,kind,expected,lasting,rows,events
+access,access: airport,up,permanent,38,38
+access,access: airport,up,temporary,8,8
+access,access: ferry,up,permanent,2,2
+access,access: rail,up,permanent,6,6
+access,access: ropeway,up,permanent,14,14
+access,access: tunnel/bridge/road,up,permanent,20,19
+closure,closure: disaster,down,temporary,13,13
+closure,closure: site shut or pilgrimage cancelled,down,temporary,16,12
+closure,closure: unrest/security,down,temporary,14,6
+closure,restriction on visitors,down,permanent,3,2
+closure,restriction on visitors,down,temporary,4,2
+site,pilgrim site or monument,up,permanent,40,40
+site,pilgrim site or monument,up,temporary,1,1

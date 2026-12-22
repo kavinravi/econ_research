@@ -1,0 +1,47 @@
+event,kind,tier,date,end_date,state,unit,quarters_closed,change,peers,peer_mean,share_of_peers_below
+Papikondalu boat tourism on the Godavari banned after the Kachuluru boat capsize,closure: site shut or pilgrimage cancelled,2,2019-09-15,2021-11-07,andhra pradesh,andhra pradesh|East Godavari,8.58696,0.00072005,8,0.025124,0.375
+"Lumding-Badarpur hill railway washed out (New Haflong line), Dima Hasao cut off",closure: disaster,2,2022-05-14,2022-07-22,assam,assam|Dima Hasao,0.766603,-0.374195,25,0.0154932,0
+"Assam anti-CAA protests: curfew, internet shutdown and foreign travel advisories",closure: unrest/security,2,2019-12-11,,assam,assam|Golaghat,0.997492,0.105893,25,-0.00678304,0.88
+"Assam anti-CAA protests: curfew, internet shutdown and foreign travel advisories",closure: unrest/security,2,2019-12-11,,assam,assam|Kamrup Metropolitan,0.997492,0.200413,25,-0.00678304,1
+Girnar Lili Parikrama cancelled after unseasonal rain,closure: site shut or pilgrimage cancelled,2,2025-11-02,2025-11-05,gujarat,gujarat|Junagadh,0.0434783,-0.047939,23,0.00130263,0.0869565
+Kullu-Manali national highway washed away by the Beas flood,closure: disaster,2,2025-08-26,2025-09-17,himachal pradesh,himachal pradesh|Kullu,0.25,-0.14519,8,0.0228552,0
+"Kashmir Valley: government advisory telling tourists and Amarnath pilgrims to leave, followed by security lockdown",closure: unrest/security,2,2019-08-02,2019-10-10,jammu and kashmir,jammu and kashmir|Anantnag,0.76087,-0.56427,10,-0.0324985,0.2
+Amarnath Yatra 2026 halted nineteen days early,closure: site shut or pilgrimage cancelled,2,2026-08-09,2026-08-28,jammu and kashmir,jammu and kashmir|Anantnag,0.217391,0.00292232,10,0.000958589,0.5
+"Kashmir Valley: government advisory telling tourists and Amarnath pilgrims to leave, followed by security lockdown",closure: unrest/security,2,2019-08-02,2019-10-10,jammu and kashmir,jammu and kashmir|Baramula,0.76087,-1.30871,10,-0.0324985,0
+"Kashmir Valley: government advisory telling tourists and Amarnath pilgrims to leave, followed by security lockdown",closure: unrest/security,2,2019-08-02,2019-10-10,jammu and kashmir,jammu and kashmir|Ganderbal,0.76087,-0.745077,10,-0.0324985,0.2
+Amarnath Yatra 2026 halted nineteen days early,closure: site shut or pilgrimage cancelled,2,2026-08-09,2026-08-28,jammu and kashmir,jammu and kashmir|Ganderbal,0.217391,-0.00953845,10,0.000958589,0.4
+"Machail Mata Yatra suspended for security reasons (Kishtwar), 2019",closure: unrest/security,2,2019-08-03,,jammu and kashmir,jammu and kashmir|Kishtwar,0.98913,0.904299,10,-0.0309171,0.9
+Machail Mata Yatra suspended after the Chositi cloudburst,closure: disaster,2,2025-08-14,2025-09-05,jammu and kashmir,jammu and kashmir|Kishtwar,0.25,-0.0604212,10,0.0296575,0.1
+Vaishno Devi yatra suspended after the Adhkuwari landslide,closure: disaster,2,2025-08-26,2025-09-17,jammu and kashmir,jammu and kashmir|Reasi,0.25,-0.13326,10,0.0296575,0.1
+"Kashmir Valley: government advisory telling tourists and Amarnath pilgrims to leave, followed by security lockdown",closure: unrest/security,2,2019-08-02,2019-10-10,jammu and kashmir,jammu and kashmir|Srinagar,0.76087,-0.329644,10,-0.0324985,0.4
+Trikut Hill ropeway shut after the cable-car accident,closure: site shut or pilgrimage cancelled,2,2022-04-10,,jharkhand,jharkhand|Deoghar,0.998925,0.090759,22,3.67039e-05,0.954545
+Safaris suspended in Bandipur and Nagarahole tiger reserves after tiger attacks,closure: site shut or pilgrimage cancelled,2,2025-11-07,2026-02-21,karnataka,karnataka|Chamarajanagar,1.1756,0.0323781,23,-0.00260859,0.956522
+Safaris suspended in Bandipur and Nagarahole tiger reserves after tiger attacks,closure: site shut or pilgrimage cancelled,2,2025-11-07,2026-02-21,karnataka,karnataka|Kodagu,1.1756,-0.0117325,23,-0.00260859,0.347826
+Safaris suspended in Bandipur and Nagarahole tiger reserves after tiger attacks,closure: site shut or pilgrimage cancelled,2,2025-11-07,2026-02-21,karnataka,karnataka|Mysore,1.1756,0.0106121,23,-0.00260859,0.782609
+Jog Falls main entrance closed to tourists for construction work,closure: site shut or pilgrimage cancelled,2,2025-01-01,2025-05-01,karnataka,karnataka|Shimoga,1.34066,-0.00181083,23,0.00167047,0.434783
+"Wayanad forest eco-tourism centres (Kuruva Island, Chembra Peak, Soochipara, Meenmutty, Muthanga, Tholpetty) closed on High Court order",closure: site shut or pilgrimage cancelled,2,2024-02-19,2024-10-15,kerala,kerala|Wayanad,2.62458,-0.100339,11,0.0096446,0
+"Leh violence, curfew and mobile-internet shutdown",closure: unrest/security,2,2025-09-24,2025-10-09,ladakh,ladakh|Leh(Ladakh),0.173913,-0.108667,0,,
+"Ashtavinayak temples at Morgaon, Theur and Siddhatek closed for conservation work",closure: site shut or pilgrimage cancelled,2,2026-05-10,2026-06-10,maharashtra,maharashtra|Ahmadnagar,0.351648,0.00743661,28,0.00131073,0.607143
+Bhimashankar Jyotirlinga temple closed for renovation,closure: site shut or pilgrimage cancelled,2,2026-01-09,2026-06-15,maharashtra,maharashtra|Pune,1.74628,-0.0511201,28,0.00484642,0.0714286
+"Ashtavinayak temples at Morgaon, Theur and Siddhatek closed for conservation work",closure: site shut or pilgrimage cancelled,2,2026-05-10,2026-06-10,maharashtra,maharashtra|Pune,0.351648,-0.0292781,28,0.00131073,0.0714286
+Pandharpur Vitthal-Rukmini temple: touch-darshan stopped and hours cut for conservation work,closure: site shut or pilgrimage cancelled,2,2024-03-15,2024-06-02,maharashtra,maharashtra|Solapur,0.879121,0.0126545,28,0.0124356,0.428571
+Manipur ethnic violence: tourism collapse,closure: unrest/security,2,2023-05-03,,manipur,manipur|Bishnupur,0.996178,-0.0838705,11,0.0152191,0.363636
+Manipur ethnic violence: tourism collapse,closure: unrest/security,2,2023-05-03,,manipur,manipur|Churachandpur,0.996178,-0.0979773,11,0.0152191,0.363636
+Manipur ethnic violence: tourism collapse,closure: unrest/security,2,2023-05-03,,manipur,manipur|Imphal East,0.996178,0.126029,11,0.0152191,0.727273
+Manipur ethnic violence: tourism collapse,closure: unrest/security,2,2023-05-03,,manipur,manipur|Imphal West,0.996178,0.115716,11,0.0152191,0.727273
+Manipur ethnic violence: tourism collapse,closure: unrest/security,2,2023-05-03,,manipur,manipur|Tengnoupal,0.996178,-0.227306,11,0.0152191,0.181818
+Cyclone Fani wrecks Puri's hotels and beach strip,closure: disaster,1,2019-05-03,2019-07-04,odisha,odisha|Puri,0.69183,-0.201058,24,-0.01898,0.291667
+Kartarpur Corridor closed to Indian pilgrims,closure: unrest/security,2,2025-05-07,,punjab,punjab|Gurdaspur,0.9957,0.0571035,19,-0.00601788,0.842105
+Khatu Shyam Ji temple closed for 85 days for expansion after the August 2022 stampede,closure: site shut or pilgrimage cancelled,1,2022-11-13,2023-02-06,rajasthan,rajasthan|Sikar,0.94372,-0.0814818,28,0.00816784,0.107143
+North Sikkim (Lachung) closed to tourists after the June 2024 Mangan landslides,closure: disaster,1,2024-06-13,2024-12-01,sikkim,sikkim|North District,1.87172,-0.0720403,2,0.0217504,0
+"North Sikkim (Lachung, Yumthang) closed to tourists after the May-June 2025 cloudburst and landslides",closure: disaster,1,2025-05-29,2025-09-08,sikkim,sikkim|North District,1.12351,-0.0545466,2,0.0146445,0.5
+Lachen cut off again by the Taram Chu road breach,closure: disaster,2,2026-04-05,2026-08-29,sikkim,sikkim|North District,1.60822,0.0732308,2,-0.0150543,1
+Daily cap on tourist vehicles entering the Nilgiris and Kodaikanal,restriction on visitors,2,2025-04-01,2025-06-30,tamil nadu,tamil nadu|Dindigul,1,0.00776392,30,0.00138369,0.7
+Train services to Rameswaram suspended over the old Pamban bridge (trains ended at Mandapam),closure: site shut or pilgrimage cancelled,2,2022-12-23,2025-04-06,tamil nadu,tamil nadu|Ramanathapuram,9.16376,0.0236665,30,0.00196322,0.733333
+Daily cap on tourist vehicles entering the Nilgiris and Kodaikanal,restriction on visitors,1,2025-04-01,2025-06-30,tamil nadu,tamil nadu|The Nilgiris,1,-0.0778239,30,0.00138369,0
+Kedarnath foot route (Gaurikund-Kedarnath) closed after the 31 July 2024 cloudburst,closure: disaster,2,2024-07-31,2024-08-26,uttarakhand,uttarakhand|Rudraprayag,0.293478,-0.184262,8,0.0259622,0
+Gangotri pilgrimage suspended after the Dharali flash flood,closure: disaster,1,2025-08-05,2025-09-09,uttarakhand,uttarakhand|Uttarkashi,0.391304,-0.0601749,8,0.0123717,0
+Darjeeling Himalayan Railway: New Jalpaiguri-Darjeeling toy train suspended after landslide,closure: disaster,2,2024-07-05,2024-11-17,west bengal,west bengal|Darjiling,1.47826,-0.0551943,18,0.0144791,0
+Mirik cut off from Siliguri after the Dudhia bridge was lost in the 4 October 2025 Darjeeling landslides,closure: disaster,2,2025-10-04,2025-10-27,west bengal,west bengal|Darjiling,0.26087,0.0107491,18,0.00358531,0.611111
+India suspends tourist visas for Bangladeshis,restriction on visitors,2,2024-08-05,2026-06-28,west bengal,west bengal|Kolkata,7.59759,-0.0622504,18,0.00609924,0
+India suspends tourist visas for Bangladeshis,restriction on visitors,2,2024-08-05,2026-06-28,west bengal,west bengal|North Twenty Four Parganas,7.59759,-0.0474363,18,0.00609924,0
